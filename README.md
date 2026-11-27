@@ -34,6 +34,7 @@ CC0. TypeScript, no runtime dependencies.
 | `sound` | `SoundSource` and `Sounder`; `LiveAudio` (the audio clock drives scene time), `renderOffline` (cut-aware) and `encodeWav` |
 | `host` | `Player` for the browser and `EngineHooks` (`window.__fold`) for the export tools |
 | `audit` | checks a production should pass: clean replay, determinism, one action at a time, captioned, on cue, cut fits |
+| `music` | the song as the clock: `TempoMap` (bars, beats and sections as a frame for time, following a drifting tempo), `Signals` (stem levels at t), `compileBoard` (a board of musical addresses → events, each with its `cause`), `alignWords`, the `onTheMusic` rule, music audits (`cutsOnTheGrid`, `gatedBy`, `motionHasCause`, `cutDensity`) and `SongSound` |
 
 ## Quick start
 

@@ -1,0 +1,564 @@
+{
+ "job": "j2d7c13606d064055",
+ "pack": "p733fba9fa0",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 88154,
+  "tool_uses": 4,
+  "seconds": 63.1
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.25,
+    "text": "Wide shot of a room in dark blue light: two windows on the back wall, a desk with a small warm light (candle or lamp) at centre, furniture in silhouette.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 1.92,
+    "text": "A small red-clad figure is visible beside the desk with the small light; windows look brighter; room still mostly blue.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 3.54,
+    "text": "The room is now lit warm yellow: a red rug, a bookshelf at left, a low table/bed at right, and the red figure standing at the desk are all visible.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 3.54,
+    "text": "The shift from blue to warm reads as night turning to day, or lights coming on.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   },
+   {
+    "t": 5.21,
+    "text": "Same wide view, fully warm-lit; figure still at the desk.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 5.75,
+    "text": "Cut to a closer view of a box-like object (cabinet/oven/screen) on a stand next to a bright window; its front shows a red rectangle and a round light.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 7.25,
+    "text": "The box's front now glows warm white and three small flame-like lights appear on top of it.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 8.75,
+    "text": "Camera is closer to the box; the glow inside is brighter.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 10.25,
+    "text": "Closest view of the glowing box with three small flames on top; the glow is strongest here.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 10.62,
+    "text": "Cut to an angled view of a white slab with a blue edge (table or bed) and a dark panel with rows of red and green dots behind it.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 12.88,
+    "text": "Same view; the red/green dot panel looks essentially unchanged across the shot.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 10.62,
+    "text": "The dot panel may be an indicator/control panel or a calendar; its meaning is not clear.",
+    "kind": "interpretation",
+    "confidence": 0.3
+   },
+   {
+    "t": 13.12,
+    "text": "Cut to a medium view of the glowing box with three flames, next to the window, with a red cushion/chair in the lower left; nothing visibly changes through 15.38.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 15.62,
+    "text": "Cut to a tilted view looking up past the box toward the window and ceiling; a faint ring of light appears near the ceiling.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 17.12,
+    "text": "The camera is tilted further; the window fills more of the frame.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 17.88,
+    "text": "A bright ring/halo of light is clearly visible at the ceiling.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 18.12,
+    "text": "Cut to the red figure seen close in the foreground at the desk, with the glowing box in the background.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 19.04,
+    "text": "Camera has moved back; the figure stands at the desk on the red rug.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 20.83,
+    "text": "Ends on a wide view of the whole warm room, similar to the framing at 5.21, figure at the desk.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 20.83,
+    "text": "The ending echoes the opening, giving a bookend structure.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-clad figure",
+    "why": "The only character; shown at the desk at 1.92-5.21 and again close-up at 18.12-20.83. Its red stands out against the yellow room."
+   },
+   {
+    "thing": "Glowing box with three small flames",
+    "why": "Gets the most screen time (5.75-10.25, 13.12-15.38, 15.62-17.88); its light changes from dark/red to bright glow (5.75 to 10.25)."
+   },
+   {
+    "thing": "Room lighting / windows",
+    "why": "The main change of the film is the room going from dark blue (0.25) to warm yellow (3.54); windows are always bright and prominent."
+   },
+   {
+    "thing": "Panel of red and green dots",
+    "why": "Given its own shot (10.62-12.88), suggesting it matters, though no change in it is seen."
+   },
+   {
+    "thing": "Ring of light at the ceiling",
+    "why": "Appears and brightens during shot 5 (15.62-17.88); the last new element introduced."
+   },
+   {
+    "thing": "Red rug",
+    "why": "Strong colour anchor in the wide shots (3.54, 5.21, 19.92, 20.83)."
+   }
+  ],
+  "changes": [
+   {
+    "t": 3.54,
+    "what": "Room lighting changes from dark blue (0.25) to warm yellow.",
+    "cause": "no visible cause (possibly daylight arriving or lights switched on; the figure is near a small light at 1.92 but no action is visible)",
+    "cause_confidence": 0.2
+   },
+   {
+    "t": 1.92,
+    "what": "Red figure becomes visible at the desk.",
+    "cause": "no visible cause (may simply be revealed as light increases)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 7.25,
+    "what": "Box's front changes from red panel/dark (5.75) to warm glow; three small flames appear on top.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.1
+   },
+   {
+    "t": 10.25,
+    "what": "Box glow intensifies and fills more of the frame.",
+    "cause": "Partly camera push-in; brightness increase has no visible cause",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 17.88,
+    "what": "Ring of light at ceiling appears and brightens (faint at 15.62).",
+    "cause": "no visible cause",
+    "cause_confidence": 0.1
+   },
+   {
+    "t": 19.04,
+    "what": "View widens from figure close-up to the whole room.",
+    "cause": "Camera pulling back",
+    "cause_confidence": 0.7
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: begins quiet and dim, cool, perhaps lonely or pre-dawn (0.25-1.92); warms to a calm, cosy, glowing interior (3.54 onward); a mildly reverent or magical note as the box glows with flame-like lights and a halo appears at the ceiling (7.25-17.88); ends settled and calm on the wide warm room (20.83). Overall: dark to warm, stillness to quiet wonder.",
+   "evidence": [
+    0.25,
+    1.92,
+    3.54,
+    7.25,
+    10.25,
+    17.88,
+    20.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 5.75,
+    "what": "What the box is (oven, TV, shrine, cabinet, screen) is unclear; the red rectangle on its front at 5.75 is unexplained."
+   },
+   {
+    "t": 7.25,
+    "what": "Why it begins to glow and what the three small flames are (candles?) is not shown."
+   },
+   {
+    "t": 10.62,
+    "what": "The panel of red and green dots and the white/blue slab are hard to identify; how this spot relates to the rest of the room is unclear."
+   },
+   {
+    "t": 15.62,
+    "what": "Tilted framing and the ring of light at the ceiling: unclear whether it is a lamp, a halo, or a supernatural event."
+   },
+   {
+    "t": 3.54,
+    "what": "Whether the lighting change is time passing or someone turning on lights is ambiguous."
+   },
+   {
+    "t": 1.92,
+    "what": "The figure is very small and low-contrast in shot 1; hard to tell what it is doing."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.25,
+    "focus": "Small light on the desk and the windows (brightest points); later the red figure and red rug at 3.54-5.21."
+   },
+   {
+    "shot": 2,
+    "t": 5.75,
+    "focus": "The box on its stand and its growing glow; the bright window at right competes."
+   },
+   {
+    "shot": 3,
+    "t": 10.62,
+    "focus": "The dark panel with red/green dots and the blue-edged slab."
+   },
+   {
+    "shot": 4,
+    "t": 13.12,
+    "focus": "The glowing box front; red cushion at lower left and bright window compete."
+   },
+   {
+    "shot": 5,
+    "t": 15.62,
+    "focus": "The large bright window and the ring of light at the ceiling; the box is small at the bottom."
+   },
+   {
+    "shot": 6,
+    "t": 18.12,
+    "focus": "The red figure in the foreground, then the whole room as the view widens."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 3.54,
+     "why": "Clear, readable transformation from blue dark to warm light; establishes the room and character."
+    },
+    {
+     "t": 10.25,
+     "why": "Box glow at its peak with three flames on top; striking, warm focal image."
+    },
+    {
+     "t": 17.88,
+     "why": "The ring of light at the ceiling is a new, intriguing element."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 12.88,
+     "why": "Shot 3 is static and hard to read; the dot panel shows no change and its subject is unclear."
+    },
+    {
+     "t": 15.38,
+     "why": "Shot 4 repeats the box with no visible change; little new information."
+    },
+    {
+     "t": 1.92,
+     "why": "Figure tiny and murky; the opening is dim and grainy."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 10.62,
+     "t1": 15.38,
+     "why": "Shots 3 and 4 hold nearly unchanged frames for about 4.8 s."
+    },
+    {
+     "t0": 5.75,
+     "t1": 17.88,
+     "why": "The glowing box is the subject of three of six shots with similar framing."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 7.25,
+     "why": "The box suddenly glows and flames appear: what is it?"
+    },
+    {
+     "t": 10.62,
+     "why": "Unexplained dot panel invites questions about its meaning."
+    },
+    {
+     "t": 15.62,
+     "why": "Camera tilts upward and a ring of light emerges at the ceiling."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 11.38,
+     "why": "Static, low-information shot of the panel."
+    },
+    {
+     "t": 14.62,
+     "why": "Box shot repeats without change."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 2,
+    "evidence": [
+     0.25,
+     3.54,
+     7.25,
+     10.62,
+     17.88,
+     20.83
+    ],
+    "explanation": "The room brightening and the box glowing are readable, and a figure is present, but there is no readable action by the figure and the point of the sequence (dot panel, halo) is unclear.",
+    "confidence": 0.6,
+    "limitations": "Stills only; actions between sampled frames may be missed.",
+    "suggested_improvement": "Show the figure doing something that initiates the changes (lighting a candle, opening the box), and make the dot panel's role explicit."
+   },
+   "causal_clarity": {
+    "score": 1,
+    "evidence": [
+     3.54,
+     7.25,
+     17.88
+    ],
+    "explanation": "Room light, box glow and ceiling ring all change with no visible agent or trigger.",
+    "confidence": 0.6,
+    "limitations": "A cause could occur between sampled frames.",
+    "suggested_improvement": "Cut from the figure's action to its effect (e.g. figure reaches toward box, then box glows)."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     10.25,
+     13.12,
+     18.12
+    ],
+    "explanation": "Wide shots are balanced and the box is centred in shot 2; shot 3 is awkwardly cropped and shot 5's tilt leaves the box small at the bottom edge.",
+    "confidence": 0.55,
+    "limitations": "Judged from small, grainy thumbnails.",
+    "suggested_improvement": "Frame shot 3 so the panel reads as a deliberate subject; keep the box and halo in a clear relationship in shot 5."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     1.92,
+     10.25,
+     12.88,
+     18.12
+    ],
+    "explanation": "The box and room are clearly visible; the figure is tiny in shot 1 and the subject of shot 3 is hard to read.",
+    "confidence": 0.6,
+    "limitations": "Heavy grain/dither in the frames.",
+    "suggested_improvement": "Give the figure more size and contrast early; light the shot-3 panel distinctly."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     8.75,
+     10.62,
+     15.62,
+     19.04
+    ],
+    "explanation": "Wide establishing, push-in on the box and pull-back to the room are appropriate; shot 3's angle and shot 5's tilt are less clearly motivated.",
+    "confidence": 0.5,
+    "limitations": "Motion inferred from stills.",
+    "suggested_improvement": "Use a reveal or POV to motivate the shot-3 angle; tilt in shot 5 to land squarely on the halo."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     8.75,
+     17.12,
+     19.04
+    ],
+    "explanation": "Push-in (shot 2), tilt (shot 5) and pull-back (shot 6) are implied, but smoothness cannot be judged from stills.",
+    "confidence": 0.2,
+    "limitations": "No continuous motion visible.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     3.54,
+     10.25,
+     17.88
+    ],
+    "explanation": "Lighting is the main storytelling device: blue-to-warm shift and the box's glow model the space and draw the eye, but much of the image is washed out and windows blow out.",
+    "confidence": 0.6,
+    "limitations": "Frames are noisy/dithered.",
+    "suggested_improvement": "Reduce overexposure in windows and walls so the box glow and halo stand out more."
+   },
+   "color_coherence": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     13.12,
+     20.83
+    ],
+    "explanation": "Coherent warm yellow palette with red accents (figure, rug, cushion); the cool opening contrasts purposefully. Strong dithering muddies tones.",
+    "confidence": 0.6,
+    "limitations": "Dither noise may be a compression artefact.",
+    "suggested_improvement": "Keep the red accent reserved for the figure to strengthen its role."
+   },
+   "readability": {
+    "score": 2,
+    "evidence": [
+     5.75,
+     10.62,
+     15.62
+    ],
+    "explanation": "Room, windows, rug, bookshelf and desk read; the box, the dot panel and the ceiling ring are ambiguous.",
+    "confidence": 0.6,
+    "limitations": "Low resolution thumbnails.",
+    "suggested_improvement": "Add distinguishing detail to the box and panel so they read as specific objects."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     10.25,
+     13.12,
+     15.62,
+     18.12
+    ],
+    "explanation": "The glowing box usually draws the eye, but bright windows compete in shots 2, 4 and 5.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Dim windows when the box or halo is the focal point."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.25,
+     10.62,
+     20.83
+    ],
+    "explanation": "Same simple low-poly 3D rendering, grainy dithered look and warm palette throughout.",
+    "confidence": 0.7,
+    "limitations": "One sheet of 24 frames.",
+    "suggested_improvement": "None significant."
+   },
+   "shot_transitions": {
+    "score": 2,
+    "evidence": [
+     5.75,
+     10.62,
+     13.12,
+     15.62,
+     18.12
+    ],
+    "explanation": "Cuts from wide to box are clear, but the cut to shot 3 loses geography (where is the panel?), and shot 5's tilt is disorienting.",
+    "confidence": 0.45,
+    "limitations": "Cut timing and motion not observable from stills.",
+    "suggested_improvement": "Establish the panel's location in a wide shot before cutting to it."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     13.12,
+     20.83
+    ],
+    "explanation": "Room layout persists across shots (desk, rug, box by the window, bookshelf); the box glow and halo appear without explanation.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Tie the magical changes to a visible source."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     3.54,
+     10.25,
+     17.88
+    ],
+    "explanation": "Clear warming mood from cold dark to cosy glow with a hint of wonder; trajectory present but weakly specific since the character shows no reaction.",
+    "confidence": 0.5,
+    "limitations": "No audio; character expression not visible.",
+    "suggested_improvement": "Show the figure's reaction to the glow or halo."
+   },
+   "pacing": {
+    "score": 2,
+    "evidence": [
+     10.62,
+     12.88,
+     13.12,
+     15.38
+    ],
+    "explanation": "Shots run about 2.5-5 s; shots 3 and 4 hold static content too long relative to their information.",
+    "confidence": 0.4,
+    "limitations": "Timing judged from sampled frames, no audio.",
+    "suggested_improvement": "Trim shots 3 and 4 or add change within them."
+   },
+   "repetition": {
+    "score": 2,
+    "evidence": [
+     5.75,
+     13.12,
+     15.62
+    ],
+    "explanation": "The glowing box is shown in three shots with similar framing, and shot 4 adds no change; the opening/closing wide bookend is purposeful.",
+    "confidence": 0.5,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Make each return to the box show a new stage of its change."
+   }
+  }
+ },
+ "raw_text": null
+}

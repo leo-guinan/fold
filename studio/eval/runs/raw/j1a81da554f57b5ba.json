@@ -1,0 +1,614 @@
+{
+ "job": "j1a81da554f57b5ba",
+ "pack": "pc967c3c2cd",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 89177,
+  "tool_uses": 5,
+  "seconds": 71.1
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.21,
+    "text": "A dim interior room opens the film: a bookshelf on the left, a four-pane window on the back wall, a lit candle on a desk at lower right.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.46,
+    "text": "The view is closer to the desk; a red-robed, simply modelled figure stands beside it, with papers and a quill-like object on the desk and a boxy object on a shelf behind.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 2.75,
+    "text": "The view is closer still; the figure stands at the desk, by the candle and papers.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 4.33,
+    "text": "Cut to a new angle on the figure at the desk; the camera position shifts across 4.33-4.92.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 5.54,
+    "text": "A second table, lit by a pool of light, comes into view at right.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 6.12,
+    "text": "Orange gear-shaped objects stand on that second table.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 6.42,
+    "text": "Low shot of the floor: long thin rods lie on the floorboards near the figure and the gear table.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 7.62,
+    "text": "The rods are now crossed in an X arrangement on the floor.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 8.83,
+    "text": "More rods form a star or frame shape, and a small pale sheet (paper or cloth) lies near them.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 10.04,
+    "text": "The sheet is larger or closer, and the figure's arm appears raised.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 7.62,
+    "text": "The figure seems to be assembling a frame from rods on the floor, though no frame shows hands touching the rods.",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": 10.42,
+    "text": "Close-up: three orange gears of decreasing size stand in a row on the table, next to a rolled scroll and paper.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 12.83,
+    "text": "The gear teeth sit at slightly different angles than at 10.42, which suggests the gears are turning.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   },
+   {
+    "t": 14.42,
+    "text": "Wider shot: on the floor lies a flat frame with slats or wing-like panels and a pale sheet; the figure stands near it, and the gear table is at right.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 18.04,
+    "text": "The figure bends or kneels toward the frame on the floor.",
+    "kind": "literal",
+    "confidence": 0.55
+   },
+   {
+    "t": 14.42,
+    "text": "The frame looks like a flying machine or set of wings (an ornithopter-like contraption).",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": 18.42,
+    "text": "The winged frame is tilted, one end lifting off the floor; a glowing orange box (hearth or lit screen) is visible on the back shelf.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 19.62,
+    "text": "The winged structure is clearly in the air at an angle, and the room's light is warmer.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 20.83,
+    "text": "The structure floats higher, its wings spread; a hanging overhead light glows.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 22.04,
+    "text": "The structure is near the ceiling, seen from a low angle.",
+    "kind": "literal",
+    "confidence": 0.65
+   },
+   {
+    "t": 22.38,
+    "text": "Wide establishing view: the winged machine hangs or hovers near the ceiling with light streaks around it; the figure stands below; the gears glow on the lit table.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 24.83,
+    "text": "Final frame holds the same wide view with little change.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 24.83,
+    "text": "An inventor builds a flying machine in a candlelit workshop and it takes flight.",
+    "kind": "interpretation",
+    "confidence": 0.6
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-robed figure",
+    "why": "The only character; present in almost every shot (1.46-10.04, 14.42-18.04, 22.38-24.83) and positioned as the maker of the work."
+   },
+   {
+    "thing": "Winged rod-and-slat frame",
+    "why": "It goes from loose rods (6.42) to an assembled frame (14.42) to an airborne machine (19.62-24.83); it is the main thing that changes."
+   },
+   {
+    "thing": "Orange gears",
+    "why": "They get a dedicated close-up shot (10.42-14.04) and sit in the brightest pool of light; they read as the mechanism or the idea behind the machine."
+   },
+   {
+    "thing": "Desk with candle and papers",
+    "why": "Establishes the workshop or study setting and a light source (0.21-4.92)."
+   },
+   {
+    "thing": "Glowing orange box on shelf / overhead light",
+    "why": "These light up or brighten during the flight shots (18.42-24.83) and mark a change in light."
+   }
+  ],
+  "changes": [
+   {
+    "t": 7.62,
+    "what": "Rods on the floor go from scattered (6.42) to an X or star frame (7.62-10.04).",
+    "cause": "Implied by the figure standing nearby; no hands are shown moving the rods.",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 8.83,
+    "what": "A pale sheet appears beside the rods and looks larger by 10.04.",
+    "cause": "no visible cause (may be a camera move)",
+    "cause_confidence": 0.2
+   },
+   {
+    "t": 12.83,
+    "what": "Gear teeth orientation shifts slightly (possible rotation).",
+    "cause": "no visible cause",
+    "cause_confidence": 0.2
+   },
+   {
+    "t": 14.42,
+    "what": "The frame is now a fuller winged structure with slats and a sheet.",
+    "cause": "Implied assembly by the figure (it bends toward it at 18.04).",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 19.62,
+    "what": "The winged structure lifts off the floor and rises toward the ceiling (19.62-22.38).",
+    "cause": "no visible cause (no strings, push or launch shown; possibly the gears or the figure, but this is not shown)",
+    "cause_confidence": 0.25
+   },
+   {
+    "t": 19.62,
+    "what": "Lighting becomes warmer and brighter: the orange box glows and an overhead lamp is lit (19.62-24.83).",
+    "cause": "no visible cause; it coincides with the lift-off",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 0.21,
+    "what": "The camera moves progressively closer to the desk and figure (0.21-4.00).",
+    "cause": "camera move",
+    "cause_confidence": 0.8
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: the film opens quiet, solitary and nocturnal (dim blue room with candlelight, 0.21-4.92), moves into absorbed work under focused light (6.42-18.04), and ends warmer and wondrous as the machine rises and the room fills with warm light (19.62-24.83).",
+   "evidence": [
+    0.21,
+    2.75,
+    6.12,
+    10.42,
+    14.42,
+    19.62,
+    20.83,
+    22.38,
+    24.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 6.42,
+    "what": "The low, dark floor shot makes it hard to tell what the rods are or how they relate to the figure."
+   },
+   {
+    "t": 8.83,
+    "what": "The pale sheet appears with no visible source; it is unclear whether it was placed or is the same object as at 10.04."
+   },
+   {
+    "t": 10.42,
+    "what": "It is unclear how the gears relate to the winged frame; they are never shown attached to it."
+   },
+   {
+    "t": 19.62,
+    "what": "What makes the machine lift is not shown, and it is unclear whether it is flying, hanging, or being hoisted."
+   },
+   {
+    "t": 22.04,
+    "what": "The extreme low angle near the ceiling, with a dark beam across the frame, makes the machine's shape and position hard to read."
+   },
+   {
+    "t": 22.38,
+    "what": "The streaks of light near the ceiling are ambiguous: motion, a light fixture, or an effect."
+   },
+   {
+    "t": 14.42,
+    "what": "The figure's action on the frame (14.42-18.04) is too small and dark to read."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.21,
+    "focus": "Candle and desk at lower right, window; the camera pushes in toward the figure at the desk (2.75-4.00)."
+   },
+   {
+    "shot": 2,
+    "t": 4.33,
+    "focus": "The figure at the desk, then the lit gear table at right (5.54-6.12)."
+   },
+   {
+    "shot": 3,
+    "t": 6.42,
+    "focus": "Rods on the floor in a light pool (the brightest area is the gear table at upper right, which competes)."
+   },
+   {
+    "shot": 4,
+    "t": 10.42,
+    "focus": "Three orange gears, frame-filling and brightly lit."
+   },
+   {
+    "shot": 5,
+    "t": 14.42,
+    "focus": "The winged frame on the floor and the figure, spread across a wide, dark frame; the bright gears at right edge pull the eye."
+   },
+   {
+    "shot": 6,
+    "t": 18.42,
+    "focus": "The winged structure rising; the warm glowing box and lamp behind."
+   },
+   {
+    "shot": 7,
+    "t": 22.38,
+    "focus": "Wide room: the machine near the ceiling, the figure below, and the brightest spot on the gear table at lower right."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 10.42,
+     "why": "A clean, bright, legible close-up of the gears; the clearest image in the film."
+    },
+    {
+     "t": 19.62,
+     "why": "Lift-off: the machine is airborne and the light warms, which is the payoff."
+    },
+    {
+     "t": 20.83,
+     "why": "Wings spread mid-air under a glowing lamp; a strong reveal of the finished machine."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 6.42,
+     "why": "A dark, low floor shot where the subject (the rods) barely reads."
+    },
+    {
+     "t": 16.83,
+     "why": "A wide dark frame in which the figure's work on the frame is small and unreadable."
+    },
+    {
+     "t": 22.04,
+     "why": "A confusing low angle with an occluding beam; the machine is hard to parse."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 10.42,
+     "t1": 14.04,
+     "why": "Four seconds on nearly static gears with only a slight change between frames."
+    },
+    {
+     "t0": 22.38,
+     "t1": 24.83,
+     "why": "The final wide shot barely changes across its frames."
+    },
+    {
+     "t0": 0.21,
+     "t1": 4.92,
+     "why": "Nearly five seconds of slow approach to a standing figure with little action."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 6.12,
+     "why": "The gears appear on the lit table, raising the question of what is being built."
+    },
+    {
+     "t": 8.83,
+     "why": "The rods form a frame and invite a guess at its purpose."
+    },
+    {
+     "t": 18.42,
+     "why": "The frame begins to tilt up off the floor."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 2.75,
+     "why": "The slow push-in on a static scene."
+    },
+    {
+     "t": 12.83,
+     "why": "The long hold on the gears without visible development."
+    },
+    {
+     "t": 24.0,
+     "why": "The static ending shot after the climax."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 3,
+    "evidence": [
+     1.46,
+     7.62,
+     14.42,
+     19.62,
+     22.38
+    ],
+    "explanation": "The main arc (a figure in a workshop, parts assembled, a winged machine rises) is readable in order, but the assembly steps and the figure's actions take some reconstruction.",
+    "confidence": 0.6,
+    "limitations": "Stills only; the figure's actions between frames are not visible.",
+    "suggested_improvement": "Show the figure's hands placing parts, and add a clearer beat where the machine is completed before it lifts."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     7.62,
+     12.83,
+     19.62
+    ],
+    "explanation": "The figure is implied as the builder, but no frame shows contact with the parts, and the cause of lift-off (gears? figure?) is never shown.",
+    "confidence": 0.55,
+    "limitations": "Causes may be visible in motion between sampled frames.",
+    "suggested_improvement": "Add an action that triggers the flight (the figure turns a gear or pushes the frame), and link the gears to the machine visibly."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     20.83,
+     22.38,
+     6.42,
+     16.83
+    ],
+    "explanation": "The gear close-up and the final wide are well arranged; floor and wide work shots leave the subject small or off-centre in dark areas.",
+    "confidence": 0.6,
+    "limitations": "Small thumbnails.",
+    "suggested_improvement": "Frame the assembly shots tighter on the frame and hands; keep the brightest area on the subject."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     19.62,
+     6.42,
+     14.42,
+     22.04
+    ],
+    "explanation": "The subject is clear in the gear close-up and flight shots; it is murky in the dark floor shots (6.42-10.04, 14.42-18.04) and the ceiling angle (22.04).",
+    "confidence": 0.6,
+    "limitations": "Thumbnail resolution may understate visibility.",
+    "suggested_improvement": "Light the rods and frame on the floor; reduce the dark foreground."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     22.04,
+     22.38
+    ],
+    "explanation": "Scale choices mostly suit the content (wide establishing, gear close-up, wide finale), though the 22.04 low angle and the 6.42 floor angle obscure more than they show.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use a medium shot on the figure working, and a cleaner low angle for the rise."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     0.21,
+     4.0,
+     4.33,
+     6.12
+    ],
+    "explanation": "Push-ins and orbits are implied by framing changes within shots 1-2, but smoothness and motivation cannot be judged from stills.",
+    "confidence": 0,
+    "limitations": "No continuous motion visible.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     6.12,
+     10.42,
+     19.62,
+     22.38
+    ],
+    "explanation": "Candle and spotlight pools pick out the desk and gears; the room warms as the machine flies, which supports the mood shift. The work area on the floor is underlit.",
+    "confidence": 0.6,
+    "limitations": "Compressed thumbnails.",
+    "suggested_improvement": "Add a key light on the floor work area so the assembly reads."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     19.62,
+     24.83
+    ],
+    "explanation": "A consistent palette of cool blue darkness, warm amber light and red robe; the warm shift at the climax is expressive.",
+    "confidence": 0.65,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "Tie the amber of the gears to the machine as it flies to make the link explicit."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     6.42,
+     14.42,
+     22.04
+    ],
+    "explanation": "The bookshelf, window, candle, desk, gears and figure read; the rods, sheet and winged frame are ambiguous in several frames.",
+    "confidence": 0.6,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Give the flying machine a clearer silhouette and show it whole once on the ground."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     6.42,
+     14.42,
+     22.38
+    ],
+    "explanation": "The focal point is usually the brightest area, but in shots 3, 5 and 7 the bright gear table competes with the actual action (the frame, the figure).",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Make the action the brightest thing in frame during assembly and flight."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     18.42,
+     24.83
+    ],
+    "explanation": "A uniform low-poly, softly lit 3D look holds across all shots; the cohesive, toy-like style is distinctive but simple.",
+    "confidence": 0.7,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "n/a"
+   },
+   "shot_transitions": {
+    "score": 3,
+    "evidence": [
+     4.33,
+     6.42,
+     10.42,
+     14.42,
+     18.42,
+     22.38
+    ],
+    "explanation": "Cuts stay within one room, and the recurring desk, window and gear table keep geography; the floor-level cut at 6.42 is briefly disorienting.",
+    "confidence": 0.45,
+    "limitations": "Cannot see the exact cut frames or rhythm.",
+    "suggested_improvement": "Establish the floor work area in a wide before cutting low."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     14.42,
+     19.62,
+     22.38
+    ],
+    "explanation": "The room and props persist consistently; the sheet's appearance (8.83) and the unexplained flight and light changes (19.62) are minor gaps.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Show the source of the sheet and of the new lights."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     19.62,
+     24.83
+    ],
+    "explanation": "A clear quiet-workshop-to-wonder trajectory carried mostly by light; the faceless figure gives little emotional reaction.",
+    "confidence": 0.5,
+    "limitations": "No audio; no facial detail visible.",
+    "suggested_improvement": "Show the figure reacting to the flight (looking up, a gesture)."
+   },
+   "pacing": {
+    "score": 2,
+    "evidence": [
+     0.21,
+     10.42,
+     14.04,
+     22.38,
+     24.83
+    ],
+    "explanation": "A slow opening (about 5 s), a long hold on near-static gears (about 4 s), and a static ending; the flight, the payoff, gets only about 4 s of change.",
+    "confidence": 0.4,
+    "limitations": "Judged from sampled frames without motion or sound.",
+    "suggested_improvement": "Trim the opening and the gear hold; give more time to the lift-off."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     14.04,
+     22.38,
+     24.83
+    ],
+    "explanation": "The held gear shot and the static final wide are mildly monotonous; otherwise each shot advances.",
+    "confidence": 0.45,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Add visible change within the held shots (gears visibly driving something)."
+   }
+  }
+ },
+ "raw_text": null
+}

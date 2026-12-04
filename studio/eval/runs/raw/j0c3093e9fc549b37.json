@@ -1,0 +1,560 @@
+{
+ "job": "j0c3093e9fc549b37",
+ "pack": "pc967c3c2cd",
+ "observer": "blind-visual",
+ "model": "sonnet",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 87693,
+  "tool_uses": 5,
+  "seconds": 46.1
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.21,
+    "text": "Dim room: bookshelf at left, a window, a lit candle on a desk at lower right edge of frame.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.46,
+    "text": "Camera has shifted; desk with paper and a lit candle, a red-robed figure standing beside the desk, a small shelf/box with a glowing red panel behind.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 2.75,
+    "text": "Same view, figure stands at the desk by the paper; no visible change from 1.46 to 4.00 s.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 4.33,
+    "text": "Shot 2: closer view of desk, candle and the red-robed figure.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 5.54,
+    "text": "A set of orange gear shapes appears on the desk at right, lit by a warm spot.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 6.42,
+    "text": "Shot 3: low view; figure and gear-topped desk at upper right, dark floor with a thin stick lying on it.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 7.62,
+    "text": "Two thin sticks/planks lie crossed on the floor.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 8.83,
+    "text": "Crossed sticks now form a multi-armed star/X shape; a pale sheet of paper lies on the floor.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 10.04,
+    "text": "Paper on the floor larger/nearer; crossed sticks still on the floor.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 10.42,
+    "text": "Shot 4: close-up of three meshed orange gears of decreasing size on the desk, with a rolled scroll and a sheet of paper at right. Little visible change through 14.04 s.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 14.42,
+    "text": "Shot 5: wide view across room; flat slats/planks assembled in a crossed frame above the floor near the paper, figure and gears at right, candle desk in background.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 16.83,
+    "text": "The slat frame is wider/more built up, appears to hover or rest low in the room; figure beside it.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 18.42,
+    "text": "Shot 6: slat structure now angled and raised mid-room; a glowing orange box/fireplace appears in background, desk with candle at left.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 20.83,
+    "text": "Structure with several arms is clearly lifted off the floor, tilted, above the figure's desk area; gears on the desk at right.",
+    "kind": "literal",
+    "confidence": 0.65
+   },
+   {
+    "t": 22.04,
+    "text": "Camera looks up; the structure is near the ceiling beam, above the desk.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 22.38,
+    "text": "Shot 7: wide static-looking room view; a multi-armed rotor-like object hangs high near the ceiling, bookshelf at left, glowing box at center, gears on desk at lower right.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 24.83,
+    "text": "Final frames nearly identical; rotor object remains aloft near the ceiling.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": null,
+    "text": "A craftsman (Renaissance inventor feel) builds gear mechanisms and a flying rotor/helicopter-like machine that rises off the floor.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-robed figure",
+    "why": "Only character; stands by the desk in shots 1-3 and 5-7 and is the implied maker."
+   },
+   {
+    "thing": "Orange gears on the desk",
+    "why": "Brightest, most saturated element; appear at 5.54 s and get a full close-up at 10.42-14.04 s."
+   },
+   {
+    "thing": "Crossed sticks / slat structure",
+    "why": "Evolves from sticks on floor (6.42-10.04 s) to a frame (14.42 s) to a lifted rotor-like object near the ceiling (20.83-24.83 s); carries the arc."
+   },
+   {
+    "thing": "Candle and desk",
+    "why": "Opening focal light source (0.21-4.92 s) and recurring background anchor."
+   },
+   {
+    "thing": "Paper sheets and scroll",
+    "why": "Suggest plans or design drawings (8.83, 10.42 s); possible link between drawings and the built object."
+   }
+  ],
+  "changes": [
+   {
+    "t": 5.54,
+    "what": "Orange gears appear on the desk",
+    "cause": "no visible cause",
+    "cause_confidence": 0.7
+   },
+   {
+    "t": 7.62,
+    "what": "Sticks appear on the floor and cross, then a paper appears (8.83 s)",
+    "cause": "no visible cause",
+    "cause_confidence": 0.7
+   },
+   {
+    "t": 14.42,
+    "what": "Floor sticks become a larger slat frame",
+    "cause": "no visible cause; the figure stands nearby but no action is seen",
+    "cause_confidence": 0.5
+   },
+   {
+    "t": 18.42,
+    "what": "Structure tilts and lifts off the floor; a glowing orange box appears in the background",
+    "cause": "no visible cause",
+    "cause_confidence": 0.6
+   },
+   {
+    "t": 22.04,
+    "what": "Structure rises to the ceiling",
+    "cause": "possibly the gears or figure, but nothing visibly connects them to it",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 22.38,
+    "what": "Light: scene lit by a warm key spot on the desk and gears, with a glow from the central box; overall darker and cooler than the start",
+    "cause": "light sources are visible (candle, box) but do not change",
+    "cause_confidence": 0.4
+   }
+  ],
+  "mood": {
+   "trajectory": "Quiet, dim, contemplative workshop at night (0.21-4.92 s), curious and industrious (gears, 5.54-14.04 s), ending in a hushed, wonder-tinged sense of something achieved (22.38-24.83 s). Interpretation only; the arc is gentle and not strongly marked.",
+   "evidence": [
+    0.21,
+    4.33,
+    10.42,
+    20.83,
+    24.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 6.42,
+    "what": "Low-angle shot 3 is dark; the sticks are hard to read and their relation to the figure and desk is unclear."
+   },
+   {
+    "t": 14.42,
+    "what": "Unclear whether the slat frame is a built object, a model, or debris, and whether it is on the floor or hovering."
+   },
+   {
+    "t": 18.42,
+    "what": "How the structure gets off the floor is not shown."
+   },
+   {
+    "t": 22.04,
+    "what": "Camera looks up at the ceiling; the object is hard to identify and the figure is almost lost."
+   },
+   {
+    "t": 22.38,
+    "what": "Rotor object is small and distant; what it is and whether it is moving cannot be told from stills."
+   },
+   {
+    "t": 10.42,
+    "what": "Purpose of the gears and their link to the sticks is not stated."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 2.75,
+    "focus": "Candle, paper and desk with the red figure; lit region at lower right."
+   },
+   {
+    "shot": 2,
+    "t": 5.54,
+    "focus": "Figure at left, then the orange gears at right once they appear."
+   },
+   {
+    "shot": 3,
+    "t": 8.83,
+    "focus": "Crossed sticks and paper on the floor; figure and gears at upper right."
+   },
+   {
+    "shot": 4,
+    "t": 12.83,
+    "focus": "Three orange gears, scroll and paper on the desk."
+   },
+   {
+    "shot": 5,
+    "t": 16.83,
+    "focus": "Slat frame across the center-left; figure and gears right."
+   },
+   {
+    "shot": 6,
+    "t": 20.83,
+    "focus": "Tilted lifted structure in the center; glowing box in the background."
+   },
+   {
+    "shot": 7,
+    "t": 24.0,
+    "focus": "Whole room; rotor object top center, glowing box center, gears lower right."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 10.42,
+     "why": "Gear close-up is the clearest, brightest and best-lit frame; warm orange on cool blue-gray reads immediately."
+    },
+    {
+     "t": 20.83,
+     "why": "Structure seen lifted above the room with figure and desk below; shows the central change."
+    },
+    {
+     "t": 22.38,
+     "why": "Wide final composition places all key elements (bookshelf, glowing box, gears, rotor) in one coherent view."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 6.42,
+     "why": "Very dark low-angle frame, subjects muddy."
+    },
+    {
+     "t": 22.04,
+     "why": "Camera tilts up and frame is cropped by ceiling beam, object and figure hard to read."
+    },
+    {
+     "t": 0.21,
+     "why": "Subject (candle/desk) pushed to the frame edge with the figure barely visible."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 10.42,
+     "t1": 14.04,
+     "why": "Four near-identical gear close-up frames across about 4 s with little visible change."
+    },
+    {
+     "t0": 24.0,
+     "t1": 24.83,
+     "why": "Final frames are nearly identical."
+    },
+    {
+     "t0": 1.46,
+     "t1": 4.0,
+     "why": "Shot 1 frames look almost the same."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 5.54,
+     "why": "Gears appear in a spotlight unexplained."
+    },
+    {
+     "t": 8.83,
+     "why": "Crossed sticks and paper hint at a project being constructed."
+    },
+    {
+     "t": 18.42,
+     "why": "A glowing box and a lifted structure appear, prompting the question of what it is."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 11.62,
+     "why": "Held gear close-up with little change."
+    },
+    {
+     "t": 14.42,
+     "why": "Wide dark view with unclear structure; the shift into a new object is hard to follow."
+    },
+    {
+     "t": 24.0,
+     "why": "Ending holds on an almost static wide view."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 2,
+    "evidence": [
+     5.54,
+     8.83,
+     14.42,
+     20.83,
+     24.83
+    ],
+    "explanation": "Setting, figure, gears and a rising rotor-like object are readable, but how they relate (who does what, why) has to be reconstructed.",
+    "confidence": 0.6,
+    "limitations": "Stills only; no audio or text.",
+    "suggested_improvement": "Show the figure's hands acting on the sticks and gears, and keep one object continuous from floor to ceiling."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     5.54,
+     7.62,
+     18.42,
+     22.04
+    ],
+    "explanation": "Gears, sticks, paper and the lifted structure appear or move without a visible agent or mechanism; the figure is mostly passive-looking.",
+    "confidence": 0.6,
+    "limitations": "Intermediate motion is not visible.",
+    "suggested_improvement": "Show a gear turning to drive the structure, or the figure releasing or winding it."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     2.75,
+     12.83,
+     24.0
+    ],
+    "explanation": "Gear close-up and final wide shot are well arranged; shots 1, 3 and 6 push subjects to edges or into darkness.",
+    "confidence": 0.6,
+    "limitations": "Judged from sampled frames.",
+    "suggested_improvement": "Center the key subject in shots 1 and 3 and avoid cropping at the ceiling in shot 6."
+   },
+   "subject_visibility": {
+    "score": 2,
+    "evidence": [
+     0.21,
+     6.42,
+     16.83,
+     22.04
+    ],
+    "explanation": "Subject clear in the gear shot and parts of shots 2 and 7, but dark and small or cropped in shots 1, 3, 5, 6.",
+    "confidence": 0.6,
+    "limitations": "Dark frames may be darker in the contact sheet.",
+    "suggested_improvement": "Raise fill light on the sticks and structure and enlarge the rotor in the final shot."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     14.42,
+     22.38
+    ],
+    "explanation": "Close-up for gears and wide room shots are suitable; low angle in shot 3 and upward tilt in shot 6 fit content poorly.",
+    "confidence": 0.55,
+    "limitations": "Only still frames.",
+    "suggested_improvement": "Use a clearer medium shot for the sticks and a wider view as the object rises."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [],
+    "explanation": "Continuous motion cannot be judged from stills; only position changes between frames are seen.",
+    "confidence": 0,
+    "limitations": "No motion data.",
+    "suggested_improvement": "Supply video or optical-flow data."
+   },
+   "lighting": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     20.83,
+     24.0
+    ],
+    "explanation": "Warm spotlight on the desk and gears, candle and a glowing box against cool dark blue models the space and mood, though many areas are underexposed.",
+    "confidence": 0.65,
+    "limitations": "Contact sheet compression.",
+    "suggested_improvement": "Light the sticks and rising structure so the main action reads."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     24.0
+    ],
+    "explanation": "Consistent warm orange and amber against cool blue-gray with red robe; purposeful and cohesive.",
+    "confidence": 0.7,
+    "limitations": "None significant.",
+    "suggested_improvement": "Give the structure an accent tone to distinguish it from the dark room."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     12.83,
+     22.38
+    ],
+    "explanation": "Gears, desk, candle, bookshelf and figure are recognisable; the sticks, slat frame and rotor are ambiguous.",
+    "confidence": 0.6,
+    "limitations": "Small objects in thumbnails.",
+    "suggested_improvement": "Add a distinct silhouette or detail to the rotor object."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     5.54,
+     10.42,
+     24.0
+    ],
+    "explanation": "Bright lit areas generally lead the eye to the right object; in shots 3, 5 and 6 the focal point competes with darkness and clutter.",
+    "confidence": 0.55,
+    "limitations": "None.",
+    "suggested_improvement": "Use a rim light on the key object in dark shots."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     24.83
+    ],
+    "explanation": "Same low-poly, simply modelled room, lighting style and palette throughout.",
+    "confidence": 0.7,
+    "limitations": "None.",
+    "suggested_improvement": "None needed."
+   },
+   "shot_transitions": {
+    "score": 3,
+    "evidence": [
+     4.0,
+     4.33,
+     10.04,
+     10.42,
+     14.04,
+     14.42,
+     18.04,
+     18.42,
+     22.04,
+     22.38
+    ],
+    "explanation": "The room and key props persist across cuts, so geography mostly holds; the cut from the gear close-up to the wide at 14.42 s and the upward shot at 22.04 s are slightly disorienting.",
+    "confidence": 0.5,
+    "limitations": "Cut timing inferred from sampled frames.",
+    "suggested_improvement": "Match the camera direction or carry an object across the cut."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     1.46,
+     14.42,
+     22.38
+    ],
+    "explanation": "Room layout, desk, gears, candle and figure persist, but the sticks' transformation into a flying structure and the glowing box appearing are unexplained.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Establish the glowing box early and show the structure's growth step by step."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     24.83
+    ],
+    "explanation": "A clear quiet, warm, contemplative workshop mood; the arc to a wonder moment is weak.",
+    "confidence": 0.55,
+    "limitations": "Mood judged from visuals only; no audio.",
+    "suggested_improvement": "Add a visible reaction or beat from the figure when the object lifts."
+   },
+   "pacing": {
+    "score": 2,
+    "evidence": [
+     0.21,
+     4.0,
+     10.42,
+     14.04,
+     24.83
+    ],
+    "explanation": "Shot 4 holds about 4 s on a nearly static image and shot 1 about 4 s with little change; shots 5-6 each pack large changes into about 4 s. Uneven.",
+    "confidence": 0.4,
+    "limitations": "Judged from sampled frame times only, no motion.",
+    "suggested_improvement": "Shorten the gear hold and give the lift more time."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     1.46,
+     2.75,
+     4.0,
+     10.42,
+     14.04,
+     24.0,
+     24.83
+    ],
+    "explanation": "Several near-identical stretches (shot 1, shot 4, end), but each shot has a distinct purpose, so repetition is tolerable.",
+    "confidence": 0.5,
+    "limitations": "Sampled frames.",
+    "suggested_improvement": "Add a small change within the held shots."
+   }
+  }
+ },
+ "raw_text": null
+}

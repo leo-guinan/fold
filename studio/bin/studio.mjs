@@ -12,6 +12,8 @@
 //   node studio/bin/studio.mjs check <production> [--tier ..] [--look ..]                 automatic evaluation of a render
 //   node studio/bin/studio.mjs commit <production>             append its persistent events to the canon
 //   node studio/bin/studio.mjs ledger                          cost report
+//   node studio/bin/studio.mjs findings [--production id] [--shot n] [--component camera|lighting|effect|board|asset|look] [--min 2]
+//                                                              evaluation evidence for directors: what failed, where, how often seen
 import fs from 'node:fs'; import path from 'node:path';
 import { MOVES, cutsOf, sampleScene, checkShots, frameAt } from '../../dist/esm/index.js';
 import { loadStore, catalogue, STUDIO, REPO } from '../lib/store.mjs';
@@ -82,6 +84,17 @@ switch (cmd) {
   case 'ledger': {
     const s = summarise(readLedger());
     for (const [p, x] of Object.entries(s)) console.log(`${p}: performed ${x.performed_s.toFixed(1)} s (${x.cpu_s.toFixed(0)} CPU-s, ~${(x.energy_J / 1000).toFixed(1)} kJ est.), avoided ${x.avoided_s.toFixed(1)} s, ${x.misses} rendered / ${x.hits} cached shots, construction ${x.construct_s.toFixed(1)} s\n   ${Object.entries(x.by_tier).map(([k, t]) => `${k}: ${t.s_per_frame ?? '—'} s/frame`).join('  ')}`);
+    break;
+  }
+  case 'findings': {
+    const F = fs.readFileSync(path.join(STUDIO, 'eval/findings.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l))
+      .filter(f => (!opt('production') || f.production === opt('production')) && (!opt('shot') || f.shot === +opt('shot')) && (!opt('component') || f.component === opt('component')));
+    const groups = {};
+    for (const f of F) (groups[`${f.production} · shot ${f.shot ?? '—'} · ${f.component}`] ??= []).push(f);
+    for (const [k, fs2] of Object.entries(groups).sort((a, b) => new Set(b[1].map(f => f.job)).size - new Set(a[1].map(f => f.job)).size)) {
+      const n = new Set(fs2.map(f => f.job)).size; if (n < +opt('min', 1)) continue;
+      console.log(`${k}  (${n} observer${n > 1 ? 's' : ''}; ${fs2[0].source}; ${fs2[0].partial_rerender})\n    ${fs2.slice(0, 3).map(f => (f.defect || '').slice(0, 150)).join('\n    ')}`);
+    }
     break;
   }
   default: console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').filter(l => l.startsWith('//')).map(l => l.slice(3)).join('\n'));

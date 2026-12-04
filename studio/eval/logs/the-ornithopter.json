@@ -1,0 +1,682 @@
+[
+ {
+  "id": "e7",
+  "t": 4.241,
+  "dur": 2,
+  "op": "MOVE",
+  "actor": "leonardo",
+  "target": "leonardo",
+  "result": "ok",
+  "cause": "night · bar 3 · beat 1"
+ },
+ {
+  "id": "e8",
+  "t": 5.241,
+  "dur": 0.5,
+  "op": "LIGHT",
+  "actor": "leonardo",
+  "target": "bench-lamp",
+  "result": "ok",
+  "cause": "night · bar 3 · beat 3"
+ },
+ {
+  "id": "e9",
+  "t": 6.241,
+  "dur": 0.25,
+  "op": "BUILD",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 1"
+ },
+ {
+  "id": "e10",
+  "t": 6.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "leonardo",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 1"
+ },
+ {
+  "id": "e39",
+  "t": 6.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 1"
+ },
+ {
+  "id": "e16",
+  "t": 6.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 2"
+ },
+ {
+  "id": "e40",
+  "t": 6.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 2"
+ },
+ {
+  "id": "e17",
+  "t": 7.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 3"
+ },
+ {
+  "id": "e41",
+  "t": 7.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 3"
+ },
+ {
+  "id": "e18",
+  "t": 7.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 4"
+ },
+ {
+  "id": "e42",
+  "t": 7.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 1 · beat 4"
+ },
+ {
+  "id": "e19",
+  "t": 8.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 1"
+ },
+ {
+  "id": "e43",
+  "t": 8.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 1"
+ },
+ {
+  "id": "e20",
+  "t": 8.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 2"
+ },
+ {
+  "id": "e44",
+  "t": 8.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 2"
+ },
+ {
+  "id": "e21",
+  "t": 9.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 3"
+ },
+ {
+  "id": "e45",
+  "t": 9.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 3"
+ },
+ {
+  "id": "e22",
+  "t": 9.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 4"
+ },
+ {
+  "id": "e46",
+  "t": 9.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 2 · beat 4"
+ },
+ {
+  "id": "e23",
+  "t": 10.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 1"
+ },
+ {
+  "id": "e47",
+  "t": 10.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 1"
+ },
+ {
+  "id": "e24",
+  "t": 10.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 2"
+ },
+ {
+  "id": "e48",
+  "t": 10.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 2"
+ },
+ {
+  "id": "e25",
+  "t": 11.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 3"
+ },
+ {
+  "id": "e49",
+  "t": 11.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 3"
+ },
+ {
+  "id": "e26",
+  "t": 11.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 4"
+ },
+ {
+  "id": "e50",
+  "t": 11.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 3 · beat 4"
+ },
+ {
+  "id": "e27",
+  "t": 12.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 1"
+ },
+ {
+  "id": "e51",
+  "t": 12.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 1"
+ },
+ {
+  "id": "e28",
+  "t": 12.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 2"
+ },
+ {
+  "id": "e52",
+  "t": 12.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 2"
+ },
+ {
+  "id": "e29",
+  "t": 13.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 3"
+ },
+ {
+  "id": "e53",
+  "t": 13.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 3"
+ },
+ {
+  "id": "e30",
+  "t": 13.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 4"
+ },
+ {
+  "id": "e54",
+  "t": 13.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 4 · beat 4"
+ },
+ {
+  "id": "e31",
+  "t": 14.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 1"
+ },
+ {
+  "id": "e55",
+  "t": 14.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 1"
+ },
+ {
+  "id": "e32",
+  "t": 14.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 2"
+ },
+ {
+  "id": "e56",
+  "t": 14.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 2"
+ },
+ {
+  "id": "e33",
+  "t": 15.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 3"
+ },
+ {
+  "id": "e57",
+  "t": 15.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 3"
+ },
+ {
+  "id": "e34",
+  "t": 15.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 4"
+ },
+ {
+  "id": "e58",
+  "t": 15.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 5 · beat 4"
+ },
+ {
+  "id": "e35",
+  "t": 16.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 1"
+ },
+ {
+  "id": "e59",
+  "t": 16.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 1"
+ },
+ {
+  "id": "e36",
+  "t": 16.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 2"
+ },
+ {
+  "id": "e60",
+  "t": 16.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 2"
+ },
+ {
+  "id": "e37",
+  "t": 17.241,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 3"
+ },
+ {
+  "id": "e61",
+  "t": 17.241,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 3"
+ },
+ {
+  "id": "e38",
+  "t": 17.741,
+  "dur": 0.25,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 4"
+ },
+ {
+  "id": "e62",
+  "t": 17.741,
+  "dur": 0.125,
+  "op": "SET",
+  "actor": "bench",
+  "target": "bench",
+  "result": "ok",
+  "cause": "build · bar 6 · beat 4"
+ },
+ {
+  "id": "e11",
+  "t": 18.241,
+  "dur": 1,
+  "op": "SET",
+  "actor": "agnolo",
+  "target": "radio",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 1"
+ },
+ {
+  "id": "e12",
+  "t": 18.241,
+  "dur": 1,
+  "op": "LIGHT",
+  "actor": "agnolo",
+  "target": "radio-glow",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 1"
+ },
+ {
+  "id": "e13",
+  "t": 18.241,
+  "dur": 5,
+  "op": "MOVE",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 1"
+ },
+ {
+  "id": "e14",
+  "t": 18.241,
+  "dur": 1,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "leonardo",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 1"
+ },
+ {
+  "id": "e63",
+  "t": 18.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 1"
+ },
+ {
+  "id": "e64",
+  "t": 18.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 2"
+ },
+ {
+  "id": "e65",
+  "t": 19.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 3"
+ },
+ {
+  "id": "e66",
+  "t": 19.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 1 · beat 4"
+ },
+ {
+  "id": "e67",
+  "t": 20.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 2 · beat 1"
+ },
+ {
+  "id": "e68",
+  "t": 20.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 2 · beat 2"
+ },
+ {
+  "id": "e69",
+  "t": 21.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 2 · beat 3"
+ },
+ {
+  "id": "e70",
+  "t": 21.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 2 · beat 4"
+ },
+ {
+  "id": "e15",
+  "t": 22.241,
+  "dur": 1,
+  "op": "SET",
+  "actor": "leonardo",
+  "target": "leonardo",
+  "result": "ok",
+  "cause": "flight · bar 3 · beat 1"
+ },
+ {
+  "id": "e71",
+  "t": 22.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 3 · beat 1"
+ },
+ {
+  "id": "e72",
+  "t": 22.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 3 · beat 2"
+ },
+ {
+  "id": "e73",
+  "t": 23.241,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 3 · beat 3"
+ },
+ {
+  "id": "e74",
+  "t": 23.741,
+  "dur": 0.5,
+  "op": "SET",
+  "actor": "ornithopter",
+  "target": "ornithopter",
+  "result": "ok",
+  "cause": "flight · bar 3 · beat 4"
+ }
+]

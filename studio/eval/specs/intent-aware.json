@@ -1,0 +1,36 @@
+{
+ "observer": "intent-aware",
+ "inputs": [
+  "the intended propositions (studio/eval/intent/<production>.json)",
+  "blind observers' reconstructions, shuffled and labelled R1..Rn, with no strategy, look or cost identity"
+ ],
+ "withheld": [
+  "which renderer, look or observation strategy produced each reconstruction",
+  "production cost",
+  "the frames themselves (it grades reported content, not the film)"
+ ],
+ "task": "For each reconstruction and each proposition: transmitted | partial | distorted | lost, with the quoted text that supports the verdict. Then list information the reconstruction asserts that is not in the intent (introduced), each marked plausible-interpretation or error. Literal events and interpretations are judged separately.",
+ "dimensions": [],
+ "id": "fold-eval/intent-aware",
+ "version": "0.1",
+ "rubric": "fold-studio-rubric@0.1",
+ "scale_rule": "Use 'unavailable' (never 0) when the inputs cannot support a judgement, e.g. camera_movement from stills, music_sync without audio.",
+ "evidence_rule": "Every score and every claimed strength or defect cites at least one timestamp or frame label. Literal observations and interpretations are kept apart.",
+ "model": {
+  "runner": "claude-code-subagent",
+  "default_model": "claude-opus-5-5",
+  "alt_model": "claude-sonnet-5-5",
+  "temperature": "runner default (not settable from this harness)"
+ },
+ "budget": {
+  "max_images": 40,
+  "max_wall_s": 900,
+  "note": "token counts are recorded when the runner reports them"
+ },
+ "output_schema": null,
+ "cache_key": "sha256(spec without version-irrelevant text + versions of the dimensions it uses + pack hash + model)",
+ "limitations": [
+  "Model judgements are predictions, not measured human response.",
+  "Observers are instructed to use only the pack; isolation from the rest of the filesystem is instructed, not enforced."
+ ]
+}

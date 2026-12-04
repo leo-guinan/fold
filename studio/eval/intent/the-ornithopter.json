@@ -1,0 +1,179 @@
+{
+ "production": "the-ornithopter",
+ "version_note": "intent as written in studio/productions/the-ornithopter/production.mjs (header and board)",
+ "propositions": [
+  {
+   "id": "OR1",
+   "type": "setting",
+   "text": "The same kind of place: a workshop at night, candle-lit.",
+   "on_screen_in_shots": [
+    1
+   ],
+   "at": null
+  },
+  {
+   "id": "OR2",
+   "type": "literal",
+   "text": "A robed figure is working at a desk at night.",
+   "on_screen_in_shots": [
+    1
+   ],
+   "at": null
+  },
+  {
+   "id": "OR3",
+   "type": "change",
+   "text": "The figure walks from the desk to the workbench.",
+   "on_screen_in_shots": [
+    2
+   ],
+   "at": [
+    4.25,
+    6.25
+   ]
+  },
+  {
+   "id": "OR4",
+   "type": "change",
+   "text": "A lamp over the workbench comes on.",
+   "on_screen_in_shots": [
+    2
+   ],
+   "at": [
+    5.25,
+    5.75
+   ]
+  },
+  {
+   "id": "OR5",
+   "type": "change",
+   "text": "A machine is assembled piece by piece on the floor.",
+   "on_screen_in_shots": [
+    3,
+    5
+   ],
+   "at": [
+    6.25,
+    18.25
+   ]
+  },
+  {
+   "id": "OR6",
+   "type": "causal",
+   "text": "The figure is building the machine.",
+   "on_screen_in_shots": [
+    3,
+    5
+   ],
+   "at": null
+  },
+  {
+   "id": "OR7",
+   "type": "change",
+   "text": "Gears on the workbench turn while the machine is built.",
+   "on_screen_in_shots": [
+    4
+   ],
+   "at": [
+    6.25,
+    18.25
+   ]
+  },
+  {
+   "id": "OR8",
+   "type": "literal",
+   "text": "The machine is a flying machine with wings.",
+   "on_screen_in_shots": [
+    5,
+    6,
+    7
+   ],
+   "at": null
+  },
+  {
+   "id": "OR9",
+   "type": "change",
+   "text": "The wings beat.",
+   "on_screen_in_shots": [
+    6
+   ],
+   "at": [
+    18.25,
+    24.25
+   ]
+  },
+  {
+   "id": "OR10",
+   "type": "change",
+   "text": "The machine rises and flies up towards the ceiling.",
+   "on_screen_in_shots": [
+    6
+   ],
+   "at": [
+    18.25,
+    23.25
+   ]
+  },
+  {
+   "id": "OR11",
+   "type": "change",
+   "text": "The radio comes on and rings rise from its antenna during the flight.",
+   "on_screen_in_shots": [
+    6,
+    7
+   ],
+   "at": [
+    18.25,
+    25
+   ]
+  },
+  {
+   "id": "OR12",
+   "type": "change",
+   "text": "The figure raises his arms as it flies.",
+   "on_screen_in_shots": [
+    6
+   ],
+   "at": [
+    18.25,
+    21
+   ]
+  },
+  {
+   "id": "OR13",
+   "type": "literal",
+   "text": "At the end the machine hangs up near the ceiling beams, in the room for good.",
+   "on_screen_in_shots": [
+    7
+   ],
+   "at": null
+  },
+  {
+   "id": "OR14",
+   "type": "order",
+   "text": "Order: night at the desk \u2192 walk to the bench \u2192 building \u2192 finished machine \u2192 lift-off \u2192 the room with the machine above.",
+   "on_screen_in_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "at": null
+  },
+  {
+   "id": "OR15",
+   "type": "mood",
+   "text": "Mood moves from quiet concentration to achievement or wonder.",
+   "on_screen_in_shots": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "at": null
+  }
+ ]
+}

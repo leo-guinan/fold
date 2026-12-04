@@ -1,0 +1,929 @@
+{
+ "configs": [
+  {
+   "production": "first-light",
+   "look": "lowpoly",
+   "tier": "draft",
+   "observers": 3,
+   "render_s": 1957.8,
+   "retained": 0.553,
+   "events": 0.542,
+   "causal": 0.5,
+   "mood": 0.583,
+   "visual_mean": 3.15,
+   "scores": {
+    "composition": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "subject_visibility": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "camera_framing": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "lighting": {
+     "mean": 3.33,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "color_coherence": {
+     "mean": 3.67,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "readability": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "visual_hierarchy": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "stylistic_consistency": {
+     "mean": 4,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "shot_transitions": {
+     "mean": 2.33,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "narrative_clarity": {
+     "mean": 2,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "causal_clarity": {
+     "mean": 2,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    },
+    "world_coherence": {
+     "mean": 3.33,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "emotional_transmission": {
+     "mean": 2.67,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "pacing": {
+     "mean": 2.33,
+     "sd": 0.47,
+     "n": 3,
+     "unavailable": 0
+    },
+    "repetition": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 3,
+     "unavailable": 0
+    }
+   },
+   "eval": {
+    "jobs": 3,
+    "tokens": 263410,
+    "agent_seconds": 177.5
+   },
+   "dominated_by": []
+  },
+  {
+   "production": "first-light",
+   "look": "pixel",
+   "tier": "draft",
+   "observers": 1,
+   "render_s": 385.2,
+   "retained": 0.375,
+   "events": 0.4,
+   "causal": 0.0,
+   "mood": 0.5,
+   "visual_mean": 2.89,
+   "scores": {
+    "composition": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "subject_visibility": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "camera_framing": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "lighting": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "color_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "readability": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "visual_hierarchy": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "stylistic_consistency": {
+     "mean": 4,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "shot_transitions": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "narrative_clarity": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "causal_clarity": {
+     "mean": 1,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "world_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "emotional_transmission": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "pacing": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "repetition": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    }
+   },
+   "eval": {
+    "jobs": 1,
+    "tokens": 88154,
+    "agent_seconds": 63.1
+   },
+   "dominated_by": []
+  },
+  {
+   "production": "first-light",
+   "look": "lowpoly",
+   "tier": "preview",
+   "observers": 1,
+   "render_s": 174.6,
+   "retained": 0.303,
+   "events": 0.275,
+   "causal": 0.375,
+   "mood": 0.5,
+   "visual_mean": 3,
+   "scores": {
+    "composition": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "subject_visibility": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "camera_framing": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "lighting": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "color_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "readability": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "visual_hierarchy": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "stylistic_consistency": {
+     "mean": 4,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "shot_transitions": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "narrative_clarity": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "causal_clarity": {
+     "mean": 1,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "world_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "emotional_transmission": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "pacing": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "repetition": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    }
+   },
+   "eval": {
+    "jobs": 1,
+    "tokens": 87891,
+    "agent_seconds": 60.9
+   },
+   "dominated_by": []
+  },
+  {
+   "production": "the-ornithopter",
+   "look": "lowpoly",
+   "tier": "draft",
+   "observers": 2,
+   "render_s": 2395.1,
+   "retained": 0.608,
+   "events": 0.531,
+   "causal": 0.875,
+   "mood": 1.0,
+   "visual_mean": 3.22,
+   "scores": {
+    "composition": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "subject_visibility": {
+     "mean": 2.5,
+     "sd": 0.5,
+     "n": 2,
+     "unavailable": 0
+    },
+    "camera_framing": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "lighting": {
+     "mean": 3.5,
+     "sd": 0.5,
+     "n": 2,
+     "unavailable": 0
+    },
+    "color_coherence": {
+     "mean": 4,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "readability": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "visual_hierarchy": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "stylistic_consistency": {
+     "mean": 4,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "shot_transitions": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "narrative_clarity": {
+     "mean": 2.5,
+     "sd": 0.5,
+     "n": 2,
+     "unavailable": 0
+    },
+    "causal_clarity": {
+     "mean": 2,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "world_coherence": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "emotional_transmission": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "pacing": {
+     "mean": 2,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    },
+    "repetition": {
+     "mean": 3,
+     "sd": 0.0,
+     "n": 2,
+     "unavailable": 0
+    }
+   },
+   "eval": {
+    "jobs": 2,
+    "tokens": 176870,
+    "agent_seconds": 117.2
+   },
+   "dominated_by": []
+  },
+  {
+   "production": "the-ornithopter",
+   "look": "lowpoly",
+   "tier": "preview",
+   "observers": 1,
+   "render_s": 334.8,
+   "retained": 0.6,
+   "events": 0.521,
+   "causal": 1.0,
+   "mood": 0.75,
+   "visual_mean": 3.11,
+   "scores": {
+    "composition": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "subject_visibility": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "camera_framing": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "lighting": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "color_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "readability": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "visual_hierarchy": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "stylistic_consistency": {
+     "mean": 4,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "shot_transitions": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "narrative_clarity": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "causal_clarity": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "world_coherence": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "emotional_transmission": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "pacing": {
+     "mean": 2,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    },
+    "repetition": {
+     "mean": 3,
+     "sd": null,
+     "n": 1,
+     "unavailable": 0
+    }
+   },
+   "eval": {
+    "jobs": 1,
+    "tokens": 88814,
+    "agent_seconds": 67.9
+   },
+   "dominated_by": []
+  }
+ ],
+ "strategies": [
+  {
+   "strategy": "sparse",
+   "frames": 12,
+   "bytes": 702937,
+   "tokens": 88088,
+   "seconds": 73.3,
+   "retained": 0.447,
+   "events": 0.45,
+   "causal": 0.25,
+   "mood": 0.5
+  },
+  {
+   "strategy": "events",
+   "frames": 20,
+   "bytes": 1124912,
+   "tokens": 88837,
+   "seconds": 72.0,
+   "retained": 0.553,
+   "events": 0.6,
+   "causal": 0.25,
+   "mood": 0.5
+  },
+  {
+   "strategy": "shots",
+   "frames": 24,
+   "bytes": 1354211,
+   "tokens": 88433,
+   "seconds": 69.7,
+   "retained": 0.553,
+   "events": 0.55,
+   "causal": 0.5,
+   "mood": 0.5
+  }
+ ],
+ "controls": [
+  {
+   "control": "dark",
+   "technical_detected": true,
+   "technical_failed_checks": [
+    "No shot too dark to read (mean luma \u2265 0.08)"
+   ],
+   "model_score_change": {
+    "lighting": -1,
+    "subject_visibility": -1,
+    "readability": 0
+   },
+   "model_detected_by_scores": false,
+   "model_named_defect": [
+    "dark",
+    "black"
+   ],
+   "retained": 0.428,
+   "retained_change": -0.125,
+   "events_change": -0.075
+  },
+  {
+   "control": "shuffle",
+   "technical_detected": true,
+   "technical_failed_checks": [
+    "Every cut on a downbeat (within one frame)",
+    "Output matches the spec'd edit frame by frame",
+    "Sync unchanged from the production's own reference render (relative)"
+   ],
+   "model_score_change": {
+    "narrative_clarity": 0,
+    "causal_clarity": -1,
+    "shot_transitions": 0,
+    "world_coherence": 0
+   },
+   "model_detected_by_scores": false,
+   "model_named_defect": [
+    "jump",
+    "back to"
+   ],
+   "retained": 0.464,
+   "retained_change": -0.089,
+   "events_change": 0.0
+  },
+  {
+   "control": "missing",
+   "technical_detected": true,
+   "technical_failed_checks": [
+    "Output matches the spec'd edit frame by frame",
+    "Sync unchanged from the production's own reference render (relative)"
+   ],
+   "model_score_change": {
+    "narrative_clarity": 0,
+    "causal_clarity": 0
+   },
+   "model_detected_by_scores": false,
+   "model_named_defect": [],
+   "retained": 0.375,
+   "retained_change": -0.178,
+   "events_change": -0.125
+  },
+  {
+   "control": "repeat",
+   "technical_detected": true,
+   "technical_failed_checks": [
+    "No shot repeated verbatim",
+    "Output matches the spec'd edit frame by frame"
+   ],
+   "model_score_change": {
+    "repetition": -2,
+    "pacing": 0,
+    "narrative_clarity": 0
+   },
+   "model_detected_by_scores": true,
+   "model_named_defect": [
+    "repeat",
+    "repetit",
+    "identical",
+    "loop"
+   ],
+   "retained": 0.589,
+   "retained_change": 0.035,
+   "events_change": 0.05
+  }
+ ],
+ "sync_control": {
+  "technical": {
+   "check": "Sync unchanged from the production's own reference render (relative)",
+   "pass": false,
+   "measured": {
+    "shift_ms": -291.7
+   },
+   "threshold": "\u2264 one frame (42 ms)",
+   "evidence": [],
+   "kind": "measured"
+  },
+  "model_music_sync": {
+   "reference": 4,
+   "desynced": 3
+  }
+ },
+ "reliability": {
+  "first_light_repeats": {
+   "composition": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "subject_visibility": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "camera_framing": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "lighting": {
+    "mean": 3.33,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "color_coherence": {
+    "mean": 3.67,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "readability": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "visual_hierarchy": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "stylistic_consistency": {
+    "mean": 4,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "shot_transitions": {
+    "mean": 2.33,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "narrative_clarity": {
+    "mean": 2,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "causal_clarity": {
+    "mean": 2,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   },
+   "world_coherence": {
+    "mean": 3.33,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "emotional_transmission": {
+    "mean": 2.67,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "pacing": {
+    "mean": 2.33,
+    "sd": 0.47,
+    "n": 3,
+    "unavailable": 0
+   },
+   "repetition": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 3,
+    "unavailable": 0
+   }
+  },
+  "ornithopter_repeats": {
+   "composition": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "subject_visibility": {
+    "mean": 2.5,
+    "sd": 0.5,
+    "n": 2,
+    "unavailable": 0
+   },
+   "camera_framing": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "lighting": {
+    "mean": 3.5,
+    "sd": 0.5,
+    "n": 2,
+    "unavailable": 0
+   },
+   "color_coherence": {
+    "mean": 4,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "readability": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "visual_hierarchy": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "stylistic_consistency": {
+    "mean": 4,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "shot_transitions": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "narrative_clarity": {
+    "mean": 2.5,
+    "sd": 0.5,
+    "n": 2,
+    "unavailable": 0
+   },
+   "causal_clarity": {
+    "mean": 2,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "world_coherence": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "emotional_transmission": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "pacing": {
+    "mean": 2,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   },
+   "repetition": {
+    "mean": 3,
+    "sd": 0.0,
+    "n": 2,
+    "unavailable": 0
+   }
+  },
+  "unstable_dims": [
+   "lighting",
+   "color_coherence",
+   "shot_transitions",
+   "world_coherence",
+   "emotional_transmission",
+   "pacing"
+  ],
+  "grader_agreement_mean": 0.862,
+  "grader_agreement_min": 0.667
+ },
+ "economics": {
+  "technical_seconds": 34.74,
+  "observers": {
+   "jobs": 17,
+   "tokens": 1511382,
+   "agent_seconds": 1128.5
+  },
+  "graders": {
+   "jobs": 4,
+   "tokens": 438037,
+   "seconds": 338.0,
+   "per_job": {
+    "g3f77aa106bf063f8": {
+     "model": "opus",
+     "tokens": 124587,
+     "seconds": 151.5
+    },
+    "g9e2dba902185114b": {
+     "model": "sonnet",
+     "tokens": 120345,
+     "seconds": 95.9
+    },
+    "ga59968c04d1011cb": {
+     "model": "opus",
+     "tokens": 92537,
+     "seconds": 50.1
+    },
+    "g60c7080d6234c00a": {
+     "model": "sonnet",
+     "tokens": 100568,
+     "seconds": 40.5
+    }
+   }
+  },
+  "renders_s": {
+   "first-light lowpoly/draft": 1957.8,
+   "first-light pixel/draft": 385.2,
+   "first-light lowpoly/preview": 174.6,
+   "the-ornithopter lowpoly/draft": 2395.1,
+   "the-ornithopter lowpoly/preview": 334.8
+  }
+ },
+ "findings": 154
+}

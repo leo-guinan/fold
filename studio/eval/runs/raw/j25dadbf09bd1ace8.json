@@ -1,0 +1,529 @@
+{
+ "job": "j25dadbf09bd1ace8",
+ "pack": "p85e2c37eec",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 87312,
+  "tool_uses": 4,
+  "seconds": 63.0
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.25,
+    "text": "Wide shot of a room with a wooden floor, bookshelf at left, two windows, a door at right, a small desk with a figure in red robes, a cabinet with a screen-like box behind it, and a low table at right. The room is dim and bluish.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.92,
+    "text": "Same wide view; the room is slightly brighter and the framing is slightly closer.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 3.54,
+    "text": "The room is now lit by warm daylight; the red rug, books and gold gear-like objects on the right table are clearly visible.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 3.54,
+    "text": "Reads as dawn / the day beginning in the room.",
+    "kind": "interpretation",
+    "confidence": 0.6
+   },
+   {
+    "t": 5.21,
+    "text": "Wide view continues, fully lit; the red figure stands at the small desk, apparently facing it.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 5.62,
+    "text": "Cut to a close view of a table edge with a pale slab or sheet and a wooden board with rows of red and green pegs or beads.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 7.88,
+    "text": "The close view drifts slightly; no change to the pegs is visible between 5.62 and 7.88.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 5.62,
+    "text": "The peg board may be a counting or tally board (abacus-like), but its purpose is not shown.",
+    "kind": "interpretation",
+    "confidence": 0.4
+   },
+   {
+    "t": 8.12,
+    "text": "Cut to a medium view of a wooden cabinet with a pink-lit screen panel and a glowing round light, with small candle-like objects and a rod on top; a red faceted shape fills the lower-left foreground; window at right.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 10.38,
+    "text": "The cabinet view is unchanged across 8.12-10.38.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 10.62,
+    "text": "Cut to a closer view of the red-robed figure (with a red cap) at the desk, one arm raised or extended toward the desk; the cabinet with lit screen is behind.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 11.54,
+    "text": "The camera is further back; the figure stands at the desk; a gold gear-like object appears at bottom right foreground.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 12.42,
+    "text": "Framing widens to show the bookshelf, windows, rug, and the table with gold gear objects in the foreground.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 13.33,
+    "text": "Ends on a wide shot similar to shot 1, now fully lit, with the figure at the desk.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 10.62,
+    "text": "The figure appears to be working (writing or operating something) at the desk.",
+    "kind": "interpretation",
+    "confidence": 0.45
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-robed figure with red cap",
+    "why": "Only character; centred in wide shots (0.25-5.21, 12.42-13.33) and the subject of the closer shot at 10.62."
+   },
+   {
+    "thing": "Cabinet with pink-lit screen and glowing round light",
+    "why": "Given its own shot (8.12-10.38) and visible lit behind the figure (10.62-11.54); it is one of the few self-lit objects."
+   },
+   {
+    "thing": "Wooden board with red and green pegs",
+    "why": "Given its own insert shot (5.62-7.88), implying significance, though its function is not shown."
+   },
+   {
+    "thing": "Gold gear-like objects on the right-hand table",
+    "why": "Prominent in wide shots (3.54, 5.21) and foreground of 11.54-13.33; colour stands out."
+   },
+   {
+    "thing": "Windows / daylight",
+    "why": "Light through the windows changes the whole room from dark to bright (0.25 -> 3.54)."
+   }
+  ],
+  "changes": [
+   {
+    "t": 1.92,
+    "what": "Room lighting goes from dim bluish to bright warm daylight (complete by 3.54).",
+    "cause": "Light appears to come through the windows (sunrise implied); no actor causes it.",
+    "cause_confidence": 0.5
+   },
+   {
+    "t": 1.92,
+    "what": "Camera gradually moves closer / reframes in shot 1.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.6
+   },
+   {
+    "t": 10.62,
+    "what": "Figure is shown with an arm raised toward the desk (pose differs from the wide shots).",
+    "cause": "no visible cause",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 11.54,
+    "what": "Camera pulls back from the figure to a full wide view by 13.33.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.6
+   },
+   {
+    "t": 8.12,
+    "what": "Cabinet screen is lit pink and the round light glows (state is constant in shot 3; whether it was on in shot 1 cannot be confirmed at that scale).",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: quiet, calm and contemplative throughout; moves from a hushed, dark pre-dawn feel (0.25, 1.92) to warm, settled daylight (3.54 onward), and ends on a restful establishing view (13.33). No visible tension or emotional peak.",
+   "evidence": [
+    0.25,
+    1.92,
+    3.54,
+    5.21,
+    8.12,
+    10.62,
+    13.33
+   ]
+  },
+  "confusing": [
+   {
+    "t": 5.62,
+    "what": "What the peg board is and why it matters; the pegs do not change between frames, and it is not connected to the figure."
+   },
+   {
+    "t": 5.62,
+    "what": "Which table the insert shows; spatial location of the peg board in the room is not established in the wide shot."
+   },
+   {
+    "t": 8.12,
+    "what": "The red faceted shape in the lower-left foreground: could be a stool, a cushion, or the figure's cap seen from behind."
+   },
+   {
+    "t": 8.12,
+    "what": "What the cabinet with a screen is (radio, machine, display) and whether it is doing anything."
+   },
+   {
+    "t": 10.62,
+    "what": "What the figure is doing with the raised arm; the action is not legible from stills."
+   },
+   {
+    "t": 1.92,
+    "what": "Whether the lighting change is a sunrise over time or a light being switched on."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.25,
+    "focus": "Whole room; eye goes to the bright windows and the small red figure at centre-left."
+   },
+   {
+    "shot": 1,
+    "t": 3.54,
+    "focus": "Red figure and red rug at centre; gold objects on right table compete."
+   },
+   {
+    "shot": 2,
+    "t": 5.62,
+    "focus": "The peg board at right; the large pale slab at left takes up much of the frame."
+   },
+   {
+    "shot": 3,
+    "t": 8.12,
+    "focus": "The lit pink screen and glowing round light of the cabinet; the red foreground shape draws the eye too."
+   },
+   {
+    "shot": 4,
+    "t": 10.62,
+    "focus": "The red figure at left foreground, with the lit cabinet behind."
+   },
+   {
+    "shot": 4,
+    "t": 13.33,
+    "focus": "Whole room again; figure is small at centre."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 3.54,
+     "why": "Clear, readable change from dark to warm light gives the opening a sense of the day starting."
+    },
+    {
+     "t": 10.62,
+     "why": "Closest view of the only character, with a visible gesture and the lit cabinet behind; the most 'human' frame."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 5.62,
+     "why": "Insert of the peg board holds ~2.3 s with nothing changing and no context; large plain slab dominates the frame."
+    },
+    {
+     "t": 8.12,
+     "why": "Cabinet shot holds ~2.3 s static; the red foreground blob is unreadable and distracting."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 5.62,
+     "t1": 10.38,
+     "why": "Two consecutive static insert shots with no visible action; only slight camera drift."
+    },
+    {
+     "t0": 12.42,
+     "t1": 13.33,
+     "why": "Ends on essentially the same wide view as the opening, without visible new information."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 5.62,
+     "why": "Peg board with ordered red and green pegs invites the question of what is being counted."
+    },
+    {
+     "t": 8.12,
+     "why": "Glowing screen-cabinet suggests a machine or device of some importance."
+    },
+    {
+     "t": 0.25,
+     "why": "Dim room with a lone robed figure sets up a question about who they are."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 7.12,
+     "why": "Peg board shot continues with no change."
+    },
+    {
+     "t": 9.62,
+     "why": "Cabinet shot continues with no change."
+    },
+    {
+     "t": 13.33,
+     "why": "Return to the opening wide view with no resolution."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 2,
+    "evidence": [
+     0.25,
+     3.54,
+     5.62,
+     8.12,
+     10.62,
+     13.33
+    ],
+    "explanation": "Readable: a room lightens and a figure works at a desk. The point of the inserts and what the figure does are unclear; no event with consequence is visible.",
+    "confidence": 0.65,
+    "limitations": "Only 16 stills; actions between frames unseen; no audio.",
+    "suggested_improvement": "Show the figure interacting with the peg board or cabinet so the inserts connect to an action, and give the sequence a visible change of state caused by the figure."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     1.92,
+     3.54,
+     10.62
+    ],
+    "explanation": "Lighting change is guessable as daylight through the windows; other changes (figure's pose, camera moves) have no shown cause, and the inserts show no cause-effect.",
+    "confidence": 0.55,
+    "limitations": "Cannot see motion or sun position directly.",
+    "suggested_improvement": "Show light visibly entering (sun beam moving, shutters opened) and show the figure's hand causing any change to pegs or screen."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     5.62,
+     8.12,
+     10.62,
+     13.33
+    ],
+    "explanation": "Wide shots are balanced and centre the figure; shot 2 gives too much area to a blank slab; shot 3 has an unexplained red mass in the foreground.",
+    "confidence": 0.65,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Reframe the peg board insert so the board fills the frame; clear or identify the foreground red object in shot 3."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     3.54,
+     5.62,
+     8.12,
+     10.62,
+     13.33
+    ],
+    "explanation": "Subjects visible in most shots, but the figure is small in wide shots and very dark at 0.25-1.92.",
+    "confidence": 0.65,
+    "limitations": "Sheet resolution is low.",
+    "suggested_improvement": "Lift the figure's silhouette in the dark opening (rim light) and include a medium shot of the figure earlier."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     5.62,
+     8.12,
+     10.62
+    ],
+    "explanation": "Wide establishing, inserts, and a medium on the character is a conventional, appropriate set; the peg-board insert is at an oblique angle that hides the board's layout.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Frame the peg board more frontally or from above so its pattern reads."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     0.25,
+     1.92,
+     5.62,
+     7.88,
+     10.62,
+     13.33
+    ],
+    "explanation": "Frames suggest a slow push-in in shot 1, slight drift in shot 2, and a pull-back in shot 4, but smoothness cannot be judged from stills.",
+    "confidence": 0.2,
+    "limitations": "No continuous motion visible.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     1.92,
+     3.54,
+     8.12,
+     10.62
+    ],
+    "explanation": "The dark-to-warm transition is the clearest storytelling element; daylit frames model the room clearly but evenly, with little emphasis on the subject. Self-lit screen/lamp adds a focal point in shot 3.",
+    "confidence": 0.65,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use light pools or sunbeams to pick out the figure and key objects rather than flat overall brightness."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     3.54,
+     5.62,
+     8.12,
+     13.33
+    ],
+    "explanation": "Consistent warm wood/cream palette with red (figure, rug) and gold (gears) accents; red ties the character to the rug and cushion. Cool blue opening contrasts with warm day.",
+    "confidence": 0.7,
+    "limitations": "Sheet compression may alter colour.",
+    "suggested_improvement": "Reserve red more strictly for the character so the foreground red shape at 8.12 does not compete."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     5.62,
+     8.12,
+     10.62
+    ],
+    "explanation": "Bookshelf, windows, door, desk, rug, figure are recognisable; the peg board, the screen-cabinet, the gold objects and the red foreground shape are ambiguous.",
+    "confidence": 0.6,
+    "limitations": "Low resolution per frame.",
+    "suggested_improvement": "Add identifying detail to the cabinet and gold objects; show the red foreground object in full once."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     5.62,
+     8.12,
+     10.62
+    ],
+    "explanation": "Focal point usually clear (figure, cabinet screen), but the blank slab in shot 2 and the red mass in shot 3 compete.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Darken or crop competing elements in the inserts."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.25,
+     5.62,
+     8.12,
+     13.33
+    ],
+    "explanation": "One consistent low-poly, softly lit 3D style across all shots; distinctive and clean.",
+    "confidence": 0.75,
+    "limitations": "None significant.",
+    "suggested_improvement": "Keep; add small consistent texture detail to raise distinctiveness."
+   },
+   "shot_transitions": {
+    "score": 2,
+    "evidence": [
+     5.62,
+     8.12,
+     10.62
+    ],
+    "explanation": "Cuts into the inserts do not establish where the peg board or cabinet are relative to the figure; the cabinet is placed only later (10.62). The final pull-back restores geography.",
+    "confidence": 0.5,
+    "limitations": "Cut timing and motion matching not visible.",
+    "suggested_improvement": "Use the figure's eyeline or a move from the wide to motivate each insert, or place the inserts after the figure's medium shot."
+   },
+   "world_coherence": {
+    "score": 4,
+    "evidence": [
+     0.25,
+     5.21,
+     10.62,
+     13.33
+    ],
+    "explanation": "Room layout, furniture and objects persist across shots; start and end wides match. Only the red foreground object at 8.12 is unaccounted for.",
+    "confidence": 0.65,
+    "limitations": "Peg board's location not verifiable.",
+    "suggested_improvement": "Show the peg board and red object within a wide shot so they are placed in the space."
+   },
+   "emotional_transmission": {
+    "score": 2,
+    "evidence": [
+     0.25,
+     3.54,
+     13.33
+    ],
+    "explanation": "A calm, quiet mood with a dawn-like lift comes through, but it is generic and has no arc beyond the lighting change.",
+    "confidence": 0.55,
+    "limitations": "No audio, which likely carries much of the mood.",
+    "suggested_improvement": "Give the figure a readable reaction or gesture tied to the inserts to create a small emotional beat."
+   },
+   "pacing": {
+    "score": "unavailable",
+    "evidence": [
+     0.25,
+     5.62,
+     8.12,
+     10.62
+    ],
+    "explanation": "Shots are about 5.4 s, 2.3 s, 2.3 s and 3 s, but pacing depends on motion and sound not visible here; static inserts suggest they may feel long.",
+    "confidence": 0.25,
+    "limitations": "Stills sampled ~0.75 s apart; no audio.",
+    "suggested_improvement": "n/a"
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     5.62,
+     7.88,
+     8.12,
+     10.38,
+     13.33
+    ],
+    "explanation": "Two static inserts back to back and a closing wide that echoes the opening; the bookend may be intentional but nothing new is shown in it.",
+    "confidence": 0.5,
+    "limitations": "Cannot see subtle motion within shots.",
+    "suggested_improvement": "Make the closing wide differ from the opening (changed object state, figure moved) so the bookend shows progress."
+   }
+  }
+ },
+ "raw_text": null
+}

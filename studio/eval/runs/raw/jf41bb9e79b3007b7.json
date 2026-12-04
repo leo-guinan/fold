@@ -1,0 +1,585 @@
+{
+ "job": "jf41bb9e79b3007b7",
+ "pack": "p4efd92bcb7",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 88742,
+  "tool_uses": 5,
+  "seconds": 69.1
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.12,
+    "text": "A boxy radio-like device with a pink front panel, a glowing round dial, small glass tubes on top and a thin vertical rod rising from it sits on a wooden cabinet beside a bright window; a red cushion or stool is in the left foreground.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 2.38,
+    "text": "The shot of the device holds essentially unchanged from 0.12 s to 2.38 s; no visible movement or state change between frames.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 2.75,
+    "text": "Cut to a wide view of a dark, blue-tinted room: bookshelf at left, two windows on the back wall, a door at right, a small figure in red at a desk, a low table at right, the device on a cabinet at the back.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 4.42,
+    "text": "The room is still dim but slightly lighter; golden objects are visible on the right-hand table.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 6.04,
+    "text": "The room is now in warm daylight; the red figure stands at the desk, red rug, golden gear-like objects on the right table are clearly visible.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 6.04,
+    "text": "The change from dark blue to warm light reads as night turning into morning.",
+    "kind": "interpretation",
+    "confidence": 0.65
+   },
+   {
+    "t": 8.12,
+    "text": "Cut to a close view of the red-robed figure at the desk with an arm extended over papers; a glowing ring is visible near the ceiling above the device.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 8.12,
+    "text": "The figure appears to be writing or working at the desk.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   },
+   {
+    "t": 9.04,
+    "text": "The camera has moved back; the figure is smaller, golden gear shapes enter the lower right foreground.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 10.83,
+    "text": "The camera has pulled back to a wide, slightly high view of the whole room, similar to shot 2.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 11.12,
+    "text": "Cut to a wooden board with four rows of small red and green dots, next to a flat grey-and-wood surface (table or bed).",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 13.38,
+    "text": "The board is framed slightly differently and the red/green dot pattern may differ slightly from 11.12 s; a window edge appears at top left.",
+    "kind": "literal",
+    "confidence": 0.45
+   },
+   {
+    "t": 13.62,
+    "text": "Cut to the device seen from below with its rod reaching up to a glowing ring near the ceiling.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 15.12,
+    "text": "The frame tilts (Dutch angle) and the ring appears larger and closer, becoming a wide ellipse at 15.88 s.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 15.88,
+    "text": "The device and ring seem connected, as if the device is transmitting or receiving through the ring.",
+    "kind": "interpretation",
+    "confidence": 0.45
+   },
+   {
+    "t": 16.25,
+    "text": "Cut to a medium-wide view of the device on its cabinet; its front looks darker/redder than in other shots.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 17.75,
+    "text": "The camera is closer to the device; its front panel is pink and the dial glows.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 20.75,
+    "text": "The device fills most of the frame; the tubes on top glow brightly. Film ends here.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 20.75,
+    "text": "The ending push-in suggests the device is the central subject and is 'coming alive' or being emphasised.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   }
+  ],
+  "important": [
+   {
+    "thing": "The radio-like device with tubes, dial and rod",
+    "why": "It opens (0.12-2.38) and closes (16.25-20.75) the film, gets its own shot with the ring (13.62-15.88), and is visible in every wide shot (2.75-10.83)."
+   },
+   {
+    "thing": "The glowing ring near the ceiling",
+    "why": "Linked visually to the device's rod (13.62-15.88) and seen in shot 3 (8.12, 9.04); an unusual element the camera tilts toward."
+   },
+   {
+    "thing": "The red-robed figure",
+    "why": "The only character; seen at the desk in shot 2 (6.04, 7.71) and in close-up in shot 3 (8.12)."
+   },
+   {
+    "thing": "The board of red and green dots",
+    "why": "Gets a dedicated shot (11.12-13.38), suggesting it is a display or counter of some kind; its meaning is not shown."
+   },
+   {
+    "thing": "The room's light (windows)",
+    "why": "The light shifts from night-blue to warm daylight in shot 2 (2.75-6.04), the largest visible change in the film."
+   },
+   {
+    "thing": "Golden gear-like objects on the right table",
+    "why": "Recur in shots 2 and 3 (4.42, 6.04, 9.04, 9.92) and in foreground at 9.04; purpose unclear."
+   }
+  ],
+  "changes": [
+   {
+    "t": 2.75,
+    "what": "Room lighting goes from dark blue (2.75) to warm daylight (6.04-7.71).",
+    "cause": "no visible cause (reads as dawn; no light source is shown switching on)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 8.12,
+    "what": "Camera moves from close on the figure (8.12) to a wide room view (10.83).",
+    "cause": "camera move; no in-world cause",
+    "cause_confidence": 0.8
+   },
+   {
+    "t": 11.12,
+    "what": "Red/green dot pattern on the board may change slightly between 11.12 and 13.38.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.2
+   },
+   {
+    "t": 13.62,
+    "what": "Frame tilts and the ring grows larger/closer from 13.62 to 15.88.",
+    "cause": "camera tilt/move; no in-world cause shown",
+    "cause_confidence": 0.6
+   },
+   {
+    "t": 16.25,
+    "what": "The device's front goes from darker/red (16.25) to bright pink with glowing dial and tubes (17.75-20.75).",
+    "cause": "no visible cause (possibly a lighting/camera-angle difference rather than a state change)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 16.25,
+    "what": "Camera pushes in until the device fills the frame (20.75).",
+    "cause": "camera move",
+    "cause_confidence": 0.8
+   }
+  ],
+  "mood": {
+   "trajectory": "Quiet and still at the start (0.12-2.38), dark and hushed (2.75) warming into a calm, cozy morning (6.04-7.71); domestic and studious in shot 3 (8.12-10.83); then a slightly uncanny, heightened note as the frame tilts toward the glowing ring (15.12-15.88), ending on a contemplative focus on the glowing device (20.75). [interpretation]",
+   "evidence": [
+    0.12,
+    2.75,
+    6.04,
+    8.12,
+    15.12,
+    15.88,
+    20.75
+   ]
+  },
+  "confusing": [
+   {
+    "t": 11.12,
+    "what": "The board of red and green dots and the flat surface beside it are not clearly identifiable (scoreboard? abacus? control panel? bed?) and are not placed in the room geography."
+   },
+   {
+    "t": 13.62,
+    "what": "The glowing ring's nature (lamp, halo, signal) and its relation to the device's rod is ambiguous."
+   },
+   {
+    "t": 16.25,
+    "what": "The device looks visually different (darker, redder front) than in other shots; unclear whether it changed state or it is lighting."
+   },
+   {
+    "t": 8.12,
+    "what": "What the red figure is doing at the desk is not readable; no story action connects the figure to the device."
+   },
+   {
+    "t": 9.04,
+    "what": "Golden gear-like objects on the table are unexplained."
+   },
+   {
+    "t": null,
+    "what": "Overall: no event clearly happens; the point of the sequence is not stated by the frames."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.12,
+    "focus": "The device's glowing dial, centre frame; window and red cushion secondary."
+   },
+   {
+    "shot": 2,
+    "t": 2.75,
+    "focus": "Whole room; the change of light; the small red figure at the desk is the strongest colour accent."
+   },
+   {
+    "shot": 3,
+    "t": 8.12,
+    "focus": "The red figure at the desk, then the room as camera pulls back (10.83)."
+   },
+   {
+    "shot": 4,
+    "t": 11.12,
+    "focus": "The board of red/green dots at right of frame."
+   },
+   {
+    "shot": 5,
+    "t": 13.62,
+    "focus": "The device's rod leading the eye up to the glowing ring; window competes for brightness."
+   },
+   {
+    "shot": 6,
+    "t": 16.25,
+    "focus": "The device, increasingly dominant as camera pushes in (20.75)."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 6.04,
+     "why": "The night-to-day light change across the wide room is the clearest visual transformation and is attractive."
+    },
+    {
+     "t": 15.88,
+     "why": "Tilted angle and enlarged glowing ring create a striking, slightly uncanny image."
+    },
+    {
+     "t": 20.75,
+     "why": "Close push-in on the glowing device makes a clear final focal image."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 0.12,
+     "why": "Opening shot is static for ~2.4 s with no change."
+    },
+    {
+     "t": 11.12,
+     "why": "Dot-board shot is hard to read and disconnected from the rest; nothing obviously happens."
+    },
+    {
+     "t": 8.12,
+     "why": "The figure's action is unreadable, so the only character does nothing legible."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 0.12,
+     "t1": 2.38,
+     "why": "Identical static frames of the device."
+    },
+    {
+     "t0": 16.25,
+     "t1": 20.75,
+     "why": "Device shown again after shots 1 and 5; third look at the same object with only a push-in."
+    },
+    {
+     "t0": 2.75,
+     "t1": 10.83,
+     "why": "Shots 2 and 3 end on very similar wide views of the room."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 2.75,
+     "why": "Dark room with a small lit figure invites the question of who it is and what time it is."
+    },
+    {
+     "t": 11.12,
+     "why": "The red/green board looks like it encodes information, raising the question of what it counts."
+    },
+    {
+     "t": 13.62,
+     "why": "The rod reaching to a glowing ring suggests the device does something unusual."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 2.38,
+     "why": "Static opening holds with no change."
+    },
+    {
+     "t": 13.38,
+     "why": "Board shot runs ~2.3 s with little visible change."
+    },
+    {
+     "t": 19.25,
+     "why": "Slow push-in on an object already seen twice, with no new event."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 2,
+    "evidence": [
+     2.75,
+     6.04,
+     8.12,
+     11.12,
+     15.88,
+     20.75
+    ],
+    "explanation": "Readable pieces (night to day, a figure at a desk, a device with a ring) but no event sequence or point is discernible from the frames.",
+    "confidence": 0.65,
+    "limitations": "Stills only, no audio; narration or sound may carry the story.",
+    "suggested_improvement": "Show the figure interacting with the device or the board so there is a clear action and consequence."
+   },
+   "causal_clarity": {
+    "score": 1,
+    "evidence": [
+     2.75,
+     6.04,
+     13.38,
+     16.25
+    ],
+    "explanation": "Light change, possible dot-pattern change and device brightening have no visible cause; only camera moves are 'explained'.",
+    "confidence": 0.6,
+    "limitations": "Subtle causes could occur between sampled frames.",
+    "suggested_improvement": "Tie each change to a visible agent, e.g. the figure turns a dial and the tubes/ring light up."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     6.04,
+     10.83,
+     15.88,
+     20.75
+    ],
+    "explanation": "Conventional, mostly centred arrangement; wide room shots are well balanced; shot 4 places the board at the edge with a large ambiguous surface dominating.",
+    "confidence": 0.65,
+    "limitations": "Few frames per shot.",
+    "suggested_improvement": "Reframe shot 4 so the board is the clear subject and its context in the room is shown."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     2.75,
+     8.12,
+     11.12,
+     20.75
+    ],
+    "explanation": "The device is clear in its shots; the figure is very small in wide shots and dark at 2.75; the board's subject is legible but its identity is not.",
+    "confidence": 0.65,
+    "limitations": "Sheet thumbnails are small.",
+    "suggested_improvement": "Give the figure a closer, well-lit shot where its action is readable."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     2.75,
+     8.12,
+     13.62,
+     20.75
+    ],
+    "explanation": "Scales mostly suit content (wide for room/light change, close for device); the Dutch tilt in shot 5 is a deliberate choice; shot 4 framing is unclear.",
+    "confidence": 0.6,
+    "limitations": "Cannot judge intent without story context.",
+    "suggested_improvement": "Use a closer, frontal angle for the board and a medium shot on the figure."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     8.12,
+     10.83,
+     13.62,
+     15.88,
+     16.25,
+     20.75
+    ],
+    "explanation": "Stills imply a pull-back (shot 3), a tilt/rise (shot 5) and a push-in (shot 6), but smoothness cannot be judged.",
+    "confidence": 0.2,
+    "limitations": "Continuous motion not visible from stills.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 4,
+    "evidence": [
+     2.75,
+     4.42,
+     6.04,
+     15.88,
+     20.75
+    ],
+    "explanation": "Clear soft modelling throughout; the night-to-day transition in shot 2 carries mood; glowing dial, tubes and ring draw the eye.",
+    "confidence": 0.65,
+    "limitations": "Windows are often blown out to white.",
+    "suggested_improvement": "Let the device's own glow light its surroundings more in shot 6 to strengthen its importance."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     0.12,
+     6.04,
+     8.12,
+     20.75
+    ],
+    "explanation": "Consistent warm wood, cream and red/pink palette; red accents (figure, rug, cushion, device face) tie elements together; cool blue used only for night.",
+    "confidence": 0.7,
+    "limitations": "Colour meaning not confirmed.",
+    "suggested_improvement": "Use the red/green of the board deliberately elsewhere if it carries meaning."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     2.75,
+     11.12,
+     13.62,
+     9.04
+    ],
+    "explanation": "Room, bookshelf, windows, desk, device and figure are recognisable; the board, the ring and the golden gear objects are ambiguous.",
+    "confidence": 0.65,
+    "limitations": "Low resolution thumbnails.",
+    "suggested_improvement": "Add distinguishing detail to the board and gear objects or show them in use."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     6.04,
+     8.12,
+     13.62,
+     20.75
+    ],
+    "explanation": "Focal points are usually clear (device, red figure), though bright windows compete in shots 1, 5 and 6.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Tone down window brightness when the device is the subject."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.12,
+     6.04,
+     11.12,
+     15.88,
+     20.75
+    ],
+    "explanation": "One consistent soft-shaded low-poly 3D style with warm interior throughout; distinctive toy-like look.",
+    "confidence": 0.75,
+    "limitations": "None significant.",
+    "suggested_improvement": "n/a"
+   },
+   "shot_transitions": {
+    "score": 2,
+    "evidence": [
+     10.83,
+     11.12,
+     13.38,
+     13.62,
+     15.88,
+     16.25
+    ],
+    "explanation": "Room-level cuts (1 to 2, 2 to 3) keep geography; the cut to the board (11.12) does not establish where it is in the room, and 5 to 6 jumps from a tilted close to a level medium on the same object.",
+    "confidence": 0.5,
+    "limitations": "Cut timing and motion not observable.",
+    "suggested_improvement": "Establish the board's location in a wide shot before cutting in."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     0.12,
+     6.04,
+     10.83,
+     16.25
+    ],
+    "explanation": "Room layout, device and furniture persist consistently; the device's different look at 16.25 and the unexplained ring are minor issues.",
+    "confidence": 0.6,
+    "limitations": "Board location unknown.",
+    "suggested_improvement": "Keep the device's appearance consistent or motivate the change."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     2.75,
+     6.04,
+     15.88,
+     20.75
+    ],
+    "explanation": "A calm, cozy, contemplative mood with a dawn warming and a slightly uncanny tilt comes across; the arc is weak.",
+    "confidence": 0.5,
+    "limitations": "No audio; music would heavily shape mood.",
+    "suggested_improvement": "Give the figure a visible reaction to anchor emotion."
+   },
+   "pacing": {
+    "score": "unavailable",
+    "evidence": [
+     0.12,
+     2.38,
+     11.12,
+     16.25
+    ],
+    "explanation": "Shot lengths are known (~2.5-5 s) but felt pacing depends on motion and sound, which are not visible.",
+    "confidence": 0.2,
+    "limitations": "Timing feel cannot be judged from stills.",
+    "suggested_improvement": "n/a"
+   },
+   "repetition": {
+    "score": 2,
+    "evidence": [
+     0.12,
+     2.38,
+     13.62,
+     16.25,
+     20.75,
+     10.83
+    ],
+    "explanation": "The device is shown in three separate shots (1, 5, 6) with little new information; shots 2 and 3 end in nearly the same wide view.",
+    "confidence": 0.55,
+    "limitations": "Repetition may be purposeful if tied to sound or narration.",
+    "suggested_improvement": "Make each return to the device show a new state (off, warming, fully lit)."
+   }
+  }
+ },
+ "raw_text": null
+}

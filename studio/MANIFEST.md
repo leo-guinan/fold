@@ -1,6 +1,6 @@
 # Studio capability manifest
 
-Generated 2026-12-04 15:32 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
+Generated 2026-12-04 15:58 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
 
 Read this first. It says what the studio can make today, how to ask for it, what it costs on the machine it was measured on, and what it can't do yet. Architecture and decisions: [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -111,9 +111,9 @@ Energy figures are estimates (CPU-seconds × 7.5 W); nothing on this machine mea
 | Production | Performed (wall s) | CPU s | Energy est. (kJ) | Shots rendered / from cache | Avoided (wall s) |
 |---|---|---|---|---|---|
 | set-check | 228 | 423 | 3.2 | 20 / 0 | 0 |
-| first-light | 3282 | 5867 | 44.0 | 32 / 18 | 4110 |
-| the-ornithopter | 2770 | 4946 | 37.1 | 14 / 0 | 0 |
-| (studio) | 8 | 0 | 0.0 | 0 / 0 | 0 |
+| first-light | 4403 | 5867 | 44.0 | 32 / 18 | 4110 |
+| the-ornithopter | 3116 | 4946 | 37.1 | 14 / 0 | 0 |
+| (studio) | 42 | 0 | 0.0 | 0 / 0 | 0 |
 
 ## Creative compounding (experiment 1)
 
@@ -133,6 +133,20 @@ The second production needed about 18× less new code than the first (81 vs 1469
 | Human intervention | 0 min (none asked for) | 0 min |
 | Revise one shot (abacus lens 42→50 mm) | re-rendered 1 of 6 shots: 3.9 min vs 32.6 min for the film; revert: 0.3 s, all from cache | — |
 | Same scene, second look (8-bit) | 6.4 min for the film (0.76 s/frame vs 3.88 lowpoly): no new assets, no new scene code | — |
+
+## Evaluation (engine v0.1)
+
+Blind observers reconstruct each film from stills; graders compare with the intent; code measures what can be measured. Full reports: [eval/reports/comparative.md](eval/reports/comparative.md). Query evidence: `node studio/bin/studio.mjs findings --production <id> --min 2`.
+
+| Production | Configuration | Render (s) | Story retained | Causes | Visual (0–5) |
+|---|---|---|---|---|---|
+| first-light | lowpoly/draft | 1958 | 0.55 | 0.50 | 3.15 |
+| first-light | pixel/draft | 385 | 0.38 | 0.00 | 2.89 |
+| first-light | lowpoly/preview | 175 | 0.30 | 0.38 | 3 |
+| the-ornithopter | lowpoly/draft | 2395 | 0.61 | 0.88 | 3.22 |
+| the-ornithopter | lowpoly/preview | 335 | 0.60 | 1.00 | 3.11 |
+
+Controlled defects: technical checks caught 5 of 5; grader agreement 0.862.
 
 ## Not yet possible (next limiting factors)
 

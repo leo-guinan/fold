@@ -1,0 +1,1152 @@
+{
+ "job": "g9e2dba902185114b",
+ "grader": "intent-aware@0.1",
+ "model": "sonnet",
+ "labels": {
+  "R1": "j25b00e3e9e3efd26",
+  "R2": "j8aac942a923ed535",
+  "R3": "j3f9e8321a2d160e4",
+  "R4": "jf41bb9e79b3007b7",
+  "R5": "jb2179a751455aeef",
+  "R6": "j25dadbf09bd1ace8",
+  "R7": "j37859751563046ac",
+  "R8": "j6d8d8989bf9df35e",
+  "R9": "j9d38598a8d319395",
+  "R10": "jcdb8e430900c7dc8",
+  "R11": "j42c3ee45bfa2c136",
+  "R12": "j95f1d8c825c2f0db",
+  "R13": "j2d7c13606d064055"
+ },
+ "answer": {
+  "grades": {
+   "R1": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf left, two windows... desk... boxy device on a stand... low table with yellow gear-like objects",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "Wide shot of a dim, blue-grey room",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "The light change reads as dawn / morning arriving",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "the tubes glow brightly... The device appears switched on / warmed up",
+      "t": 10.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "The ring appears to be emitted by or summoned from the device/antenna, perhaps a signal or broadcast",
+      "t": 15.62
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "turned with an arm extended, the glowing device behind",
+      "t": 18.12
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "ring appears to be emitted by or summoned from the device/antenna",
+      "t": 15.62
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dawn... device screen and dial glow... ring above antenna... bright wide shot",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "Quiet and dim at the start, warming to calm, cosy daylight",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "Only character; present at the desk... very small and passive",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "The wall panel of red/green dots is an unexplained separate shot with no role",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Ending wide shot suggests return to calm status quo",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Figure is standing at the desk rather than seated",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R2": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelves at left... desk... golden gears on the table; they suggest a workshop or mechanism",
+      "t": 19.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, bluish room",
+      "t": 0.5
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "room appears to brighten as if morning arrives or lights come on",
+      "t": 3.0
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "push-in suggests the apparatus is switching on or warming up",
+      "t": 9.88
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "partial",
+      "quote": "may be indicator lights or a status/counting board connected to the apparatus",
+      "t": 11.12
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "the apparatus emitting something (a signal or broadcast) that reaches the ceiling",
+      "t": 17.38
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "the figure... has one arm extended",
+      "t": 18.0
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "partial",
+      "quote": "possibly emitted by the apparatus",
+      "t": 15.5
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dim to bright, apparatus warms, rings appear, final wide shot of bright room",
+      "t": 3.0
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "starts quiet and dim, turns warm and calm... gentle sense of wonder",
+      "t": 0.5
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "The only character... Seen at the desk... never appear in a close shot together",
+      "t": 18.0
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Figure and apparatus never shown together so operation is unclear",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Large wooden/golden hoop hangs near ceiling as separate object",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R3": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... red-clad figure seated at a desk, a cabinet with a boxy device (radio-like)... gear-like object",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, blue-toned room",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "reads as dawn / morning arriving, or lights coming on",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "The device appears to be powering up / warming up across shot 2",
+      "t": 8.75
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "ring reads as a signal/broadcast emanating from the antenna, expanding outward",
+      "t": 16.38
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "Appears to come from the device's rod/antenna",
+      "t": 16.38
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dim blue to warm... device powers up... ring appears... final wide of warm room",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet and dormant... lift into wonder/excitement as the ring blooms",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "The only character... foregrounded at 18.12, but never visibly acts",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Ending bookends opening with the device now awake",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Board of red/green dots may be lights or pegs, role unclear",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R4": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... small figure in red at a desk... device on a cabinet... golden objects on the right-hand table",
+      "t": 2.75
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "wide view of a dark, blue-tinted room",
+      "t": 2.75
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "change from dark blue to warm light reads as night turning into morning",
+      "t": 6.04
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "front panel is pink and the dial glows... suggests the device is 'coming alive'",
+      "t": 20.75
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "partial",
+      "quote": "scoreboard? abacus? control panel? bed?",
+      "t": 11.12
+     },
+     "FL7": {
+      "verdict": "partial",
+      "quote": "device is transmitting or receiving through the ring",
+      "t": 15.88
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "red-robed figure at the desk with an arm extended over papers",
+      "t": 8.12
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "partial",
+      "quote": "The device and ring seem connected",
+      "t": 15.88
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "distorted",
+      "quote": "opens on glowing device, then dark room brightens, ring shot, then device darker/redder and pushes in",
+      "t": 0.12
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "Quiet and still... warming into a calm, cozy morning... slightly uncanny, heightened note",
+      "t": 2.75
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "only character; seen at the desk... figure appears to be writing or working",
+      "t": 8.12
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Film opens on the device already glowing by a bright window before the dark room",
+      "kind": "error"
+     },
+     {
+      "claim": "Figure appears to be writing or working at desk",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Red/green dot pattern may change between shots",
+      "kind": "error"
+     },
+     {
+      "claim": "Overall no event clearly happens",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R5": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... red-robed figure seated at a desk... cabinet-like device... low table at right with a golden object",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "transmitted",
+      "quote": "dim, bluish light... seated at a desk with a small candle/lamp",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "brightening reads as dawn or morning arriving through the windows",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "device seems to have switched on / come alive",
+      "t": 15.62
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "partial",
+      "quote": "a tall thin rod rises from it to a glowing ring that hangs near the ceiling",
+      "t": 15.62
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "partial",
+      "quote": "possibly receiving a signal via the antenna ring",
+      "t": 15.62
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dawn, then very dark device shots, then glowing device and ring, then warm wide",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet and waking... bursts into a bright, slightly giddy or uncanny moment, settling back to warm calm",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "red-robed figure seated at a desk... it does nothing visible",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Shots 2-4 are very dark after the room was bright",
+      "kind": "error"
+     },
+     {
+      "claim": "Ring may be an antenna halo receiving a signal",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Golden spiky object may be a creature or sculpture",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R6": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... small desk with a figure in red robes, a cabinet with a screen-like box... gold gear-like objects",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "The room is dim and bluish",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "Reads as dawn / the day beginning in the room",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "partial",
+      "quote": "cabinet with a pink-lit screen panel and a glowing round light",
+      "t": 8.12
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "partial",
+      "quote": "may be a counting or tally board (abacus-like), but its purpose is not shown",
+      "t": 5.62
+     },
+     "FL7": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "arm raised or extended toward the desk",
+      "t": 10.62
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dim to daylight, peg board, lit cabinet, figure, wide shot",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet, calm and contemplative throughout; hushed, dark pre-dawn feel to warm, settled daylight",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "Only character; centred in wide shots... apparently facing it",
+      "t": 5.21
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Cabinet is lit in its first appearance, so no clear wake-up",
+      "kind": "error"
+     },
+     {
+      "claim": "Candle-like objects on the cabinet top",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Figure appears to be writing or operating something",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R7": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left, two windows... small radio-like device on a stand, and a small red-robed figure at a desk",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "Room is dark",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "Room has become warm and bright (golden floor, red rug, windows glowing)",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "device appears to power on... tubes glowing white, pink panel and white dial bright",
+      "t": 10.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "partial",
+      "quote": "may be a control panel or counter",
+      "t": 10.62
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "send a ring of energy or signal upward",
+      "t": null
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "device appears to power on and send a ring of energy or signal upward",
+      "t": null
+     },
+     "FL11": {
+      "verdict": "distorted",
+      "quote": "the room's brightening may be a response to it",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dark room brightens, device goes from dark to glowing, ring appears, pull back to bright room",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "transmitted",
+      "quote": "Quiet and dim and mysterious at the start, becoming warm and hopeful, with wonder in the final ring shots",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "only character... possible operator of the device",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Room brightening may be a response to the device (reverses cause)",
+      "kind": "error"
+     },
+     {
+      "claim": "Figure leaning over the desk at 18.12",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R8": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelves at left... desk with a small red-robed figure... cabinet with a boxy device... golden object on the low table",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, blue-lit room",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "darkness-to-warm-light change reads like dawn or lights coming on",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "device appears to be powering up or warming up as the camera approaches",
+      "t": 10.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "ring reads as a signal or broadcast radiating outward from the antenna",
+      "t": 17.88
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "implied to come from the device/antenna",
+      "t": 15.62
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dark to warm room, device warms up, ring from antenna, final lit wide shot",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet, still and slightly lonely... calm cosy morning... lift of wonder or release",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "only character... framed in the foreground at 18.12 s. Never visibly acts",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Ending bookends opening with the device active",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Wall panel unexplained, no change",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R9": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... figure in a red robe... small desk... wooden box device... table with a pile of gold gears",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "distorted",
+      "quote": "Lighting stays constant throughout (warm grey daylight from windows)",
+      "t": null
+     },
+     "FL3": {
+      "verdict": "distorted",
+      "quote": "no light change seen",
+      "t": null
+     },
+     "FL4": {
+      "verdict": "partial",
+      "quote": "the device is broadcasting or activating",
+      "t": 16.38
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "ring seems to expand outward from the rod, as if the device is broadcasting",
+      "t": 16.38
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "ring seems to expand outward from the rod, as if the device is broadcasting",
+      "t": 16.38
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "distorted",
+      "quote": "no light change; device pushed in on, panel, ring appears, pull back",
+      "t": null
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet, calm, slightly curious... small moment of wonder... settling back to calm",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "Only character... Its role is not shown",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Lighting is constant, no dawn occurs",
+      "kind": "error"
+     },
+     {
+      "claim": "Panel of red/green faceted knobs is a control panel",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Ring may grow only because the camera moves up",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R10": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... small red figure at a desk... boxy device on a cabinet at the back",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, bluish room",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "reads as dawn or lights coming up on the room",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "looks like an old valve radio... screen pink and lit, dial bright white, tubes glow",
+      "t": 10.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "partial",
+      "quote": "may be an indicator board or a counter/tally (red vs green)",
+      "t": 10.62
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "The ring suggests a signal or broadcast leaving the device",
+      "t": 23.12
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "red figure is standing in the left foreground, arm extended",
+      "t": 25.62
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "the device seems to produce it",
+      "t": 23.12
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dark to warm, device lights, long panel stretch, ring from device, warm wide",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet and dark... warms into calm, cosy morning-workshop... wonder or arrival... calm, warm wide view",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "only character; at the desk in shot 1... standing in shot 9",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Dot panel is repeated across four near-identical shots",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Dot pattern may change between shots",
+      "kind": "error"
+     },
+     {
+      "claim": "Ending closes the loop, device on",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R11": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelves at left... small figure in red sits at a desk... apparatus on a stand... low table with yellowish objects",
+      "t": 0.0
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, blue-toned room",
+      "t": 0.0
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "reads as night turning to morning, or lights coming up",
+      "t": 3.79
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "apparatus appears to have been switched on or to have come to life (likely a radio or transmitter)",
+      "t": 7.62
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "partial",
+      "quote": "The ring and rod suggest an antenna or a signal path from the apparatus upward",
+      "t": 17.17
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "partial",
+      "quote": "ring hangs overhead, connected by a thin rod down to the top of the apparatus",
+      "t": 17.17
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dim to daylight, apparatus lights, overhead ring, final bright wide view",
+      "t": 3.79
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "begins quiet and still... warms into a calm, cozy morning... gentle curiosity/wonder",
+      "t": 0.0
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "The only character... never shown close up... never seen acting",
+      "t": 0.0
+     }
+    },
+    "introduced": [
+     {
+      "claim": "A large metal ring hangs from the ceiling on a rod",
+      "kind": "error"
+     },
+     {
+      "claim": "Red foreground object may be the figure's cap",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Ending implies completed awakening",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R12": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "transmitted",
+      "quote": "bookshelf at left... figure in red standing at a desk, a boxy device... low table with a gold spiky object",
+      "t": 0.25
+     },
+     "FL2": {
+      "verdict": "partial",
+      "quote": "dim, blue-grey room",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "The room is now fully lit in warm tones; windows glow white",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "transmitted",
+      "quote": "device appears to be switched on or warming up, like an old valve radio",
+      "t": 7.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "transmitted",
+      "quote": "expanding ring reads as a signal or broadcast emanating from the antenna",
+      "t": 16.38
+     },
+     "FL8": {
+      "verdict": "partial",
+      "quote": "arm extended toward papers",
+      "t": 18.12
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "transmitted",
+      "quote": "Implied: the device/antenna emits it",
+      "t": 15.62
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dim, warm light, device glows, ring expands, final wide",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "quiet, cosy and contemplative throughout; waking-up feeling... mild wonder",
+      "t": 0.25
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "only character... does nothing legible",
+      "t": 0.25
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Figure appears to be writing at the desk, unaware of the signal",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Ring gone or hidden behind a beam at the end",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R13": {
+    "verdicts": {
+     "FL1": {
+      "verdict": "partial",
+      "quote": "two windows... desk... bookshelf at left... box-like object (cabinet/oven/screen)",
+      "t": 5.75
+     },
+     "FL2": {
+      "verdict": "transmitted",
+      "quote": "dark blue light... a desk with a small warm light (candle or lamp)",
+      "t": 0.25
+     },
+     "FL3": {
+      "verdict": "transmitted",
+      "quote": "reads as night turning to day, or lights coming on",
+      "t": 3.54
+     },
+     "FL4": {
+      "verdict": "partial",
+      "quote": "front now glows warm white and three small flame-like lights appear on top",
+      "t": 7.25
+     },
+     "FL5": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL6": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL7": {
+      "verdict": "partial",
+      "quote": "A bright ring/halo of light is clearly visible at the ceiling",
+      "t": 17.88
+     },
+     "FL8": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL10": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "FL12": {
+      "verdict": "partial",
+      "quote": "dark blue to warm, box glows, ring at ceiling, wide warm room",
+      "t": 3.54
+     },
+     "FL13": {
+      "verdict": "partial",
+      "quote": "dark to warm, stillness to quiet wonder",
+      "t": null
+     },
+     "FL14": {
+      "verdict": "partial",
+      "quote": "The only character; shown at the desk at 1.92-5.21",
+      "t": 1.92
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Glowing box is an oven, TV or shrine, not a radio",
+      "kind": "error"
+     },
+     {
+      "claim": "Three small flame-like lights on top of the box",
+      "kind": "error"
+     },
+     {
+      "claim": "Ring of light may be a supernatural event",
+      "kind": "interpretation"
+     }
+    ]
+   }
+  }
+ }
+}

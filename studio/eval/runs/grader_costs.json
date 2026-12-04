@@ -1,0 +1,1 @@
+{"jobs":4,"tokens":438037,"seconds":338.0,"per_job":{"g3f77aa106bf063f8":{"model":"opus","tokens":124587,"seconds":151.5},"g9e2dba902185114b":{"model":"sonnet","tokens":120345,"seconds":95.9},"ga59968c04d1011cb":{"model":"opus","tokens":92537,"seconds":50.1},"g60c7080d6234c00a":{"model":"sonnet","tokens":100568,"seconds":40.5}}}

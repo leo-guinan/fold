@@ -1,0 +1,168 @@
+{
+ "production": "first-light",
+ "version_note": "intent as written in studio/productions/first-light/production.mjs (header and board)",
+ "propositions": [
+  {
+   "id": "FL1",
+   "type": "setting",
+   "text": "The place is an old workshop or study: a desk, tall bookshelves, a radio set, a workbench.",
+   "on_screen_in_shots": [
+    1,
+    6
+   ],
+   "at": null
+  },
+  {
+   "id": "FL2",
+   "type": "literal",
+   "text": "It begins at night or in darkness, lit by a small candle on a desk.",
+   "on_screen_in_shots": [
+    1
+   ],
+   "at": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "FL3",
+   "type": "change",
+   "text": "Dawn comes: light through the windows grows until the room is bright.",
+   "on_screen_in_shots": [
+    1,
+    2
+   ],
+   "at": [
+    0.5,
+    15.5
+   ]
+  },
+  {
+   "id": "FL4",
+   "type": "change",
+   "text": "The radio wakes up: its valves and dial begin to glow.",
+   "on_screen_in_shots": [
+    2
+   ],
+   "at": [
+    5.5,
+    8
+   ]
+  },
+  {
+   "id": "FL5",
+   "type": "change",
+   "text": "The candle is put out once daylight has come.",
+   "on_screen_in_shots": [],
+   "at": [
+    8.0,
+    8.6
+   ]
+  },
+  {
+   "id": "FL6",
+   "type": "change",
+   "text": "Beads on an abacus are moved one at a time, counting.",
+   "on_screen_in_shots": [
+    3
+   ],
+   "at": [
+    5.5,
+    15.5
+   ]
+  },
+  {
+   "id": "FL7",
+   "type": "change",
+   "text": "Rings or waves rise from the radio's antenna: something is being broadcast.",
+   "on_screen_in_shots": [
+    5,
+    6
+   ],
+   "at": [
+    7,
+    21
+   ]
+  },
+  {
+   "id": "FL8",
+   "type": "change",
+   "text": "The robed figure raises his arms.",
+   "on_screen_in_shots": [
+    6
+   ],
+   "at": [
+    15.5,
+    18
+   ]
+  },
+  {
+   "id": "FL9",
+   "type": "change",
+   "text": "Gears on the workbench turn.",
+   "on_screen_in_shots": [
+    6
+   ],
+   "at": [
+    15.5,
+    20.5
+   ]
+  },
+  {
+   "id": "FL10",
+   "type": "causal",
+   "text": "The rings come from the radio: the radio being on is why they appear.",
+   "on_screen_in_shots": [
+    5
+   ],
+   "at": null
+  },
+  {
+   "id": "FL11",
+   "type": "causal",
+   "text": "The broadcast starts because day has come (a morning broadcast begins).",
+   "on_screen_in_shots": [
+    1,
+    2,
+    5
+   ],
+   "at": null
+  },
+  {
+   "id": "FL12",
+   "type": "order",
+   "text": "Order: darkness \u2192 dawn \u2192 radio warms up \u2192 counting \u2192 rings/broadcast \u2192 the whole room revealed.",
+   "on_screen_in_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "at": null
+  },
+  {
+   "id": "FL13",
+   "type": "mood",
+   "text": "Mood moves from quiet, dark and still to warm and celebratory.",
+   "on_screen_in_shots": [
+    1,
+    5,
+    6
+   ],
+   "at": null
+  },
+  {
+   "id": "FL14",
+   "type": "character",
+   "text": "One robed figure is the main character; he sits at the desk and watches the radio.",
+   "on_screen_in_shots": [
+    1,
+    4,
+    6
+   ],
+   "at": null
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "job": "g60c7080d6234c00a",
+ "grader": "intent-aware@0.1",
+ "model": "sonnet",
+ "labels": {
+  "R1": "j0571098574118848",
+  "R2": "j1a81da554f57b5ba",
+  "R3": "j0c3093e9fc549b37",
+  "R4": "j9595b6db13f0864a"
+ },
+ "answer": {
+  "grades": {
+   "R1": {
+    "verdicts": {
+     "OR1": {
+      "verdict": "transmitted",
+      "quote": "quiet, contemplative, nocturnal study at the start (dim room, single candle)",
+      "t": 0.21
+     },
+     "OR2": {
+      "verdict": "transmitted",
+      "quote": "figure remains at the desk; a quill/pen and papers are on the desk",
+      "t": 2.75
+     },
+     "OR3": {
+      "verdict": "partial",
+      "quote": "The figure stands between the desk and the gear table",
+      "t": 6.12
+     },
+     "OR4": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR5": {
+      "verdict": "transmitted",
+      "quote": "More sticks have been added forming a frame shape; a small pale sheet appears",
+      "t": 8.83
+     },
+     "OR6": {
+      "verdict": "transmitted",
+      "quote": "The figure appears to be assembling a structure from sticks and sheets on the floor",
+      "t": 10.04
+     },
+     "OR7": {
+      "verdict": "partial",
+      "quote": "The gears' tooth positions differ slightly from the previous frame, suggesting rotation",
+      "t": 11.62
+     },
+     "OR8": {
+      "verdict": "transmitted",
+      "quote": "reads as a flying machine taking flight",
+      "t": 19.62
+     },
+     "OR9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR10": {
+      "verdict": "transmitted",
+      "quote": "Winged structure rises off the floor into the air, reaching the ceiling",
+      "t": 19.62
+     },
+     "OR11": {
+      "verdict": "partial",
+      "quote": "Box on back cabinet begins glowing red/orange",
+      "t": 18.42
+     },
+     "OR12": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR13": {
+      "verdict": "transmitted",
+      "quote": "structure remains up near the ceiling, slightly shifted",
+      "t": 24.83
+     },
+     "OR14": {
+      "verdict": "transmitted",
+      "quote": "desk, then gear table, sticks on floor, winged structure, lifted into the air, wide view",
+      "t": null
+     },
+     "OR15": {
+      "verdict": "transmitted",
+      "quote": "quiet, contemplative ... ending in a warmer, brighter, gently triumphant mood",
+      "t": 19.62
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Gears sit on a separate second table, and the figure stands between desk and gear table",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "A ceiling light glows at top of frame during the flight",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The glowing box and the lift-off coincide, with possible link to the flight",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The sheet and sticks appear with no visible cause",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R2": {
+    "verdicts": {
+     "OR1": {
+      "verdict": "transmitted",
+      "quote": "quiet, solitary and nocturnal (dim blue room with candlelight)",
+      "t": 0.21
+     },
+     "OR2": {
+      "verdict": "transmitted",
+      "quote": "the figure stands at the desk, by the candle and papers",
+      "t": 2.75
+     },
+     "OR3": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR4": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR5": {
+      "verdict": "transmitted",
+      "quote": "The rods are now crossed in an X ... More rods form a star or frame shape",
+      "t": 8.83
+     },
+     "OR6": {
+      "verdict": "transmitted",
+      "quote": "The figure seems to be assembling a frame from rods on the floor",
+      "t": 7.62
+     },
+     "OR7": {
+      "verdict": "partial",
+      "quote": "gear teeth sit at slightly different angles ... suggests the gears are turning",
+      "t": 12.83
+     },
+     "OR8": {
+      "verdict": "transmitted",
+      "quote": "looks like a flying machine or set of wings (an ornithopter-like contraption)",
+      "t": 14.42
+     },
+     "OR9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR10": {
+      "verdict": "transmitted",
+      "quote": "The winged structure lifts off the floor and rises toward the ceiling",
+      "t": 19.62
+     },
+     "OR11": {
+      "verdict": "partial",
+      "quote": "a glowing orange box (hearth or lit screen) is visible on the back shelf",
+      "t": 18.42
+     },
+     "OR12": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR13": {
+      "verdict": "transmitted",
+      "quote": "the winged machine hangs or hovers near the ceiling ... Final frame holds the same wide view",
+      "t": 22.38
+     },
+     "OR14": {
+      "verdict": "transmitted",
+      "quote": "inventor builds a flying machine in a candlelit workshop and it takes flight",
+      "t": 24.83
+     },
+     "OR15": {
+      "verdict": "transmitted",
+      "quote": "opens quiet, solitary and nocturnal ... ends warmer and wondrous",
+      "t": 19.62
+     }
+    },
+    "introduced": [
+     {
+      "claim": "The orange box is a hearth or lit screen",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "Light streaks around the machine near the ceiling",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The figure bends or kneels toward the frame on the floor",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "An overhead hanging light lights up during the flight",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R3": {
+    "verdicts": {
+     "OR1": {
+      "verdict": "transmitted",
+      "quote": "Quiet, dim, contemplative workshop at night",
+      "t": 0.21
+     },
+     "OR2": {
+      "verdict": "transmitted",
+      "quote": "figure stands at the desk by the paper",
+      "t": 2.75
+     },
+     "OR3": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR4": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR5": {
+      "verdict": "transmitted",
+      "quote": "Floor sticks become a larger slat frame",
+      "t": 14.42
+     },
+     "OR6": {
+      "verdict": "partial",
+      "quote": "Only character; stands by the desk ... and is the implied maker",
+      "t": null
+     },
+     "OR7": {
+      "verdict": "distorted",
+      "quote": "Little visible change through 14.04 s",
+      "t": 10.42
+     },
+     "OR8": {
+      "verdict": "distorted",
+      "quote": "a multi-armed rotor-like object hangs high near the ceiling",
+      "t": 22.38
+     },
+     "OR9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR10": {
+      "verdict": "transmitted",
+      "quote": "Structure tilts and lifts off the floor ... Structure rises to the ceiling",
+      "t": 22.04
+     },
+     "OR11": {
+      "verdict": "partial",
+      "quote": "a glowing orange box/fireplace appears in background",
+      "t": 18.42
+     },
+     "OR12": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR13": {
+      "verdict": "transmitted",
+      "quote": "rotor object remains aloft near the ceiling",
+      "t": 24.83
+     },
+     "OR14": {
+      "verdict": "transmitted",
+      "quote": "sticks on floor (6.42-10.04 s) to a frame (14.42 s) to a lifted rotor-like object near the ceiling",
+      "t": null
+     },
+     "OR15": {
+      "verdict": "transmitted",
+      "quote": "ending in a hushed, wonder-tinged sense of something achieved",
+      "t": 22.38
+     }
+    },
+    "introduced": [
+     {
+      "claim": "The gears sit on the same desk as the candle and appear at 5.54 s",
+      "kind": "error"
+     },
+     {
+      "claim": "The machine is a rotor or helicopter-like object",
+      "kind": "error"
+     },
+     {
+      "claim": "Overall scene darker and cooler than the start, with lights that do not change",
+      "kind": "error"
+     },
+     {
+      "claim": "Renaissance inventor feel; sheets and scroll suggest plans",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The glowing box is a fireplace",
+      "kind": "interpretation"
+     }
+    ]
+   },
+   "R4": {
+    "verdicts": {
+     "OR1": {
+      "verdict": "partial",
+      "quote": "a desk with a box-like object, candles/tools and papers",
+      "t": 0.21
+     },
+     "OR2": {
+      "verdict": "partial",
+      "quote": "figure is seen standing ... in front of the desk with papers and a quill",
+      "t": 2.75
+     },
+     "OR3": {
+      "verdict": "partial",
+      "quote": "the figure stands between the desk and a dark cabinet",
+      "t": 4.33
+     },
+     "OR4": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR5": {
+      "verdict": "transmitted",
+      "quote": "A second stick appears, forming a cross on the floor",
+      "t": 7.62
+     },
+     "OR6": {
+      "verdict": "transmitted",
+      "quote": "appears to direct the assembly with an extended arm",
+      "t": 7.62
+     },
+     "OR7": {
+      "verdict": "transmitted",
+      "quote": "Gears change orientation ... they appear to turn by themselves",
+      "t": 11.62
+     },
+     "OR8": {
+      "verdict": "transmitted",
+      "quote": "a robed inventor in a workshop appears to build a flying machine (an ornithopter-like contraption)",
+      "t": null
+     },
+     "OR9": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR10": {
+      "verdict": "transmitted",
+      "quote": "The assembly lifts off the floor ... reaches the ceiling and stays there",
+      "t": 22.04
+     },
+     "OR11": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR12": {
+      "verdict": "lost",
+      "quote": "",
+      "t": null
+     },
+     "OR13": {
+      "verdict": "transmitted",
+      "quote": "The assembly hangs near the ceiling beams ... remains aloft",
+      "t": 22.04
+     },
+     "OR14": {
+      "verdict": "transmitted",
+      "quote": "study, then focused making as parts accumulate, then machine rises, calm still wide shot",
+      "t": null
+     },
+     "OR15": {
+      "verdict": "partial",
+      "quote": "a modest lift of wonder or achievement as the machine rises",
+      "t": 19.62
+     }
+    },
+    "introduced": [
+     {
+      "claim": "Lighting stays the same warm, soft daylight throughout",
+      "kind": "error"
+     },
+     {
+      "claim": "The figure directs assembly with an extended arm; no hands touch parts",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The figure stands below looking up at the machine",
+      "kind": "interpretation"
+     },
+     {
+      "claim": "The large gear may be falling or a lighting artefact",
+      "kind": "error"
+     },
+     {
+      "claim": "Dark red rug under the figure; lamp-like object at right",
+      "kind": "interpretation"
+     }
+    ]
+   }
+  }
+ }
+}

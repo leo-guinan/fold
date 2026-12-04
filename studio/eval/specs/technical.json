@@ -1,0 +1,40 @@
+{
+ "observer": "technical",
+ "inputs": [
+  "scene spec",
+  "event log",
+  "rendered frames",
+  "song map"
+ ],
+ "withheld": [],
+ "deterministic": true,
+ "measures": [
+  "frame completeness",
+  "exposure (dark/blown frames)",
+  "cut timing vs downbeats",
+  "visual response latency to onsets, from pixels",
+  "pops inside shots",
+  "shot repetition (near-duplicate shots)",
+  "shot order vs the spec",
+  "object permanence across frames (spec-level)",
+  "persistence between productions (canon)"
+ ],
+ "dimensions": [],
+ "id": "fold-eval/technical",
+ "version": "0.1",
+ "rubric": "fold-studio-rubric@0.1",
+ "scale_rule": "Use 'unavailable' (never 0) when the inputs cannot support a judgement, e.g. camera_movement from stills, music_sync without audio.",
+ "evidence_rule": "Every score and every claimed strength or defect cites at least one timestamp or frame label. Literal observations and interpretations are kept apart.",
+ "model": {
+  "runner": "code"
+ },
+ "budget": {
+  "wall_s": 60
+ },
+ "output_schema": null,
+ "cache_key": "sha256(spec without version-irrelevant text + versions of the dimensions it uses + pack hash + model)",
+ "limitations": [
+  "Model judgements are predictions, not measured human response.",
+  "Observers are instructed to use only the pack; isolation from the rest of the filesystem is instructed, not enforced."
+ ]
+}

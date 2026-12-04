@@ -1,0 +1,624 @@
+{
+ "job": "j9595b6db13f0864a",
+ "pack": "p48c0158148",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 88814,
+  "tool_uses": 4,
+  "seconds": 67.9
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.21,
+    "text": "Opening view of a room interior: a bookshelf at left, a four-pane window on a plain wall, a desk with a box-like object, candles/tools and papers.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.46,
+    "text": "The view has shifted; a figure in a long red robe with a red cap stands beside the desk.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 2.75,
+    "text": "The figure is seen standing on a dark red rug in front of the desk with papers and a quill; a dark cabinet and a lamp-like object sit at the right.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 4.33,
+    "text": "New shot from a lower angle: the figure stands between the desk and a dark cabinet.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 5.54,
+    "text": "The view has moved right; a second wooden table comes into frame beside the figure.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 6.12,
+    "text": "Brass-coloured gears are visible on the second table.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 6.42,
+    "text": "Close, low view near the floor: a single thin wooden stick lies on the floorboards near the figure's robe.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 7.62,
+    "text": "Two sticks now lie crossed on the floor; the figure's arm is raised/extended.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 8.83,
+    "text": "The crossed sticks have become a larger frame with a vertical post; a small white sheet lies on the floor.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 10.04,
+    "text": "The frame is larger and a bigger white sheet (paper or cloth) lies beside it; the figure's arm still points toward it.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 10.42,
+    "text": "Close-up of several brass gears of different sizes standing upright on a wooden surface; the largest is turned edge-on.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 11.62,
+    "text": "The gears are seen face-on at varying angles; their orientations differ from the previous frame.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 12.83,
+    "text": "The large gear appears dark/shadowed and turned; a small gear is edge-on.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 14.04,
+    "text": "Three gears stand face-on in a row, graded large to small, as if meshed.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 14.42,
+    "text": "Wide view: on the floor lies a wooden frame with long parallel slats on each side of a central cross, with white sheets nearby; the figure stands at right with arm extended toward it.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 16.83,
+    "text": "The slatted assembly on the floor appears more complete, with more slats and sheets attached.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 18.42,
+    "text": "Wider view: the assembly appears raised off the floor near the figure, held at an angle.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 19.62,
+    "text": "The slatted assembly is in the air at about head height and tilted, with wing-like spreads on both sides.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 20.83,
+    "text": "The assembly is higher above the figure, its slatted spans spread out like wings.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 22.04,
+    "text": "The assembly hangs near the ceiling beams; the figure, now small in frame, stands below looking up.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 22.38,
+    "text": "Final wide view of the whole room from a high/back position: the winged assembly is suspended near the ceiling, the figure stands by the desks below.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 24.83,
+    "text": "The final wide frame holds nearly unchanged; the assembly remains aloft.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": null,
+    "text": "Overall, a robed inventor in a workshop appears to build a flying machine (an ornithopter-like contraption) from sticks, cloth/paper and gears, which then rises to the ceiling.",
+    "kind": "interpretation",
+    "confidence": 0.65
+   },
+   {
+    "t": 7.62,
+    "text": "The extended arm suggests the figure is assembling the frame by gesture or by hand, though no hands are seen touching parts.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-robed figure with red cap",
+    "why": "The only character; present in nearly every shot (1.46-22.04, 22.38-24.83) and appears to direct the assembly with an extended arm (7.62, 10.04, 14.42)."
+   },
+   {
+    "thing": "Wooden stick frame / slatted winged assembly",
+    "why": "Grows from one stick (6.42) to a cross (7.62) to a winged structure (14.42-16.83) that rises to the ceiling (19.62-24.83); it is the central changing object."
+   },
+   {
+    "thing": "Brass gears",
+    "why": "First seen on the table at 6.12 and given a whole close-up shot (10.42-14.04); presumably the mechanism of the machine."
+   },
+   {
+    "thing": "White sheets (paper or cloth)",
+    "why": "Appear on the floor (8.83, 10.04) and near the frame (14.42-16.83), likely the wing covering or plans."
+   },
+   {
+    "thing": "Desk with papers and quill",
+    "why": "Establishes a study/workshop setting (0.21-4.92); possibly the source of drawings."
+   }
+  ],
+  "changes": [
+   {
+    "t": 1.46,
+    "what": "Camera position changes; the figure becomes visible by the desk.",
+    "cause": "no visible cause (camera move)",
+    "cause_confidence": 0.5
+   },
+   {
+    "t": 6.12,
+    "what": "Gears are visible on the second table.",
+    "cause": "no visible cause; they may simply be revealed by the camera moving right",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 7.62,
+    "what": "A second stick appears, forming a cross on the floor.",
+    "cause": "Possibly the figure, whose arm is extended toward it; no hand contact shown",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 8.83,
+    "what": "The frame grows larger and gains a vertical post; a sheet appears.",
+    "cause": "Possibly the figure's gesture; no direct contact shown",
+    "cause_confidence": 0.35
+   },
+   {
+    "t": 10.04,
+    "what": "The sheet on the floor is larger.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 11.62,
+    "what": "Gears change orientation (edge-on to face-on).",
+    "cause": "no visible cause; they appear to turn by themselves",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 14.04,
+    "what": "Gears end lined up face-on, graded in size.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 16.83,
+    "what": "The floor assembly gains more slats and sheets.",
+    "cause": "Possibly the figure, arm extended toward it",
+    "cause_confidence": 0.35
+   },
+   {
+    "t": 18.42,
+    "what": "The assembly lifts off the floor.",
+    "cause": "no visible cause; no rope, hand or flapping is shown in the stills",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 22.04,
+    "what": "The assembly reaches the ceiling and stays there.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": null,
+    "what": "Lighting stays essentially the same warm, soft daylight throughout.",
+    "cause": "no change",
+    "cause_confidence": 0.6
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: quiet and contemplative in the study (0.21-4.92), shifting to focused making as parts accumulate (6.42-16.83), then a modest lift of wonder or achievement as the machine rises (19.62-22.04), ending calm and still in the wide shot (22.38-24.83). The neutral, unexpressive figure and unchanging light keep the emotion low-key.",
+   "evidence": [
+    0.21,
+    2.75,
+    7.62,
+    10.04,
+    14.42,
+    19.62,
+    20.83,
+    22.04,
+    24.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 7.62,
+    "what": "It is unclear how the sticks are added; the figure's arm points but no hands or handling are visible, so parts seem to appear on their own."
+   },
+   {
+    "t": 10.42,
+    "what": "The gears close-up is not clearly placed in the room; it is unclear whether these are the table gears from 6.12 or part of the machine."
+   },
+   {
+    "t": 12.83,
+    "what": "The large gear goes dark and edge-on; it is ambiguous whether it is turning, falling, or a lighting artefact."
+   },
+   {
+    "t": 18.42,
+    "what": "How the machine rises is unclear: no flapping, rope or lifting is shown in the stills."
+   },
+   {
+    "t": 22.38,
+    "what": "In the final wide shot the machine and figure are small; it is unclear whether the machine is flying, hanging, or stuck at the ceiling, and whether this is success."
+   },
+   {
+    "t": null,
+    "what": "The gears never visibly join the winged frame, so their role is unexplained."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.21,
+    "focus": "The room and window; then the figure by the desk (1.46-4.00)."
+   },
+   {
+    "shot": 2,
+    "t": 4.33,
+    "focus": "The red figure, centred; the gears on the table at right become a secondary focus by 6.12."
+   },
+   {
+    "shot": 3,
+    "t": 6.42,
+    "focus": "The sticks on the floor and the figure's extended arm."
+   },
+   {
+    "shot": 4,
+    "t": 10.42,
+    "focus": "The brass gears in close-up."
+   },
+   {
+    "shot": 5,
+    "t": 14.42,
+    "focus": "The slatted assembly on the floor and the figure's outstretched arm at right."
+   },
+   {
+    "shot": 6,
+    "t": 18.42,
+    "focus": "The assembly rising toward the ceiling, with the figure below."
+   },
+   {
+    "shot": 7,
+    "t": 22.38,
+    "focus": "Whole room; the machine near the ceiling, though small in frame and competing with the bookshelf and furniture."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 7.62,
+     "why": "Sticks appearing as the figure gestures introduces the act of making and a clear question of what is being built."
+    },
+    {
+     "t": 19.62,
+     "why": "The assembly lifts into the air with wing-like spans; the clearest payoff moment."
+    },
+    {
+     "t": 22.04,
+     "why": "Low angle shows the machine near the ceiling beams with the figure small below, giving scale to the achievement."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 0.21,
+     "why": "Opening is an empty wall and window; little to hold interest for the first seconds."
+    },
+    {
+     "t": 12.83,
+     "why": "Gear close-up is dark and unclear and disconnected from the main build."
+    },
+    {
+     "t": 24.83,
+     "why": "Final wide shot is static for nearly 2.5 s with the key object small and far away."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 1.46,
+     "t1": 4.92,
+     "why": "Several frames of the figure standing by the desk with little change."
+    },
+    {
+     "t0": 22.38,
+     "t1": 24.83,
+     "why": "Four near-identical frames of the final wide shot."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 6.12,
+     "why": "Gears appear on the table, hinting at a mechanism."
+    },
+    {
+     "t": 8.83,
+     "why": "The growing frame and white sheet raise the question of what is being built."
+    },
+    {
+     "t": 14.42,
+     "why": "The slatted wing-like layout suggests a flying machine."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 2.75,
+     "why": "Static standing figure for several seconds."
+    },
+    {
+     "t": 11.62,
+     "why": "Gear close-up runs about 4 s with unclear purpose."
+    },
+    {
+     "t": 23.21,
+     "why": "Final hold with no visible change and small subject."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 3,
+    "evidence": [
+     6.42,
+     7.62,
+     14.42,
+     19.62,
+     22.04
+    ],
+    "explanation": "A figure in a workshop appears to build a winged contraption which then rises; main events and order are readable, but the gears' role and the final state are unclear.",
+    "confidence": 0.65,
+    "limitations": "Stills only; motion between frames unknown.",
+    "suggested_improvement": "Show the gears being fitted to the frame and make the final outcome (flight vs hanging) explicit."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     7.62,
+     11.62,
+     18.42
+    ],
+    "explanation": "The figure's extended arm suggests it causes the assembly, but no hands touch parts, gears turn with no visible driver, and the lift-off has no visible cause.",
+    "confidence": 0.6,
+    "limitations": "Motion between stills could show causes not captured.",
+    "suggested_improvement": "Show the figure physically placing parts and a visible means of lift (flapping, crank, wind)."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     4.33,
+     7.62,
+     14.42,
+     22.04,
+     22.38
+    ],
+    "explanation": "Conventional, generally sensible arrangements; the figure and build are usually central. The final wide shot shrinks the key object.",
+    "confidence": 0.6,
+    "limitations": "Judged from small thumbnails.",
+    "suggested_improvement": "Frame the ending so the airborne machine dominates."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     6.42,
+     12.83,
+     22.38
+    ],
+    "explanation": "The red figure is always easy to see; the stick frame is thin and low-contrast against floorboards, the gear at 12.83 is dark, and the machine is tiny in shot 7.",
+    "confidence": 0.65,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Increase contrast of the wooden frame against the floor and tighten the final shot."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     6.42,
+     10.42,
+     19.62,
+     22.38
+    ],
+    "explanation": "Low floor-level shot for the build and close-up for gears suit content; the final wide is too distant for the climax.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use a closer low-angle on the rising machine for the climax."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [],
+    "explanation": "Viewpoint changes within shots (e.g. 1.46-4.00, 4.33-6.12) suggest movement, but smoothness cannot be judged from stills.",
+    "confidence": 0,
+    "limitations": "No continuous motion.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 3,
+    "evidence": [
+     2.75,
+     10.42,
+     12.83,
+     20.83
+    ],
+    "explanation": "Soft daylight with cast shadows models the room clearly and supports a calm mood; it does not change or direct attention, and the gear close-up goes murky.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use a light shift (sunbeam on the machine) to mark the lift-off."
+   },
+   "color_coherence": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     22.38
+    ],
+    "explanation": "Coherent warm palette of browns, cream walls, red robe and rug, brass gears; the red figure stands out. Not strongly expressive.",
+    "confidence": 0.7,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "Use a colour accent to tie the gears and the machine together."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     14.42,
+     19.62
+    ],
+    "explanation": "Bookshelf, window, desks, gears and figure are recognisable; the slatted machine is somewhat ambiguous (wings? frame?) and the white sheets could be paper or cloth.",
+    "confidence": 0.6,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "Give the machine a clearer silhouette (e.g. covered wings)."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     7.62,
+     14.42,
+     22.38
+    ],
+    "explanation": "Focal point is usually clear (figure, build, gears), but the final shot lets furniture and bookshelf compete with the small machine.",
+    "confidence": 0.6,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "Isolate the machine in the climax via framing or light."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     19.62,
+     24.83
+    ],
+    "explanation": "Uniform low-poly, flat-shaded 3D style with the same materials and lighting throughout; simple but consistent and somewhat distinctive.",
+    "confidence": 0.75,
+    "limitations": "None significant.",
+    "suggested_improvement": "Add a little texture or detail to lift the style."
+   },
+   "shot_transitions": {
+    "score": 3,
+    "evidence": [
+     4.0,
+     4.33,
+     10.04,
+     10.42,
+     14.42,
+     22.38
+    ],
+    "explanation": "Most cuts keep geography clear because the room is consistent; the cut into the gear close-up (10.42) is less clearly located.",
+    "confidence": 0.5,
+    "limitations": "Exact cut timing and motion unseen.",
+    "suggested_improvement": "Establish where the gears are before cutting to their close-up."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     6.12,
+     7.62,
+     18.42,
+     22.38
+    ],
+    "explanation": "The room and furniture persist consistently; parts appearing without being handled and the machine rising without visible means are unexplained.",
+    "confidence": 0.6,
+    "limitations": "Motion between stills could explain.",
+    "suggested_improvement": "Show the source of each part and the mechanism of lift."
+   },
+   "emotional_transmission": {
+    "score": 2,
+    "evidence": [
+     2.75,
+     19.62,
+     22.04,
+     24.83
+    ],
+    "explanation": "A calm, quiet mood with a mild lift at the machine's rise; the figure shows no visible expression or reaction, so the arc is weak.",
+    "confidence": 0.55,
+    "limitations": "No audio, no facial detail.",
+    "suggested_improvement": "Show the figure's reaction (looking up, stepping back) and use light or framing to mark the triumph."
+   },
+   "pacing": {
+    "score": 2,
+    "evidence": [
+     1.46,
+     4.92,
+     11.62,
+     23.21
+    ],
+    "explanation": "Slow 4 s opening and a long static ending; gear close-up runs about 4 s; the build and lift are comparatively compressed.",
+    "confidence": 0.45,
+    "limitations": "Only frame timestamps; no motion or sound.",
+    "suggested_improvement": "Shorten the opening and ending holds, give more time to the lift-off."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     1.46,
+     4.0,
+     22.38,
+     24.83
+    ],
+    "explanation": "Some near-static stretches at the start and end; the middle progresses with steady change.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Add incremental change during the opening and closing holds."
+   }
+  }
+ },
+ "raw_text": null
+}

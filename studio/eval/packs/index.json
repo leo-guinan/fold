@@ -1,0 +1,351 @@
+{
+ "pa2b863f342": {
+  "name": "FL-lowpoly-shots",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1354211,
+  "staged": "/tmp/obs/pa2b863f342",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p9b7f1ce34b": {
+  "name": "FL-lowpoly-sparse",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "sparse",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 12,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 702937,
+  "staged": "/tmp/obs/p9b7f1ce34b",
+  "available": [
+   "still frames"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "pb0b0092cf5": {
+  "name": "FL-lowpoly-events",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "events",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 20,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1124912,
+  "staged": "/tmp/obs/pb0b0092cf5",
+  "available": [
+   "still frames"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p733fba9fa0": {
+  "name": "FL-pixel-shots",
+  "source": "first-light/pixel-draft",
+  "strategy": "shots",
+  "production": "first-light",
+  "look": "pixel",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 878822,
+  "staged": "/tmp/obs/p733fba9fa0",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p6875b049ca": {
+  "name": "FL-preview-shots",
+  "source": "first-light/lowpoly-preview",
+  "strategy": "shots",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "preview",
+  "note": "rendered before the abacus shot was widened (shot 3 differs from the draft)",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1279572,
+  "staged": "/tmp/obs/p6875b049ca",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "pc967c3c2cd": {
+  "name": "OR-lowpoly-shots",
+  "source": "the-ornithopter/lowpoly-draft",
+  "strategy": "shots",
+  "production": "the-ornithopter",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 25.0,
+  "frames_shown": 28,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1554377,
+  "staged": "/tmp/obs/pc967c3c2cd",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p48c0158148": {
+  "name": "OR-preview-shots",
+  "source": "the-ornithopter/lowpoly-preview",
+  "strategy": "shots",
+  "production": "the-ornithopter",
+  "look": "lowpoly",
+  "tier": "preview",
+  "duration": 25.0,
+  "frames_shown": 28,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1810682,
+  "staged": "/tmp/obs/p48c0158148",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p9738218787": {
+  "name": "FL-ctl-dark",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "control": "dark",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 946208,
+  "staged": "/tmp/obs/p9738218787",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p4efd92bcb7": {
+  "name": "FL-ctl-shuffle",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "control": "shuffle",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1355027,
+  "staged": "/tmp/obs/p4efd92bcb7",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p85e2c37eec": {
+  "name": "FL-ctl-missing",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "control": "missing",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 13.5,
+  "frames_shown": 16,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 934842,
+  "staged": "/tmp/obs/p85e2c37eec",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p557873205f": {
+  "name": "FL-ctl-repeat",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "control": "repeat",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 28.5,
+  "frames_shown": 36,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1959405,
+  "staged": "/tmp/obs/p557873205f",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
+ "p54c4f25c8d": {
+  "name": "FL-lowpoly-av",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "audio": true,
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "audio_features.txt",
+   "README.txt"
+  ],
+  "bytes": 1356582,
+  "staged": "/tmp/obs/p54c4f25c8d",
+  "available": [
+   "still frames grouped by shot",
+   "audio features (text)"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform"
+  ]
+ },
+ "pb821a98f0d": {
+  "name": "OR-lowpoly-av",
+  "source": "the-ornithopter/lowpoly-draft",
+  "strategy": "shots",
+  "audio": true,
+  "production": "the-ornithopter",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 25.0,
+  "frames_shown": 28,
+  "files": [
+   "sheet_01.png",
+   "audio_features.txt",
+   "README.txt"
+  ],
+  "bytes": 1557581,
+  "staged": "/tmp/obs/pb821a98f0d",
+  "available": [
+   "still frames grouped by shot",
+   "audio features (text)"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform"
+  ]
+ },
+ "pe5614a8a1b": {
+  "name": "FL-ctl-desync-av",
+  "source": "first-light/lowpoly-draft",
+  "strategy": "shots",
+  "audio": true,
+  "shift": 0.3,
+  "control_audio": "desync+300ms",
+  "production": "first-light",
+  "look": "lowpoly",
+  "tier": "draft",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "audio_features.txt",
+   "README.txt"
+  ],
+  "bytes": 1356585,
+  "staged": "/tmp/obs/pe5614a8a1b",
+  "available": [
+   "still frames grouped by shot",
+   "audio features (text)"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform"
+  ]
+ }
+}

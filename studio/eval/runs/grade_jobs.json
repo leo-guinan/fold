@@ -1,0 +1,72 @@
+[
+ {
+  "job": "ga59968c04d1011cb",
+  "production": "the-ornithopter",
+  "model": "opus",
+  "labels": {
+   "R1": "j1a81da554f57b5ba",
+   "R2": "j9595b6db13f0864a",
+   "R3": "j0c3093e9fc549b37",
+   "R4": "j0571098574118848"
+  },
+  "out": "/tmp/obs-out/ga59968c04d1011cb.json",
+  "prompt_file": "/tmp/obs-jobs/ga59968c04d1011cb.txt"
+ },
+ {
+  "job": "g60c7080d6234c00a",
+  "production": "the-ornithopter",
+  "model": "sonnet",
+  "labels": {
+   "R1": "j0571098574118848",
+   "R2": "j1a81da554f57b5ba",
+   "R3": "j0c3093e9fc549b37",
+   "R4": "j9595b6db13f0864a"
+  },
+  "out": "/tmp/obs-out/g60c7080d6234c00a.json",
+  "prompt_file": "/tmp/obs-jobs/g60c7080d6234c00a.txt"
+ },
+ {
+  "job": "g3f77aa106bf063f8",
+  "production": "first-light",
+  "model": "opus",
+  "labels": {
+   "R1": "jf41bb9e79b3007b7",
+   "R2": "j25b00e3e9e3efd26",
+   "R3": "j6d8d8989bf9df35e",
+   "R4": "j95f1d8c825c2f0db",
+   "R5": "j42c3ee45bfa2c136",
+   "R6": "j3f9e8321a2d160e4",
+   "R7": "j8aac942a923ed535",
+   "R8": "j9d38598a8d319395",
+   "R9": "j2d7c13606d064055",
+   "R10": "jcdb8e430900c7dc8",
+   "R11": "j25dadbf09bd1ace8",
+   "R12": "jb2179a751455aeef",
+   "R13": "j37859751563046ac"
+  },
+  "out": "/tmp/obs-out/g3f77aa106bf063f8.json",
+  "prompt_file": "/tmp/obs-jobs/g3f77aa106bf063f8.txt"
+ },
+ {
+  "job": "g9e2dba902185114b",
+  "production": "first-light",
+  "model": "sonnet",
+  "labels": {
+   "R1": "j25b00e3e9e3efd26",
+   "R2": "j8aac942a923ed535",
+   "R3": "j3f9e8321a2d160e4",
+   "R4": "jf41bb9e79b3007b7",
+   "R5": "jb2179a751455aeef",
+   "R6": "j25dadbf09bd1ace8",
+   "R7": "j37859751563046ac",
+   "R8": "j6d8d8989bf9df35e",
+   "R9": "j9d38598a8d319395",
+   "R10": "jcdb8e430900c7dc8",
+   "R11": "j42c3ee45bfa2c136",
+   "R12": "j95f1d8c825c2f0db",
+   "R13": "j2d7c13606d064055"
+  },
+  "out": "/tmp/obs-out/g9e2dba902185114b.json",
+  "prompt_file": "/tmp/obs-jobs/g9e2dba902185114b.txt"
+ }
+]

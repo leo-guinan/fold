@@ -58,6 +58,14 @@ for (const e of evals) md.push(`- **${e.production}** ${e.look}/${e.tier}: ${e.p
 md.push(``, `## What it has cost (from studio/ledger.jsonl)`, ``, `Energy figures are estimates (CPU-seconds × 7.5 W); nothing on this machine measures power.`, ``, `| Production | Performed (wall s) | CPU s | Energy est. (kJ) | Shots rendered / from cache | Avoided (wall s) |`, `|---|---|---|---|---|---|`,
   ...Object.entries(sum).map(([p, x]) => `| ${p} | ${x.performed_s.toFixed(0)} | ${x.cpu_s.toFixed(0)} | ${(x.energy_J / 1000).toFixed(1)} | ${x.misses} / ${x.hits} | ${x.avoided_s.toFixed(0)} |`), ``);
 if (extra) md.push(`## Creative compounding (experiment 1)`, ``, extra.summary, ``, '| Measure | First Light | The Ornithopter |', '|---|---|---|', ...extra.rows.map(r => `| ${r[0]} | ${r[1]} | ${r[2]} |`), ``);
+const evs = path.join(STUDIO, 'eval/reports/summary.json');
+if (fs.existsSync(evs)) {
+  const E = JSON.parse(fs.readFileSync(evs, 'utf8'));
+  md.push(`## Evaluation (engine v0.1)`, ``, `Blind observers reconstruct each film from stills; graders compare with the intent; code measures what can be measured. Full reports: [eval/reports/comparative.md](eval/reports/comparative.md). Query evidence: \`node studio/bin/studio.mjs findings --production <id> --min 2\`.`, ``,
+    '| Production | Configuration | Render (s) | Story retained | Causes | Visual (0–5) |', '|---|---|---|---|---|---|',
+    ...E.configs.map(c => `| ${c.production} | ${c.look}/${c.tier} | ${c.render_s.toFixed(0)} | ${c.retained?.toFixed(2) ?? '—'} | ${c.causal?.toFixed(2) ?? '—'} | ${c.visual_mean ?? '—'} |`), ``,
+    `Controlled defects: technical checks caught ${E.controls.filter(c => c.technical_detected).length + (E.sync_control.technical.pass ? 0 : 1)} of ${E.controls.length + 1}; grader agreement ${E.reliability.grader_agreement_mean}.`, ``);
+}
 md.push(`## Not yet possible (next limiting factors)`, ``,
   `- **Characters** are wooden maquettes with one channel (\`reach\`). No faces, walking or lip sync. Next: a rigged low-poly figure with a pose library, driven by the dialogue envelopes fold already has.`,
   `- **Render speed** bounds everything: about 3 s per draft frame on 2 CPUs, so a 25 s draft takes about 30 minutes. Running two renders at once halved throughput. Next: a GPU machine (Leo's Mac or the VPS) and its numbers in this table; frustum-aware cache keys so an asset change only re-renders shots that can see it.`,

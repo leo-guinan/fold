@@ -1,0 +1,589 @@
+{
+ "job": "j42c3ee45bfa2c136",
+ "pack": "p9b7f1ce34b",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 88088,
+  "tool_uses": 4,
+  "seconds": 73.3
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.0,
+    "text": "Wide, high-angle shot of a dim, blue-toned room: bookshelves at left, two windows on the back wall, a door at right, a low table with yellowish objects and papers in the foreground. A small figure in red sits at a desk at left-centre on a dark red rug; a small boxy object sits on a stand behind the desk.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 1.92,
+    "text": "Same wide shot; the room is slightly brighter and warmer than at 0.00 s.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 3.79,
+    "text": "Same wide shot, now in warm daylight: wooden floor, rug and walls clearly lit; the red figure still at the desk.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 3.79,
+    "text": "The light change from 0.00 to 3.79 s reads as night turning to morning, or lights coming up.",
+    "kind": "interpretation",
+    "confidence": 0.6
+   },
+   {
+    "t": 5.71,
+    "text": "Cut to a closer view of a wooden cabinet-like apparatus on a stand beside a window, with a red panel on its face, small glass tubes on top and a tall thin rod rising from it.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 7.62,
+    "text": "Closer on the apparatus: its front is now pale pink and lit, a round white dial or lamp glows, and the tubes on top glow faintly.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 7.62,
+    "text": "The apparatus appears to have been switched on or to have come to life (likely a radio or transmitter).",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": 9.54,
+    "text": "Closer still, lower angle on the apparatus; the round dial glows bright white and the tubes on top glow.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 11.42,
+    "text": "Cut to a different area: the edge of a table with a sheet of paper or board with a blue stripe at left, and an upright panel/board with rows of small red and green dots (lights or pegs) at right.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 13.33,
+    "text": "Back on the glowing apparatus by the window; a rounded red object (possibly the figure's red cap/head, or a red-covered stool) appears in the lower-left foreground.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 15.25,
+    "text": "Nearly the same framing as 13.33 s; the red foreground object and the glowing apparatus remain, little visible change.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 17.17,
+    "text": "Low-angle shot looking up: a large metal ring hangs overhead, connected by a thin rod down to the top of the apparatus; bright window at right.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 17.17,
+    "text": "The ring and rod suggest an antenna or a signal path from the apparatus upward.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   },
+   {
+    "t": 19.04,
+    "text": "Wider shot from a different angle: the red-robed figure with a red cap stands or sits at a small desk on the red rug; the glowing apparatus is on its stand behind, the ring hangs from the ceiling; a toothed wheel/gear-like object sits in the right foreground.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 20.96,
+    "text": "Return to a wide, high-angle view of the whole room in full daylight, similar to the opening framing; figure at desk, apparatus on its stand, low table in foreground.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 20.96,
+    "text": "The ending bookends the opening: same room, now bright, implying the passage of time or a completed awakening.",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": null,
+    "text": "The figure is never shown visibly operating the apparatus in any sampled frame.",
+    "kind": "literal",
+    "confidence": 0.65
+   }
+  ],
+  "important": [
+   {
+    "thing": "The wooden apparatus with tubes, dial and rod (radio/transmitter-like)",
+    "why": "It receives most of the screen time and close-ups (5.71, 7.62, 9.54, 13.33, 15.25, 17.17) and is the object that visibly changes state (dial and panel lit)."
+   },
+   {
+    "thing": "The figure in red",
+    "why": "The only character; anchors the wide shots at 0.00, 3.79, 19.04, 20.96, though small and never shown close up."
+   },
+   {
+    "thing": "The room's light (windows)",
+    "why": "The main global change: dim blue at 0.00 to warm daylight at 3.79 and bright at 20.96; windows are in nearly every shot."
+   },
+   {
+    "thing": "The overhead ring and rod",
+    "why": "Given its own low-angle shot at 17.17 and visible again at 19.04; appears connected to the apparatus."
+   },
+   {
+    "thing": "The board of red and green dots",
+    "why": "Gets a dedicated insert at 11.42; its role is unclear but it is singled out."
+   }
+  ],
+  "changes": [
+   {
+    "t": 1.92,
+    "what": "Room brightens from dim blue to warmer light, completing by 3.79 s.",
+    "cause": "no visible cause (possibly dawn through the windows; no light switch or person acting is shown)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 7.62,
+    "what": "Apparatus front changes from red/dark (5.71) to pale pink and lit, with a glowing round dial and glowing tubes.",
+    "cause": "no visible cause; nobody is seen touching it",
+    "cause_confidence": 0.25
+   },
+   {
+    "t": 13.33,
+    "what": "A red rounded object appears in the foreground near the apparatus.",
+    "cause": "Possibly the red figure moving near the apparatus (camera position change); not shown clearly",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 19.04,
+    "what": "Figure appears standing/upright at a desk in a different position relative to camera than in the opening.",
+    "cause": "no visible cause (could be camera angle change rather than figure movement)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 20.96,
+    "what": "Room is fully bright, compared with the dim opening at 0.00.",
+    "cause": "no visible cause beyond implied daylight",
+    "cause_confidence": 0.35
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: begins quiet and still in a dim, cool room (0.00), warms into a calm, cozy morning (3.79), then shifts to gentle curiosity/wonder as the apparatus lights up and is examined closely (7.62-9.54, 17.17), ending in a settled, warm, bright overview (20.96). Overall calm and contemplative rather than tense; no strong emotional peak is visible.",
+   "evidence": [
+    0.0,
+    1.92,
+    3.79,
+    7.62,
+    9.54,
+    17.17,
+    19.04,
+    20.96
+   ]
+  },
+  "confusing": [
+   {
+    "t": 7.62,
+    "what": "What made the apparatus light up is not shown; no hand or figure is near it."
+   },
+   {
+    "t": 11.42,
+    "what": "The board of red and green dots and the striped sheet are not placed in the room's geography; unclear what they are or how they relate to the apparatus."
+   },
+   {
+    "t": 13.33,
+    "what": "The red rounded foreground object is ambiguous: the figure's cap, a cushion, or a covered stool."
+   },
+   {
+    "t": 17.17,
+    "what": "The function of the overhead ring is unclear (antenna, chandelier, or something else)."
+   },
+   {
+    "t": 19.04,
+    "what": "Whether the figure has moved or the camera simply changed angle is hard to tell; the gear-like object in the foreground is unexplained."
+   },
+   {
+    "t": null,
+    "what": "The figure's role is unclear: they are never seen acting, so the connection between character and apparatus is inferred only."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.0,
+    "focus": "Whole room; eye goes to the windows and the small red figure at the desk; dark frame makes nothing dominant."
+   },
+   {
+    "shot": 1,
+    "t": 3.79,
+    "focus": "Red figure on red rug at centre-left; lit windows; foreground table competes."
+   },
+   {
+    "shot": 2,
+    "t": 5.71,
+    "focus": "The apparatus, centred, with window light behind."
+   },
+   {
+    "shot": 2,
+    "t": 9.54,
+    "focus": "The glowing round dial and lit panel of the apparatus."
+   },
+   {
+    "shot": 3,
+    "t": 11.42,
+    "focus": "The board of red/green dots at right; table edge at left splits attention."
+   },
+   {
+    "shot": 4,
+    "t": 13.33,
+    "focus": "Apparatus at centre; red foreground object pulls the eye to the lower-left."
+   },
+   {
+    "shot": 5,
+    "t": 17.17,
+    "focus": "Overhead ring and the rod leading down to the apparatus; bright window."
+   },
+   {
+    "shot": 6,
+    "t": 19.04,
+    "focus": "Red figure in left foreground, apparatus behind; gear object at right competes."
+   },
+   {
+    "shot": 7,
+    "t": 20.96,
+    "focus": "Whole room; small red figure on red rug and bright windows."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 3.79,
+     "why": "Clear, attractive reveal of the space as the light warms; the figure becomes legible."
+    },
+    {
+     "t": 9.54,
+     "why": "Bold close-up with the glowing dial; clearest sign that something has happened."
+    },
+    {
+     "t": 17.17,
+     "why": "Unexpected low angle introducing the overhead ring; fresh viewpoint and a sense of something larger."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 0.0,
+     "why": "Very dark; the figure and objects are small and hard to read."
+    },
+    {
+     "t": 11.42,
+     "why": "Disconnected insert; objects are unclear and not located in the room."
+    },
+    {
+     "t": 15.25,
+     "why": "Nearly identical to 13.33 with no new information."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 0.0,
+     "t1": 3.79,
+     "why": "Static wide shot held for about 4-5 s with only the light changing."
+    },
+    {
+     "t0": 5.71,
+     "t1": 9.54,
+     "why": "Successive views of the same apparatus, mainly getting closer."
+    },
+    {
+     "t0": 13.33,
+     "t1": 15.25,
+     "why": "Same framing of the apparatus with the red foreground object and no visible change."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 7.62,
+     "why": "The apparatus lights up with no visible cause, inviting the question of what it is and what it does."
+    },
+    {
+     "t": 17.17,
+     "why": "The overhead ring connected to the apparatus suggests it sends or receives something."
+    },
+    {
+     "t": 11.42,
+     "why": "The board of coloured dots raises a question about its purpose."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 1.92,
+     "why": "Little changes besides light in a static wide shot."
+    },
+    {
+     "t": 15.25,
+     "why": "Repeated framing of the apparatus without a new development."
+    },
+    {
+     "t": 20.96,
+     "why": "Ending returns to the opening view without a visible payoff or action by the character."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 2,
+    "evidence": [
+     0.0,
+     3.79,
+     7.62,
+     9.54,
+     11.42,
+     17.17,
+     20.96
+    ],
+    "explanation": "Room lights up and an apparatus comes alive are readable, but the character never visibly does anything, the 11.42 insert is unplaced, and the point of the sequence is unclear.",
+    "confidence": 0.6,
+    "limitations": "Only 12 sampled frames; actions between samples (e.g. the figure switching the apparatus on) could have been missed. No audio, which may carry the narrative.",
+    "suggested_improvement": "Show the figure acting on the apparatus (hand on a switch or dial) and a visible result, and place the dot-board within an established wide shot."
+   },
+   "causal_clarity": {
+    "score": 1,
+    "evidence": [
+     1.92,
+     3.79,
+     7.62,
+     13.33
+    ],
+    "explanation": "Both main changes (room brightening, apparatus lighting) occur with no visible agent; dawn is guessable for the light, but the apparatus change appears arbitrary.",
+    "confidence": 0.55,
+    "limitations": "Sparse sampling may hide a causal action.",
+    "suggested_improvement": "Insert a shot of the figure reaching for or turning the apparatus on just before 7.62 s; show sunlight shafts entering for the dawn change."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     3.79,
+     5.71,
+     9.54,
+     17.17,
+     19.04,
+     11.42
+    ],
+    "explanation": "Apparatus shots are centred and well placed with window light behind; the low angle at 17.17 is deliberate. The 11.42 insert and the foreground clutter at 13.33/19.04 are less purposeful.",
+    "confidence": 0.65,
+    "limitations": "Judged from small thumbnails.",
+    "suggested_improvement": "Give the 11.42 insert a clear subject and avoid ambiguous foreground objects partially blocking frames."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     3.79,
+     5.71,
+     9.54,
+     11.42,
+     13.33,
+     19.04,
+     20.96
+    ],
+    "explanation": "The apparatus is clear in its close shots; the figure is tiny in wide shots and very dark at 0.00; the subject at 11.42 is unclear.",
+    "confidence": 0.65,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Include at least one medium or close shot of the figure; brighten the opening enough to read them."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     5.71,
+     9.54,
+     17.17,
+     19.04,
+     20.96
+    ],
+    "explanation": "Wide establishing shots and progressive push-in on the apparatus suit the content; the low angle on the ring is apt. The character never gets a framing scaled to them.",
+    "confidence": 0.6,
+    "limitations": "Cannot tell whether framing changes are cuts or moves.",
+    "suggested_improvement": "Add a reaction framing on the figure when the apparatus comes on."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     5.71,
+     7.62,
+     9.54
+    ],
+    "explanation": "The 5.71-9.54 progression suggests a push-in, but motion quality cannot be judged from stills.",
+    "confidence": 0.2,
+    "limitations": "Stills only; no continuous motion visible.",
+    "suggested_improvement": "Review with video playback."
+   },
+   "lighting": {
+    "score": 4,
+    "evidence": [
+     0.0,
+     1.92,
+     3.79,
+     9.54,
+     17.17,
+     20.96
+    ],
+    "explanation": "Clear shift from cool dim to warm daylight sets mood and time; window light models the space; the glowing dial draws attention. Some window areas look blown out.",
+    "confidence": 0.65,
+    "limitations": "Cannot see light transitions between samples.",
+    "suggested_improvement": "Slightly control window highlights and let the apparatus glow tint its surroundings more to tie it to the space."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     3.79,
+     7.62,
+     9.54,
+     19.04,
+     20.96
+    ],
+    "explanation": "Consistent warm wood/peach palette with the red figure and rug as accents; pink apparatus glow fits. Red/green dots at 11.42 are the only outliers.",
+    "confidence": 0.65,
+    "limitations": "Compressed thumbnails.",
+    "suggested_improvement": "Use the red accent more deliberately to link the figure and the apparatus."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     5.71,
+     11.42,
+     13.33,
+     17.17,
+     19.04
+    ],
+    "explanation": "Room, bookshelves, windows, desk, and the apparatus as a radio-like device read; the dot-board, red foreground object, ring, and gear-like object are ambiguous.",
+    "confidence": 0.6,
+    "limitations": "Small frames.",
+    "suggested_improvement": "Give ambiguous props clearer silhouettes or brief establishing context."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     5.71,
+     9.54,
+     11.42,
+     13.33,
+     19.04
+    ],
+    "explanation": "Close shots of the apparatus lead the eye well; wide shots and 11.42/13.33/19.04 have competing elements.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Reduce foreground clutter and use light or contrast to isolate the subject in wide shots."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.0,
+     5.71,
+     11.42,
+     17.17,
+     20.96
+    ],
+    "explanation": "Consistent soft, low-poly, clay-like 3D render style with warm lighting throughout.",
+    "confidence": 0.7,
+    "limitations": "Only one sheet of frames.",
+    "suggested_improvement": "None major; keep props as detailed as the apparatus."
+   },
+   "shot_transitions": {
+    "score": 2,
+    "evidence": [
+     3.79,
+     5.71,
+     11.42,
+     13.33,
+     17.17,
+     19.04
+    ],
+    "explanation": "Cut from wide to apparatus is clear; the 11.42 insert breaks geography, and 19.04 is from a new angle that is hard to relate to the opening.",
+    "confidence": 0.45,
+    "limitations": "Cut points unknown from sampled stills; could be moves rather than cuts.",
+    "suggested_improvement": "Establish where the dot-board sits in the room before cutting to it; keep a consistent screen direction."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     3.79,
+     19.04,
+     20.96
+    ],
+    "explanation": "Room layout and objects persist between wide shots; the apparatus remains on its stand. Minor uncertainties: the figure's position at 19.04, unexplained apparatus activation.",
+    "confidence": 0.6,
+    "limitations": "Sparse sampling.",
+    "suggested_improvement": "Make the figure's movement between positions visible."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     3.79,
+     9.54,
+     17.17,
+     20.96
+    ],
+    "explanation": "Calm, cozy, quietly curious mood comes through clearly with a mild dark-to-light trajectory, but no character emotion is shown.",
+    "confidence": 0.55,
+    "limitations": "No audio; no facial detail visible.",
+    "suggested_improvement": "Show the figure's reaction to the apparatus to give the arc a human anchor."
+   },
+   "pacing": {
+    "score": 2,
+    "evidence": [
+     0.0,
+     3.79,
+     13.33,
+     15.25,
+     20.96
+    ],
+    "explanation": "Interpretation from samples: about 5 s of static wide shot opens and about 4 s of near-identical apparatus framing (13.33-15.25) suggest drag in a 21 s piece.",
+    "confidence": 0.35,
+    "limitations": "Exact shot durations and motion unknown from stills.",
+    "suggested_improvement": "Shorten the opening hold and the 13-16 s stretch; use the time to show the character acting."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     0.0,
+     1.92,
+     3.79,
+     5.71,
+     7.62,
+     9.54,
+     13.33,
+     15.25
+    ],
+    "explanation": "Repeated views of the apparatus partly build (push-in to glowing dial) but 13.33-15.25 adds nothing new; the bookended wide shot is purposeful.",
+    "confidence": 0.5,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Make each return to the apparatus show a new state or a new detail."
+   }
+  }
+ },
+ "raw_text": null
+}

@@ -1,0 +1,333 @@
+{
+ "id": "fold-studio-rubric",
+ "version": "0.1",
+ "scale": {
+  "0": "Absent or completely unsuccessful",
+  "1": "Severe defects",
+  "2": "Partially effective, with major weaknesses",
+  "3": "Competent and understandable",
+  "4": "Strong and consistently effective",
+  "5": "Exceptional within the evaluated production context",
+  "unavailable": "Cannot be evaluated from the inputs given (never scored 0)"
+ },
+ "record": [
+  "score",
+  "evidence (timestamp or frame)",
+  "explanation",
+  "confidence (0-1)",
+  "limitations",
+  "suggested_improvement"
+ ],
+ "dimensions": [
+  {
+   "id": "narrative_clarity",
+   "version": 1,
+   "question": "Could an observer say what happened, in order, without being told?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "No discernible events.",
+    "1": "Fragments only; most events unreadable.",
+    "2": "Some events readable; sequence or point unclear.",
+    "3": "Main events and their order readable.",
+    "4": "All main events readable with little effort.",
+    "5": "Story is immediate and unambiguous, nothing to reconstruct."
+   }
+  },
+  {
+   "id": "causal_clarity",
+   "version": 1,
+   "question": "Are the reasons for changes visible (who or what causes what)?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "No cause shown for any change.",
+    "1": "Changes appear arbitrary.",
+    "2": "Some causes guessable; key ones missing.",
+    "3": "Main causes inferable.",
+    "4": "Causes shown directly for most changes.",
+    "5": "Every important change has a visible, unmistakable cause."
+   }
+  },
+  {
+   "id": "composition",
+   "version": 1,
+   "question": "Are frames arranged so the important thing is placed with intent?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Frames are empty or chaotic.",
+    "1": "Subjects cut off or lost in most frames.",
+    "2": "Mixed: several frames badly arranged.",
+    "3": "Competent, conventional arrangement.",
+    "4": "Consistently deliberate arrangement.",
+    "5": "Memorable compositions that carry meaning."
+   }
+  },
+  {
+   "id": "subject_visibility",
+   "version": 1,
+   "question": "Is the subject of each shot clearly visible (size, contrast, not occluded)?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Subject never visible.",
+    "1": "Subject usually hard to see.",
+    "2": "Subject visible in about half the shots.",
+    "3": "Subject visible in most shots.",
+    "4": "Subject clear in nearly every shot.",
+    "5": "Subject instantly legible in every shot."
+   }
+  },
+  {
+   "id": "camera_framing",
+   "version": 1,
+   "question": "Does each shot's framing suit what it is showing (scale, angle)?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Framing unrelated to content.",
+    "1": "Mostly wrong scale or angle.",
+    "2": "Several mismatches.",
+    "3": "Appropriate for most shots.",
+    "4": "Well chosen throughout.",
+    "5": "Framing itself adds meaning."
+   }
+  },
+  {
+   "id": "camera_movement",
+   "version": 1,
+   "question": "Is camera motion smooth, motivated and readable?",
+   "requires": [
+    "motion"
+   ],
+   "anchors": {
+    "0": "Motion broken or disorienting.",
+    "1": "Jarring or unmotivated motion dominates.",
+    "2": "Some motivated moves, some distracting.",
+    "3": "Smooth and mostly motivated.",
+    "4": "Smooth, motivated, varied.",
+    "5": "Motion itself tells the story."
+   }
+  },
+  {
+   "id": "lighting",
+   "version": 1,
+   "question": "Does lighting model the space and support the moment?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Unlit or blown out.",
+    "1": "Lighting obscures content.",
+    "2": "Flat or inconsistent; supports little.",
+    "3": "Clear modelling; supports the mood.",
+    "4": "Lighting carries mood and directs attention.",
+    "5": "Lighting is a storytelling instrument."
+   }
+  },
+  {
+   "id": "color_coherence",
+   "version": 1,
+   "question": "Is the palette coherent and purposeful?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Colour random or broken.",
+    "1": "Clashing or muddy.",
+    "2": "Coherent but undistinguished, or partly broken.",
+    "3": "Coherent palette.",
+    "4": "Coherent and expressive.",
+    "5": "Palette is a signature that carries meaning."
+   }
+  },
+  {
+   "id": "readability",
+   "version": 1,
+   "question": "Can objects be recognised for what they are?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "Nothing recognisable.",
+    "1": "Few objects recognisable.",
+    "2": "Some key objects ambiguous.",
+    "3": "Key objects recognisable.",
+    "4": "Nearly everything recognisable at a glance.",
+    "5": "Even small details read clearly."
+   }
+  },
+  {
+   "id": "visual_hierarchy",
+   "version": 1,
+   "question": "Is attention directed to what matters in each frame?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "No focal point.",
+    "1": "Attention pulled to the wrong things.",
+    "2": "Focal point competes with clutter.",
+    "3": "Focal point usually clear.",
+    "4": "Attention reliably directed.",
+    "5": "Every frame leads the eye precisely."
+   }
+  },
+  {
+   "id": "stylistic_consistency",
+   "version": 1,
+   "question": "Does the production hold one visual style throughout?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "No consistent style.",
+    "1": "Style breaks often.",
+    "2": "Noticeable inconsistencies.",
+    "3": "Consistent.",
+    "4": "Consistent and distinctive.",
+    "5": "A fully realised, distinctive style."
+   }
+  },
+  {
+   "id": "shot_transitions",
+   "version": 1,
+   "question": "Do cuts join shots so space and continuity stay clear?",
+   "requires": [
+    "frames",
+    "timing"
+   ],
+   "anchors": {
+    "0": "Cuts are disorienting.",
+    "1": "Most cuts lose the viewer.",
+    "2": "Some cuts confuse geography.",
+    "3": "Cuts mostly clear.",
+    "4": "Cuts clear and well placed.",
+    "5": "Cuts create meaning (match cuts, rhythm)."
+   }
+  },
+  {
+   "id": "world_coherence",
+   "version": 1,
+   "question": "Is the world consistent: objects persist, space makes sense, changes are logical?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "World incoherent.",
+    "1": "Frequent contradictions.",
+    "2": "Some contradictions or unexplained changes.",
+    "3": "Coherent with minor issues.",
+    "4": "Fully coherent.",
+    "5": "Coherence used expressively (changes clearly mean something)."
+   }
+  },
+  {
+   "id": "emotional_transmission",
+   "version": 1,
+   "question": "Does a clear mood or emotional trajectory come across?",
+   "requires": [
+    "frames"
+   ],
+   "anchors": {
+    "0": "No mood.",
+    "1": "Mood confused or contradictory.",
+    "2": "Weak or generic mood.",
+    "3": "Clear mood.",
+    "4": "Clear mood with a trajectory.",
+    "5": "Strong, specific emotional arc."
+   }
+  },
+  {
+   "id": "pacing",
+   "version": 1,
+   "question": "Does the timing of shots and events feel well judged?",
+   "requires": [
+    "timing"
+   ],
+   "anchors": {
+    "0": "Unwatchable pacing.",
+    "1": "Badly paced throughout.",
+    "2": "Uneven; drags or rushes noticeably.",
+    "3": "Acceptable.",
+    "4": "Well paced.",
+    "5": "Pacing is a strength."
+   }
+  },
+  {
+   "id": "repetition",
+   "version": 1,
+   "question": "Is repetition purposeful rather than monotonous? (5 = no monotony)",
+   "requires": [
+    "frames",
+    "timing"
+   ],
+   "anchors": {
+    "0": "Nothing but repetition.",
+    "1": "Heavily monotonous.",
+    "2": "Noticeable monotony.",
+    "3": "Some repetition, tolerable.",
+    "4": "Repetition purposeful.",
+    "5": "Repetition builds meaning."
+   }
+  },
+  {
+   "id": "music_sync",
+   "version": 1,
+   "question": "Do visual events land with the music (beats, downbeats, sections)?",
+   "requires": [
+    "audio",
+    "timing"
+   ],
+   "anchors": {
+    "0": "No relation to music.",
+    "1": "Mostly off the music.",
+    "2": "Loosely related.",
+    "3": "Mostly on the music.",
+    "4": "Consistently on the music.",
+    "5": "Synchronisation is expressive."
+   }
+  },
+  {
+   "id": "emotional_av_alignment",
+   "version": 1,
+   "question": "Do picture and sound express the same feeling?",
+   "requires": [
+    "audio",
+    "frames"
+   ],
+   "anchors": {
+    "0": "Contradict each other.",
+    "1": "Mostly mismatched.",
+    "2": "Partly aligned.",
+    "3": "Aligned.",
+    "4": "Strongly aligned.",
+    "5": "Each deepens the other."
+   }
+  },
+  {
+   "id": "music_interpretation",
+   "version": 1,
+   "question": "Do the visuals interpret the music, or merely accompany it?",
+   "requires": [
+    "audio",
+    "frames",
+    "timing"
+   ],
+   "anchors": {
+    "0": "Unrelated.",
+    "1": "Wallpaper.",
+    "2": "Mostly accompaniment.",
+    "3": "Some interpretation.",
+    "4": "Clear interpretation.",
+    "5": "Visuals reveal something in the music."
+   }
+  }
+ ]
+}

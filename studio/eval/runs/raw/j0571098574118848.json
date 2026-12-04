@@ -1,0 +1,663 @@
+{
+ "job": "j0571098574118848",
+ "pack": "pb821a98f0d",
+ "observer": "blind-av",
+ "model": "opus",
+ "replicate": 1,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1,
+  "music_sync": 1,
+  "emotional_av_alignment": 1,
+  "music_interpretation": 1
+ },
+ "ingested": "2026-12-04T15:53:52Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 91776,
+  "tool_uses": 4,
+  "seconds": 69.7
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.21,
+    "text": "Wide view of a dim room with a bookshelf on the left, a four-pane window on the back wall, and a desk with a lit candle and papers at lower right.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.46,
+    "text": "Camera view has shifted; a figure in a long red robe and red cap is visible standing beside the candle-lit desk. A box-like object with small upright items sits on a cabinet behind.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 2.75,
+    "text": "Closer view of the red-robed figure standing at the desk; a quill/pen and papers are on the desk.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 4.0,
+    "text": "Similar framing to 2.75 s; the figure remains at the desk; little visible change.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 4.33,
+    "text": "Shot 2: figure seen from a different angle beside the desk; a pool of light on the floor at the right.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 5.54,
+    "text": "Camera has moved right; a second table with orange gear-shaped objects on it comes into view in a spot of light.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 6.12,
+    "text": "The figure stands between the desk and the gear table; the gears are lit warmly.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 6.42,
+    "text": "Shot 3: low, dark view of the floor with a thin wooden stick lying near the figure's feet.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 7.62,
+    "text": "Two crossed wooden sticks lie on the floor forming an X.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 8.83,
+    "text": "More sticks have been added forming a frame shape; a small pale sheet appears on the floor.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 10.04,
+    "text": "The frame on the floor is larger and the pale sheet is larger; the figure stands with arms out at the right.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 10.04,
+    "text": "The figure appears to be assembling a structure from sticks and sheets on the floor.",
+    "kind": "interpretation",
+    "confidence": 0.65
+   },
+   {
+    "t": 10.42,
+    "text": "Shot 4: close-up of three interlocking orange gears of decreasing size on a table, with a rolled scroll and paper at right.",
+    "kind": "literal",
+    "confidence": 0.95
+   },
+   {
+    "t": 11.62,
+    "text": "The gears' tooth positions differ slightly from the previous frame, suggesting rotation.",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": 14.04,
+    "text": "Gears still shown in close-up; composition essentially unchanged across 10.42-14.04 s.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 14.42,
+    "text": "Shot 5: wider view; a winged structure of sticks with pale panels lies near the floor in the middle of the room, figure at right beside gear table.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 16.83,
+    "text": "The winged structure is larger/more complete, with panels spread like wings.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 18.04,
+    "text": "The structure extends across the room; the figure stands at its right end.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 18.42,
+    "text": "Shot 6: wide view; the cabinet box at back now glows red/orange; the structure lies low in the room.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 19.62,
+    "text": "The winged structure is raised above the floor, tilted, and the room is brighter with warm light behind.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 20.83,
+    "text": "The structure is in the air above the room's center; a ceiling light glows at top.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 22.04,
+    "text": "Low-angle view: the winged structure is high near the ceiling beams.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 19.62,
+    "text": "The built machine appears to lift off / fly - reads as a flying machine taking flight.",
+    "kind": "interpretation",
+    "confidence": 0.65
+   },
+   {
+    "t": 22.38,
+    "text": "Shot 7: wide establishing view of the whole room; the winged structure hangs/flies near the ceiling; the figure stands by the gear table; the back box glows.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 24.83,
+    "text": "Final frame nearly identical to 22.38 s; structure remains up near the ceiling, slightly shifted.",
+    "kind": "literal",
+    "confidence": 0.75
+   }
+  ],
+  "important": [
+   {
+    "thing": "Red-robed figure",
+    "why": "The only character; present at the desk (1.46-6.12 s), near the sticks as they accumulate (6.42-10.04 s) and beside the structure (14.42-18.04 s), implying they are the maker."
+   },
+   {
+    "thing": "Wooden sticks / pale panels forming a winged structure",
+    "why": "The main object that changes: from one stick (6.42 s) to an X (7.62 s) to a frame with panels (10.04-18.04 s), then lifted into the air (19.62-24.83 s)."
+   },
+   {
+    "thing": "Orange gears on the second table",
+    "why": "Introduced by a camera move (5.54 s) and given a full close-up shot (10.42-14.04 s); the warmest, most saturated object in the film."
+   },
+   {
+    "thing": "Candle-lit desk with papers and quill",
+    "why": "Opening focus (0.21-4.92 s), suggests a study/workshop and planning."
+   },
+   {
+    "thing": "Box on back cabinet",
+    "why": "Starts dim (1.46 s) and glows red/orange from 18.42 s on, coinciding with the lift-off."
+   }
+  ],
+  "changes": [
+   {
+    "t": 7.62,
+    "what": "Sticks appear on the floor and accumulate into an X then a frame (6.42 -> 10.04 s).",
+    "cause": "Implied by the figure standing nearby with arms out (10.04 s); the act of placing them is not shown.",
+    "cause_confidence": 0.5
+   },
+   {
+    "t": 8.83,
+    "what": "A pale sheet appears on the floor and grows larger by 10.04 s.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 11.62,
+    "what": "Gear teeth positions shift slightly (possible rotation).",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 16.83,
+    "what": "Winged structure becomes more complete, panels spread.",
+    "cause": "Implied by the figure beside it; no action shown.",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 18.42,
+    "what": "Box on back cabinet begins glowing red/orange; room light becomes warmer and brighter by 19.62 s.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 19.62,
+    "what": "Winged structure rises off the floor into the air, reaching the ceiling by 22.04 s.",
+    "cause": "no visible cause (possibly linked to the glowing box or gears, but no connection is shown)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 20.83,
+    "what": "A ceiling light appears lit at top of frame.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.3
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: quiet, contemplative, nocturnal study at the start (dim room, single candle, 0.21-4.92 s) moving into focused industrious making (6.42-18.04 s) and ending in a warmer, brighter, gently triumphant mood as the machine lifts (19.62-24.83 s).",
+   "evidence": [
+    0.21,
+    2.75,
+    7.62,
+    10.42,
+    16.83,
+    19.62,
+    20.83,
+    22.38,
+    24.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 6.42,
+    "what": "Very dark, low angle; the single stick on the floor is hard to see and the figure's action is unclear."
+   },
+   {
+    "t": 8.83,
+    "what": "Sticks appear between frames without the figure visibly placing them; unclear who or what adds them."
+   },
+   {
+    "t": 10.42,
+    "what": "The gears' relation to the winged structure is never shown; why they get a 4-second close-up is unclear."
+   },
+   {
+    "t": 18.42,
+    "what": "The glowing box at the back and the lift-off are not visibly connected; what powers the flight is ambiguous."
+   },
+   {
+    "t": 22.04,
+    "what": "Strong low/tilted angle makes the geography and the structure's position hard to read."
+   },
+   {
+    "t": 22.38,
+    "what": "In the final wide shot the structure is small and thin near the ceiling and can read as a ceiling fixture rather than a flying machine."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.21,
+    "focus": "Window and candle-lit desk; later the red figure at the desk (2.75-4.0 s)."
+   },
+   {
+    "shot": 2,
+    "t": 5.54,
+    "focus": "Shifts from the figure to the lit gear table at right."
+   },
+   {
+    "shot": 3,
+    "t": 8.83,
+    "focus": "Sticks and pale sheet on the floor, lower-left; the figure at right edge."
+   },
+   {
+    "shot": 4,
+    "t": 10.42,
+    "focus": "The three orange gears, large in frame."
+   },
+   {
+    "shot": 5,
+    "t": 16.83,
+    "focus": "Winged structure spread across the middle floor; gear table glow at right competes."
+   },
+   {
+    "shot": 6,
+    "t": 19.62,
+    "focus": "The rising structure and the glowing box behind it."
+   },
+   {
+    "shot": 7,
+    "t": 22.38,
+    "focus": "Whole room; the structure near the ceiling and the lit gear table compete."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 10.42,
+     "why": "Clean, bold close-up of the orange gears: high contrast, readable, distinctive."
+    },
+    {
+     "t": 19.62,
+     "why": "The structure leaves the floor and the room warms; the clearest payoff of the build."
+    },
+    {
+     "t": 22.04,
+     "why": "Dramatic low angle with the machine up among the ceiling beams, sense of flight."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 6.42,
+     "why": "Very dark, sparse frame; subject hard to find."
+    },
+    {
+     "t": 4.0,
+     "why": "Nearly identical to 2.75 s; nothing happens."
+    },
+    {
+     "t": 24.83,
+     "why": "Ending is static and wide; the flying machine is small, so the climax dissipates."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 10.42,
+     "t1": 14.04,
+     "why": "Four seconds of an almost unchanged gear close-up."
+    },
+    {
+     "t0": 22.38,
+     "t1": 24.83,
+     "why": "Final wide shot changes very little across its frames."
+    },
+    {
+     "t0": 1.46,
+     "t1": 4.0,
+     "why": "Figure standing at desk with little change."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 5.54,
+     "why": "Gears revealed on a second table - what are they for?"
+    },
+    {
+     "t": 7.62,
+     "why": "Sticks crossing on the floor - what is being built?"
+    },
+    {
+     "t": 18.42,
+     "why": "Box glows - something is about to happen."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 12.83,
+     "why": "Gear close-up held without development."
+    },
+    {
+     "t": 3.5,
+     "why": "Opening holds on a standing figure with no action."
+    },
+    {
+     "t": 24.0,
+     "why": "Static final wide shot."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     7.62,
+     10.04,
+     16.83,
+     19.62,
+     22.38
+    ],
+    "explanation": "Main arc is readable: figure in a study, a winged frame is assembled on the floor, it lifts into the air. Who builds it and what the gears/glowing box do are not shown.",
+    "confidence": 0.65,
+    "limitations": "Stills only; actions between frames are invisible.",
+    "suggested_improvement": "Show the figure physically placing parts and a clear launch action (pushing, cranking gears)."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     8.83,
+     11.62,
+     18.42,
+     19.62
+    ],
+    "explanation": "Building is guessable from the figure's proximity, but the lift-off, the glowing box and gear rotation have no visible cause or link.",
+    "confidence": 0.6,
+    "limitations": "Motion between frames unseen.",
+    "suggested_improvement": "Connect gears/box to the machine visually (belt, cable, glow travelling) and show the figure triggering flight."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     14.42,
+     19.62,
+     22.04
+    ],
+    "explanation": "Conventional, generally sensible arrangements; gear close-up is strong; some frames (6.42, 22.38) place the key object small or in darkness.",
+    "confidence": 0.6,
+    "limitations": "Small sheet thumbnails.",
+    "suggested_improvement": "Give the machine a dominant position in the climax frames."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     6.42,
+     10.42,
+     16.83,
+     22.38
+    ],
+    "explanation": "Figure and gears are clear; the sticks are thin and dark against the floor (6.42-10.04 s) and the flying machine is small in the final shot.",
+    "confidence": 0.65,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Raise floor/key light on the machine or increase its contrast against the floor."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     14.42,
+     22.04,
+     22.38
+    ],
+    "explanation": "Wide establishing, close-up on gears, wide for the build and a low angle for flight suit content; shot 3's low dark angle and a too-wide ending weaken it.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use a medium/tighter shot on the machine as it lifts, then go wide."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     1.46,
+     5.54
+    ],
+    "explanation": "Viewpoint changes within shots 1 and 2 imply camera moves, but smoothness cannot be judged from stills.",
+    "confidence": 0.2,
+    "limitations": "No continuous motion visible.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     5.54,
+     10.42,
+     19.62,
+     20.83
+    ],
+    "explanation": "Low-key night lighting with candle and spot pools models the space; warm light grows as the machine lifts, supporting the mood shift. Some frames too dark (6.42).",
+    "confidence": 0.65,
+    "limitations": "Compressed thumbnails.",
+    "suggested_improvement": "Lift fill slightly in shot 3 so the build is visible."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     19.62,
+     24.83
+    ],
+    "explanation": "Consistent palette of cool blue-grey shadows vs warm amber/orange, with red robe as accent; warm increases toward the end.",
+    "confidence": 0.65,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "Tie the warm accent more explicitly to the machine at the climax."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     2.75,
+     10.42,
+     8.83,
+     22.38
+    ],
+    "explanation": "Desk, candle, window, bookshelf, figure, gears are recognisable; the stick/panel structure is ambiguous until it flies and even then could be read as a ceiling fixture.",
+    "confidence": 0.6,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Give the machine a clearer silhouette (e.g. distinct wing shape) earlier."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     5.54,
+     10.42,
+     16.83,
+     22.38
+    ],
+    "explanation": "Lighting usually leads to the focal object; the bright gear table often competes with the machine in wide shots.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Dim the gear table when the machine is the subject."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.21,
+     10.42,
+     18.42,
+     24.83
+    ],
+    "explanation": "One consistent simple 3D low-poly style with soft shadows throughout; distinctive enough in its warm/cool lighting.",
+    "confidence": 0.7,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "None major."
+   },
+   "shot_transitions": {
+    "score": 3,
+    "evidence": [
+     4.33,
+     6.42,
+     10.42,
+     14.42,
+     18.42,
+     22.38
+    ],
+    "explanation": "Cuts keep the same room and are mostly clear; the cut into shot 3 is disorientingly dark and the cut to shot 7 loses the machine's scale.",
+    "confidence": 0.5,
+    "limitations": "Cut frames themselves not shown.",
+    "suggested_improvement": "Match-cut from gear rotation to machine motion."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     7.62,
+     16.83,
+     18.42,
+     22.38
+    ],
+    "explanation": "Room, furniture and figure persist consistently; the machine's growth and flight lack shown mechanism but nothing contradicts.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Show what powers the flight."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     10.42,
+     19.62,
+     22.38
+    ],
+    "explanation": "Clear quiet/contemplative to warm-achievement trajectory via light, but the payoff is muted by the static wide ending.",
+    "confidence": 0.55,
+    "limitations": "No sound heard; stills only.",
+    "suggested_improvement": "Hold on the figure's reaction as the machine flies."
+   },
+   "pacing": {
+    "score": 3,
+    "evidence": [
+     4.0,
+     10.42,
+     14.04,
+     19.62,
+     24.83
+    ],
+    "explanation": "Shots of 2-4 s on bar boundaries are steady; the 4 s near-static gear shot and the static ending drag.",
+    "confidence": 0.5,
+    "limitations": "Cannot see motion within shots.",
+    "suggested_improvement": "Shorten the gear hold or add development within it."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     10.42,
+     14.04,
+     22.38,
+     24.83
+    ],
+    "explanation": "Some monotonous holds (gears, final wide) but the build progression gives variation.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Vary the gear shot with a push-in or rotation emphasis."
+   },
+   "music_sync": {
+    "score": 4,
+    "evidence": [
+     4.24,
+     6.24,
+     10.24,
+     14.24,
+     18.24,
+     22.24
+    ],
+    "explanation": "Shot changes (shot 2 by 4.33, shot 3 by 6.42, shot 4 by 10.42, shot 5 by 14.42, shot 6 by 18.42, shot 7 by 22.38) all fall just after downbeats at 4.24, 6.24, 10.24, 14.24, 18.24, 22.24. Build begins (shot 3) where kick/bass enter at 6.2 s (S2); lift-off (shot 6, ~19.62 s) follows lead and snare entry at 18.2-18.7 s (S3). Exact cut frames are not shown, so precision is inferred.",
+    "confidence": 0.55,
+    "limitations": "Cannot hear audio; cut times inferred from frame labels.",
+    "suggested_improvement": "Land individual visual events (stick placements) on kicks."
+   },
+   "emotional_av_alignment": {
+    "score": 3,
+    "evidence": [
+     0.21,
+     6.42,
+     18.42,
+     19.62
+    ],
+    "explanation": "Sparse pad/hats intro matches quiet study; drums entering at 6.2 s match the build; lead and snare at 18.2 s coincide with the lift and warmer light. Alignment is inferred from features only.",
+    "confidence": 0.4,
+    "limitations": "Only beat-tracker features, no actual sound.",
+    "suggested_improvement": "n/a without hearing the music."
+   },
+   "music_interpretation": {
+    "score": 3,
+    "evidence": [
+     6.24,
+     18.24,
+     19.62
+    ],
+    "explanation": "Sections map to story stages (intro=study, groove=build, lead=flight), which is some interpretation, but no shot shows a visual idea tied to a musical feature beyond structure.",
+    "confidence": 0.4,
+    "limitations": "No audio heard; stills only.",
+    "suggested_improvement": "Tie gear rotation or wing motion to the beat pattern."
+   }
+  }
+ },
+ "raw_text": null
+}

@@ -1,0 +1,1056 @@
+{
+ "observer": "fold-eval/technical@0.1",
+ "at": "2026-12-04T15:49:49Z",
+ "conditions": [
+  {
+   "condition": "FL-lowpoly",
+   "source": "first-light/lowpoly-draft",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.289,
+      "shot@5.50s": 0.575,
+      "shot@10.50s": 0.425,
+      "shot@13.00s": 0.605,
+      "shot@15.50s": 0.68,
+      "shot@18.00s": 0.576
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 166.7,
+      "bt1359": "unacceptable",
+      "response": 0.00592,
+      "baseline": 0.00127,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 5.4
+  },
+  {
+   "condition": "FL-pixel",
+   "source": "first-light/pixel-draft",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.371,
+      "shot@5.50s": 0.648,
+      "shot@10.50s": 0.496,
+      "shot@13.00s": 0.686,
+      "shot@15.50s": 0.769,
+      "shot@18.00s": 0.652
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 166.7,
+      "bt1359": "unacceptable",
+      "response": 0.00775,
+      "baseline": 0.00148,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 1.46
+  },
+  {
+   "condition": "FL-preview",
+   "source": "first-light/lowpoly-preview",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.297,
+      "shot@5.50s": 0.469,
+      "shot@10.50s": 0.24,
+      "shot@13.00s": 0.331,
+      "shot@15.50s": 0.406,
+      "shot@18.00s": 0.338
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 166.7,
+      "bt1359": "unacceptable",
+      "response": 0.00165,
+      "baseline": 0.00033,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 3.19
+  },
+  {
+   "condition": "OR-lowpoly",
+   "source": "the-ornithopter/lowpoly-draft",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.134,
+      "shot@4.25s": 0.097,
+      "shot@6.25s": 0.089,
+      "shot@10.25s": 0.328,
+      "shot@14.25s": 0.121,
+      "shot@18.25s": 0.159,
+      "shot@22.25s": 0.167
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       4.25,
+       6.25,
+       10.25,
+       14.25,
+       18.25,
+       22.25
+      ],
+      "worst_ms": 9.5
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 600,
+      "expected": 600,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 0.0,
+      "bt1359": "no visible response",
+      "response": 0.00114,
+      "baseline": 0.0008,
+      "onsets": 34,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [
+       {
+        "node": "ornithopter",
+        "t": 6.25,
+        "event": "BUILD"
+       }
+      ],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 6.36
+  },
+  {
+   "condition": "OR-preview",
+   "source": "the-ornithopter/lowpoly-preview",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.322,
+      "shot@4.25s": 0.251,
+      "shot@6.25s": 0.258,
+      "shot@10.25s": 0.281,
+      "shot@14.25s": 0.298,
+      "shot@18.25s": 0.292,
+      "shot@22.25s": 0.318
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       4.25,
+       6.25,
+       10.25,
+       14.25,
+       18.25,
+       22.25
+      ],
+      "worst_ms": 9.5
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 600,
+      "expected": 600,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 125.0,
+      "bt1359": "no visible response",
+      "response": 0.00086,
+      "baseline": 0.0005,
+      "onsets": 34,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [
+       {
+        "node": "ornithopter",
+        "t": 6.25,
+        "event": "BUILD"
+       }
+      ],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 4.0
+  },
+  {
+   "condition": "FL-ctl-dark",
+   "source": "first-light/lowpoly-draft",
+   "control": "dark",
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": false,
+     "measured": {
+      "shot@0.00s": 0.289,
+      "shot@5.50s": 0.067,
+      "shot@10.50s": 0.05,
+      "shot@13.00s": 0.07,
+      "shot@15.50s": 0.68,
+      "shot@18.00s": 0.576
+     },
+     "threshold": 0.08,
+     "evidence": [
+      [
+       5.5,
+       10.5
+      ],
+      [
+       10.5,
+       13.0
+      ],
+      [
+       13.0,
+       15.5
+      ]
+     ],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 166.7,
+      "bt1359": "unacceptable",
+      "response": 0.0043,
+      "baseline": 0.00095,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    },
+    {
+     "check": "Sync unchanged from the production's own reference render (relative)",
+     "pass": true,
+     "measured": {
+      "shift_ms": 0.0
+     },
+     "threshold": "\u2264 one frame (42 ms)",
+     "evidence": [],
+     "kind": "measured"
+    }
+   ],
+   "flagged_intervals": [
+    [
+     5.5,
+     10.5
+    ],
+    [
+     10.5,
+     13.0
+    ],
+    [
+     13.0,
+     15.5
+    ]
+   ],
+   "seconds": 3.07
+  },
+  {
+   "condition": "FL-ctl-shuffle",
+   "source": "first-light/lowpoly-draft",
+   "control": "shuffle",
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.605,
+      "shot@2.50s": 0.289,
+      "shot@8.00s": 0.576,
+      "shot@11.00s": 0.425,
+      "shot@13.50s": 0.68,
+      "shot@16.00s": 0.575
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": false,
+     "measured": {
+      "cuts": [
+       2.5,
+       8.0,
+       11.0,
+       13.5,
+       16.0
+      ],
+      "worst_ms": 511.0
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": false,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 504
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [
+      [
+       0.0,
+       20.96
+      ]
+     ],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": -458.3,
+      "bt1359": "no visible response",
+      "response": 0.00227,
+      "baseline": 0.00138,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    },
+    {
+     "check": "Sync unchanged from the production's own reference render (relative)",
+     "pass": false,
+     "measured": {
+      "shift_ms": -625.0
+     },
+     "threshold": "\u2264 one frame (42 ms)",
+     "evidence": [],
+     "kind": "measured"
+    }
+   ],
+   "flagged_intervals": [
+    [
+     0.0,
+     21.0
+    ]
+   ],
+   "seconds": 2.7
+  },
+  {
+   "condition": "FL-ctl-missing",
+   "source": "first-light/lowpoly-draft",
+   "control": "missing",
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.289,
+      "shot@5.50s": 0.425,
+      "shot@8.00s": 0.605,
+      "shot@10.50s": 0.576
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       8.0,
+       10.5
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": false,
+     "measured": {
+      "frames": 324,
+      "expected": 504,
+      "mismatched_frames": 192
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [
+      [
+       5.5,
+       13.46
+      ]
+     ],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": -500.0,
+      "bt1359": "unacceptable",
+      "response": 0.00385,
+      "baseline": 0.00131,
+      "onsets": 5,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    },
+    {
+     "check": "Sync unchanged from the production's own reference render (relative)",
+     "pass": false,
+     "measured": {
+      "shift_ms": -666.7
+     },
+     "threshold": "\u2264 one frame (42 ms)",
+     "evidence": [],
+     "kind": "measured"
+    }
+   ],
+   "flagged_intervals": [
+    [
+     5.5,
+     13.5
+    ]
+   ],
+   "seconds": 1.7
+  },
+  {
+   "condition": "FL-ctl-repeat",
+   "source": "first-light/lowpoly-draft",
+   "control": "repeat",
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.289,
+      "shot@5.50s": 0.575,
+      "shot@10.50s": 0.425,
+      "shot@13.00s": 0.425,
+      "shot@15.50s": 0.425,
+      "shot@18.00s": 0.425,
+      "shot@20.50s": 0.605,
+      "shot@23.00s": 0.68,
+      "shot@25.50s": 0.576
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0,
+       20.5,
+       23.0,
+       25.5
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": false,
+     "measured": {
+      "pairs": [
+       [
+        10.5,
+        13.0
+       ],
+       [
+        10.5,
+        15.5
+       ],
+       [
+        10.5,
+        18.0
+       ],
+       [
+        13.0,
+        15.5
+       ],
+       [
+        13.0,
+        18.0
+       ],
+       [
+        15.5,
+        18.0
+       ]
+      ]
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": false,
+     "measured": {
+      "frames": 684,
+      "expected": 504,
+      "mismatched_frames": 192
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [
+      [
+       13.0,
+       20.96
+      ]
+     ],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": false,
+     "measured": {
+      "sound_advanced_ms": 166.7,
+      "bt1359": "unacceptable",
+      "response": 0.00275,
+      "baseline": 0.00113,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    },
+    {
+     "check": "Sync unchanged from the production's own reference render (relative)",
+     "pass": true,
+     "measured": {
+      "shift_ms": 0.0
+     },
+     "threshold": "\u2264 one frame (42 ms)",
+     "evidence": [],
+     "kind": "measured"
+    }
+   ],
+   "flagged_intervals": [
+    [
+     13.0,
+     21.0
+    ]
+   ],
+   "seconds": 4.06
+  },
+  {
+   "condition": "FL-ctl-desync",
+   "source": "first-light/lowpoly-draft",
+   "control": "desync+300ms",
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.289,
+      "shot@5.50s": 0.575,
+      "shot@10.50s": 0.425,
+      "shot@13.00s": 0.605,
+      "shot@15.50s": 0.68,
+      "shot@18.00s": 0.576
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       5.5,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 14.7
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": true,
+     "measured": {
+      "sound_advanced_ms": -125.0,
+      "bt1359": "undetectable",
+      "response": 0.00568,
+      "baseline": 0.00127,
+      "onsets": 15,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    },
+    {
+     "check": "Sync unchanged from the production's own reference render (relative)",
+     "pass": false,
+     "measured": {
+      "shift_ms": -291.7
+     },
+     "threshold": "\u2264 one frame (42 ms)",
+     "evidence": [],
+     "kind": "measured"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 2.8
+  }
+ ],
+ "persistence": [
+  {
+   "check": "The Ornithopter starts with First Light's abacus count (0.8)",
+   "pass": true,
+   "measured": {
+    "tally_at_start": 0.8
+   },
+   "threshold": 0.8,
+   "evidence": [],
+   "kind": "spec"
+  },
+  {
+   "check": "The ornithopter is in the canon after its production",
+   "pass": true,
+   "measured": {
+    "canon_events": 2
+   },
+   "threshold": "\u2265 2 (BUILD, MOVE)",
+   "evidence": [],
+   "kind": "spec"
+  }
+ ],
+ "seconds": 34.74
+}

@@ -1,0 +1,618 @@
+{
+ "job": "j39e112f1ed2235bc",
+ "observer_spec": "fold-eval/blind-visual@0.1",
+ "pack": "p9823213fc9",
+ "observer": "blind-visual",
+ "model": "opus",
+ "replicate": 2,
+ "dims": {
+  "narrative_clarity": 1,
+  "causal_clarity": 1,
+  "composition": 1,
+  "subject_visibility": 1,
+  "camera_framing": 1,
+  "camera_movement": 1,
+  "lighting": 1,
+  "color_coherence": 1,
+  "readability": 1,
+  "visual_hierarchy": 1,
+  "stylistic_consistency": 1,
+  "shot_transitions": 1,
+  "world_coherence": 1,
+  "emotional_transmission": 1,
+  "pacing": 1,
+  "repetition": 1
+ },
+ "ingested": "2026-12-04T19:12:07Z",
+ "schema_problems": [],
+ "cost": {
+  "tokens": 89322,
+  "tool_uses": 5,
+  "seconds": 76.7
+ },
+ "answer": {
+  "events": [
+   {
+    "t": 0.25,
+    "text": "Wide, high-angle view of a dim, blue-tinted room: bookshelf on the left, two windows on the back wall, a door on the right, a small figure in red at a desk in the centre, a boxy device on a cabinet at the back, a low table with gold/brass objects on the right, a red rug.",
+    "kind": "literal",
+    "confidence": 0.9
+   },
+   {
+    "t": 1.92,
+    "text": "The room is slightly brighter; the windows are now bright white.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 3.54,
+    "text": "The room is fully lit in warm orange/beige tones; the camera has moved slightly closer/lower than at 0.25.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 3.54,
+    "text": "The change from blue-dark to warm light reads as night turning to morning, or the room 'waking up'.",
+    "kind": "interpretation",
+    "confidence": 0.5
+   },
+   {
+    "t": 5.21,
+    "text": "Same wide view, warm light; figure still seated at the desk.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 5.75,
+    "text": "Cut to a closer view of the device on its cabinet: a wooden box with a reddish screen, a round dial, a rod/antenna rising from it, and small glass tubes on top. It looks dark and reddish-brown.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 7.25,
+    "text": "Camera is closer; the device's face is now pale pink and brighter; the tubes on top are visible.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 8.75,
+    "text": "Closer still; the three tubes on top appear to glow.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 10.25,
+    "text": "Close-up of the device, tubes glowing, the screen pink, dial white.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 8.75,
+    "text": "The device appears to be powering on / warming up (like a valve radio).",
+    "kind": "interpretation",
+    "confidence": 0.55
+   },
+   {
+    "t": 10.62,
+    "text": "Cut to a different angle: a table edge with a long grey paper/strip on it, and a wooden wall panel with rows of red and green dots.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 12.88,
+    "text": "Same panel and table; very little visible change across shot 3 (slight camera drift).",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 13.12,
+    "text": "Cut to a medium view of the red-robed figure (red cap) standing at a desk with papers, a candle and an ink pot/quill; the device is on its cabinet at right.",
+    "kind": "literal",
+    "confidence": 0.85
+   },
+   {
+    "t": 14.62,
+    "text": "The figure extends an arm forward over the desk, toward the papers/device.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 15.38,
+    "text": "The figure's arm is lowered again.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 15.62,
+    "text": "Cut to a low angle on the device and its tall rod; a thin glowing ring is visible at the top of the rod.",
+    "kind": "literal",
+    "confidence": 0.8
+   },
+   {
+    "t": 16.38,
+    "text": "The ring appears as a bright flat line/ellipse near the top of the frame; the window is tilted, suggesting camera tilt.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 17.12,
+    "text": "The ring is larger and higher above the rod.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 17.88,
+    "text": "The ring is very large, spreading across the ceiling area.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 15.62,
+    "text": "The ring reads as a signal/wave being broadcast out of the device's antenna.",
+    "kind": "interpretation",
+    "confidence": 0.6
+   },
+   {
+    "t": 18.12,
+    "text": "Cut to a view from behind/beside the figure at the desk, arm extended; device lit at back; a faint ring near the ceiling.",
+    "kind": "literal",
+    "confidence": 0.75
+   },
+   {
+    "t": 19.04,
+    "text": "Camera is further back; gear-shaped brass objects appear in the right foreground.",
+    "kind": "literal",
+    "confidence": 0.7
+   },
+   {
+    "t": 19.92,
+    "text": "Wider; a faint ring is still visible near the ceiling above the device.",
+    "kind": "literal",
+    "confidence": 0.6
+   },
+   {
+    "t": 20.83,
+    "text": "Ends on a wide view of the warm-lit room, similar to the opening framing, with the figure at the desk; the ring is no longer clearly visible.",
+    "kind": "literal",
+    "confidence": 0.75
+   }
+  ],
+  "important": [
+   {
+    "thing": "The boxy device with tubes, dial, screen and tall rod/antenna",
+    "why": "It gets its own push-in shot (5.75-10.25), lights up, emits the ring (15.62-17.88), and is present in nearly every shot."
+   },
+   {
+    "thing": "The red-robed figure with red cap",
+    "why": "The only character; seated/standing at the desk (0.25-5.21, 13.12-15.38) and makes the only visible gesture (arm extension at 14.62, 18.12)."
+   },
+   {
+    "thing": "The glowing ring",
+    "why": "The main visible 'event' of the latter half (15.62-17.88), expanding outward from the rod."
+   },
+   {
+    "thing": "The wall panel with red and green dots and the table with a grey strip",
+    "why": "Given a whole shot (10.62-12.88), so presumably meaningful, though its function is not shown."
+   },
+   {
+    "thing": "The room's light",
+    "why": "Changes from dim blue to warm (0.25-3.54), establishing a time/state change."
+   },
+   {
+    "thing": "Gear-shaped brass objects on the right table",
+    "why": "Visible in wides (3.54, 19.04, 19.92) and foreground of shot 6; role unclear."
+   }
+  ],
+  "changes": [
+   {
+    "t": 3.54,
+    "what": "Room goes from dim blue to warm, bright light (0.25 -> 3.54).",
+    "cause": "no visible cause (windows brighten, suggesting daylight/dawn, but no sun or light source shown)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 8.75,
+    "what": "Device goes from dark reddish to pale pink face with glowing tubes (5.75 -> 10.25).",
+    "cause": "no visible cause (no one touches it in this shot; possibly continuing from the room 'waking')",
+    "cause_confidence": 0.25
+   },
+   {
+    "t": 14.62,
+    "what": "Figure raises/extends an arm, then lowers it (15.38).",
+    "cause": "no visible cause beyond the figure's own action; purpose (writing, switching on, gesturing) unclear",
+    "cause_confidence": 0.4
+   },
+   {
+    "t": 15.62,
+    "what": "A glowing ring appears at the rod top and expands outward and upward (15.62 -> 17.88).",
+    "cause": "Probably the device/antenna emitting it; possibly triggered by the figure's gesture at 14.62 (inferred from editing order, not shown directly)",
+    "cause_confidence": 0.5
+   },
+   {
+    "t": 18.12,
+    "what": "Camera retreats from figure to a wide that mirrors the opening (18.12 -> 20.83); ring fades.",
+    "cause": "no visible cause (camera move; ring fading presumably as it dissipates)",
+    "cause_confidence": 0.3
+   },
+   {
+    "t": 10.62,
+    "what": "Panel dots and paper strip: no clear change across shot 3.",
+    "cause": "no visible cause",
+    "cause_confidence": 0.2
+   }
+  ],
+  "mood": {
+   "trajectory": "Interpretation: quiet, cosy and contemplative throughout; a gentle awakening (dark-to-warm light at 0.25-3.54, device lighting at 7.25-10.25) building to a modest moment of wonder or release as the ring spreads (15.62-17.88), then settling back to calm in the closing wide (20.83). Low tension; no conflict is shown.",
+   "evidence": [
+    0.25,
+    1.92,
+    3.54,
+    8.75,
+    10.25,
+    14.62,
+    15.62,
+    17.12,
+    17.88,
+    20.83
+   ]
+  },
+  "confusing": [
+   {
+    "t": 10.62,
+    "what": "Shot 3 (panel with red/green dots and table with grey strip) is not clearly located in the room from the wides, and its purpose is not shown; nothing visibly happens in it."
+   },
+   {
+    "t": 14.62,
+    "what": "The figure's arm gesture is ambiguous: writing, pointing, operating the device, or conducting? It is not connected to the device by contact."
+   },
+   {
+    "t": 8.75,
+    "what": "Why the device lights up is not shown; no one is near it during shot 2."
+   },
+   {
+    "t": 3.54,
+    "what": "Whether the light change is dawn, lamps, or a stylised 'power on' of the whole room is unclear."
+   },
+   {
+    "t": 15.62,
+    "what": "What the ring represents (radio signal, sound, energy) is implied but not confirmed; whether it has any effect on the world is not shown."
+   },
+   {
+    "t": 13.12,
+    "what": "The figure is seated in shot 1 but appears standing in shot 4; position relative to the device shifts between shots."
+   }
+  ],
+  "attention": [
+   {
+    "shot": 1,
+    "t": 0.25,
+    "focus": "Whole room; centre figure at desk and lit windows; figure is small and the brightening light is the main draw."
+   },
+   {
+    "shot": 2,
+    "t": 5.75,
+    "focus": "The device on its cabinet, centred, growing in frame as the camera pushes in; glowing tubes at 8.75-10.25."
+   },
+   {
+    "shot": 3,
+    "t": 10.62,
+    "focus": "The dotted panel on the right and the table/strip on the left; split focus."
+   },
+   {
+    "shot": 4,
+    "t": 13.12,
+    "focus": "The red figure at frame left (strong colour) and the device at right; the arm gesture at 14.62."
+   },
+   {
+    "shot": 5,
+    "t": 15.62,
+    "focus": "The rod top and the glowing ring, expanding toward the top of frame; bright window competes."
+   },
+   {
+    "shot": 6,
+    "t": 18.12,
+    "focus": "Figure foreground left, device centre-back; as it widens (19.92-20.83) attention returns to the whole room."
+   }
+  ],
+  "engagement": {
+   "strongest": [
+    {
+     "t": 3.54,
+     "why": "Clear, attractive transformation from cold dark to warm light establishes the space and a sense of beginning."
+    },
+    {
+     "t": 10.25,
+     "why": "Push-in ends on the device with glowing tubes; clear focal subject and a sense of something powering up."
+    },
+    {
+     "t": 17.88,
+     "why": "The expanding glowing ring is the most visually distinctive event and the clear climax."
+    }
+   ],
+   "weakest": [
+    {
+     "t": 10.62,
+     "why": "Shot 3 is static, unexplained and spatially disconnected; little happens for over 2 s."
+    },
+    {
+     "t": 15.38,
+     "why": "The figure's gesture is small and ambiguous, so the character's role is weak."
+    },
+    {
+     "t": 0.25,
+     "why": "Opening is dark and the figure is tiny, so the subject is hard to read at first."
+    }
+   ],
+   "repetitive": [
+    {
+     "t0": 10.62,
+     "t1": 12.88,
+     "why": "Near-identical frames of the dotted panel and table with no visible change."
+    },
+    {
+     "t0": 5.75,
+     "t1": 10.25,
+     "why": "Long, single slow push-in on the device; only gradual change (acceptable but slow)."
+    }
+   ],
+   "curiosity": [
+    {
+     "t": 5.75,
+     "why": "Cutting in on the device signals it matters; viewer wonders what it is."
+    },
+    {
+     "t": 8.75,
+     "why": "Tubes beginning to glow suggest it is about to do something."
+    },
+    {
+     "t": 15.62,
+     "why": "Appearance of the glowing ring raises the question of what it is and where it goes."
+    }
+   ],
+   "attention_decline": [
+    {
+     "t": 11.38,
+     "why": "Static panel shot with no evident action or relation to other shots."
+    },
+    {
+     "t": 20.83,
+     "why": "Return to the opening wide with the ring gone gives little new; ending may feel inconclusive."
+    }
+   ]
+  },
+  "scores": {
+   "narrative_clarity": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     3.54,
+     8.75,
+     14.62,
+     15.62,
+     17.88,
+     20.83
+    ],
+    "explanation": "Main beats readable in order: room lights up, device powers on, figure gestures, ring emanates from device, pull back. The point and the role of the panel shot are unclear.",
+    "confidence": 0.6,
+    "limitations": "Stills only, no audio; sound may carry much of the meaning (e.g. a radio broadcast).",
+    "suggested_improvement": "Show the figure's action directly connecting to the device (touching a dial/switch) and show what the panel does or cut it."
+   },
+   "causal_clarity": {
+    "score": 2,
+    "evidence": [
+     3.54,
+     8.75,
+     14.62,
+     15.62
+    ],
+    "explanation": "The ring visibly comes from the device's rod, but why the room lights, why the device powers up, and whether the gesture triggers anything are not shown.",
+    "confidence": 0.6,
+    "limitations": "Continuous motion between frames not visible; a cause could happen between sampled frames.",
+    "suggested_improvement": "Add an insert of the figure's hand turning a dial or flipping a switch immediately before the device lights / ring appears."
+   },
+   "composition": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     10.25,
+     13.12,
+     15.62,
+     18.12
+    ],
+    "explanation": "Conventional and competent: device centred in shot 2, figure and device balanced in shot 4. Shot 3 splits attention between two half-cropped objects; shot 5 places the ring near the top edge where it gets cropped.",
+    "confidence": 0.6,
+    "limitations": "Judged from small thumbnails.",
+    "suggested_improvement": "Give the ring headroom in shot 5; recompose shot 3 around a single subject."
+   },
+   "subject_visibility": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     5.21,
+     10.25,
+     13.12,
+     17.88
+    ],
+    "explanation": "Device and figure are clear in shots 2, 4, 6; figure is tiny and dark at 0.25-1.92; the ring is thin and partly cropped at 16.38.",
+    "confidence": 0.65,
+    "limitations": "Thumbnail resolution.",
+    "suggested_improvement": "Lift the opening exposure slightly or frame the figure larger; keep the ring fully in frame."
+   },
+   "camera_framing": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     5.75,
+     10.25,
+     13.12,
+     15.62,
+     20.83
+    ],
+    "explanation": "Wide establishing, push-in on key object, medium on character, low angle for the ring, and bookend wide all suit their content. Shot 3's angle doesn't clarify what or where the panel is.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Frame the panel so its relation to the device or figure is visible."
+   },
+   "camera_movement": {
+    "score": "unavailable",
+    "evidence": [
+     5.75,
+     10.25,
+     15.62,
+     17.88,
+     18.12,
+     20.83
+    ],
+    "explanation": "Frames suggest a push-in in shot 2, a tilt/rotation in shot 5 and a pull-back in shot 6, but smoothness cannot be judged from stills.",
+    "confidence": 0.2,
+    "limitations": "No continuous motion visible.",
+    "suggested_improvement": "n/a"
+   },
+   "lighting": {
+    "score": 4,
+    "evidence": [
+     0.25,
+     1.92,
+     3.54,
+     10.25,
+     15.62,
+     17.88
+    ],
+    "explanation": "Soft window light models the room clearly; the cold-to-warm shift carries the opening mood; glowing tubes and the luminous ring direct attention. Some windows blow out to pure white.",
+    "confidence": 0.65,
+    "limitations": "Compressed thumbnails.",
+    "suggested_improvement": "Hold detail in the windows; let the ring cast light on the room so it reads as affecting the space."
+   },
+   "color_coherence": {
+    "score": 4,
+    "evidence": [
+     3.54,
+     10.25,
+     13.12,
+     20.83
+    ],
+    "explanation": "Consistent warm wood/beige palette with the red figure and rug as accent and pink device face; the blue opening contrasts purposefully.",
+    "confidence": 0.65,
+    "limitations": "Colour accuracy of the sheet unknown.",
+    "suggested_improvement": "Give the ring a distinct accent hue tied to the device to strengthen the connection."
+   },
+   "readability": {
+    "score": 3,
+    "evidence": [
+     3.54,
+     10.25,
+     10.62,
+     13.12,
+     19.04
+    ],
+    "explanation": "Bookshelf, windows, door, desk, candle, figure and radio-like device read well. The dotted panel, grey strip and brass gear objects are ambiguous.",
+    "confidence": 0.6,
+    "limitations": "Small frames.",
+    "suggested_improvement": "Add clearer detail or context to the panel and gear objects."
+   },
+   "visual_hierarchy": {
+    "score": 3,
+    "evidence": [
+     10.25,
+     13.12,
+     15.62,
+     10.62,
+     0.25
+    ],
+    "explanation": "Focal point usually clear (device in shot 2, ring in shot 5, red figure in shot 4); shot 3 and the dark opening lack a clear focus.",
+    "confidence": 0.6,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Use light or motion to single out one element in shot 3."
+   },
+   "stylistic_consistency": {
+    "score": 4,
+    "evidence": [
+     0.25,
+     10.25,
+     13.12,
+     17.88,
+     20.83
+    ],
+    "explanation": "One consistent low-poly, softly lit, warm 3D style throughout; distinctive toy-like figure.",
+    "confidence": 0.7,
+    "limitations": "Thumbnails.",
+    "suggested_improvement": "None major; keep character detail consistent with prop detail."
+   },
+   "shot_transitions": {
+    "score": 3,
+    "evidence": [
+     5.21,
+     5.75,
+     10.25,
+     10.62,
+     13.12,
+     15.62,
+     18.12
+    ],
+    "explanation": "Cuts from wide to device and to figure are spatially clear; the cut into shot 3 loses geography; the bookend wide gives closure.",
+    "confidence": 0.5,
+    "limitations": "Exact cut timing and motion matching not visible.",
+    "suggested_improvement": "Establish the panel's location in the opening wide or link it via eyeline/motion."
+   },
+   "world_coherence": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     5.21,
+     13.12,
+     18.12,
+     20.83
+    ],
+    "explanation": "Room, props and layout persist across shots; minor issues: figure seated in wides vs standing in medium, and the panel's location is not established.",
+    "confidence": 0.55,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Keep the figure's pose consistent across angles and show the panel in a wide."
+   },
+   "emotional_transmission": {
+    "score": 3,
+    "evidence": [
+     0.25,
+     3.54,
+     10.25,
+     17.88,
+     20.83
+    ],
+    "explanation": "Clear calm, cosy, gently wondrous mood with a mild arc (dark to warm, device awakening, ring climax, settle). Character emotion is not readable.",
+    "confidence": 0.5,
+    "limitations": "No audio; music would heavily shape mood.",
+    "suggested_improvement": "Show the figure's reaction to the ring (looking up) to give the arc a human anchor."
+   },
+   "pacing": {
+    "score": 3,
+    "evidence": [
+     5.75,
+     10.25,
+     10.62,
+     12.88,
+     15.62,
+     17.88
+    ],
+    "explanation": "Six shots in 21 s; shot 2's slow push and static shot 3 drag somewhat, while the ring climax is brief. Acceptable overall.",
+    "confidence": 0.4,
+    "limitations": "Sampled frames only; rhythm and audio sync unknown.",
+    "suggested_improvement": "Trim shot 3 and give the ring climax a little more time."
+   },
+   "repetition": {
+    "score": 3,
+    "evidence": [
+     10.62,
+     11.38,
+     12.12,
+     12.88,
+     0.25,
+     20.83
+    ],
+    "explanation": "Shot 3 is monotonous; the bookend wide is a purposeful repetition.",
+    "confidence": 0.5,
+    "limitations": "Stills only.",
+    "suggested_improvement": "Add change to shot 3 (dots lighting in sequence, strip moving)."
+   }
+  }
+ },
+ "raw_text": null
+}

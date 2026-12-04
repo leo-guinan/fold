@@ -18,8 +18,14 @@ RAW = {}
 for f in os.listdir(os.path.join(HERE, 'runs', 'raw')):
     r = json.load(open(os.path.join(HERE, 'runs', 'raw', f)))
     if f.startswith('j'): RAW[r['job']] = r
-SPEC = {p: json.load(open(os.path.join(STUDIO, 'out', p, 'spec.json'))) for p in ('first-light', 'the-ornithopter')}
+SPEC = {p: json.load(open(os.path.join(STUDIO, 'out', p, 'spec.json'))) for p in ('first-light', 'the-ornithopter', 'first-light-r1')}
 OUTD = os.path.join(HERE, 'reports'); os.makedirs(OUTD, exist_ok=True)
+SHOTS = {p[:-11]: json.load(open(os.path.join(HERE, 'logs', p))) for p in os.listdir(os.path.join(HERE, 'logs')) if p.endswith('.shots.json')}
+
+
+def technique(prod, shot):
+    s = next((x for x in SHOTS.get(prod, []) if x['shot'] == shot), None)
+    return {'move': s['move'], 'shot_name': s['name'], 'events': s['events']} if s else None
 
 VISUAL = ['composition', 'subject_visibility', 'camera_framing', 'lighting', 'color_coherence', 'readability', 'visual_hierarchy', 'stylistic_consistency', 'shot_transitions']
 STORY = ['narrative_clarity', 'causal_clarity', 'world_coherence', 'emotional_transmission', 'pacing', 'repetition']
@@ -87,7 +93,8 @@ def findings():
         p = cfg(job)
         if p.get('control') or p.get('control_audio'): continue
         a = r['answer']; prod = p['production']
-        items = [(w.get('t'), 'weak moment', w.get('why')) for w in a['engagement'].get('weakest', [])] + [(c.get('t'), 'confusing', c.get('what')) for c in a.get('confusing', [])]
+        items = [(w.get('t'), 'weak moment', w.get('why')) for w in a['engagement'].get('weakest', [])] + [(c.get('t'), 'confusing', c.get('what')) for c in a.get('confusing', [])] \
+              + [(w.get('t'), 'strong moment', w.get('why')) for w in a['engagement'].get('strongest', [])]
         for d, s in a['scores'].items():
             if isinstance(s.get('score'), (int, float)) and s['score'] <= 2:
                 for t in [None]: items.append((t, f'{d} scored {s["score"]} (whole production)', (s.get('explanation') or '') + ' → ' + (s.get('suggested_improvement') or '')))
@@ -96,8 +103,13 @@ def findings():
             except (TypeError, ValueError): t = None
             shot, span = shot_of(prod, t) if t is not None else (None, None)
             comp = component(text or '')
+            improvement = text.split(' → ', 1)[1] if ' → ' in (text or '') else None
             out.append({'production': prod, 'look': p['look'], 'tier': p['tier'], 'strategy': p['strategy'], 'observer': r['observer'], 'model': r['model'], 'job': job,
-                        'shot': shot, 'interval': span, 't': t, 'kind': kind, 'defect': text, 'component': comp, 'component_basis': 'keyword heuristic',
+                        'shot': shot, 'interval': span, 't': t, 'kind': kind, 'polarity': 'positive' if kind == 'strong moment' else 'negative',
+                        'defect': None if kind == 'strong moment' else (text.split(' → ')[0] if text else text), 'evidence': text,
+                        'desired_improvement': improvement or (None if kind == 'strong moment' else 'not stated: observer spec v0.1 asks why a moment is weak, not how to fix it (added in v0.2)'),
+                        'technique': technique(prod, shot) if shot else None, 'evaluator': f"fold-eval/{r['observer']}@0.1", 'rubric': 'fold-studio-rubric@0.1',
+                        'component': comp, 'component_basis': 'keyword heuristic',
                         'partial_rerender': 'unlocated: needs a timestamp first' if shot is None else f'shot {shot} only' if comp in ('camera', 'lighting', 'effect', 'asset', 'look') else 're-board (changes timing; re-render affected shots)',
                         'source': '[model]'})
     for c in TECH['conditions']:
@@ -213,6 +225,13 @@ def main():
     for s in strategies:
         L.append(f"| {s['strategy']} | {s['frames']} | {s['bytes'] // 1024} | {s['tokens']:,} | {s['seconds']} | {fmt(s['retained'])} | {fmt(s['events'])} | {fmt(s['causal'])} | {fmt(s['mood'])} |")
     L += ['', 'Token counts are nearly constant across strategies (≈ 86–92k): most of each run is the observer\'s fixed context and instructions, not the images. Cheaper packs barely save inference here; they matter more when many productions are batched per observer.', '',
+          '## Cheapest sufficient observation, by evaluation', '', '| Evaluation | Cheapest input that is sufficient | Evidence | Insufficient |', '|---|---|---|---|',
+          '| Narrative (events, order) | event-aligned frames (20) or shot sheets (24) | both retained 0.55 of the story; sparse (12) retained 0.45 [graded] | sparse frames: missed events between samples |',
+          '| Causes | shot sheets | shots 0.50 vs events 0.25 and sparse 0.25 [graded]: seeing each shot\'s before and after matters | event frames, sparse frames |',
+          '| Exposure, repetition, edit vs spec, permanence | every frame as 48×27 thumbnails, in code | all controls caught, 35 s CPU for 10 conditions [measured] | any model (slower, and missed shuffle/missing) |',
+          '| Sync to the music | every frame + onset times, in code; relative to a reference render | caught a 300 ms shift (−292 ms) [measured] | stills + audio features to a model (music_sync 4 → 3, weak); absolute thresholds alone (passed the desync) |',
+          '| Camera movement, motion quality | video | — | stills: every observer said unavailable |',
+          '| Musical feeling, timbre, emotional fit to sound | audio a model can hear | — | not available in this environment |', '',
           '## Controlled defects: do the evaluators notice?', '', 'Technical column lists only checks that pass on the reference render and fail on the defective one.', '', '| Defect | Technical detected [measured] | Model scores moved [model] | Model named it | Story retained [graded] | Change vs reference |', '|---|---|---|---|---|---|']
     for c in controls:
         L.append(f"| {c['control']} | {'yes' if c['technical_detected'] else 'no'} ({'; '.join(x.split(' (')[0] for x in c['technical_failed_checks'])}) | {', '.join(f'{k} {v:+.1f}' for k, v in c['model_score_change'].items())} | {', '.join(c['model_named_defect']) or '—'} | {fmt(c['retained'])} | {c['retained_change']:+.2f} |")
@@ -221,6 +240,11 @@ def main():
           '## Reliability', '', f"- **Repeated observers** on First Light lowpoly (Opus ×2, Sonnet ×1): dimensions with sd ≥ 0.4 (on a 0–5 scale): {', '.join(f'{d} ({rel_s[d]['sd']})' for d in unstable) or 'none'}.",
           f"- **Graders** (Opus vs Sonnet, per reconstruction, same verdict on a proposition): mean {fmt(summary['reliability']['grader_agreement_mean'])}, worst {fmt(summary['reliability']['grader_agreement_min'])}.",
           '- Presentation order was randomised per grader; observers never saw other runs\' scores; renderer identity and cost were hidden.', '- Observers were *instructed* to read only their pack; that isolation was not enforced.', '',
+          '## Improvement vs regression (experiment improvement-r1)', '',
+          'Shot 4 of First Light was re-boarded from this evaluation\'s evidence and re-rendered (shot 4 only; 5 shots from cache). Criteria were registered before results. See [../experiments/improvement-r1.result.md](../experiments/improvement-r1.result.md).', '',
+          '- Pairwise judges: improvement preferred in both orders; regression rejected in both orders; identical copies judged identical. **Discrimination established for comparison.**',
+          '- Independent scoring (n = 3): shot-4 complaints changed from "nothing new" to "gesture ambiguous"; causal clarity unchanged. **Not sensitive enough to steer by on its own.**',
+          '- Graded story retained 0.52 → 0.56.', '',
           '## Cost of evaluating vs rendering', '', f"- Technical observer, all 10 conditions: {tech_s} s CPU [measured].",
           f"- Model observers: {ev_all['jobs']} runs, {ev_all['tokens']:,} tokens, {ev_all['agent_seconds']:.0f} agent-seconds [measured by the runner].",
           f"- Graders: {gc.get('tokens', '?'):,} tokens over {gc.get('jobs', '?')} runs." if gc else '- Graders: see runs/grader_costs.json.',
@@ -261,7 +285,27 @@ def main():
             s = RAW[av[0]]['answer']['scores']
             L += ['## Musical coherence', '', '[measured] See the kick-response check above (picture vs onsets, from pixels; cuts vs downbeats).', '',
                   '[model, from audio features, not listening] ' + '; '.join(f"{d} {s[d].get('score')} — {(s[d].get('explanation') or '')[:180]}" for d in MUSIC), '']
-        mine = [f for f in F if f['production'] == prod and f['source'] == '[model]']
+        vis_jobs = [j for j in jobs if RAW[j]['observer'] == 'blind-visual']
+        for look, tier in sorted({(cfg(j)['look'], cfg(j)['tier']) for j in vis_jobs}):
+            js = [j for j in vis_jobs if cfg(j)['look'] == look and cfg(j)['tier'] == tier]; sc = scores(js, VISUAL + STORY)
+            if look == 'lowpoly' and tier == 'draft':
+                L += ['## Cinematic quality [model]', '', f'{look}/{tier}, {len(js)} observers. Mean (sd); camera movement could not be judged from stills (unavailable for every observer).', '', '| Dimension | Score | Best evidence | Suggested improvement |', '|---|---|---|---|']
+                for d in VISUAL:
+                    ex = next((RAW[j]['answer']['scores'][d] for j in js if d in RAW[j]['answer']['scores']), {})
+                    L.append(f"| {d} | {fmt(sc[d]['mean'], 1)}{' (' + fmt(sc[d]['sd'], 1) + ')' if sc[d]['sd'] is not None else ''} | {', '.join(str(t) + ' s' for t in (ex.get('evidence') or [])[:3])} | {(ex.get('suggested_improvement') or '')[:120].replace('|', '/')} |")
+                L.append('')
+        pos = [f for f in F if f['production'] == prod and f.get('polarity') == 'positive' and f['look'] == 'lowpoly' and f['tier'] == 'draft']
+        neg = [f for f in F if f['production'] == prod and f.get('kind') == 'weak moment' and f['look'] == 'lowpoly' and f['tier'] == 'draft']
+        cnt = lambda fs: sorted({(f['shot'], f['technique']['shot_name'] if f.get('technique') else '—'): len({x['job'] for x in fs if x['shot'] == f['shot']}) for f in fs if f['shot']}.items(), key=lambda kv: -kv[1])
+        L += ['## Predicted engagement [model: a prediction, not a retention measurement]', '', 'Strongest moments by shot (observers naming it): ' + ', '.join(f'shot {k[0]} {k[1]} ({v})' for k, v in cnt(pos)) + '.',
+              '', 'Weakest moments by shot: ' + ', '.join(f'shot {k[0]} {k[1]} ({v})' for k, v in cnt(neg)) + '.', '',
+              'Where attention may decline: ' + '; '.join(f"{x.get('t')} s {x.get('why')}" for j in vis_jobs[:2] for x in RAW[j]['answer']['engagement'].get('attention_decline', [])[:2]) + '.', '']
+        wc = scores([j for j in vis_jobs if cfg(j)['look'] == 'lowpoly' and cfg(j)['tier'] == 'draft'], ['world_coherence'])['world_coherence']
+        tc = next((c for c in TECH['conditions'] if c['source'] == f'{prod}/lowpoly-draft'), None)
+        perm = next((k for k in tc['checks'] if 'permanence' in k['check']), None) if tc else None
+        L += ['## World coherence', '', f"- [measured] Object permanence: {'every' if perm and perm['pass'] else 'NOT every'} appearance or disappearance has a cause in the log; deliberate changes: " + ((', '.join(f"{d['node']} at {d['t']} s ({d['event']})" for d in perm['measured']['deliberate']) or 'none besides effect nodes') if perm else '—') + '.',
+              f"- [model] world_coherence {fmt(wc['mean'], 1)} (n={wc['n']}).", ''] + ([f"- [measured] Persistence: " + '; '.join(('✓ ' if k['pass'] else '✗ ') + k['check'] for k in TECH['persistence']), ''] if prod == 'the-ornithopter' else [])
+        mine = [f for f in F if f['production'] == prod and f['source'] == '[model]' and f.get('polarity') != 'positive']
         cnt = {}
         for f in mine: cnt.setdefault((f['shot'], f['component']), []).append(f)
         L += ['## Improvement opportunities (closed-loop ready)', '', 'Grouped by shot and likely responsible component (a keyword heuristic, to be confirmed). Findings without a timestamp are kept in findings.jsonl as unlocated and left out here. The number of independent observers who raised it is a rough signal of how robust the finding is.', '',
@@ -278,6 +322,29 @@ def main():
         L += ['', '## Reliability and limitations', '', '- Observers saw stills; motion, camera movement and sound were not observed. Pacing judgements rest on timestamps.', '- Model judgements predict, they do not measure audience response.',
               '- Propositions were written by the same agent that wrote the productions; an independent writer may decompose the intent differently.']
         open(os.path.join(OUTD, f'{prod}.md'), 'w').write('\n'.join(L))
+    # ---------- techniques: what worked, what failed, what it cost ----------
+    tech = {}
+    for f in F:
+        if f.get('source') != '[model]' or not f.get('technique') or f.get('look') != 'lowpoly' or f.get('tier') != 'draft': continue
+        T = tech.setdefault(f['technique']['move'], {'shots': set(), 'pos': set(), 'neg': set(), 'pos_ex': [], 'neg_ex': []})
+        T['shots'].add((f['production'], f['shot'], f['technique']['shot_name']))
+        if f['polarity'] == 'positive': T['pos'].add((f['job'], f['shot'])); T['pos_ex'].append(f['evidence'])
+        else: T['neg'].add((f['job'], f['shot'])); T['neg_ex'].append(f['evidence'])
+    cost = {}
+    for l in LED:
+        if l.get('kind') == 'render' and l.get('cache') == 'miss' and l.get('tier') == 'draft' and l.get('look') == 'lowpoly':
+            cost[(l['production'], l['shot'])] = l['wall_s'] / l['frames']
+    obs_per_prod = {pr: len([j for j in RAW if cfg(j)['production'] == pr and cfg(j)['look'] == 'lowpoly' and cfg(j)['tier'] == 'draft' and not cfg(j).get('control') and not cfg(j).get('control_audio')]) for pr in SHOTS}
+    L = ['# Camera techniques: what worked, what failed, what it cost', '', 'From blind observers of the lowpoly drafts [model]. A shot counts as praised (or criticised) once per observer who named it as a strongest (or weak/confusing) moment. Cost is measured render time per frame for that shot [measured]. Small numbers: read as leads for the director, not laws.', '',
+         '| Move | Used in | Praised (observer×shot) | Criticised | Render s/frame | Example praise | Example criticism |', '|---|---|---|---|---|---|---|']
+    rows = []
+    for m, T in tech.items():
+        c = [cost[(p, sh)] for p, sh, _ in T['shots'] if (p, sh) in cost]
+        rows.append((m, T, round(sum(c) / len(c), 2) if c else None))
+        L.append(f"| `{m}` | {', '.join(f'{p[:5]}#{sh} {n}' for p, sh, n in sorted(T['shots']))} | {len(T['pos'])} | {len(T['neg'])} | {fmt(rows[-1][2])} | {(T['pos_ex'][0] if T['pos_ex'] else '—')[:90].replace('|', '/')} | {(T['neg_ex'][0] if T['neg_ex'] else '—')[:90].replace('|', '/')} |")
+    open(os.path.join(OUTD, 'techniques.md'), 'w').write('\n'.join(L))
+    summary['techniques'] = {m: {'shots': len(T['shots']), 'praised': len(T['pos']), 'criticised': len(T['neg']), 's_per_frame': c} for m, T, c in rows}
+    json.dump(summary, open(os.path.join(OUTD, 'summary.json'), 'w'), indent=1, default=list)
     print('reports:', os.listdir(OUTD), '| findings', len(F))
 
 

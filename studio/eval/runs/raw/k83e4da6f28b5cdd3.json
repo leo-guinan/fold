@@ -1,0 +1,56 @@
+{
+ "job": "k83e4da6f28b5cdd3",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "improvement",
+ "kind": "improvement",
+ "pair_kind": "improvement",
+ "order": "AB",
+ "X": "FL-lowpoly-shots",
+ "Y": "FLr1-lowpoly-shots",
+ "original_is": "X",
+ "answer": {
+  "overall": "Y",
+  "confidence": 0.7,
+  "by_dimension": {
+   "narrative_clarity": "Y",
+   "causal_clarity": "Y",
+   "pacing": "same",
+   "repetition": "Y",
+   "emotional_transmission": "same"
+  },
+  "differences": [
+   {
+    "t": 13.12,
+    "shot": 4,
+    "X": "Close framing on the glowing radio on its cabinet beside a window, with a red rounded shape (cropped, likely the figure's back or a stool) in the left foreground; no character clearly visible",
+    "Y": "Wider framing from a different angle: red-robed figure standing at a writing desk (paper, inkwell, candle) with bookshelf behind, radio on its cabinet to the right"
+   },
+   {
+    "t": 13.88,
+    "shot": 4,
+    "X": "Same static framing of radio and red shape; nothing changes",
+    "Y": "Figure at desk, still, radio glowing at right"
+   },
+   {
+    "t": 14.62,
+    "shot": 4,
+    "X": "Same static framing; no visible action",
+    "Y": "Figure extends an arm out toward the radio, a visible gesture linking the person to the device"
+   },
+   {
+    "t": 15.38,
+    "shot": 4,
+    "X": "Same static framing; no visible action",
+    "Y": "Figure's arm lowered again, back at the desk"
+   }
+  ],
+  "reasons": "All shots other than shot 4 (13.1-15.4 s) look identical. In X, shot 4 is a fourth near-static look at the radio, which repeats shots 2 and 5 and shows no agent. In Y, shot 4 puts the figure and the radio in one frame, and the figure reaches toward the radio. That suggests the person interacts with or reacts to the device just before the ceiling ring/light appears in shot 5, which makes the cause clearer and breaks up the radio-only repetition. Shot timing is the same in both, and the mood (dark room brightening to warm light) is the same."
+ },
+ "cost": {
+  "tokens": 81880,
+  "tool_uses": 5,
+  "seconds": 15.2
+ }
+}

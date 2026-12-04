@@ -1,0 +1,30 @@
+[
+ {
+  "job": "h10e65a505db4c5d0",
+  "model": "opus",
+  "labels": {
+   "R1": "j17bbe1f4e0113a14",
+   "R2": "j37859751563046ac",
+   "R3": "j24cbc4fc1e47880d",
+   "R4": "j95f1d8c825c2f0db",
+   "R5": "j39e112f1ed2235bc",
+   "R6": "j25b00e3e9e3efd26"
+  },
+  "out": "/tmp/obs-out/h10e65a505db4c5d0.json",
+  "prompt_file": "/tmp/obs-jobs/h10e65a505db4c5d0.txt"
+ },
+ {
+  "job": "h0324a78ffad3f313",
+  "model": "sonnet",
+  "labels": {
+   "R1": "j25b00e3e9e3efd26",
+   "R2": "j17bbe1f4e0113a14",
+   "R3": "j37859751563046ac",
+   "R4": "j39e112f1ed2235bc",
+   "R5": "j24cbc4fc1e47880d",
+   "R6": "j95f1d8c825c2f0db"
+  },
+  "out": "/tmp/obs-out/h0324a78ffad3f313.json",
+  "prompt_file": "/tmp/obs-jobs/h0324a78ffad3f313.txt"
+ }
+]

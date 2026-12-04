@@ -1,0 +1,88 @@
+[
+ {
+  "shot": 1,
+  "name": "night-reveal",
+  "move": "reveal",
+  "T0": 0,
+  "T1": 4.241,
+  "lens": 28,
+  "events": []
+ },
+ {
+  "shot": 2,
+  "name": "to-the-bench",
+  "move": "track",
+  "T0": 4.241,
+  "T1": 6.241,
+  "lens": 30,
+  "events": [
+   "MOVE leonardo",
+   "LIGHT"
+  ]
+ },
+ {
+  "shot": 3,
+  "name": "first-parts",
+  "move": "orbit",
+  "T0": 6.241,
+  "T1": 10.241,
+  "lens": 32,
+  "events": [
+   "BUILD",
+   "SET leonardo reach",
+   "SET bench spin",
+   "SET ornithopter build"
+  ]
+ },
+ {
+  "shot": 4,
+  "name": "gears",
+  "move": "inspect",
+  "T0": 10.241,
+  "T1": 14.241,
+  "lens": 45,
+  "events": [
+   "SET ornithopter build",
+   "SET bench spin"
+  ]
+ },
+ {
+  "shot": 5,
+  "name": "machine-whole",
+  "move": "orbit",
+  "T0": 14.241,
+  "T1": 18.241,
+  "lens": 28,
+  "events": [
+   "SET ornithopter build",
+   "SET bench spin"
+  ]
+ },
+ {
+  "shot": 6,
+  "name": "lift-off",
+  "move": "crane",
+  "T0": 18.241,
+  "T1": 22.241,
+  "lens": 26,
+  "events": [
+   "SET radio glow+on_air",
+   "LIGHT",
+   "MOVE ornithopter",
+   "SET leonardo reach",
+   "SET ornithopter flap"
+  ]
+ },
+ {
+  "shot": 7,
+  "name": "the-room-now",
+  "move": "establish",
+  "T0": 22.241,
+  "T1": 25,
+  "lens": 22,
+  "events": [
+   "SET leonardo reach",
+   "SET ornithopter flap"
+  ]
+ }
+]

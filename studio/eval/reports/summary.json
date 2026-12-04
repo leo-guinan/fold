@@ -104,7 +104,7 @@
     }
    },
    "eval": {
-    "jobs": 3,
+    "jobs": 6,
     "tokens": 263410,
     "agent_seconds": 177.5
    },
@@ -214,7 +214,7 @@
     }
    },
    "eval": {
-    "jobs": 1,
+    "jobs": 2,
     "tokens": 88154,
     "agent_seconds": 63.1
    },
@@ -324,7 +324,7 @@
     }
    },
    "eval": {
-    "jobs": 1,
+    "jobs": 2,
     "tokens": 87891,
     "agent_seconds": 60.9
    },
@@ -434,7 +434,7 @@
     }
    },
    "eval": {
-    "jobs": 2,
+    "jobs": 4,
     "tokens": 176870,
     "agent_seconds": 117.2
    },
@@ -544,7 +544,7 @@
     }
    },
    "eval": {
-    "jobs": 1,
+    "jobs": 2,
     "tokens": 88814,
     "agent_seconds": 67.9
    },
@@ -886,14 +886,14 @@
  "economics": {
   "technical_seconds": 34.74,
   "observers": {
-   "jobs": 17,
-   "tokens": 1511382,
-   "agent_seconds": 1128.5
+   "jobs": 37,
+   "tokens": 1775782,
+   "agent_seconds": 1314.6
   },
   "graders": {
-   "jobs": 4,
-   "tokens": 438037,
-   "seconds": 338.0,
+   "jobs": 6,
+   "tokens": 633809,
+   "seconds": 459.9,
    "per_job": {
     "g3f77aa106bf063f8": {
      "model": "opus",
@@ -914,6 +914,16 @@
      "model": "sonnet",
      "tokens": 100568,
      "seconds": 40.5
+    },
+    "h10e65a505db4c5d0": {
+     "model": "opus",
+     "tokens": 98327,
+     "seconds": 69.9
+    },
+    "h0324a78ffad3f313": {
+     "model": "sonnet",
+     "tokens": 97445,
+     "seconds": 52.0
     }
    }
   },
@@ -925,5 +935,55 @@
    "the-ornithopter lowpoly/preview": 334.8
   }
  },
- "findings": 154
+ "findings": 228,
+ "techniques": {
+  "inspect": {
+   "shots": 3,
+   "praised": 3,
+   "criticised": 10,
+   "s_per_frame": 3.94
+  },
+  "hold": {
+   "shots": 1,
+   "praised": 0,
+   "criticised": 2,
+   "s_per_frame": 3.72
+  },
+  "establish": {
+   "shots": 3,
+   "praised": 9,
+   "criticised": 9,
+   "s_per_frame": 3.93
+  },
+  "dolly": {
+   "shots": 4,
+   "praised": 7,
+   "criticised": 12,
+   "s_per_frame": 3.92
+  },
+  "crane": {
+   "shots": 3,
+   "praised": 11,
+   "criticised": 9,
+   "s_per_frame": 4.04
+  },
+  "orbit": {
+   "shots": 2,
+   "praised": 0,
+   "criticised": 5,
+   "s_per_frame": 3.87
+  },
+  "reveal": {
+   "shots": 1,
+   "praised": 0,
+   "criticised": 2,
+   "s_per_frame": 4.12
+  },
+  "overShoulder": {
+   "shots": 1,
+   "praised": 0,
+   "criticised": 5,
+   "s_per_frame": 4.1
+  }
+ }
 }

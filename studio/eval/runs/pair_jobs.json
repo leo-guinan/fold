@@ -1,0 +1,74 @@
+[
+ {
+  "job": "k83e4da6f28b5cdd3",
+  "pair": "improvement",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FLr1-lowpoly-shots",
+  "staged": "/tmp/obs/qc97e0edf08",
+  "original_is": "X",
+  "out": "/tmp/obs-out/k83e4da6f28b5cdd3.json",
+  "prompt_file": "/tmp/obs-jobs/k83e4da6f28b5cdd3.txt",
+  "cached": false
+ },
+ {
+  "job": "ke8b348b5506e88e4",
+  "pair": "improvement",
+  "order": "BA",
+  "X": "FLr1-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/q502d047393",
+  "original_is": "Y",
+  "out": "/tmp/obs-out/ke8b348b5506e88e4.json",
+  "prompt_file": "/tmp/obs-jobs/ke8b348b5506e88e4.txt",
+  "cached": false
+ },
+ {
+  "job": "k6b07fcd1481ed3f6",
+  "pair": "regression",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-ctl-missing",
+  "staged": "/tmp/obs/qc8a4f66d91",
+  "original_is": "X",
+  "out": "/tmp/obs-out/k6b07fcd1481ed3f6.json",
+  "prompt_file": "/tmp/obs-jobs/k6b07fcd1481ed3f6.txt",
+  "cached": false
+ },
+ {
+  "job": "kc2bf47d442789878",
+  "pair": "regression",
+  "order": "BA",
+  "X": "FL-ctl-missing",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/qa74b011958",
+  "original_is": "Y",
+  "out": "/tmp/obs-out/kc2bf47d442789878.json",
+  "prompt_file": "/tmp/obs-jobs/kc2bf47d442789878.txt",
+  "cached": false
+ },
+ {
+  "job": "k021c796deb24357f",
+  "pair": "null",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/qb850d50bfa",
+  "original_is": "X",
+  "out": "/tmp/obs-out/k021c796deb24357f.json",
+  "prompt_file": "/tmp/obs-jobs/k021c796deb24357f.txt",
+  "cached": false
+ },
+ {
+  "job": "k09c7883097f8e260",
+  "pair": "null",
+  "order": "BA",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/q12bc94a0c4",
+  "original_is": "X",
+  "out": "/tmp/obs-out/k09c7883097f8e260.json",
+  "prompt_file": "/tmp/obs-jobs/k09c7883097f8e260.txt",
+  "cached": false
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "id": "improvement-r1", "registered": "2026-12-04T19:06:18Z", "registered_before_results": true,
+ "question": "Can the evaluators tell a real improvement from a regression and from no change?",
+ "revision": "first-light-r1: shot 4 (12.99–15.49 s) re-boarded. Leonardo turns to the radio and reaches for it; a side-on two-shot holds him and the radio together. Nothing else changes (shots 1–3, 5, 6 are cache hits of the original).",
+ "evidence_that_motivated_it": "evaluation v0.1: 6 of 13 First Light observers said shot 4 repeats the radio with no new information; 8 scored causal clarity ≤ 2 ('the figure never visibly does anything').",
+ "conditions": {
+  "absolute": "3 fresh blind-visual observers (spec v0.1, Opus ×2, Sonnet ×1) on first-light-r1 shot sheets, compared with the 3 existing observers of the original (cache hits, same spec, same models).",
+  "pairwise": "a judge sees two versions (X, Y) of the same film and says which communicates what happens and why better, or that there's no meaningful difference. Three pairs, each in both orders: improvement (original vs r1), regression (original vs the 'missing shots' control), null (original vs an identical copy of the original)."
+ },
+ "success_criteria": {
+  "pairwise_improvement": "r1 preferred over the original in both orders",
+  "pairwise_regression": "original preferred over the 'missing' control in both orders",
+  "pairwise_null": "no consistent preference: 'no meaningful difference' in both orders, or opposite preferences in the two orders",
+  "absolute_shot4": "fewer r1 observers than original observers raise a shot-4 weakness (no new information / repetition / unclear) — original baseline counted from the 3 matched runs",
+  "absolute_causal": "mean causal_clarity for r1 ≥ original + 0.5 (on 0–5)",
+  "graded": "graded story retained for r1 ≥ original (blind grader, mixed and shuffled with the original's reconstructions)"
+ },
+ "what_a_failure_would_mean": "If the null pair produces a consistent preference, or the regression pair isn't detected, the pairwise judge can't be trusted to steer revisions. If only the absolute measures move, the improvement may be real but small relative to evaluator noise."
+}

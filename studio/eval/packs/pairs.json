@@ -1,0 +1,50 @@
+{
+ "qc97e0edf08": {
+  "pair": "improvement",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FLr1-lowpoly-shots",
+  "staged": "/tmp/obs/qc97e0edf08",
+  "original_is": "X"
+ },
+ "q502d047393": {
+  "pair": "improvement",
+  "order": "BA",
+  "X": "FLr1-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/q502d047393",
+  "original_is": "Y"
+ },
+ "qc8a4f66d91": {
+  "pair": "regression",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-ctl-missing",
+  "staged": "/tmp/obs/qc8a4f66d91",
+  "original_is": "X"
+ },
+ "qa74b011958": {
+  "pair": "regression",
+  "order": "BA",
+  "X": "FL-ctl-missing",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/qa74b011958",
+  "original_is": "Y"
+ },
+ "qb850d50bfa": {
+  "pair": "null",
+  "order": "AB",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/qb850d50bfa",
+  "original_is": "X"
+ },
+ "q12bc94a0c4": {
+  "pair": "null",
+  "order": "BA",
+  "X": "FL-lowpoly-shots",
+  "Y": "FL-lowpoly-shots",
+  "staged": "/tmp/obs/q12bc94a0c4",
+  "original_is": "X"
+ }
+}

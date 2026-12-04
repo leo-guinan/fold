@@ -1,0 +1,62 @@
+{
+ "job": "kc2bf47d442789878",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "regression",
+ "kind": "regression",
+ "pair_kind": "regression",
+ "order": "BA",
+ "X": "FL-ctl-missing",
+ "Y": "FL-lowpoly-shots",
+ "original_is": "Y",
+ "answer": {
+  "overall": "Y",
+  "confidence": 0.7,
+  "by_dimension": {
+   "narrative_clarity": "Y",
+   "causal_clarity": "Y",
+   "pacing": "Y",
+   "repetition": "same",
+   "emotional_transmission": "Y"
+  },
+  "differences": [
+   {
+    "t": 5.6,
+    "shot": 2,
+    "X": "Shot 2 cuts straight from the wide room to a static close-up of a table/board with rows of red and green pegs (5.62-7.88 s).",
+    "Y": "Shot 2 is a new push-in on the radio-like cabinet (5.75-10.25 s): at 5.75 s its front panel is dark/unlit, by 7.25 s the panel and dial glow and bulbs on top light up, and the camera moves closer until the glowing cabinet fills the frame at 10.25 s."
+   },
+   {
+    "t": 10.6,
+    "shot": 3,
+    "X": "At this time X is in shot 4, the wide room shot with the red-robed figure at the desk (10.62 s), after a short shot 3 of the glowing cabinet (8.12-10.38 s).",
+    "Y": "The peg-board close-up appears here as shot 3 (10.62-12.88 s), after the cabinet has visibly lit up, so its pegs read as following that event."
+   },
+   {
+    "t": 13.1,
+    "shot": 4,
+    "X": "Shot 3 (8.12-10.38 s) shows the already-lit cabinet beside the red table with no prior view of it switching on.",
+    "Y": "The same framing of the lit cabinet beside the red table appears as shot 4 (13.12-15.38 s), after the switch-on was already shown in shot 2."
+   },
+   {
+    "t": 15.6,
+    "shot": 5,
+    "X": "No equivalent shot; X goes straight to the wide closing shots.",
+    "Y": "New shot 5 (15.62-17.88 s): a low angle up the cabinet's vertical rod/antenna with a glowing ring of light at its top that grows larger and tilts over the frame, suggesting a signal or emission spreading from the device."
+   },
+   {
+    "t": 18.1,
+    "shot": 6,
+    "X": "Closing wide pull-back on the figure, cabinet and gear-covered table runs 10.62-13.33 s; the film ends about 13.3 s.",
+    "Y": "The same closing pull-back is shot 6 (18.12-20.83 s); the film runs about 20.8 s. A ring of light is visible above the cabinet in the early frames (18.12-19.92 s)."
+   }
+  ],
+  "reasons": "Both versions share the opening wide shot (the dark room brightening around the red-robed figure) and end on the same pull-back, and both include the peg-board close-up and the shot of the lit cabinet. Y adds two shots that X lacks: a push-in showing the cabinet switching from dark to glowing, and a shot of a light ring expanding from its antenna. These show the cause (the device turns on and emits something) before its effects, so the order of events and what drives them are easier to read in Y. In X the cabinet is already lit when we first see it close up, and the peg-board shot comes without context. Y's added build-up also gives a clearer rising mood. Neither version has noticeable monotony; the repeated framings are similar in both. I can't see motion or hear audio, so the judgments on pacing and mood are tentative."
+ },
+ "cost": {
+  "tokens": 81754,
+  "tool_uses": 5,
+  "seconds": 20.5
+ }
+}

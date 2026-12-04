@@ -1,0 +1,80 @@
+[
+ {
+  "shot": 1,
+  "name": "dawn-wide",
+  "move": "establish",
+  "T0": 0,
+  "T1": 5.485,
+  "lens": 22,
+  "events": [
+   "SKY",
+   "SET room daylight",
+   "LIGHT"
+  ]
+ },
+ {
+  "shot": 2,
+  "name": "radio-push",
+  "move": "dolly",
+  "T0": 5.485,
+  "T1": 10.489,
+  "lens": 32,
+  "events": [
+   "SET radio glow",
+   "LIGHT",
+   "SKY",
+   "SET room daylight",
+   "SET ledger tally",
+   "SET writing-desk flame"
+  ]
+ },
+ {
+  "shot": 3,
+  "name": "abacus",
+  "move": "inspect",
+  "T0": 10.489,
+  "T1": 12.991,
+  "lens": 42,
+  "events": [
+   "SET ledger tally"
+  ]
+ },
+ {
+  "shot": 4,
+  "name": "leonardo-and-radio",
+  "move": "hold",
+  "T0": 12.991,
+  "T1": 15.493,
+  "lens": 30,
+  "events": [
+   "SET ledger tally",
+   "MOVE leonardo",
+   "SET leonardo reach"
+  ]
+ },
+ {
+  "shot": 5,
+  "name": "antenna-crane",
+  "move": "crane",
+  "T0": 15.493,
+  "T1": 17.994,
+  "lens": 28,
+  "events": [
+   "SET radio on_air",
+   "SET leonardo reach",
+   "SET bench spin"
+  ]
+ },
+ {
+  "shot": 6,
+  "name": "pull-out",
+  "move": "dolly",
+  "T0": 17.994,
+  "T1": 21,
+  "lens": 24,
+  "events": [
+   "SET leonardo reach",
+   "SET bench spin"
+  ]
+ }
+]

@@ -31,6 +31,7 @@ SOURCES = {
     'first-light/lowpoly-draft': {'production': 'first-light', 'look': 'lowpoly', 'tier': 'draft'},
     'first-light/pixel-draft': {'production': 'first-light', 'look': 'pixel', 'tier': 'draft'},
     'first-light/lowpoly-preview': {'production': 'first-light', 'look': 'lowpoly', 'tier': 'preview', 'note': 'rendered before the abacus shot was widened (shot 3 differs from the draft)'},
+    'first-light-r1/lowpoly-draft': {'production': 'first-light-r1', 'look': 'lowpoly', 'tier': 'draft', 'note': 'revision 1: shot 4 re-boarded from evaluation v0.1 evidence'},
     'the-ornithopter/lowpoly-draft': {'production': 'the-ornithopter', 'look': 'lowpoly', 'tier': 'draft'},
     'the-ornithopter/lowpoly-preview': {'production': 'the-ornithopter', 'look': 'lowpoly', 'tier': 'preview'},
 }
@@ -177,10 +178,32 @@ PLAN = [
     {'name': 'FL-ctl-repeat', 'source': 'first-light/lowpoly-draft', 'strategy': 'shots', 'control': 'repeat'},
     {'name': 'FL-lowpoly-av', 'source': 'first-light/lowpoly-draft', 'strategy': 'shots', 'audio': True},
     {'name': 'OR-lowpoly-av', 'source': 'the-ornithopter/lowpoly-draft', 'strategy': 'shots', 'audio': True},
+    {'name': 'FLr1-lowpoly-shots', 'source': 'first-light-r1/lowpoly-draft', 'strategy': 'shots'},
     {'name': 'FL-ctl-desync-av', 'source': 'first-light/lowpoly-draft', 'strategy': 'shots', 'audio': True, 'shift': 0.30, 'control_audio': 'desync+300ms'},
 ]
 
+def pairs():
+    """Pairwise packs for improvement-r1: X/ and Y/ hold two versions' shot sheets, both orders of each pair."""
+    idx = json.load(open(os.path.join(HERE, 'packs', 'index.json'))); by = {v['name']: (k, v) for k, v in idx.items()}
+    P = {'improvement': ('FL-lowpoly-shots', 'FLr1-lowpoly-shots'), 'regression': ('FL-lowpoly-shots', 'FL-ctl-missing'), 'null': ('FL-lowpoly-shots', 'FL-lowpoly-shots')}
+    out = {}
+    for kind, (a, b) in P.items():
+        for order in ('AB', 'BA'):
+            x, y = (a, b) if order == 'AB' else (b, a)
+            key = hashlib.sha256(f'pair:{kind}:{order}:{by[x][0]}:{by[y][0]}'.encode()).hexdigest()[:10]
+            d = os.path.join(STAGE, 'q' + key); shutil.rmtree(d, ignore_errors=True)
+            for lab, name in (('X', x), ('Y', y)):
+                os.makedirs(os.path.join(d, lab))
+                for f in by[name][1]['files']:
+                    if f.startswith('sheet_'): shutil.copy(os.path.join(by[name][1]['staged'], f), os.path.join(d, lab, f))
+            open(os.path.join(d, 'README.txt'), 'w').write('Two versions, X and Y, of the same short animated film (about 21 s, 24 fps). Each folder holds sheets of still frames, each labelled with its time in seconds and its shot number. No audio.\n')
+            out['q' + key] = {'pair': kind, 'order': order, 'X': x, 'Y': y, 'staged': d, 'original_is': 'X' if x == a else 'Y'}
+    json.dump(out, open(os.path.join(HERE, 'packs', 'pairs.json'), 'w'), indent=1)
+    for k, v in out.items(): print(k, v['pair'], v['order'])
+
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['pairs']: pairs()
     if sys.argv[1:2] == ['build']:
         idx = build(PLAN); os.makedirs(os.path.join(HERE, 'packs'), exist_ok=True)
         json.dump(idx, open(os.path.join(HERE, 'packs', 'index.json'), 'w'), indent=1)

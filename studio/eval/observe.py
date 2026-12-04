@@ -22,6 +22,8 @@ PLAN = [(n, 'blind-visual', 'opus', 1) for n in ['FL-lowpoly-shots', 'FL-lowpoly
                                                 'OR-lowpoly-shots', 'OR-preview-shots', 'FL-ctl-dark', 'FL-ctl-shuffle', 'FL-ctl-missing', 'FL-ctl-repeat']]
 PLAN += [('FL-lowpoly-shots', 'blind-visual', 'opus', 2), ('FL-lowpoly-shots', 'blind-visual', 'sonnet', 1), ('OR-lowpoly-shots', 'blind-visual', 'sonnet', 1)]
 PLAN += [(n, 'blind-av', 'opus', 1) for n in ['FL-lowpoly-av', 'OR-lowpoly-av', 'FL-ctl-desync-av']]
+# experiment improvement-r1: the revision under the same spec and models as the original's three runs
+PLAN += [('FLr1-lowpoly-shots', 'blind-visual', 'opus', 1), ('FLr1-lowpoly-shots', 'blind-visual', 'opus', 2), ('FLr1-lowpoly-shots', 'blind-visual', 'sonnet', 1)]
 
 
 def sha(x): return hashlib.sha256(x.encode()).hexdigest()
@@ -82,7 +84,7 @@ def ingest(costs=None):
         except Exception as e: ans = None; problems = [f'not JSON: {e}']
         spec = json.load(open(os.path.join(HERE, 'specs', j['observer'] + '.json')))
         if ans: problems += [f'missing score {d}' for d in spec['dimensions'] if d not in ans.get('scores', {})]
-        rec = {'job': j['job'], 'pack': j['pack'], 'observer': j['observer'], 'model': j['model'], 'replicate': j['replicate'], 'dims': j['dims'],
+        rec = {'job': j['job'], 'observer_spec': f"fold-eval/{j['observer']}@0.1", 'pack': j['pack'], 'observer': j['observer'], 'model': j['model'], 'replicate': j['replicate'], 'dims': j['dims'],
                'ingested': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'schema_problems': problems, 'cost': costs.get(j['job']), 'answer': ans, 'raw_text': None if ans else txt}
         json.dump(rec, open(raw, 'w'), indent=1); done += 1
         c = costs.get(j['job']) or {}
@@ -94,5 +96,89 @@ def ingest(costs=None):
     print(f'ingested {done}')
 
 
+def pairs_prepare():
+    spec = json.load(open(os.path.join(HERE, 'specs', 'pairwise.json'))); P = json.load(open(os.path.join(HERE, 'packs', 'pairs.json')))
+    dims = '\n'.join(f"- {d}: {DIM[d]['question']}" for d in spec['dimensions']); jobs = []
+    for qid, q in P.items():
+        key = 'k' + sha(json.dumps({'spec': spec['id'] + '@' + spec['version'], 'pack': qid, 'model': 'opus'}, sort_keys=True))[:16]
+        out = os.path.join(OUT, key + '.json')
+        prompt = f"""You are an independent judge comparing two versions, X and Y, of the same short animated film. You have NOT been told what the film is about or how the versions were made, and you must not try to find out.
+
+RULES
+- Read ONLY the files in {q['staged']}/ (README.txt, X/sheet_*.png and Y/sheet_*.png). Open each image with the Read tool.
+- Do not list, open or search any other file or folder, and do not use web search.
+- Each sheet holds still frames labelled with time in seconds and shot number. You cannot see motion and have no audio.
+- The versions may differ a lot, a little, or not at all. Report only differences you can actually see; if you see none, say so.
+
+DECIDE
+1. Which version better communicates what happens and why: "X", "Y", or "no meaningful difference".
+2. For each dimension: "X", "Y" or "same".
+{dims}
+3. List every concrete difference you see, each with a timestamp and shot, what X shows and what Y shows.
+
+OUTPUT: write ONE JSON object to {out} with the Write tool:
+{{"overall": "X|Y|no meaningful difference", "confidence": 0-1, "by_dimension": {{"<dimension>": "X|Y|same"}}, "differences": [{{"t": number, "shot": number, "X": "...", "Y": "..."}}], "reasons": "..."}}
+After writing the file, reply only: done"""
+        pf = f'/tmp/obs-jobs/{key}.txt'; open(pf, 'w').write(prompt)
+        jobs.append({'job': key, 'pair': qid, **q, 'out': out, 'prompt_file': pf, 'cached': os.path.exists(os.path.join(HERE, 'runs', 'raw', key + '.json'))})
+    json.dump(jobs, open(os.path.join(HERE, 'runs', 'pair_jobs.json'), 'w'), indent=1)
+    for j in jobs: print(j['job'], j['pair'], j['order'])
+
+
+def provenance():
+    """One `evaluation-artifact` ledger line per evaluation (observer or grader job), written once: what was
+    evaluated (production version, asset versions, render configuration), by what (evaluator, rubric and model),
+    how (observation strategy), at what cost, from cache or not, where the evidence is, and how uncertain."""
+    import glob, statistics
+    done_f = os.path.join(HERE, 'runs', 'provenance_recorded.json')
+    done = set(json.load(open(done_f))) if os.path.exists(done_f) else set()
+    ledger = os.path.join(STUDIO, 'ledger.jsonl'); costs = {}
+    for f in ('agent_costs.json', 'grader_costs.json'):
+        pth = os.path.join(HERE, 'runs', f)
+        if os.path.exists(pth):
+            c = json.load(open(pth)); costs.update(c.get('per_job', c))
+    assets = {}
+    for kind in os.listdir(os.path.join(STUDIO, 'assets')):
+        for f in os.listdir(os.path.join(STUDIO, 'assets', kind)):
+            a = json.load(open(os.path.join(STUDIO, 'assets', kind, f))); assets[a['id']] = a['version']
+    def prod_version(prod):
+        sp = os.path.join(STUDIO, 'out', prod, 'spec.json')
+        spec = json.load(open(sp)); used = sorted({n['asset'] for n in spec['nodes'].values()})
+        return sha(open(sp).read())[:16], {a: assets.get(a) for a in used}
+    n = 0
+    for f in sorted(glob.glob(os.path.join(HERE, 'runs', 'raw', '*.json'))):
+        r = json.load(open(f)); job = r['job']
+        if job in done: continue
+        if job.startswith('j'):
+            P = PACKS[r['pack']]; prod = P['production']
+            run = json.load(open(os.path.join(STUDIO, 'out', prod, f"{P['look']}-{P['tier']}", 'run.json')))
+            pv, av = prod_version(prod)
+            conf = [v.get('confidence') for v in (r['answer'] or {}).get('scores', {}).values() if isinstance(v.get('confidence'), (int, float))]
+            entry = {'kind': 'evaluation-artifact', 'job': job, 'production': prod, 'production_version': pv, 'asset_versions': av,
+                     'render': {'look': P['look'], 'tier': P['tier'], 'shot_keys': [x['key'] for x in run['shots']]},
+                     'evaluator': f"fold-eval/{r['observer']}@0.1", 'rubric': 'fold-studio-rubric@0.1', 'dimension_versions': r['dims'], 'model': r['model'], 'replicate': r['replicate'],
+                     'strategy': P['strategy'], 'control': P.get('control') or P.get('control_audio'), 'information': {'available': P['available'], 'unavailable': P['unavailable'], 'frames_shown': P['frames_shown']},
+                     'inference': costs.get(job), 'cache': 'miss', 'evidence': os.path.relpath(f, STUDIO),
+                     'uncertainty': {'observer_mean_confidence': round(statistics.mean(conf), 3) if conf else None, 'replicates_of_this_config': None, 'note': 'single observer; see reports/summary.json for spread across replicates'}}
+        else:
+            entry = {'kind': 'evaluation-artifact', 'job': job, 'evaluator': 'fold-eval/intent-aware@0.1', 'model': r.get('model'), 'reconstructions': len(r.get('labels', {})),
+                     'inference': costs.get(job), 'cache': 'miss', 'evidence': os.path.relpath(f, STUDIO), 'uncertainty': {'note': 'agreement with the other model\'s grader is in runs/metrics.json'}}
+        entry['ts'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+        open(ledger, 'a').write(json.dumps(entry) + '\n'); done.add(job); n += 1
+    json.dump(sorted(done), open(done_f, 'w'))
+    print(f'provenance recorded for {n} evaluations')
+
+
+def record_hits():
+    """Ledger lines for jobs answered from the cache in this plan (work avoided)."""
+    jobs = json.load(open(os.path.join(HERE, 'runs', 'jobs.json'))); costs = json.load(open(os.path.join(HERE, 'runs', 'agent_costs.json')))
+    with open(os.path.join(STUDIO, 'ledger.jsonl'), 'a') as f:
+        for j in jobs:
+            if j['cached']:
+                c = costs.get(j['job'], {})
+                f.write(json.dumps({'ts': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'kind': 'evaluate-model', 'job': j['job'], 'observer': j['observer'], 'model': j['model'],
+                                    'production': PACKS[j['pack']]['production'], 'cache': 'hit', 'avoided_tokens': c.get('tokens'), 'avoided_s': c.get('seconds')}) + '\n')
+
+
 if __name__ == '__main__':
-    {'prepare': prepare, 'ingest': ingest}[sys.argv[1]]()
+    {'prepare': prepare, 'ingest': ingest, 'provenance': provenance, 'hits': record_hits, 'pairs': pairs_prepare}[sys.argv[1]]()

@@ -1,0 +1,38 @@
+{
+ "id": "fold-eval/pairwise",
+ "version": "0.1",
+ "observer": "pairwise-blind",
+ "rubric": "fold-studio-rubric@0.1",
+ "inputs": [
+  "two versions X and Y of the same film as shot sheets (timestamped stills)"
+ ],
+ "withheld": [
+  "title",
+  "intent",
+  "which version is original, revised, or defective",
+  "that one pair may be identical",
+  "audio",
+  "cost",
+  "renderer"
+ ],
+ "dimensions": [
+  "narrative_clarity",
+  "causal_clarity",
+  "pacing",
+  "repetition",
+  "emotional_transmission"
+ ],
+ "task": "Say which version better communicates what happens and why, or that there is no meaningful difference; per dimension X | Y | same; list every concrete difference with timestamps.",
+ "model": {
+  "runner": "claude-code-subagent",
+  "default_model": "claude-opus-5-5"
+ },
+ "budget": {
+  "max_images": 12,
+  "max_wall_s": 900
+ },
+ "limitations": [
+  "Stills only: differences in motion are invisible.",
+  "A judge may invent differences; the null pair measures that."
+ ]
+}

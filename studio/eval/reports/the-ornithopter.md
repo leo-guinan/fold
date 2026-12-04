@@ -53,6 +53,37 @@ Persistence between productions: ✓ The Ornithopter starts with First Light's a
 
 [model, from audio features, not listening] music_sync 4 — Shot changes (shot 2 by 4.33, shot 3 by 6.42, shot 4 by 10.42, shot 5 by 14.42, shot 6 by 18.42, shot 7 by 22.38) all fall just after downbeats at 4.24, 6.24, 10.24, 14.24, 18.24, ; emotional_av_alignment 3 — Sparse pad/hats intro matches quiet study; drums entering at 6.2 s match the build; lead and snare at 18.2 s coincide with the lift and warmer light. Alignment is inferred from fea; music_interpretation 3 — Sections map to story stages (intro=study, groove=build, lead=flight), which is some interpretation, but no shot shows a visual idea tied to a musical feature beyond structure.
 
+## Cinematic quality [model]
+
+lowpoly/draft, 2 observers. Mean (sd); camera movement could not be judged from stills (unavailable for every observer).
+
+| Dimension | Score | Best evidence | Suggested improvement |
+|---|---|---|---|
+| composition | 3 (0.0) | 2.75 s, 12.83 s, 24.0 s | Center the key subject in shots 1 and 3 and avoid cropping at the ceiling in shot 6. |
+| subject_visibility | 2.5 (0.5) | 0.21 s, 6.42 s, 16.83 s | Raise fill light on the sticks and structure and enlarge the rotor in the final shot. |
+| camera_framing | 3 (0.0) | 10.42 s, 14.42 s, 22.38 s | Use a clearer medium shot for the sticks and a wider view as the object rises. |
+| lighting | 3.5 (0.5) | 10.42 s, 20.83 s, 24.0 s | Light the sticks and rising structure so the main action reads. |
+| color_coherence | 4 (0.0) | 0.21 s, 10.42 s, 24.0 s | Give the structure an accent tone to distinguish it from the dark room. |
+| readability | 3 (0.0) | 10.42 s, 12.83 s, 22.38 s | Add a distinct silhouette or detail to the rotor object. |
+| visual_hierarchy | 3 (0.0) | 5.54 s, 10.42 s, 24.0 s | Use a rim light on the key object in dark shots. |
+| stylistic_consistency | 4 (0.0) | 0.21 s, 10.42 s, 24.83 s | None needed. |
+| shot_transitions | 3 (0.0) | 4.0 s, 4.33 s, 10.04 s | Match the camera direction or carry an object across the cut. |
+
+## Predicted engagement [model: a prediction, not a retention measurement]
+
+Strongest moments by shot (observers naming it): shot 4 gears (3), shot 6 lift-off (3), shot 7 the-room-now (1).
+
+Weakest moments by shot: shot 3 first-parts (3), shot 6 lift-off (2), shot 1 night-reveal (2), shot 7 the-room-now (1), shot 5 machine-whole (1).
+
+Where attention may decline: 11.62 s Held gear close-up with little change.; 14.42 s Wide dark view with unclear structure; the shift into a new object is hard to follow.; 2.75 s Static standing figure for several seconds.; 11.62 s Gear close-up runs about 4 s with unclear purpose..
+
+## World coherence
+
+- [measured] Object permanence: every appearance or disappearance has a cause in the log; deliberate changes: ornithopter at 6.25 s (BUILD).
+- [model] world_coherence 3 (n=2).
+
+- [measured] Persistence: ✓ The Ornithopter starts with First Light's abacus count (0.8); ✓ The ornithopter is in the canon after its production
+
 ## Improvement opportunities (closed-loop ready)
 
 Grouped by shot and likely responsible component (a keyword heuristic, to be confirmed). Findings without a timestamp are kept in findings.jsonl as unlocated and left out here. The number of independent observers who raised it is a rough signal of how robust the finding is.
@@ -69,16 +100,16 @@ Grouped by shot and likely responsible component (a keyword heuristic, to be con
 
 Whole-production weaknesses (dimension scored ≤ 2 by an observer):
 
-- **causal_clarity** (4 observers): Gears, sticks, paper and the lifted structure appear or move without a visible agent or mechanism; the figure is mostly passive-looking. → Show a gear turning to drive the structure, or the figure releasing or winding it
-- **pacing** (3 observers): Shot 4 holds about 4 s on a nearly static image and shot 1 about 4 s with little change; shots 5-6 each pack large changes into about 4 s. Uneven. → Shorten the gear hold and give the lift more time.
-- **narrative_clarity** (1 observers): Setting, figure, gears and a rising rotor-like object are readable, but how they relate (who does what, why) has to be reconstructed. → Show the figure's hands acting on the sticks and gears, and keep one object continuo
-- **subject_visibility** (1 observers): Subject clear in the gear shot and parts of shots 2 and 7, but dark and small or cropped in shots 1, 3, 5, 6. → Raise fill light on the sticks and structure and enlarge the rotor in the final shot.
-- **emotional_transmission** (1 observers): A calm, quiet mood with a mild lift at the machine's rise; the figure shows no visible expression or reaction, so the arc is weak. → Show the figure's reaction (looking up, stepping back) and use light or framing to mark
+- **causal_clarity** (4 observers): Gears, sticks, paper and the lifted structure appear or move without a visible agent or mechanism; the figure is mostly passive-looking.
+- **pacing** (3 observers): Shot 4 holds about 4 s on a nearly static image and shot 1 about 4 s with little change; shots 5-6 each pack large changes into about 4 s. Uneven.
+- **narrative_clarity** (1 observers): Setting, figure, gears and a rising rotor-like object are readable, but how they relate (who does what, why) has to be reconstructed.
+- **subject_visibility** (1 observers): Subject clear in the gear shot and parts of shots 2 and 7, but dark and small or cropped in shots 1, 3, 5, 6.
+- **emotional_transmission** (1 observers): A calm, quiet mood with a mild lift at the machine's rise; the figure shows no visible expression or reaction, so the arc is weak.
 
 ## Computational cost
 
-- lowpoly/draft: render 2395 s; evaluation 176,870 tokens over 2 observer runs
-- lowpoly/preview: render 335 s; evaluation 88,814 tokens over 1 observer runs
+- lowpoly/draft: render 2395 s; evaluation 176,870 tokens over 4 observer runs
+- lowpoly/preview: render 335 s; evaluation 88,814 tokens over 2 observer runs
 
 ## Reliability and limitations
 

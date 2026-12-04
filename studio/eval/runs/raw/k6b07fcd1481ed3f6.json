@@ -1,0 +1,62 @@
+{
+ "job": "k6b07fcd1481ed3f6",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "regression",
+ "kind": "regression",
+ "pair_kind": "regression",
+ "order": "AB",
+ "X": "FL-lowpoly-shots",
+ "Y": "FL-ctl-missing",
+ "original_is": "X",
+ "answer": {
+  "overall": "X",
+  "confidence": 0.72,
+  "by_dimension": {
+   "narrative_clarity": "X",
+   "causal_clarity": "X",
+   "pacing": "same",
+   "repetition": "same",
+   "emotional_transmission": "X"
+  },
+  "differences": [
+   {
+    "t": 5.75,
+    "shot": 2,
+    "X": "Shot 2 is a slow push-in on the radio set (5.75-10.25 s): it starts dim and brown and becomes bright, with the tubes on top glowing and the dial and screen lit, so we see the radio power up",
+    "Y": "No radio close-up. Shot 2 (5.62-7.88 s) cuts straight from the room wide shot to the table and the panel of red/green lights (X's shot 3)"
+   },
+   {
+    "t": 10.62,
+    "shot": 3,
+    "X": "The table and light-panel shot comes after the radio powers up (10.62-12.88 s)",
+    "Y": "The same table and light-panel shot comes earlier, as shot 2 (5.62-7.88 s), before we have seen the radio come on"
+   },
+   {
+    "t": 13.12,
+    "shot": 4,
+    "X": "Radio beside a red round table, already lit (13.12-15.38 s)",
+    "Y": "Same framing as shot 3 (8.12-10.38 s), radio already lit with no earlier shot showing it turn on"
+   },
+   {
+    "t": 15.62,
+    "shot": 5,
+    "X": "Shot 5 (15.62-17.88 s): a glowing ring of light rises from the antenna and grows above it as the camera tilts up, showing a signal or emission leaving the radio",
+    "Y": "No such shot. Only a faint ring above the antenna can be seen in the background of the final wide shot (10.62 s)"
+   },
+   {
+    "t": 18.12,
+    "shot": 6,
+    "X": "The final pull-back from the red-robed figure at the desk to the full room starts at 18.12 s and ends at 20.83 s",
+    "Y": "The same pull-back is shot 4, from 10.62 s to 13.33 s. Y's sheet ends at about 13.3 s, roughly 7.5 s shorter than X"
+   }
+  ],
+  "reasons": "Shot 1 is the same in both versions (the room goes from dark to lit) and so is the ending pull-back. X adds two beats that Y does not have: a push-in where the radio visibly comes alive (tubes and dial light up) and a shot of a ring of light spreading from its antenna. Those shots show what the radio does and the order it happens in. Y reaches the radio when it is already on and shows the ring only faintly in the background. Y is tighter, but X's long push-in earns its time, so I judge pacing a draw. Neither version has monotonous repetition. Moving from dim to warm and glowing, X's arc reads more clearly."
+ },
+ "cost": {
+  "tokens": 81792,
+  "tool_uses": 5,
+  "seconds": 20.2
+ }
+}

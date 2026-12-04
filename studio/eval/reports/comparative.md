@@ -62,6 +62,17 @@ No model in this environment can watch video or hear audio, so full audiovisual 
 
 Token counts are nearly constant across strategies (≈ 86–92k): most of each run is the observer's fixed context and instructions, not the images. Cheaper packs barely save inference here; they matter more when many productions are batched per observer.
 
+## Cheapest sufficient observation, by evaluation
+
+| Evaluation | Cheapest input that is sufficient | Evidence | Insufficient |
+|---|---|---|---|
+| Narrative (events, order) | event-aligned frames (20) or shot sheets (24) | both retained 0.55 of the story; sparse (12) retained 0.45 [graded] | sparse frames: missed events between samples |
+| Causes | shot sheets | shots 0.50 vs events 0.25 and sparse 0.25 [graded]: seeing each shot's before and after matters | event frames, sparse frames |
+| Exposure, repetition, edit vs spec, permanence | every frame as 48×27 thumbnails, in code | all controls caught, 35 s CPU for 10 conditions [measured] | any model (slower, and missed shuffle/missing) |
+| Sync to the music | every frame + onset times, in code; relative to a reference render | caught a 300 ms shift (−292 ms) [measured] | stills + audio features to a model (music_sync 4 → 3, weak); absolute thresholds alone (passed the desync) |
+| Camera movement, motion quality | video | — | stills: every observer said unavailable |
+| Musical feeling, timbre, emotional fit to sound | audio a model can hear | — | not available in this environment |
+
 ## Controlled defects: do the evaluators notice?
 
 Technical column lists only checks that pass on the reference render and fail on the defective one.
@@ -81,10 +92,18 @@ Technical column lists only checks that pass on the reference render and fail on
 - Presentation order was randomised per grader; observers never saw other runs' scores; renderer identity and cost were hidden.
 - Observers were *instructed* to read only their pack; that isolation was not enforced.
 
+## Improvement vs regression (experiment improvement-r1)
+
+Shot 4 of First Light was re-boarded from this evaluation's evidence and re-rendered (shot 4 only; 5 shots from cache). Criteria were registered before results. See [../experiments/improvement-r1.result.md](../experiments/improvement-r1.result.md).
+
+- Pairwise judges: improvement preferred in both orders; regression rejected in both orders; identical copies judged identical. **Discrimination established for comparison.**
+- Independent scoring (n = 3): shot-4 complaints changed from "nothing new" to "gesture ambiguous"; causal clarity unchanged. **Not sensitive enough to steer by on its own.**
+- Graded story retained 0.52 → 0.56.
+
 ## Cost of evaluating vs rendering
 
 - Technical observer, all 10 conditions: 34.74 s CPU [measured].
-- Model observers: 17 runs, 1,511,382 tokens, 1128 agent-seconds [measured by the runner].
-- Graders: 438,037 tokens over 4 runs.
+- Model observers: 37 runs, 1,775,782 tokens, 1315 agent-seconds [measured by the runner].
+- Graders: 633,809 tokens over 6 runs.
 - Renders evaluated (wall s): first-light lowpoly/draft 1958, first-light pixel/draft 385, first-light lowpoly/preview 175, the-ornithopter lowpoly/draft 2395, the-ornithopter lowpoly/preview 335.
 - Inference cost in dollars and energy is not visible from inside this harness; tokens are recorded instead.

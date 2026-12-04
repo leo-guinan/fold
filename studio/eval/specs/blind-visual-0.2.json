@@ -1,0 +1,93 @@
+{
+ "observer": "blind-visual",
+ "inputs": [
+  "still frames of the rendered picture (strategy-dependent), each labelled with its timestamp",
+  "shot boundaries visible as tile grouping (shot-based strategies only)"
+ ],
+ "withheld": [
+  "title",
+  "script and intent",
+  "scene specification and event log",
+  "audio",
+  "production cost and renderer identity",
+  "any other production"
+ ],
+ "questions": {
+  "what_happened": "Describe, in order, what happens. List each event as a short sentence with the timestamp where you see it.",
+  "important": "Which objects and characters are important, and why?",
+  "what_changed": "What changes over the sequence (state of objects, light, positions)?",
+  "causes": "For each change, what (if anything) visibly causes it? Say 'no visible cause' when none is shown.",
+  "mood": "What mood or emotional trajectory is communicated? Cite frames.",
+  "confusing": "What was confusing or ambiguous?",
+  "attention": "Where is attention directed in each shot?",
+  "strongest": "Strongest moments (timestamps), why, and what technique made them work.",
+  "weakest": "Weakest moments (timestamps), why, and the smallest change that would fix each.",
+  "repetitive": "Any repetitive or monotonous stretches?",
+  "curiosity": "Moments that create curiosity, and moments where attention would likely decline."
+ },
+ "dimensions": [
+  "narrative_clarity",
+  "causal_clarity",
+  "composition",
+  "subject_visibility",
+  "camera_framing",
+  "camera_movement",
+  "lighting",
+  "color_coherence",
+  "readability",
+  "visual_hierarchy",
+  "stylistic_consistency",
+  "shot_transitions",
+  "world_coherence",
+  "emotional_transmission",
+  "pacing",
+  "repetition"
+ ],
+ "id": "fold-eval/blind-visual",
+ "version": "0.2",
+ "rubric": "fold-studio-rubric@0.1",
+ "scale_rule": "Use 'unavailable' (never 0) when the inputs cannot support a judgement, e.g. camera_movement from stills, music_sync without audio.",
+ "evidence_rule": "Every score and every claimed strength or defect cites at least one timestamp or frame label. Literal observations and interpretations are kept apart.",
+ "model": {
+  "runner": "claude-code-subagent",
+  "default_model": "claude-opus-5-5",
+  "alt_model": "claude-sonnet-5-5",
+  "temperature": "runner default (not settable from this harness)"
+ },
+ "budget": {
+  "max_images": 40,
+  "max_wall_s": 900,
+  "note": "token counts are recorded when the runner reports them"
+ },
+ "output_schema": {
+  "type": "object",
+  "required": [
+   "events",
+   "important",
+   "changes",
+   "mood",
+   "confusing",
+   "attention",
+   "engagement",
+   "scores"
+  ],
+  "properties": {
+   "events": "[{t: seconds|null, text, kind: literal|interpretation, confidence}]",
+   "important": "[{thing, why}]",
+   "changes": "[{t, what, cause: string|'no visible cause', cause_confidence}]",
+   "mood": "{trajectory, evidence:[t]}",
+   "confusing": "[{t, what}]",
+   "attention": "[{shot, t, focus}]",
+   "engagement": "{strongest:[{t,why,technique}], weakest:[{t,why,fix}], repetitive:[{t0,t1,why}], curiosity:[{t,why}], attention_decline:[{t,why}]}",
+   "scores": "{<dimension>: {score: 0-5 | 'unavailable', evidence:[t or frame], explanation, confidence: 0-1, limitations, suggested_improvement}}"
+  }
+ },
+ "cache_key": "sha256(spec without version-irrelevant text + versions of the dimensions it uses + pack hash + model)",
+ "limitations": [
+  "Model judgements are predictions, not measured human response.",
+  "Observers are instructed to use only the pack; isolation from the rest of the filesystem is instructed, not enforced."
+ ],
+ "changes_from": {
+  "0.1": "weak moments carry a proposed fix; strong moments name the technique. v0.1 is kept for comparisons with earlier runs (improvement-r1)."
+ }
+}

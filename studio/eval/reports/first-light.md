@@ -52,6 +52,35 @@
 
 [model, from audio features, not listening] music_sync 4 — Every cut (≈5.5, 10.5, 13.0, 15.5, 18.0 s) falls on a downbeat; the drums/bass entry at 5.49 s coincides with the cut to the device, and the lead+snare entry at 15.49 s coincides w; emotional_av_alignment 3 — Soft pad intro aligns with the quiet dawn; the groove entry with the device focus; the fullest section (lead+snare, S3) with the ring climax; the audio drops out at ~20.5 s as the ; music_interpretation 3 — Structure is interpreted: sections map to light-up, device warming, and the ring broadcast; the ring at the lead entry reads as visualising the melody 'going out'. Middle shots mer
 
+## Cinematic quality [model]
+
+lowpoly/draft, 5 observers. Mean (sd); camera movement could not be judged from stills (unavailable for every observer).
+
+| Dimension | Score | Best evidence | Suggested improvement |
+|---|---|---|---|
+| composition | 3 (0.0) | 0.25 s, 10.25 s, 20.83 s | Use framing in shot 5 that keeps the ring and device together and make shot 3 more purposeful. |
+| subject_visibility | 3 (0.0) | 0.25 s, 5.75 s, 15.62 s | Make the figure larger and unclipped; light the key subject. |
+| camera_framing | 3 (0.0) | 0.25 s, 5.75 s, 15.62 s | Justify the tilt and the board close-up. |
+| lighting | 3.4 (0.5) | 0.25 s, 3.54 s, 10.25 s | Add a visible light source for the initial dim state. |
+| color_coherence | 3.8 (0.4) | 3.54 s, 10.25 s, 20.83 s | Keep accents tied to meaning, such as device glow. |
+| readability | 3 (0.0) | 0.25 s, 10.25 s, 10.62 s | Make the board's purpose clear and give the ring more definition. |
+| visual_hierarchy | 3 (0.0) | 5.75 s, 10.25 s, 15.62 s | Use light and scale to lead the eye in wide shots. |
+| stylistic_consistency | 4 (0.0) | 0.25 s, 10.62 s, 15.62 s | None needed. |
+| shot_transitions | 2.2 (0.4) | 5.21 s, 5.75 s, 12.88 s | Add an establishing angle before the board and match direction between shots. |
+
+## Predicted engagement [model: a prediction, not a retention measurement]
+
+Strongest moments by shot (observers naming it): shot 1 dawn-wide (5), shot 2 radio-push (5), shot 5 antenna-crane (5).
+
+Weakest moments by shot: shot 3 abacus (5), shot 4 over-leonardo (5), shot 6 pull-out (3), shot 1 dawn-wide (2).
+
+Where attention may decline: 11.38-12.88 s Static board with no change; 13.88-15.38 s Static device again; 11.38 s Static, low-information shot of the panel.; 14.62 s Box shot repeats without change..
+
+## World coherence
+
+- [measured] Object permanence: every appearance or disappearance has a cause in the log; deliberate changes: none besides effect nodes.
+- [model] world_coherence 3.2 (n=5).
+
 ## Improvement opportunities (closed-loop ready)
 
 Grouped by shot and likely responsible component (a keyword heuristic, to be confirmed). Findings without a timestamp are kept in findings.jsonl as unlocated and left out here. The number of independent observers who raised it is a rough signal of how robust the finding is.
@@ -76,19 +105,19 @@ Grouped by shot and likely responsible component (a keyword heuristic, to be con
 
 Whole-production weaknesses (dimension scored ≤ 2 by an observer):
 
-- **causal_clarity** (8 observers): The lighting change, the device turning on and the ring appear without a shown cause. → Show a hand or switch triggering the device and the ring leaving the antenna.
-- **narrative_clarity** (7 observers): A dark room brightens, the device activates, a ring appears, then a wide view. The overall point and the meaning of the board and ring are unclear. → Show the figure operating the device, and tie the board and the ring t
-- **shot_transitions** (6 observers): Cuts from wide to box are clear, but the cut to shot 3 loses geography (where is the panel?), and shot 5's tilt is disorienting. → Establish the panel's location in a wide shot before cutting to it.
-- **pacing** (5 observers): Shots run about 2.5-5 s; shots 3 and 4 hold static content too long relative to their information. → Trim shots 3 and 4 or add change within them.
-- **emotional_transmission** (3 observers): A gentle, cosy waking mood comes through with a slight lift at the ring, but no character emotion is shown, so the arc is weak/generic. → Show the figure's reaction (look up, pause writing) at the ring's peak.
-- **repetition** (2 observers): The glowing box is shown in three shots with similar framing, and shot 4 adds no change; the opening/closing wide bookend is purposeful. → Make each return to the box show a new stage of its change.
-- **readability** (1 observers): Room, windows, rug, bookshelf and desk read; the box, the dot panel and the ceiling ring are ambiguous. → Add distinguishing detail to the box and panel so they read as specific objects.
+- **causal_clarity** (8 observers): The lighting change, the device turning on and the ring appear without a shown cause.
+- **narrative_clarity** (7 observers): A dark room brightens, the device activates, a ring appears, then a wide view. The overall point and the meaning of the board and ring are unclear.
+- **shot_transitions** (6 observers): Cuts from wide to box are clear, but the cut to shot 3 loses geography (where is the panel?), and shot 5's tilt is disorienting.
+- **pacing** (5 observers): Shots run about 2.5-5 s; shots 3 and 4 hold static content too long relative to their information.
+- **emotional_transmission** (3 observers): A gentle, cosy waking mood comes through with a slight lift at the ring, but no character emotion is shown, so the arc is weak/generic.
+- **repetition** (2 observers): The glowing box is shown in three shots with similar framing, and shot 4 adds no change; the opening/closing wide bookend is purposeful.
+- **readability** (1 observers): Room, windows, rug, bookshelf and desk read; the box, the dot panel and the ceiling ring are ambiguous.
 
 ## Computational cost
 
-- lowpoly/draft: render 1958 s; evaluation 263,410 tokens over 3 observer runs
-- pixel/draft: render 385 s; evaluation 88,154 tokens over 1 observer runs
-- lowpoly/preview: render 175 s; evaluation 87,891 tokens over 1 observer runs
+- lowpoly/draft: render 1958 s; evaluation 263,410 tokens over 6 observer runs
+- pixel/draft: render 385 s; evaluation 88,154 tokens over 2 observer runs
+- lowpoly/preview: render 175 s; evaluation 87,891 tokens over 2 observer runs
 
 ## Reliability and limitations
 

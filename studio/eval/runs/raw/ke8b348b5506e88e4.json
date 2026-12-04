@@ -1,0 +1,50 @@
+{
+ "job": "ke8b348b5506e88e4",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "improvement",
+ "kind": "improvement",
+ "pair_kind": "improvement",
+ "order": "BA",
+ "X": "FLr1-lowpoly-shots",
+ "Y": "FL-lowpoly-shots",
+ "original_is": "Y",
+ "answer": {
+  "overall": "X",
+  "confidence": 0.75,
+  "by_dimension": {
+   "narrative_clarity": "X",
+   "causal_clarity": "X",
+   "pacing": "same",
+   "repetition": "same",
+   "emotional_transmission": "X"
+  },
+  "differences": [
+   {
+    "t": 13.12,
+    "shot": 4,
+    "X": "Medium-wide framing: the red-robed figure stands at the writing desk (papers, inkwell) with bookshelf behind and the glowing radio apparatus visible to the right; figure and machine share the frame.",
+    "Y": "Closer framing on the radio apparatus by the window; the figure is reduced to an unreadable red blob cut off in the lower-left foreground, desk and bookshelf not visible."
+   },
+   {
+    "t": 14.62,
+    "shot": 4,
+    "X": "The figure extends an arm toward the radio, a visible gesture linking the character to the machine.",
+    "Y": "No visible action; the red foreground shape is static and the radio frame is essentially unchanged from 13.12 s."
+   },
+   {
+    "t": 15.38,
+    "shot": 4,
+    "X": "Figure lowers arm back to the side, completing a readable gesture beat.",
+    "Y": "Same static composition as the rest of the shot, red shape still occluding the lower left."
+   }
+  ],
+  "reasons": "Shots 1-3 and 5-6 look identical in both versions. The only visible difference is shot 4. In X the character is clearly shown at the desk and reaches toward the radio, so the following shot (5), where a ring of light appears above the antenna, reads as a consequence of the character's action, and the character is the agent of the change. In Y shot 4 frames the radio with the character reduced to an ambiguous, cropped red shape and no visible action, so who causes the machine's activation is unclear and the shot mostly repeats the radio views of shot 2. Timing of shots is the same in both."
+ },
+ "cost": {
+  "tokens": 81890,
+  "tool_uses": 5,
+  "seconds": 15.2
+ }
+}

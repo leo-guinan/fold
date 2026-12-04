@@ -1,12 +1,12 @@
 # Studio capability manifest
 
-Generated 2026-12-04 15:58 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
+Generated 2026-12-04 19:14 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
 
 Read this first. It says what the studio can make today, how to ask for it, what it costs on the machine it was measured on, and what it can't do yet. Architecture and decisions: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## What the studio can reliably produce
 
-- **A music-synced 3D sequence in a persistent world**, 15–30 s: song → song map → board of events at musical addresses → shots from the camera vocabulary → Blender (Workbench preview, Cycles draft/final) → fold composition with titles and the song → MP4. Examples: `first-light`, `the-ornithopter`.
+- **A music-synced 3D sequence in a persistent world**, 15–30 s: song → song map → board of events at musical addresses → shots from the camera vocabulary → Blender (Workbench preview, Cycles draft/final) → fold composition with titles and the song → MP4. Examples: `first-light`, `first-light-r1`, `the-ornithopter`.
 - **Persistent change**: a production's `persist: true` events are committed to the canon; the next production starts from them.
 - **Per-shot progressive fidelity**: render any shot at any tier (`--shots 3 --tier final`); shots that didn't change come from the cache.
 - **The same scene in different looks**: `lowpoly`, `pixel` have rendered the same spec with different materials and post; defined but never rendered yet: `clay`.
@@ -89,8 +89,8 @@ Subjects are node ids (or {node, offset}), so moves follow things that move. Als
 
 | Tier | Engine | Size | Measured s/frame here | Purpose |
 |---|---|---|---|---|
-| preview | WORKBENCH | 480×270 | 0.40 (lowpoly, 1744 frames) | Workbench solid shading: checks blocking, cameras and timing. Seconds per shot. |
-| draft | CYCLES | 640×360 | 3.94 (lowpoly, 1172 frames); 0.59 (pixel, 1008 frames) | Low-cost animated draft with real light. |
+| preview | WORKBENCH | 480×270 | 0.39 (lowpoly, 2308 frames) | Workbench solid shading: checks blocking, cameras and timing. Seconds per shot. |
+| draft | CYCLES | 640×360 | 3.93 (lowpoly, 1232 frames); 0.59 (pixel, 1008 frames) | Low-cost animated draft with real light. |
 | final | CYCLES | 1280×720 | 38.84 (lowpoly, 4 frames) | Production quality on this hardware; only for shots that passed the draft. |
 | eevee | EEVEE | 640×360 | 8.91 (lowpoly, 4 frames) | EEVEE at draft size (software GL here, so slower than Cycles on this machine). |
 
@@ -101,6 +101,7 @@ Measured on: 2 vCPU Intel Xeon @ 2.3 GHz, 8 GB, no GPU (cloud container), Blende
 - **first-light** lowpoly/draft: PASS — 7 checks
 - **first-light** lowpoly/preview: PASS — 6 checks
 - **first-light** pixel/draft: PASS — 7 checks
+- **first-light-r1** lowpoly/draft: PASS — 7 checks
 - **the-ornithopter** lowpoly/draft: PASS — 6 checks
 - **the-ornithopter** lowpoly/preview: PASS — 6 checks
 
@@ -113,7 +114,8 @@ Energy figures are estimates (CPU-seconds × 7.5 W); nothing on this machine mea
 | set-check | 228 | 423 | 3.2 | 20 / 0 | 0 |
 | first-light | 4403 | 5867 | 44.0 | 32 / 18 | 4110 |
 | the-ornithopter | 3116 | 4946 | 37.1 | 14 / 0 | 0 |
-| (studio) | 42 | 0 | 0.0 | 0 / 0 | 0 |
+| (studio) | 263 | 0 | 0.0 | 0 / 0 | 0 |
+| first-light-r1 | 645 | 742 | 5.6 | 8 / 10 | 1861 |
 
 ## Creative compounding (experiment 1)
 

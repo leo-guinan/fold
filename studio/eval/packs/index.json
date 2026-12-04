@@ -320,6 +320,31 @@
    "audio waveform"
   ]
  },
+ "p9823213fc9": {
+  "name": "FLr1-lowpoly-shots",
+  "source": "first-light-r1/lowpoly-draft",
+  "strategy": "shots",
+  "production": "first-light-r1",
+  "look": "lowpoly",
+  "tier": "draft",
+  "note": "revision 1: shot 4 re-boarded from evaluation v0.1 evidence",
+  "duration": 21.0,
+  "frames_shown": 24,
+  "files": [
+   "sheet_01.png",
+   "README.txt"
+  ],
+  "bytes": 1414215,
+  "staged": "/tmp/obs/p9823213fc9",
+  "available": [
+   "still frames grouped by shot"
+  ],
+  "unavailable": [
+   "continuous motion",
+   "audio waveform",
+   "any audio information"
+  ]
+ },
  "pe5614a8a1b": {
   "name": "FL-ctl-desync-av",
   "source": "first-light/lowpoly-draft",

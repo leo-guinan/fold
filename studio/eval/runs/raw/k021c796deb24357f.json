@@ -1,0 +1,31 @@
+{
+ "job": "k021c796deb24357f",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "null",
+ "kind": "null",
+ "pair_kind": "null",
+ "order": "AB",
+ "X": "FL-lowpoly-shots",
+ "Y": "FL-lowpoly-shots",
+ "original_is": "X",
+ "answer": {
+  "overall": "no meaningful difference",
+  "confidence": 0.97,
+  "by_dimension": {
+   "narrative_clarity": "same",
+   "causal_clarity": "same",
+   "pacing": "same",
+   "repetition": "same",
+   "emotional_transmission": "same"
+  },
+  "differences": [],
+  "reasons": "The X and Y contact sheets are byte-identical and show no pixel difference: every frame matches at every timestamp and shot (1-6). Both show a dark room that brightens as a red-robed figure sits at a desk. Then come close-ups of a radio-like device whose tubes light up, a control panel of red and green lights, the device beside a red stool, and a glowing ring rising above the device's antenna. The film ends on a wide shot of the figure in the lit room. There is no visible difference to tell the versions apart, though motion and audio could not be judged."
+ },
+ "cost": {
+  "tokens": 81755,
+  "tool_uses": 6,
+  "seconds": 13.7
+ }
+}

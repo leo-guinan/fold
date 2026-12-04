@@ -1,0 +1,31 @@
+{
+ "job": "k09c7883097f8e260",
+ "observer": "pairwise-blind",
+ "spec": "fold-eval/pairwise@0.1",
+ "model": "opus",
+ "pair": "null",
+ "kind": "null",
+ "pair_kind": "null",
+ "order": "BA",
+ "X": "FL-lowpoly-shots",
+ "Y": "FL-lowpoly-shots",
+ "original_is": "X",
+ "answer": {
+  "overall": "no meaningful difference",
+  "confidence": 0.97,
+  "by_dimension": {
+   "narrative_clarity": "same",
+   "causal_clarity": "same",
+   "pacing": "same",
+   "repetition": "same",
+   "emotional_transmission": "same"
+  },
+  "differences": [],
+  "reasons": "The X and Y contact sheets are identical: same 24 frames, same timestamps, same shot boundaries (shots 1-6), same framing, lighting and content. A byte comparison and a pixel difference of the two sheets found no difference at all. Both show a dark room brightening (shot 1), a push-in on a radio-like apparatus as its tubes light (shot 2), a control panel with red and green lights (shot 3), the apparatus beside a red-draped object (shot 4), a glowing ring rising and expanding from the antenna (shot 5), and a pull-back to the full room with the red-robed figure at the desk (shot 6). Because only stills were available, any differences in motion or audio could not be judged."
+ },
+ "cost": {
+  "tokens": 81961,
+  "tool_uses": 7,
+  "seconds": 13.5
+ }
+}

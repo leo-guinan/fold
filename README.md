@@ -103,6 +103,12 @@ Any page that sets `window.__fold` (see `EngineHooks`) can be exported.
 
 [Future Radio studio](https://github.com/leo-guinan/future-radio-studio) runs on fold. Its log, frame tree, fold, replay checks, camera, trailer cut and offline audio all go through the engine. The studio itself defines only its ops and its pencil-and-ink style. The port was verified by comparing before and after: all 89 reference frames are pixel-identical, the event logs are identical, and the audio matches to within float noise (−120 dB).
 
+## 3D and the studio (branch `studio-blender`)
+
+The same log can be observed in three dimensions. A **lens** (`src/scene3d.ts`) poses a 3D frame from a view, the way a style draws one; `sampleScene` turns a production into a plain-JSON, validated `SceneSpec`; `tools/blender/fold_blender.py` renders it headlessly in Blender from procedural assets, under a chosen look. `src/cinema.ts` is a camera vocabulary (establish, dolly, orbit, inspect, reveal, crane, track, over-the-shoulder) aimed at things in the world by id. `src/plate.ts` composes the rendered frames under native fold drawing, so titles, captions and the song share one timeline and one export.
+
+`studio/` is a persistent studio built on it: a versioned asset store, the Future Radio workshop as a world whose canon accumulates across productions, a per-shot content-addressed render cache, a ledger of work performed and avoided, an evaluator, and two productions. Start with [studio/MANIFEST.md](studio/MANIFEST.md) and [studio/ARCHITECTURE.md](studio/ARCHITECTURE.md).
+
 ## License
 
 CC0 1.0. No rights reserved.

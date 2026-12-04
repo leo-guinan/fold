@@ -28,7 +28,7 @@ Rendering cost before this work: Chromium canvas, about 0.6 s of film per second
 
 - 2 vCPU Xeon @ 2.3 GHz, 8 GB, **no GPU**, Ubuntu 24.04, ffmpeg 6.1, Node 22, Python 3.13.
 - No Blender installed. **Installed Blender 4.5.17 LTS** from download.blender.org (sha256 verified against the published checksum) at `/opt/blender`, linked as `blender`. Pinned: the version is part of every cache key.
-- All three engines run headless: Workbench and EEVEE through software GL (Mesa), Cycles on CPU. On this machine Cycles at 8 samples with denoising (≈2.5–3.5 s per 640×360 frame) beat EEVEE (≈7–10 s per frame, washed out), so **Cycles is the draft and final engine here; Workbench is the preview**. On a machine with a GPU, re-measure: EEVEE will likely win.
+- All three engines run headless: Workbench and EEVEE through software GL (Mesa), Cycles on CPU. On this machine Cycles at 8 samples with denoising (≈3.9 s per 640×360 frame, measured over 1,104 frames) beat EEVEE (≈8.9 s per frame, washed out); final tier (1280×720, 32 samples) ≈39 s per frame, so **Cycles is the draft and final engine here; Workbench is the preview**. On a machine with a GPU, re-measure: EEVEE will likely win.
 - No power counters (RAPL/NVML). Energy is estimated and labelled as such everywhere.
 
 ## 3. What was added

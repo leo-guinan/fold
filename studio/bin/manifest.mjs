@@ -22,6 +22,7 @@ for (const p of prods) {
 // measured seconds per frame by look/tier, from rendered (not cached) shots
 const spf = {};
 for (const l of L.filter(l => l.kind === 'render' && l.cache === 'miss')) { const k = `${l.look}/${l.tier}`; (spf[k] ??= { s: 0, f: 0, size: l.size, engine: l.engine }); spf[k].s += l.wall_s; spf[k].f += l.frames; }
+const rendered = look => L.some(l => l.kind === 'render' && l.look === look && l.cache === 'miss' && l.production !== 'set-check');
 const extra = fs.existsSync(path.join(STUDIO, 'compounding.json')) ? JSON.parse(fs.readFileSync(path.join(STUDIO, 'compounding.json'), 'utf8')) : null;
 
 const md = [];
@@ -31,7 +32,7 @@ md.push(`## What the studio can reliably produce`, ``,
   `- **A music-synced 3D sequence in a persistent world**, 15–30 s: song → song map → board of events at musical addresses → shots from the camera vocabulary → Blender (Workbench preview, Cycles draft/final) → fold composition with titles and the song → MP4. Examples: ${prods.filter(p => p !== 'set-check').map(p => '`' + p + '`').join(', ')}.`,
   `- **Persistent change**: a production's \`persist: true\` events are committed to the canon; the next production starts from them.`,
   `- **Per-shot progressive fidelity**: render any shot at any tier (\`--shots 3 --tier final\`); shots that didn't change come from the cache.`,
-  `- **The same scene in different looks**: ${looks.map(l => '`' + l.name + '`').join(', ')} (same spec, different materials and post).`,
+  `- **The same scene in different looks**: ${looks.filter(l => rendered(l.name)).map(l => '`' + l.name + '`').join(', ')} have rendered the same spec with different materials and post${looks.some(l => !rendered(l.name)) ? '; defined but never rendered yet: ' + looks.filter(l => !rendered(l.name)).map(l => '`' + l.name + '`').join(', ') : ''}.`,
   `- **Automatic evaluation** before spending more: frames complete, nothing blank, cuts on downbeats, no pops inside a shot, every shot moves, plus each production's own expectations (lighting changes, effects answering the music).`, ``);
 md.push(`## How to make something`, '', '```', `node studio/bin/studio.mjs assets                 # what exists`, `node studio/bin/studio.mjs moves                  # camera vocabulary`, `node studio/bin/studio.mjs canon                  # the workshop as it stands`,
   `python3 tools/songmap.py song.wav --out studio/music/<id>/song.map.json --stems <dir> --sections a:4,b:8`,
@@ -49,7 +50,7 @@ md.push(`## Assets (${store.assets.size})`, ``, `| Asset | v | What it is | Chan
 md.push(`## Cinematic vocabulary (${Object.keys(MOVES).length} camera moves)`, ``, `| Move | Energy | What it does | Parameters |`, `|---|---|---|---|`,
   ...Object.entries(MOVES).map(([k, m]) => `| \`${k}\` | ${m.energy} | ${m.does} | ${Object.entries(m.params).map(([p, [d]]) => `${p}=${d}`).join(', ')} |`),
   ``, `Subjects are node ids (or {node, offset}), so moves follow things that move. Also in the vocabulary: board rows at musical addresses (\`signal:2.3\`), \`every\` repeats, and the \`broadcastRings\` effect (studio/lib/effects.mjs: rings on every kick).`, ``);
-md.push(`## Looks and tiers`, ``, ...looks.map(l => `- **${l.name}**: ${l.describe}`), ``, `| Tier | Engine | Size | Measured s/frame here | Purpose |`, `|---|---|---|---|---|`,
+md.push(`## Looks and tiers`, ``, ...looks.map(l => `- **${l.name}**${rendered(l.name) ? '' : ' (not yet rendered)'}: ${l.describe}`), ``, `| Tier | Engine | Size | Measured s/frame here | Purpose |`, `|---|---|---|---|---|`,
   ...Object.entries(tiers).map(([k, t]) => { const m = Object.entries(spf).filter(([key]) => key.endsWith('/' + k)).map(([key, v]) => `${(v.s / v.f).toFixed(2)} (${key.split('/')[0]}, ${v.f} frames)`).join('; '); return `| ${k} | ${t.engine} | ${t.w}×${t.h} | ${m || 'not yet measured'} | ${t.describe} |`; }),
   ``, `Measured on: 2 vCPU Intel Xeon @ 2.3 GHz, 8 GB, no GPU (cloud container), Blender 4.5.17 LTS. Seconds per frame include each shot's Blender start-up and scene build (about 1–2 s per shot). EEVEE runs on software GL here and was slower than Cycles in the set check.`, ``);
 md.push(`## Productions and evaluations`, ``);

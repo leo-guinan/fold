@@ -24,7 +24,7 @@ export const loadTiers = () => JSON.parse(fs.readFileSync(path.join(STUDIO, 'tie
 /** The tier a look actually renders at (a pixel look renders small; the post step blows it up). */
 export function effectiveTier(look, tier) {
   const d = look.post?.downscale || 1;
-  return d > 1 ? { ...tier, w: Math.round(tier.w / d), h: Math.round(tier.h / d) } : tier;
+  return d > 1 ? { ...tier, w: Math.round(tier.w / d), h: Math.round(tier.h / d), samples: look.post.samples ?? tier.samples } : tier;
 }
 
 function runBlender(args, label) {
@@ -79,31 +79,42 @@ export async function renderSpec({ spec, store, lookName, tierName, out, product
   }
   // assemble
   if (out && results.every(r => !r.skipped || fs.existsSync(path.join(cacheRoot, r.key, 'receipt.json')))) {
-    fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
+    for (const f of fs.existsSync(out) ? fs.readdirSync(out) : []) if (/^frame_\d+\.png$|^run\.json$|^overlay\.json$/.test(f)) fs.rmSync(path.join(out, f));
+    fs.mkdirSync(out, { recursive: true });
     for (const r of results) {
       const dir = path.join(cacheRoot, r.key);
       for (let f = r.f0; f < r.f1; f++) fs.copyFileSync(path.join(dir, `frame_${String(f - r.f0).padStart(4, '0')}.png`), path.join(out, `frame_${String(f).padStart(4, '0')}.png`));
     }
-    if (look.post) postProcess(out, look.post, tier0);
+    if (look.post) postProcess(out, look, tier0);
     fs.writeFileSync(path.join(out, 'run.json'), JSON.stringify({ production, look: lookName, tier: tierName, fps: spec.fps, frames: spec.frames, size: [tier0.w, tier0.h], shots: results.map(({ receipt, ...r }) => r) }, null, 1));
   }
   return results;
 }
 
 /** The look's post step over the assembled sequence (for pixel: reduce the palette, blow up with hard pixels). */
-function postProcess(dir, post, tier) {
-  const t0 = Date.now();
+function postProcess(dir, look, tier) {
+  const post = look.post, t0 = Date.now();
   const tmp = path.join(dir, '_post'); fs.mkdirSync(tmp);
-  // one palette for the whole sequence (a palette per frame would flicker), no dithering, hard pixels
-  const pal = path.join(tmp, 'palette.png');
-  const r1 = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', path.join(dir, 'frame_%04d.png'), '-vf', `palettegen=max_colors=${post.colors || 32}:stats_mode=full`, '-update', '1', pal], { encoding: 'utf8' });
+  // The palette comes from the look's own semantic slots (wood, brass, cloth_red…), each at a few
+  // brightnesses: the 8-bit image keeps the world's colours instead of whatever a per-video palette favours.
+  const cols = new Set(['0,0,0', '255,255,255']);
+  const srgb = c => Math.round(255 * (c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055));
+  for (const s of Object.values(look.palette)) for (const k of post.levels || [0.25, 0.5, 0.8, 1.15]) {
+    const c = (s.emit ? s.emit_color || s.color : s.color).map(v => srgb(Math.min(1, v * k)));
+    cols.add(c.join(','));
+  }
+  const list = [...cols].slice(0, 256); const side = 16; // paletteuse wants exactly 256 entries; the rest repeat black
+  const raw = Buffer.alloc(side * side * 3); list.forEach((c, i) => c.split(',').forEach((v, j) => { raw[i * 3 + j] = +v; }));
+  for (let i = list.length; i < side * side; i++) raw.set(raw.subarray(0, 3), i * 3);
+  const rawp = path.join(tmp, 'pal.rgb'), pal = path.join(tmp, 'palette.png'); fs.writeFileSync(rawp, raw);
+  const r1 = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${side}x${side}`, '-i', rawp, pal], { encoding: 'utf8' });
   if (r1.status !== 0) throw new Error('pixel post (palette) failed: ' + r1.stderr);
-  const r2 = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', path.join(dir, 'frame_%04d.png'), '-i', pal, '-lavfi', `paletteuse=dither=none,scale=${tier.w}:${tier.h}:flags=neighbor`, '-start_number', '0', path.join(tmp, 'frame_%04d.png')], { encoding: 'utf8' });
+  const r2 = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', path.join(dir, 'frame_%04d.png'), '-i', pal, '-lavfi', `paletteuse=dither=${post.dither || 'none'},scale=${tier.w}:${tier.h}:flags=neighbor`, '-start_number', '0', path.join(tmp, 'frame_%04d.png')], { encoding: 'utf8' });
   if (r2.status !== 0) throw new Error('pixel post failed: ' + r2.stderr);
-  fs.rmSync(pal);
+  fs.rmSync(pal); fs.rmSync(rawp);
   for (const f of fs.readdirSync(tmp).filter(f => f.startsWith('frame_'))) fs.renameSync(path.join(tmp, f), path.join(dir, f));
   fs.rmSync(tmp, { recursive: true });
-  record({ kind: 'post', step: 'pixel', dir: path.relative(REPO, dir), wall_s: (Date.now() - t0) / 1000 });
+  record({ kind: 'post', step: 'pixel', colours: list.length, dir: path.relative(REPO, dir), wall_s: (Date.now() - t0) / 1000 });
 }
 
 /** A contact sheet of frames at given indices, for looking at by eye. */

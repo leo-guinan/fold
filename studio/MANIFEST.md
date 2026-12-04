@@ -1,6 +1,6 @@
 # Studio capability manifest
 
-Generated 2026-12-04 14:01 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
+Generated 2026-12-04 15:32 UTC by `node studio/bin/manifest.mjs`. Don't edit by hand; change the studio and regenerate.
 
 Read this first. It says what the studio can make today, how to ask for it, what it costs on the machine it was measured on, and what it can't do yet. Architecture and decisions: [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -9,7 +9,7 @@ Read this first. It says what the studio can make today, how to ask for it, what
 - **A music-synced 3D sequence in a persistent world**, 15–30 s: song → song map → board of events at musical addresses → shots from the camera vocabulary → Blender (Workbench preview, Cycles draft/final) → fold composition with titles and the song → MP4. Examples: `first-light`, `the-ornithopter`.
 - **Persistent change**: a production's `persist: true` events are committed to the canon; the next production starts from them.
 - **Per-shot progressive fidelity**: render any shot at any tier (`--shots 3 --tier final`); shots that didn't change come from the cache.
-- **The same scene in different looks**: `clay`, `lowpoly`, `pixel` (same spec, different materials and post).
+- **The same scene in different looks**: `lowpoly`, `pixel` have rendered the same spec with different materials and post; defined but never rendered yet: `clay`.
 - **Automatic evaluation** before spending more: frames complete, nothing blank, cuts on downbeats, no pops inside a shot, every shot moves, plus each production's own expectations (lighting changes, effects answering the music).
 
 ## How to make something
@@ -29,11 +29,11 @@ node studio/bin/studio.mjs ledger
 
 A production is one file, `studio/productions/<id>/production.mjs`, exporting `make({ store })` → `{ id, title, fps, production, lens, shots, song, tempo, expect, overlays }`. Copy `the-ornithopter` to start.
 
-## The world: Future Radio workshop (canon v2)
+## The world: Future Radio workshop (canon v3)
 
 Future Radio's workshop: Leonardo's writing desk, Borges' library, Agnolo's ledger, the radio, the invention bench. Every committed production's persistent events, in order.
 
-History: **genesis** (13 persistent events: The set as first dressed: furniture placed, fixtures hung, night outside.) → **first-light** (1 persistent events: First Light)
+History: **genesis** (13 persistent events: The set as first dressed: furniture placed, fixtures hung, night outside.) → **first-light** (1 persistent events: First Light) → **the-ornithopter** (5 persistent events: The Ornithopter)
 
 | Thing | Asset | Where | Channels now |
 |---|---|---|---|
@@ -43,7 +43,8 @@ History: **genesis** (13 persistent events: The set as first dressed: furniture 
 | ledger | prop/ledger-station | 3.10, 2.10, 0.00 | tally 0.80 |
 | radio | prop/radio | 0.40, 2.95, 0.00 | — |
 | bench | prop/invention-bench | 2.70, -1.10, 0.00 | — |
-| leonardo | char/maquette-leonardo | -1.50, 0.40, 0.00 | — |
+| leonardo | char/maquette-leonardo | 1.30, -0.55, 0.00 | reach 0.00 |
+| ornithopter | prop/ornithopter | 0.10, -0.60, 2.75 | build 1.00 |
 
 Lights: sun (sun), fill (area), candle (point), radio-glow (point), bench-lamp (spot). Ops: PLACE, BUILD, MOVE, SET, REMOVE, LIGHT, SKY. Rules: things can't overlap, can't leave the room, can't be built from an asset nobody designed.
 
@@ -82,22 +83,25 @@ Subjects are node ids (or {node, offset}), so moves follow things that move. Als
 
 ## Looks and tiers
 
-- **clay**: Everything in one matte clay; only light and form. Emissive slots still glow.
+- **clay** (not yet rendered): Everything in one matte clay; only light and form. Emissive slots still glow.
 - **lowpoly**: Warm, flat-shaded low-poly: every face reads as a plane, colours from the semantic palette.
-- **pixel**: 8-bit: the low-poly palette, rendered small and blown up with hard pixels and a reduced palette (post step).
+- **pixel**: 8-bit: rendered at a quarter size with more samples, quantised to colours derived from the semantic palette (each slot at four brightnesses), blown up with hard pixels.
 
 | Tier | Engine | Size | Measured s/frame here | Purpose |
 |---|---|---|---|---|
 | preview | WORKBENCH | 480×270 | 0.40 (lowpoly, 1744 frames) | Workbench solid shading: checks blocking, cameras and timing. Seconds per shot. |
-| draft | CYCLES | 640×360 | 3.97 (lowpoly, 4 frames) | Low-cost animated draft with real light. |
-| final | CYCLES | 1280×720 | not yet measured | Production quality on this hardware; only for shots that passed the draft. |
+| draft | CYCLES | 640×360 | 3.94 (lowpoly, 1172 frames); 0.59 (pixel, 1008 frames) | Low-cost animated draft with real light. |
+| final | CYCLES | 1280×720 | 38.84 (lowpoly, 4 frames) | Production quality on this hardware; only for shots that passed the draft. |
 | eevee | EEVEE | 640×360 | 8.91 (lowpoly, 4 frames) | EEVEE at draft size (software GL here, so slower than Cycles on this machine). |
 
 Measured on: 2 vCPU Intel Xeon @ 2.3 GHz, 8 GB, no GPU (cloud container), Blender 4.5.17 LTS. Seconds per frame include each shot's Blender start-up and scene build (about 1–2 s per shot). EEVEE runs on software GL here and was slower than Cycles in the set check.
 
 ## Productions and evaluations
 
-- **first-light** lowpoly/preview: FAIL — 7 checks; failed: Dawn: the room gets brighter through the first shot
+- **first-light** lowpoly/draft: PASS — 7 checks
+- **first-light** lowpoly/preview: PASS — 6 checks
+- **first-light** pixel/draft: PASS — 7 checks
+- **the-ornithopter** lowpoly/draft: PASS — 6 checks
 - **the-ornithopter** lowpoly/preview: PASS — 6 checks
 
 ## What it has cost (from studio/ledger.jsonl)
@@ -106,9 +110,29 @@ Energy figures are estimates (CPU-seconds × 7.5 W); nothing on this machine mea
 
 | Production | Performed (wall s) | CPU s | Energy est. (kJ) | Shots rendered / from cache | Avoided (wall s) |
 |---|---|---|---|---|---|
-| set-check | 56 | 90 | 0.7 | 12 / 0 | 0 |
-| first-light | 389 | 558 | 4.2 | 13 / 1 | 56 |
-| the-ornithopter | 336 | 331 | 2.5 | 7 / 0 | 0 |
+| set-check | 228 | 423 | 3.2 | 20 / 0 | 0 |
+| first-light | 3282 | 5867 | 44.0 | 32 / 18 | 4110 |
+| the-ornithopter | 2770 | 4946 | 37.1 | 14 / 0 | 0 |
+| (studio) | 8 | 0 | 0.0 | 0 / 0 | 0 |
+
+## Creative compounding (experiment 1)
+
+The second production needed about 18× less new code than the first (81 vs 1469 lines) and one new asset instead of nine, because the world, the vocabulary, the effects, the evaluator and the composition were already there. Rendering did not get cheaper per second of film: it's 96 vs 93 s, because the cache helps only when shots repeat, and these are two different stories. The compounding is in construction, not in rendering. Render reuse shows up when a production is revised (one changed shot re-rendered at 12% of the film's cost; undoing it cost nothing) or re-observed in another look (the 8-bit version cost about a sixth of the draft).
+
+| Measure | First Light | The Ornithopter |
+|---|---|---|
+| Length | 21.0 s | 25.0 s |
+| New assets built | 9 (whole workshop, effects, maquette) | 1 (the ornithopter) |
+| Assets reused | 0 (nothing existed) | 9 of 10 in the store |
+| Code written for it (non-comment lines) | 1469 (engine 3D contract, Blender adapter, studio, 9 builders, production) | 81 (1 builder, 2 small extensions, production) |
+| Asset construction compute (in-render build time of its new assets) | 0.3 s | 0.02 s |
+| Draft render, wall clock | 32.6 min | 39.9 min |
+| Draft render per second of film | 93 s | 96 s |
+| Draft CPU-seconds (energy est.) | 3807 (~29 kJ est.) | 4616 (~35 kJ est.) |
+| Automatic checks passed (draft) | 7/7 | 6/6 |
+| Human intervention | 0 min (none asked for) | 0 min |
+| Revise one shot (abacus lens 42→50 mm) | re-rendered 1 of 6 shots: 3.9 min vs 32.6 min for the film; revert: 0.3 s, all from cache | — |
+| Same scene, second look (8-bit) | 6.4 min for the film (0.76 s/frame vs 3.88 lowpoly): no new assets, no new scene code | — |
 
 ## Not yet possible (next limiting factors)
 

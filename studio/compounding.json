@@ -1,0 +1,91 @@
+{
+ "rows": [
+  [
+   "Length",
+   "21.0 s",
+   "25.0 s"
+  ],
+  [
+   "New assets built",
+   "9 (whole workshop, effects, maquette)",
+   "1 (the ornithopter)"
+  ],
+  [
+   "Assets reused",
+   "0 (nothing existed)",
+   "9 of 10 in the store"
+  ],
+  [
+   "Code written for it (non-comment lines)",
+   "1469 (engine 3D contract, Blender adapter, studio, 9 builders, production)",
+   "81 (1 builder, 2 small extensions, production)"
+  ],
+  [
+   "Asset construction compute (in-render build time of its new assets)",
+   "0.3 s",
+   "0.02 s"
+  ],
+  [
+   "Draft render, wall clock",
+   "32.6 min",
+   "39.9 min"
+  ],
+  [
+   "Draft render per second of film",
+   "93 s",
+   "96 s"
+  ],
+  [
+   "Draft CPU-seconds (energy est.)",
+   "3807 (~29 kJ est.)",
+   "4616 (~35 kJ est.)"
+  ],
+  [
+   "Automatic checks passed (draft)",
+   "7/7",
+   "6/6"
+  ],
+  [
+   "Human intervention",
+   "0 min (none asked for)",
+   "0 min"
+  ],
+  [
+   "Revise one shot (abacus lens 42→50 mm)",
+   "re-rendered 1 of 6 shots: 3.9 min vs 32.6 min for the film; revert: 0.3 s, all from cache",
+   "—"
+  ],
+  [
+   "Same scene, second look (8-bit)",
+   "6.4 min for the film (0.76 s/frame vs 3.88 lowpoly): no new assets, no new scene code",
+   "—"
+  ]
+ ],
+ "summary": "The second production needed about 18× less new code than the first (81 vs 1469 lines) and one new asset instead of nine, because the world, the vocabulary, the effects, the evaluator and the composition were already there. Rendering did not get cheaper per second of film: it's 96 vs 93 s, because the cache helps only when shots repeat, and these are two different stories. The compounding is in construction, not in rendering. Render reuse shows up when a production is revised (one changed shot re-rendered at 12% of the film's cost; undoing it cost nothing) or re-observed in another look (the 8-bit version cost about a sixth of the draft).",
+ "row": {
+  "first-light": {
+   "seconds": "21.0",
+   "newAssets": 9,
+   "reusedAssets": 0,
+   "code": 1469,
+   "buildS": 0.29610000000000003,
+   "allBuild": 0.29610000000000003,
+   "wall": 1957.83,
+   "perSecond": 93.22999999999999,
+   "cpu": 3806.742,
+   "checks": "7/7"
+  },
+  "the-ornithopter": {
+   "seconds": "25.0",
+   "newAssets": 1,
+   "reusedAssets": 9,
+   "code": 81,
+   "buildS": 0.022000000000000002,
+   "allBuild": 0.3848999999999999,
+   "wall": 2395.0600000000004,
+   "perSecond": 95.80240000000002,
+   "cpu": 4615.69,
+   "checks": "6/6"
+  }
+ }
+}

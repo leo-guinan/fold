@@ -1,6 +1,6 @@
 {
  "name": "pixel",
- "describe": "8-bit: the low-poly palette, rendered small and blown up with hard pixels and a reduced palette (post step).",
+ "describe": "8-bit: rendered at a quarter size with more samples, quantised to colours derived from the semantic palette (each slot at four brightnesses), blown up with hard pixels.",
  "flat": true,
  "palette": {
   "default": {
@@ -219,9 +219,16 @@
   }
  },
  "view_transform": "Standard",
- "exposure": 0.4,
+ "exposure": 0.6,
  "post": {
   "downscale": 4,
-  "colors": 24
+  "samples": 32,
+  "levels": [
+   0.25,
+   0.5,
+   0.8,
+   1.15
+  ],
+  "dither": "bayer:bayer_scale=3"
  }
 }

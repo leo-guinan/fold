@@ -1,0 +1,337 @@
+{
+ "world": "workshop",
+ "describe": "Future Radio's workshop: Leonardo's writing desk, Borges' library, Agnolo's ledger, the radio, the invention bench. Every committed production's persistent events, in order.",
+ "version": 2,
+ "history": [
+  {
+   "production": "genesis",
+   "committed": "2026-12-04T00:00:00Z",
+   "note": "The set as first dressed: furniture placed, fixtures hung, night outside.",
+   "events": [
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "room",
+      "asset": "set/workshop-room",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       0
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "writing-desk",
+      "asset": "prop/writing-desk",
+      "pos": [
+       -1.5,
+       1.2,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       6
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "library",
+      "asset": "prop/bookshelf",
+      "pos": [
+       -4.7,
+       0.6,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       90
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "ledger",
+      "asset": "prop/ledger-station",
+      "pos": [
+       3.1,
+       2.1,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       -20
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "radio",
+      "asset": "prop/radio",
+      "pos": [
+       0.4,
+       2.95,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       0
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "bench",
+      "asset": "prop/invention-bench",
+      "pos": [
+       2.7,
+       -1.1,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       -8
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "PLACE",
+     "actor": "set-dresser",
+     "args": {
+      "id": "leonardo",
+      "asset": "char/maquette-leonardo",
+      "pos": [
+       -1.5,
+       0.4,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       180
+      ]
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "LIGHT",
+     "actor": "set-dresser",
+     "args": {
+      "id": "sun",
+      "kind": "sun",
+      "pos": [
+       1.5,
+       9,
+       6
+      ],
+      "target": [
+       0,
+       0,
+       0
+      ],
+      "color": [
+       1,
+       0.75,
+       0.5
+      ],
+      "energy": 0,
+      "size": 3
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "LIGHT",
+     "actor": "set-dresser",
+     "args": {
+      "id": "fill",
+      "kind": "area",
+      "pos": [
+       0,
+       -6,
+       4
+      ],
+      "target": [
+       0,
+       1,
+       1
+      ],
+      "color": [
+       0.55,
+       0.65,
+       1
+      ],
+      "energy": 120,
+      "size": 4
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "LIGHT",
+     "actor": "set-dresser",
+     "args": {
+      "id": "candle",
+      "kind": "point",
+      "pos": [
+       -2.12,
+       1.32,
+       1.12
+      ],
+      "target": [
+       -2.12,
+       1.32,
+       0
+      ],
+      "color": [
+       1,
+       0.6,
+       0.25
+      ],
+      "energy": 8,
+      "size": 0.05
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "LIGHT",
+     "actor": "set-dresser",
+     "args": {
+      "id": "radio-glow",
+      "kind": "point",
+      "pos": [
+       0.5,
+       2.5,
+       1.2
+      ],
+      "target": [
+       0.5,
+       2.5,
+       0
+      ],
+      "color": [
+       1,
+       0.6,
+       0.25
+      ],
+      "energy": 0,
+      "size": 0.1
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "LIGHT",
+     "actor": "set-dresser",
+     "args": {
+      "id": "bench-lamp",
+      "kind": "spot",
+      "pos": [
+       2.7,
+       -1.6,
+       2.8
+      ],
+      "target": [
+       2.7,
+       -1.1,
+       0.9
+      ],
+      "color": [
+       1,
+       0.85,
+       0.65
+      ],
+      "energy": 0,
+      "size": 0.2
+     },
+     "persist": true
+    },
+    {
+     "t": 0,
+     "dur": 0,
+     "op": "SKY",
+     "actor": "set-dresser",
+     "args": {
+      "color": [
+       0.02,
+       0.025,
+       0.05
+      ],
+      "strength": 0.25
+     },
+     "persist": true
+    }
+   ]
+  },
+  {
+   "production": "first-light",
+   "committed": "2026-12-04T13:59:53.606Z",
+   "note": "First Light",
+   "events": [
+    {
+     "t": 14.8672,
+     "dur": 0.2502,
+     "op": "SET",
+     "actor": "agnolo",
+     "target": "ledger",
+     "args": {
+      "ch": {
+       "tally": 0.8
+      },
+      "ease": "linear",
+      "n": 0
+     }
+    }
+   ]
+  }
+ ]
+}

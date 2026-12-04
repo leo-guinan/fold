@@ -15,3 +15,6 @@ export * from './sound.js';
 export * from './host.js';
 export * from './audit.js';
 export * from './music.js';
+export * from './scene3d.js';
+export * from './cinema.js';
+export * from './plate.js';

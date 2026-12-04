@@ -1,0 +1,67 @@
+{
+ "id": "first-light",
+ "title": "First Light",
+ "bpm": 96,
+ "beats_per_bar": 4,
+ "first_downbeat": 0.5,
+ "beats": [
+  0.5,
+  1.125,
+  1.75,
+  2.375,
+  3.0,
+  3.625,
+  4.25,
+  4.875,
+  5.5,
+  6.125,
+  6.75,
+  7.375,
+  8.0,
+  8.625,
+  9.25,
+  9.875,
+  10.5,
+  11.125,
+  11.75,
+  12.375,
+  13.0,
+  13.625,
+  14.25,
+  14.875,
+  15.5,
+  16.125,
+  16.75,
+  17.375,
+  18.0,
+  18.625,
+  19.25,
+  19.875
+ ],
+ "sections": [
+  {
+   "name": "dawn",
+   "bar": 1,
+   "bars": 2,
+   "start": 0.5,
+   "end": 5.5
+  },
+  {
+   "name": "signal",
+   "bar": 3,
+   "bars": 4,
+   "start": 5.5,
+   "end": 15.5
+  },
+  {
+   "name": "broadcast",
+   "bar": 7,
+   "bars": 2,
+   "start": 15.5,
+   "end": 20.5
+  }
+ ],
+ "duration": 22.0,
+ "license": "CC0-1.0",
+ "made_by": "studio/music/synth.py (procedural, no samples)"
+}

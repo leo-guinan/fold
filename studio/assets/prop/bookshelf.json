@@ -1,0 +1,38 @@
+{
+ "id": "prop/bookshelf",
+ "version": 1,
+ "builder": "bookshelf",
+ "describe": "Borges' library: a tall shelf of seeded, varied books. Change `seed` for a different shelf.",
+ "params": {
+  "w": 2.4,
+  "h": 2.6,
+  "shelves": 5,
+  "seed": 7
+ },
+ "size": [
+  2.4,
+  0.4,
+  2.6
+ ],
+ "channels": {},
+ "anchors": {
+  "middle": [
+   0,
+   0,
+   1.3
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

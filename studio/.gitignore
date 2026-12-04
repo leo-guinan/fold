@@ -1,0 +1,5 @@
+cache/
+out/
+compose/dist/
+music/*/mix.wav
+music/*/stems/

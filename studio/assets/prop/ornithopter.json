@@ -1,0 +1,42 @@
+{
+ "id": "prop/ornithopter",
+ "version": 1,
+ "builder": "ornithopter",
+ "describe": "Leonardo's flying machine: keel, spar, mast, tail, crank and two hinged canvas wings. `build` (0..1) assembles it part by part (21 parts); `flap` beats the wings (one beat per unit).",
+ "params": {},
+ "size": [
+  2.6,
+  1.8,
+  0.8
+ ],
+ "channels": {
+  "build": "0..1, parts grow in one after another",
+  "flap": "wing beats (1.0 = one full beat)"
+ },
+ "anchors": {
+  "centre": [
+   0,
+   0,
+   0
+  ],
+  "wingtip": [
+   1.2,
+   0.15,
+   0
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py#ornithopter",
+  "purchased": false,
+  "first_used_in": "the-ornithopter"
+ }
+}

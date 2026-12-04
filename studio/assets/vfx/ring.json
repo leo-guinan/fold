@@ -1,0 +1,32 @@
+{
+ "id": "vfx/ring",
+ "version": 1,
+ "builder": "ring",
+ "describe": "A broadcast ring: one emissive torus. The lens sets its scale and `glow` from the music.",
+ "params": {
+  "R": 0.3,
+  "r": 0.012
+ },
+ "size": [
+  0.6,
+  0.6,
+  0.03
+ ],
+ "channels": {
+  "glow": "emission, 0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

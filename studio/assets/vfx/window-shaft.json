@@ -1,0 +1,32 @@
+{
+ "id": "vfx/window-shaft",
+ "version": 1,
+ "builder": "window_light",
+ "describe": "A visible shaft of light in a window opening (thin emissive slab).",
+ "params": {
+  "w": 1.3,
+  "h": 2.0
+ },
+ "size": [
+  1.3,
+  0.01,
+  2.0
+ ],
+ "channels": {
+  "shaft": "0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

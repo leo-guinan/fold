@@ -1,0 +1,33 @@
+{
+ "preview": {
+  "engine": "WORKBENCH",
+  "w": 480,
+  "h": 270,
+  "describe": "Workbench solid shading: checks blocking, cameras and timing. Seconds per shot."
+ },
+ "draft": {
+  "engine": "CYCLES",
+  "w": 640,
+  "h": 360,
+  "samples": 8,
+  "denoise": true,
+  "bounces": 3,
+  "describe": "Low-cost animated draft with real light."
+ },
+ "final": {
+  "engine": "CYCLES",
+  "w": 1280,
+  "h": 720,
+  "samples": 32,
+  "denoise": true,
+  "bounces": 4,
+  "describe": "Production quality on this hardware; only for shots that passed the draft."
+ },
+ "eevee": {
+  "engine": "EEVEE",
+  "w": 640,
+  "h": 360,
+  "samples": 16,
+  "describe": "EEVEE at draft size (software GL here, so slower than Cycles on this machine)."
+ }
+}

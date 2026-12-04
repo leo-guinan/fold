@@ -1,0 +1,46 @@
+{
+ "id": "prop/radio",
+ "version": 1,
+ "builder": "radio",
+ "describe": "The broadcasting apparatus: cabinet on a table, glowing dial and tubes, microphone, ON AIR sign, antenna mast (tip at [0.3, 0.08, 2.46]).",
+ "params": {},
+ "size": [
+  1.2,
+  0.6,
+  2.5
+ ],
+ "channels": {
+  "glow": "dial and tube glow, 0..1",
+  "on_air": "ON AIR sign, 0..1"
+ },
+ "anchors": {
+  "dial": [
+   0.24,
+   -0.22,
+   1.12
+  ],
+  "tip": [
+   0.3,
+   0.08,
+   2.46
+  ],
+  "cabinet": [
+   0,
+   0,
+   1.05
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

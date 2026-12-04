@@ -1,0 +1,276 @@
+"""Asset builders: procedural, low-poly geometry for studio assets, run inside Blender.
+
+A builder makes one instance of an asset under a parent empty, from the asset's params. It never chooses
+colours: it asks for semantic material slots ("wood", "brass", "glow") and the active look decides what
+those are. Channels an asset exposes ("glow", "spin", "build") are wired as drivers that read the node's
+custom properties, so animation stays declarative: the scene spec keys numbers, drivers do the rest.
+
+Every builder is registered with @builder("name"); the studio's asset JSON names the builder to use."""
+import math, random
+import bmesh, bpy
+from mathutils import Matrix, Vector
+
+BUILDERS = {}
+
+
+def builder(name):
+    def deco(fn): BUILDERS[name] = fn; return fn
+    return deco
+
+
+class Kit:
+    """What a builder gets: where to put things, how to get a material, how to wire a channel."""
+    def __init__(self, root, node_id, material, collection):
+        self.root, self.node_id, self.material, self.coll = root, node_id, material, collection
+        self.objects = []
+
+    def mesh(self, name, bm, slot, loc=(0, 0, 0), rot=(0, 0, 0), parent=None):
+        me = bpy.data.meshes.new(f"{self.node_id}:{name}")
+        bm.to_mesh(me); bm.free()
+        ob = bpy.data.objects.new(f"{self.node_id}:{name}", me)
+        ob.location = loc; ob.rotation_euler = [math.radians(a) for a in rot]
+        ob.parent = parent or self.root
+        me.materials.append(self.material(slot))
+        self.coll.objects.link(ob); self.objects.append(ob)
+        return ob
+
+    def box(self, name, size, loc, slot, rot=(0, 0, 0), parent=None):
+        bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
+        bmesh.ops.scale(bm, vec=Vector(size), verts=bm.verts)
+        return self.mesh(name, bm, slot, loc, rot, parent)
+
+    def cyl(self, name, r, h, loc, slot, seg=10, rot=(0, 0, 0), r2=None, parent=None):
+        bm = bmesh.new()
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=seg, radius1=r, radius2=r if r2 is None else r2, depth=h)
+        return self.mesh(name, bm, slot, loc, rot, parent)
+
+    def ball(self, name, r, loc, slot, sub=1, parent=None):
+        bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=sub, radius=r)
+        return self.mesh(name, bm, slot, loc, (0, 0, 0), parent)
+
+    def torus(self, name, R, r, loc, slot, seg=16, rseg=4, rot=(0, 0, 0), parent=None):
+        bm = bmesh.new()
+        verts = []
+        for i in range(seg):
+            a = 2 * math.pi * i / seg
+            ring = []
+            for j in range(rseg):
+                b = 2 * math.pi * j / rseg
+                ring.append(bm.verts.new(((R + r * math.cos(b)) * math.cos(a), (R + r * math.cos(b)) * math.sin(a), r * math.sin(b))))
+            verts.append(ring)
+        for i in range(seg):
+            for j in range(rseg):
+                bm.faces.new((verts[i][j], verts[(i + 1) % seg][j], verts[(i + 1) % seg][(j + 1) % rseg], verts[i][(j + 1) % rseg]))
+        return self.mesh(name, bm, slot, loc, rot, parent)
+
+    def empty(self, name, loc=(0, 0, 0), parent=None):
+        ob = bpy.data.objects.new(f"{self.node_id}:{name}", None); ob.location = loc
+        ob.parent = parent or self.root; self.coll.objects.link(ob); self.objects.append(ob); return ob
+
+    def drive(self, id_data, path, channel, expr='var', index=-1):
+        """Drive id_data.path from the node's channel `channel` (custom property ch_<channel> on the root)."""
+        prop = 'ch_' + channel
+        if prop not in self.root: self.root[prop] = 0.0
+        fc = id_data.driver_add(path, index) if index >= 0 else id_data.driver_add(path)
+        d = fc.driver; d.type = 'SCRIPTED'
+        v = d.variables.new(); v.name = 'var'; v.type = 'SINGLE_PROP'
+        v.targets[0].id_type = 'OBJECT'; v.targets[0].id = self.root; v.targets[0].data_path = f'["{prop}"]'
+        d.expression = expr
+        if not d.is_simple_expression:
+            raise RuntimeError(f'driver expression "{expr}" is not a simple expression (would need script auto-exec)')
+        return fc
+
+    def drive_emission(self, ob, channel, expr='var'):
+        """Give `ob` its own copy of its material and drive the emission strength from a channel."""
+        m = ob.active_material.copy(); ob.material_slots[0].material = m
+        bsdf = next(n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED')
+        self.drive(m.node_tree, f'nodes["{bsdf.name}"].inputs["Emission Strength"].default_value', channel, expr)
+        return m
+
+
+# ---------- the Future Radio workshop ----------
+
+@builder('room')
+def room(k, p):
+    W, D, H = p.get('w', 10), p.get('d', 7), p.get('h', 3.6)
+    k.box('floor', (W, D, 0.1), (0, 0, -0.05), 'floor')
+    for i in range(int(W / 0.5)):  # plank seams: thin dark strips
+        k.box(f'seam{i}', (0.012, D, 0.004), (-W / 2 + i * 0.5, 0, 0.002), 'floor_dark')
+    # back wall at +y with two tall windows
+    wy = D / 2; t = 0.2
+    win = p.get('windows', [[-2.6, 1.0, 1.3, 2.0], [2.0, 1.0, 1.3, 2.0]])  # x, sill height, width, height
+    xs = sorted(win)
+    cursor = -W / 2
+    for (x, sill, ww, wh) in xs:
+        a = x - ww / 2
+        if a > cursor: k.box(f'wall{x}', (a - cursor, t, H), ((cursor + a) / 2, wy, H / 2), 'plaster')
+        k.box(f'sill{x}', (ww, t, sill), (x, wy, sill / 2), 'plaster')
+        k.box(f'lintel{x}', (ww, t, H - sill - wh), (x, wy, (sill + wh + H) / 2), 'plaster')
+        for dx in (-ww / 2, 0, ww / 2):
+            k.box(f'mullion{x}{dx}', (0.06, 0.08, wh), (x + dx, wy - 0.05, sill + wh / 2), 'wood_dark')
+        for dz in (0, wh / 2, wh):
+            k.box(f'transom{x}{dz}', (ww, 0.08, 0.06), (x, wy - 0.05, sill + dz), 'wood_dark')
+        cursor = x + ww / 2
+    if cursor < W / 2: k.box('wall_end', (W / 2 - cursor, t, H), ((cursor + W / 2) / 2, wy, H / 2), 'plaster')
+    # outside: a bright backdrop the windows look onto (lit by the sky; the look decides its colour)
+    out = k.box('outside', (W * 1.6, 0.05, H * 2.2), (0, wy + 3.2, H * 0.6), 'sky')
+    k.drive_emission(out, 'daylight', 'var*4')
+    # left wall; right wall with a door
+    k.box('wall_left', (t, D, H), (-W / 2, 0, H / 2), 'plaster')
+    dy, dw, dh = p.get('door', [0.6, 1.1, 2.2])  # door centre (y), width, height
+    k.box('wall_right_a', (t, (dy - dw / 2) + D / 2, H), (W / 2, (-D / 2 + dy - dw / 2) / 2, H / 2), 'plaster')
+    k.box('wall_right_b', (t, D / 2 - (dy + dw / 2), H), (W / 2, (dy + dw / 2 + D / 2) / 2, H / 2), 'plaster')
+    k.box('wall_right_top', (t, dw, H - dh), (W / 2, dy, (dh + H) / 2), 'plaster')
+    k.box('door', (0.06, dw, dh), (W / 2 + 0.05, dy, dh / 2), 'wood_dark')
+    for dz in (0.4, 1.6): k.box(f'door_strap{dz}', (0.08, dw * 0.9, 0.06), (W / 2 - 0.0, dy, dz), 'iron')
+    for i in range(4):
+        k.box(f'beam{i}', (W, 0.18, 0.22), (0, -D / 2 + 2.2 + i * (D - 2.6) / 3, H - 0.11), 'wood_dark')
+    k.box('rug', (3.2, 2.0, 0.02), (-0.4, 0.4, 0.01), 'cloth')
+
+
+@builder('writing_desk')
+def writing_desk(k, p):
+    k.box('top', (1.6, 0.8, 0.06), (0, 0, 0.76), 'wood')
+    for sx in (-0.72, 0.72):
+        for sy in (-0.32, 0.32): k.box(f'leg{sx}{sy}', (0.06, 0.06, 0.76), (sx, sy, 0.38), 'wood_dark')
+    k.box('drawer', (0.6, 0.6, 0.14), (0.45, 0, 0.66), 'wood_dark')
+    for i, (x, y, r) in enumerate([(-0.3, 0.05, 8), (-0.05, -0.1, -5), (0.25, 0.12, 14)]):
+        k.box(f'paper{i}', (0.32, 0.44, 0.004), (x, y, 0.792 + i * 0.002), 'paper', rot=(0, 0, r))
+    k.cyl('inkwell', 0.045, 0.07, (0.55, 0.22, 0.825), 'glass_dark', seg=8)
+    q = k.cyl('quill', 0.008, 0.38, (0.5, 0.2, 0.95), 'paper', seg=5, rot=(25, 0, 30), r2=0.03)
+    k.cyl('candle', 0.035, 0.18, (-0.62, 0.25, 0.88), 'wax', seg=8)
+    flame = k.ball('flame', 0.025, (-0.62, 0.25, 0.995), 'flame', sub=1)
+    k.drive_emission(flame, 'flame', 'var*12')
+    flame.scale = (1, 1, 1.8)
+
+
+@builder('bookshelf')
+def bookshelf(k, p):
+    W, H, D = p.get('w', 2.4), p.get('h', 2.6), 0.4
+    rnd = random.Random(p.get('seed', 7))
+    k.box('back', (W, 0.04, H), (0, D / 2, H / 2), 'wood_dark')
+    for sx in (-W / 2, W / 2): k.box(f'side{sx}', (0.05, D, H), (sx, 0, H / 2), 'wood')
+    shelves = p.get('shelves', 5)
+    for i in range(shelves + 1):
+        z = 0.06 + i * (H - 0.12) / shelves
+        k.box(f'shelf{i}', (W, D, 0.04), (0, 0, z), 'wood')
+        if i == shelves: break
+        x = -W / 2 + 0.06
+        while x < W / 2 - 0.12:
+            bw = rnd.uniform(0.03, 0.08); bh = rnd.uniform(0.24, (H - 0.12) / shelves - 0.06)
+            if rnd.random() < 0.08: x += bw * 2; continue
+            lean = rnd.choice([0, 0, 0, rnd.uniform(-12, 12)])
+            k.box(f'book{i}_{x:.2f}', (bw, D * 0.8, bh), (x + bw / 2, -0.02, z + 0.02 + bh / 2), rnd.choice(['book_a', 'book_b', 'book_c', 'book_d']), rot=(0, lean, 0))
+            x += bw + 0.004
+
+
+@builder('ledger_station')
+def ledger_station(k, p):
+    k.box('stand', (0.9, 0.6, 1.0), (0, 0, 0.5), 'wood_dark')
+    top = k.box('slope', (1.0, 0.7, 0.05), (0, 0, 1.08), 'wood', rot=(-18, 0, 0))
+    for sx in (-0.24, 0.24):
+        k.box(f'page{sx}', (0.46, 0.6, 0.012), (sx, -0.01, 1.115), 'paper', rot=(-18, 0, sx * 12))
+    k.box('spine', (0.04, 0.6, 0.03), (0, -0.01, 1.11), 'book_b', rot=(-18, 0, 0))
+    # abacus: frame and beads; the beads slide with channel "tally"
+    k.box('abacus_frame', (0.5, 0.05, 0.32), (0.75, 0.1, 1.16), 'wood_dark')
+    for r in range(4):
+        z = 1.05 + r * 0.07
+        k.cyl(f'rod{r}', 0.004, 0.46, (0.75, 0.08, z), 'brass', seg=6, rot=(0, 90, 0))
+        for b in range(5):
+            bead = k.ball(f'bead{r}_{b}', 0.018, (0.56 + b * 0.04, 0.08, z), 'book_a' if r % 2 else 'book_c', sub=1)
+            # bead b of row r slides right as the tally passes it
+            k.drive(bead, 'location', 'tally', f'0.56 + {b}*0.04 + clamp(var*20 - {r * 5 + b}, 0, 1)*0.18', index=0)
+    k.cyl('stool', 0.2, 0.62, (0, -0.7, 0.31), 'wood', seg=8)
+
+
+@builder('radio')
+def radio(k, p):
+    k.box('table', (1.2, 0.6, 0.72), (0, 0, 0.36), 'wood_dark')
+    cab = k.box('cabinet', (0.8, 0.42, 0.62), (0, 0, 1.03), 'wood')
+    k.box('cab_top', (0.86, 0.46, 0.05), (0, 0, 1.36), 'wood_dark')
+    grille = k.box('grille', (0.44, 0.02, 0.34), (-0.12, -0.215, 1.05), 'cloth')
+    dial = k.cyl('dial', 0.085, 0.03, (0.24, -0.22, 1.12), 'glow', seg=16, rot=(90, 0, 0))
+    k.drive_emission(dial, 'glow', 'var*6')
+    for i, x in enumerate((0.16, 0.32)):
+        k.cyl(f'knob{i}', 0.03, 0.04, (x, -0.23, 0.9), 'brass', seg=8, rot=(90, 0, 0))
+    for i, x in enumerate((-0.25, -0.12, 0.01)):
+        tube = k.cyl(f'tube{i}', 0.03, 0.12, (x, 0.05, 1.45), 'glass', seg=8)
+        t2 = k.ball(f'filament{i}', 0.014, (x, 0.05, 1.45), 'glow', sub=1)
+        k.drive_emission(t2, 'glow', f'var*{10 + i * 2}')
+    # antenna mast: the rings are a separate effect (vfx/ring), placed by the lens at the mast's tip
+    k.cyl('mast', 0.012, 1.1, (0.3, 0.08, 1.9), 'brass', seg=6)
+    k.ball('tip', 0.03, (0.3, 0.08, 2.46), 'brass', sub=1)
+    k.box('mic_stand', (0.02, 0.02, 0.3), (-0.42, -0.1, 1.5), 'brass')
+    mic = k.cyl('mic', 0.045, 0.1, (-0.42, -0.1, 1.68), 'brass', seg=10)
+    on_air = k.box('on_air', (0.3, 0.03, 0.08), (0, -0.24, 1.3), 'glow_red')
+    k.drive_emission(on_air, 'on_air', 'var*8')
+
+
+@builder('invention_bench')
+def invention_bench(k, p):
+    k.box('top', (2.0, 0.9, 0.08), (0, 0, 0.88), 'wood')
+    for sx in (-0.9, 0.9):
+        for sy in (-0.38, 0.38): k.box(f'leg{sx}{sy}', (0.09, 0.09, 0.88), (sx, sy, 0.44), 'wood_dark')
+    k.box('shelf', (1.8, 0.7, 0.04), (0, 0, 0.25), 'wood_dark')
+    # gears on axles: each spins with channel "spin" (turns), meshed gears counter-rotate
+    gears = [(-0.55, 0.15, 0.22, 12, 1), (-0.22, 0.15, 0.14, 8, -1.57), (0.05, 0.15, 0.1, 6, 2.2)]
+    for i, (x, y, r, teeth, ratio) in enumerate(gears):
+        hub = k.empty(f'axle{i}', (x, y, 0.92 + r + 0.05))
+        hub.rotation_euler = (math.radians(90), 0, 0)
+        g = k.cyl(f'gear{i}', r, 0.04, (0, 0, 0), 'brass', seg=teeth * 2, parent=hub)
+        for t in range(teeth):
+            a = 2 * math.pi * t / teeth
+            k.box(f'tooth{i}_{t}', (0.035, 0.035, 0.04), (math.cos(a) * (r + 0.015), math.sin(a) * (r + 0.015), 0), 'brass', rot=(0, 0, math.degrees(a)), parent=hub)
+        k.cyl(f'post{i}', 0.012, r + 0.05, (x, y + 0.04, 0.92 + (r + 0.05) / 2), 'wood_dark', seg=6)
+        # hub is turned 90° about X, so its own axle is world Y: in XYZ Euler order, Y spins it in its plane
+        k.drive(hub, 'rotation_euler', 'spin', f'var*6.2832*{ratio}', index=1)
+    k.box('saw', (0.4, 0.01, 0.12), (0.6, -0.2, 0.93), 'iron', rot=(0, 0, 20))
+    k.cyl('mallet', 0.04, 0.16, (0.45, 0.25, 0.97), 'wood', seg=8, rot=(0, 90, 0))
+    k.box('plans', (0.5, 0.36, 0.004), (0.55, 0.05, 0.922), 'paper', rot=(0, 0, -8))
+
+
+@builder('ring')
+def ring(k, p):
+    """A broadcast ring: one emissive torus. Its size and glow come from the node's scale and channel."""
+    r = k.torus('ring', p.get('R', 0.3), p.get('r', 0.012), (0, 0, 0), 'glow', seg=24, rseg=4)
+    k.drive_emission(r, 'glow', 'var*14')
+
+
+@builder('window_light')
+def window_light(k, p):
+    """A shaft of light through a window: a thin emissive slab whose strength follows channel 'shaft'."""
+    s = k.box('shaft', (p.get('w', 1.2), 0.01, p.get('h', 2.0)), (0, 0, 0), 'shaft')
+    k.drive_emission(s, 'shaft', 'var*1.5')
+
+
+@builder('maquette')
+def maquette(k, p):
+    """A wooden figure, a placeholder for a cast member until a real character model exists."""
+    body = k.cyl('robe', 0.26, 1.1, (0, 0, 0.55), p.get('robe', 'cloth_red'), seg=10, r2=0.14)
+    k.ball('head', 0.13, (0, 0, 1.27), 'wood', sub=2)
+    k.cyl('cap', 0.12, 0.08, (0, 0, 1.38), p.get('cap', 'cloth_red'), seg=10, r2=0.1)
+    for s in (-1, 1):
+        arm = k.empty(f'shoulder{s}', (0.18 * s, 0, 1.0))
+        k.cyl(f'arm{s}', 0.05, 0.55, (0, 0, -0.27), p.get('robe', 'cloth_red'), seg=6, parent=arm)
+        k.drive(arm, 'rotation_euler', 'reach', f'-var*1.3', index=0)
+
+
+@builder('ornithopter')
+def ornithopter(k, p):
+    """Leonardo's flying machine. Channel 'build' (0..1) assembles it part by part; 'flap' beats the wings."""
+    parts = []
+    parts.append(k.box('keel', (0.08, 1.6, 0.08), (0, 0, 0), 'wood'))
+    parts.append(k.box('spar', (2.2, 0.06, 0.06), (0, 0.15, 0.05), 'wood'))
+    parts.append(k.cyl('mast', 0.025, 0.6, (0, 0.15, 0.3), 'wood', seg=6))
+    parts.append(k.box('tail', (0.6, 0.4, 0.01), (0, -0.85, 0.05), 'canvas', rot=(0, 0, 0)))
+    parts.append(k.box('crank', (0.3, 0.05, 0.05), (0, 0.4, -0.12), 'iron'))
+    for s in (-1, 1):
+        hinge = k.empty(f'hinge{s}', (0.1 * s, 0.15, 0.06))
+        k.drive(hinge, 'rotation_euler', 'flap', f'{s}*sin(var*6.2832)*0.45', index=1)
+        for j in range(4):
+            parts.append(k.box(f'rib{s}{j}', (1.2, 0.025, 0.025), (0.6 * s, -0.15 + j * 0.2, 0), 'wood', rot=(0, 0, -s * (j - 1.5) * 8), parent=hinge))
+        parts.append(k.box(f'membrane{s}', (1.15, 0.65, 0.006), (0.62 * s, 0.13, -0.01), 'canvas', parent=hinge))
+    n = len(parts)
+    for i, ob in enumerate(parts):
+        # part i grows in during its slice of the build: scale clamp(build*n - i, 0, 1)
+        for ax in range(3): k.drive(ob, 'scale', 'build', f'clamp(var*{n} - {i}, 0, 1)', index=ax)

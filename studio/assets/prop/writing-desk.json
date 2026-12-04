@@ -1,0 +1,40 @@
+{
+ "id": "prop/writing-desk",
+ "version": 1,
+ "builder": "writing_desk",
+ "describe": "Leonardo's writing desk: papers, inkwell, quill and a candle whose flame is a channel.",
+ "params": {},
+ "size": [
+  1.6,
+  0.8,
+  1.0
+ ],
+ "channels": {
+  "flame": "candle flame glow, 0..1"
+ },
+ "anchors": {
+  "page": [
+   -0.05,
+   -0.1,
+   0.8
+  ],
+  "candle": [
+   -0.62,
+   0.25,
+   1.0
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

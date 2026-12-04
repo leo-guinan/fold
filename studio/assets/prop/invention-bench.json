@@ -1,0 +1,40 @@
+{
+ "id": "prop/invention-bench",
+ "version": 1,
+ "builder": "invention_bench",
+ "describe": "The mechanical invention area: workbench with three meshed brass gears (`spin` in turns), tools and plans.",
+ "params": {},
+ "size": [
+  2.0,
+  0.9,
+  1.3
+ ],
+ "channels": {
+  "spin": "turns of the big gear (others follow their ratios)"
+ },
+ "anchors": {
+  "gears": [
+   -0.3,
+   0.15,
+   1.15
+  ],
+  "plans": [
+   0.55,
+   0.05,
+   0.93
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

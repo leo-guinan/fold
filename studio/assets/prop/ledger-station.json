@@ -1,0 +1,40 @@
+{
+ "id": "prop/ledger-station",
+ "version": 1,
+ "builder": "ledger_station",
+ "describe": "Agnolo's ledger and accounting station: sloped desk, open ledger, an abacus whose beads count the `tally` channel, a stool.",
+ "params": {},
+ "size": [
+  1.4,
+  1.3,
+  1.3
+ ],
+ "channels": {
+  "tally": "0..1: beads slide across one by one (20 beads)"
+ },
+ "anchors": {
+  "ledger": [
+   0,
+   0,
+   1.12
+  ],
+  "abacus": [
+   0.75,
+   0.1,
+   1.16
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

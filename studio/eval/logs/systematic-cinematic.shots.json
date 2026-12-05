@@ -1,0 +1,1240 @@
+[
+ {
+  "T0": 0,
+  "T1": 5.916666666666667,
+  "name": "night",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    -0.6,
+    1.2,
+    1
+   ],
+   "dist": 6.2,
+   "az": -28,
+   "drift": 6,
+   "el": 16,
+   "lens": 26
+  },
+  "epistemic": {
+   "after": [
+    "a workshop at night",
+    "a robed figure at a desk by candlelight",
+    "an old radio by the window"
+   ],
+   "communicate": [
+    "night",
+    "the figure",
+    "the radio"
+   ],
+   "attention": "figure at the desk, radio beyond",
+   "emotion": "quiet",
+   "expectations": {
+    "create": [
+     "something will happen at the radio"
+    ]
+   },
+   "evidence": [
+    "observer names night, a figure at a desk, a radio"
+   ]
+  }
+ },
+ {
+  "T0": 5.916666666666667,
+  "T1": 11.375,
+  "name": "signal",
+  "camera": {
+   "move": "dolly",
+   "subject": [
+    0.25,
+    2.55,
+    1.05
+   ],
+   "from": 3.4,
+   "to": 2.4,
+   "az": -10,
+   "el": 8,
+   "lens": 32
+  },
+  "epistemic": {
+   "after": [
+    "the radio has woken by itself: something is coming in"
+   ],
+   "communicate": [
+    "the dial glows faintly with no one near"
+   ],
+   "causes": [
+    "a signal from elsewhere → the radio wakes"
+   ],
+   "attention": "the glowing dial",
+   "expectations": {
+    "resolve": [
+     "something will happen at the radio"
+    ],
+    "create": [
+     "someone will notice"
+    ]
+   },
+   "evidence": [
+    "observer says the radio lights up on its own / receives something"
+   ]
+  }
+ },
+ {
+  "T0": 11.375,
+  "T1": 18.875,
+  "name": "building",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    2.2,
+    -0.7,
+    1
+   ],
+   "dist": 3.6,
+   "az": -35,
+   "el": 14,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he is building something at the bench"
+   ],
+   "communicate": [
+    "he goes to the bench and works; gears turn"
+   ],
+   "causes": [
+    "his work → the gears turn"
+   ],
+   "attention": "his hands and the gears",
+   "expectations": {
+    "resolve": [
+     "someone will notice"
+    ]
+   },
+   "evidence": [
+    "observer says the figure works at a bench with gears"
+   ]
+  }
+ },
+ {
+  "T0": 18.875,
+  "T1": 26.375,
+  "name": "dreaming",
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "from": 3.8,
+   "to": 2.6,
+   "az": 15,
+   "el": 10,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "the song is someone else's dream, coming through the radio"
+   ],
+   "communicate": [
+    "the radio, glowing, alone"
+   ],
+   "attention": "the radio",
+   "evidence": [
+    "observer names the glowing radio"
+   ]
+  }
+ },
+ {
+  "T0": 26.375,
+  "T1": 33.833333333333336,
+  "name": "not-met",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    1.3,
+    1,
+    1
+   ],
+   "dist": 6.6,
+   "az": -8,
+   "drift": -5,
+   "el": 20,
+   "lens": 26
+  },
+  "epistemic": {
+   "after": [
+    "the figure and the radio are far apart"
+   ],
+   "communicate": [
+    "wide: him at the bench, the radio across the room"
+   ],
+   "attention": "the distance between them",
+   "expectations": {
+    "create": [
+     "he will go to the radio"
+    ]
+   },
+   "evidence": [
+    "observer places the figure and the radio apart"
+   ]
+  }
+ },
+ {
+  "T0": 33.833333333333336,
+  "T1": 41.291666666666664,
+  "name": "library",
+  "camera": {
+   "move": "crane",
+   "subject": {
+    "node": "library",
+    "offset": [
+     0.3,
+     0,
+     1.4
+    ]
+   },
+   "dist": 3.4,
+   "az": 60,
+   "el0": 6,
+   "el1": 24,
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "a library of books: everything written before"
+   ],
+   "communicate": [
+    "the bookshelves"
+   ],
+   "attention": "the shelves",
+   "evidence": [
+    "observer names bookshelves / a library"
+   ]
+  }
+ },
+ {
+  "T0": 41.291666666666664,
+  "T1": 48.875,
+  "name": "to-the-radio",
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     0.9
+    ]
+   },
+   "offset": [
+    -2,
+    -2.2,
+    1
+   ],
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he is going to the radio"
+   ],
+   "communicate": [
+    "he crosses the room to the radio"
+   ],
+   "attention": "the figure, radio ahead",
+   "expectations": {
+    "resolve": [
+     "he will go to the radio"
+    ],
+    "create": [
+     "he will use the radio"
+    ]
+   },
+   "evidence": [
+    "observer says the figure goes to the radio"
+   ]
+  }
+ },
+ {
+  "T0": 48.875,
+  "T1": 56.291666666666664,
+  "name": "turn-it-up",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    0.1,
+    2.5,
+    1.15
+   ],
+   "dist": 3.1,
+   "az": 50,
+   "el": 10,
+   "lens": 32
+  },
+  "epistemic": {
+   "after": [
+    "he turned the radio up"
+   ],
+   "communicate": [
+    "his hand on the radio",
+    "it lights up fully"
+   ],
+   "causes": [
+    "his reach → the radio glows"
+   ],
+   "attention": "his hand and the radio, one frame",
+   "expectations": {
+    "resolve": [
+     "he will use the radio"
+    ],
+    "create": [
+     "the music will fill the room"
+    ]
+   },
+   "evidence": [
+    "observer says the figure switches on / turns up the radio"
+   ]
+  }
+ },
+ {
+  "T0": 56.291666666666664,
+  "T1": 60.041666666666664,
+  "name": "rings",
+  "camera": {
+   "move": "crane",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "dist": 3.4,
+   "az": -14,
+   "el0": 10,
+   "el1": 22,
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "the radio is broadcasting"
+   ],
+   "communicate": [
+    "rings leave the antenna on the beat"
+   ],
+   "causes": [
+    "the radio → the rings"
+   ],
+   "attention": "the rings",
+   "expectations": {
+    "resolve": [
+     "the music will fill the room"
+    ]
+   },
+   "evidence": [
+    "observer says the radio/antenna sends out rings or waves"
+   ]
+  }
+ },
+ {
+  "T0": 60.041666666666664,
+  "T1": 63.791666666666664,
+  "name": "count",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "ledger",
+    "offset": [
+     0.55,
+     0.1,
+     1.14
+    ]
+   },
+   "dist": 1.8,
+   "az": -12,
+   "el": 18,
+   "lens": 40
+  },
+  "epistemic": {
+   "after": [
+    "the abacus counts with the music"
+   ],
+   "communicate": [
+    "beads move"
+   ],
+   "attention": "the beads",
+   "evidence": [
+    "observer names an abacus / counting board"
+   ]
+  }
+ },
+ {
+  "T0": 63.791666666666664,
+  "T1": 67.54166666666667,
+  "name": "door-crack",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    4.95,
+    0.6,
+    1.2
+   ],
+   "dist": 3.6,
+   "az": -90,
+   "el": 6,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "the door is opening a little; light behind it"
+   ],
+   "communicate": [
+    "the door ajar, warm light"
+   ],
+   "attention": "the door",
+   "expectations": {
+    "create": [
+     "the door will open"
+    ]
+   },
+   "evidence": [
+    "observer says a door opens or is ajar with light behind it"
+   ]
+  }
+ },
+ {
+  "T0": 67.54166666666667,
+  "T1": 71.29166666666667,
+  "name": "machine-wakes",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "ornithopter",
+    "offset": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dist": 3.2,
+   "az": 20,
+   "el": -8,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "a flying machine hangs from the beams"
+   ],
+   "communicate": [
+    "the ornithopter overhead"
+   ],
+   "attention": "the machine",
+   "expectations": {
+    "create": [
+     "the machine will fly"
+    ]
+   },
+   "evidence": [
+    "observer names a flying machine / glider overhead"
+   ]
+  }
+ },
+ {
+  "T0": 71.29166666666667,
+  "T1": 75.04166666666667,
+  "name": "room-alive",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    0.8,
+    0.8,
+    1.2
+   ],
+   "dist": 6.4,
+   "az": -18,
+   "drift": 6,
+   "el": 14,
+   "lens": 24
+  },
+  "epistemic": {
+   "after": [
+    "the whole room is alive with the music"
+   ],
+   "communicate": [
+    "rings, abacus, figure at the radio"
+   ],
+   "attention": "the room",
+   "evidence": [
+    "observer describes several things moving with the music"
+   ]
+  }
+ },
+ {
+  "T0": 75.04166666666667,
+  "T1": 82.54166666666667,
+  "name": "stars",
+  "camera": {
+   "move": "dolly",
+   "subject": [
+    -2.6,
+    3.4,
+    2
+   ],
+   "from": 5.2,
+   "to": 3.6,
+   "az": 8,
+   "el": 4,
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "it is still night outside"
+   ],
+   "communicate": [
+    "the tall window, dark sky"
+   ],
+   "attention": "the window",
+   "evidence": [
+    "observer says it is night outside the window"
+   ]
+  }
+ },
+ {
+  "T0": 82.54166666666667,
+  "T1": 90.04166666666667,
+  "name": "traces",
+  "camera": {
+   "move": "inspect",
+   "subject": {
+    "node": "writing-desk",
+    "offset": [
+     -0.45,
+     0.05,
+     0.85
+    ]
+   },
+   "dist": 1.6,
+   "az": -30,
+   "el": 30,
+   "drift": 6,
+   "lens": 45
+  },
+  "epistemic": {
+   "after": [
+    "his old work on the desk"
+   ],
+   "communicate": [
+    "papers and the candle"
+   ],
+   "attention": "the desk",
+   "evidence": [
+    "observer names a desk with papers and a candle"
+   ]
+  }
+ },
+ {
+  "T0": 90.04166666666667,
+  "T1": 97.5,
+  "name": "signal-in-the-sound",
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "from": 2.8,
+   "to": 1.9,
+   "az": -25,
+   "el": 12,
+   "lens": 34
+  },
+  "epistemic": {
+   "after": [
+    "the radio keeps broadcasting"
+   ],
+   "communicate": [
+    "rings on the beat, close"
+   ],
+   "attention": "the rings",
+   "evidence": [
+    "observer says rings come from the radio"
+   ]
+  }
+ },
+ {
+  "T0": 97.5,
+  "T1": 106.79166666666667,
+  "name": "love-to-do",
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     0.9
+    ]
+   },
+   "offset": [
+    -1.6,
+    -2.4,
+    0.9
+   ],
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he goes back to building"
+   ],
+   "communicate": [
+    "he walks to the bench and works"
+   ],
+   "attention": "the figure",
+   "evidence": [
+    "observer says the figure works at the bench"
+   ]
+  }
+ },
+ {
+  "T0": 106.79166666666667,
+  "T1": 112.41666666666667,
+  "name": "lift-off",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    0.2,
+    -0.6,
+    2.2
+   ],
+   "dist": 4.2,
+   "az": 10,
+   "el": -4,
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "the machine has come alive"
+   ],
+   "communicate": [
+    "the ornithopter comes down from the beams, wings beating"
+   ],
+   "attention": "the machine",
+   "expectations": {
+    "resolve": [
+     "the machine will fly"
+    ]
+   },
+   "evidence": [
+    "observer says the machine moves / flies"
+   ]
+  }
+ },
+ {
+  "T0": 112.41666666666667,
+  "T1": 121.79166666666667,
+  "name": "circling",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    0.4,
+    0,
+    1.6
+   ],
+   "dist": 6.4,
+   "az": -20,
+   "drift": 8,
+   "el": 12,
+   "lens": 22
+  },
+  "epistemic": {
+   "after": [
+    "the machine circles the room; dawn is starting"
+   ],
+   "communicate": [
+    "the machine flying round",
+    "windows lighter"
+   ],
+   "attention": "the machine",
+   "evidence": [
+    "observer says the machine flies around the room"
+   ]
+  }
+ },
+ {
+  "T0": 121.79166666666667,
+  "T1": 125.5,
+  "name": "c2-rings",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "dist": 3,
+   "az": 12,
+   "el": 10,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "still broadcasting"
+   ],
+   "communicate": [
+    "rings"
+   ],
+   "attention": "the rings",
+   "evidence": [
+    "observer names rings"
+   ]
+  }
+ },
+ {
+  "T0": 125.5,
+  "T1": 129.25,
+  "name": "c2-flight",
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "ornithopter",
+    "offset": [
+     0,
+     0,
+     0
+    ]
+   },
+   "offset": [
+    0,
+    -3.2,
+    -0.4
+   ],
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "the machine is flying"
+   ],
+   "communicate": [
+    "the machine in flight"
+   ],
+   "attention": "the machine",
+   "evidence": [
+    "observer says the machine flies"
+   ]
+  }
+ },
+ {
+  "T0": 129.25,
+  "T1": 132.95833333333334,
+  "name": "c2-door",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    4.95,
+    0.6,
+    1.2
+   ],
+   "dist": 3.8,
+   "az": -95,
+   "el": 6,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "the door opens further; light comes in"
+   ],
+   "communicate": [
+    "door wider, more light"
+   ],
+   "attention": "the door",
+   "expectations": {
+    "create": [
+     "the door will open"
+    ]
+   },
+   "evidence": [
+    "observer says the door is opening"
+   ]
+  }
+ },
+ {
+  "T0": 132.95833333333334,
+  "T1": 136.66666666666666,
+  "name": "c2-room",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    0.8,
+    0.4,
+    1.3
+   ],
+   "dist": 6.4,
+   "az": 10,
+   "drift": -6,
+   "el": 14,
+   "lens": 24
+  },
+  "epistemic": {
+   "after": [
+    "the room alive, morning coming"
+   ],
+   "communicate": [
+    "rings, machine, abacus, light"
+   ],
+   "attention": "the room",
+   "evidence": [
+    "observer describes the room alive at dawn"
+   ]
+  }
+ },
+ {
+  "T0": 136.66666666666666,
+  "T1": 144.125,
+  "name": "met",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    0.4,
+    1.4,
+    1.1
+   ],
+   "dist": 4.4,
+   "az": 70,
+   "el": 10,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he and the radio face each other: they have met"
+   ],
+   "communicate": [
+    "two-shot: him and the radio"
+   ],
+   "attention": "the two",
+   "evidence": [
+    "observer says the figure faces the radio"
+   ]
+  }
+ },
+ {
+  "T0": 144.125,
+  "T1": 151.75,
+  "name": "all-of-them-are-you",
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     1.1
+    ]
+   },
+   "from": 4,
+   "to": 2.4,
+   "az": 0,
+   "el": 6,
+   "lens": 32
+  },
+  "epistemic": {
+   "after": [
+    "he turns to us"
+   ],
+   "communicate": [
+    "he faces the camera, lifts his arms a little"
+   ],
+   "attention": "the figure",
+   "evidence": [
+    "observer says the figure turns towards the viewer"
+   ]
+  }
+ },
+ {
+  "T0": 151.75,
+  "T1": 159.16666666666666,
+  "name": "to-the-door",
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     0.9
+    ]
+   },
+   "offset": [
+    -2.6,
+    -1.8,
+    1
+   ],
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he goes to the door"
+   ],
+   "communicate": [
+    "he walks to the door"
+   ],
+   "attention": "the figure and the door",
+   "expectations": {
+    "create": [
+     "he will open the door"
+    ]
+   },
+   "evidence": [
+    "observer says the figure walks to the door"
+   ]
+  }
+ },
+ {
+  "T0": 159.16666666666666,
+  "T1": 164.79166666666666,
+  "name": "hand-on-door",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    4.6,
+    0.5,
+    1.1
+   ],
+   "dist": 3,
+   "az": -125,
+   "el": 8,
+   "lens": 32
+  },
+  "epistemic": {
+   "after": [
+    "he opens the door"
+   ],
+   "communicate": [
+    "his hand on the door",
+    "it swings open a little more"
+   ],
+   "causes": [
+    "his reach → the door opens"
+   ],
+   "attention": "his hand and the door",
+   "expectations": {
+    "resolve": [
+     "he will open the door"
+    ],
+    "create": [
+     "day will come in"
+    ]
+   },
+   "evidence": [
+    "observer says the figure opens the door"
+   ]
+  }
+ },
+ {
+  "T0": 164.79166666666666,
+  "T1": 168.58333333333334,
+  "name": "welcome-home",
+  "camera": {
+   "move": "hold",
+   "subject": [
+    4,
+    0.5,
+    1.2
+   ],
+   "dist": 6.4,
+   "az": -100,
+   "el": 10,
+   "lens": 26
+  },
+  "epistemic": {
+   "after": [
+    "the door is wide open and the day floods in"
+   ],
+   "communicate": [
+    "door wide open",
+    "bright light pours in"
+   ],
+   "causes": [
+    "the open door → the day comes in"
+   ],
+   "attention": "the doorway",
+   "expectations": {
+    "resolve": [
+     "day will come in",
+     "the door will open"
+    ]
+   },
+   "emotion": "arrival",
+   "evidence": [
+    "observer says the door opens onto bright daylight"
+   ]
+  }
+ },
+ {
+  "T0": 168.58333333333334,
+  "T1": 172.29166666666666,
+  "name": "f-rings",
+  "camera": {
+   "move": "crane",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "dist": 3.4,
+   "az": -14,
+   "el0": 8,
+   "el1": 18,
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "the broadcast in daylight"
+   ],
+   "communicate": [
+    "rings, bright room"
+   ],
+   "attention": "the rings",
+   "evidence": [
+    "observer names rings in daylight"
+   ]
+  }
+ },
+ {
+  "T0": 172.29166666666666,
+  "T1": 176.04166666666666,
+  "name": "celebrate",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     1.1
+    ]
+   },
+   "dist": 3.4,
+   "az": -70,
+   "el": 8,
+   "lens": 30
+  },
+  "epistemic": {
+   "after": [
+    "he is overjoyed"
+   ],
+   "communicate": [
+    "he raises his arms, the open door behind him"
+   ],
+   "attention": "the figure",
+   "emotion": "triumph",
+   "evidence": [
+    "observer says the figure raises his arms / celebrates"
+   ]
+  }
+ },
+ {
+  "T0": 176.04166666666666,
+  "T1": 183.45833333333334,
+  "name": "to-the-door-machine",
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "ornithopter",
+    "offset": [
+     0,
+     0,
+     0
+    ]
+   },
+   "offset": [
+    -3.2,
+    -1.8,
+    -0.3
+   ],
+   "lens": 28
+  },
+  "epistemic": {
+   "after": [
+    "the machine flies to the open door"
+   ],
+   "communicate": [
+    "the ornithopter heads for the doorway"
+   ],
+   "attention": "the machine and the door",
+   "evidence": [
+    "observer says the machine flies towards the door / light"
+   ]
+  }
+ },
+ {
+  "T0": 183.45833333333334,
+  "T1": 187.20833333333334,
+  "name": "f-count",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "ledger",
+    "offset": [
+     0.55,
+     0.1,
+     1.14
+    ]
+   },
+   "dist": 1.9,
+   "az": -12,
+   "el": 18,
+   "lens": 40
+  },
+  "epistemic": {
+   "after": [
+    "the count is complete"
+   ],
+   "communicate": [
+    "the abacus full"
+   ],
+   "attention": "the beads",
+   "evidence": [
+    "observer names the abacus"
+   ]
+  }
+ },
+ {
+  "T0": 187.20833333333334,
+  "T1": 192.875,
+  "name": "f-gears",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "bench",
+    "offset": [
+     -0.3,
+     0.15,
+     1.15
+    ]
+   },
+   "dist": 2.2,
+   "az": -30,
+   "el": 22,
+   "lens": 38
+  },
+  "epistemic": {
+   "after": [
+    "the machines keep turning"
+   ],
+   "communicate": [
+    "gears turn on the beat"
+   ],
+   "attention": "the gears",
+   "evidence": [
+    "observer names turning gears"
+   ]
+  }
+ },
+ {
+  "T0": 192.875,
+  "T1": 204.08333333333334,
+  "name": "morning-room",
+  "camera": {
+   "move": "crane",
+   "subject": [
+    1.2,
+    0.3,
+    1.2
+   ],
+   "dist": 6.4,
+   "az": -30,
+   "el0": 8,
+   "el1": 18,
+   "lens": 24
+  },
+  "epistemic": {
+   "after": [
+    "the workshop in full morning, door open, machine in the doorway"
+   ],
+   "communicate": [
+    "wide, bright"
+   ],
+   "attention": "the room",
+   "emotion": "calm",
+   "evidence": [
+    "observer describes the room in daylight with the door open"
+   ]
+  }
+ },
+ {
+  "T0": 204.08333333333334,
+  "T1": 211.58333333333334,
+  "name": "on-air",
+  "camera": {
+   "move": "dolly",
+   "subject": [
+    0.25,
+    2.55,
+    1.05
+   ],
+   "from": 3.2,
+   "to": 2.4,
+   "az": 8,
+   "el": 8,
+   "lens": 32
+  },
+  "epistemic": {
+   "after": [
+    "the radio is still on air"
+   ],
+   "communicate": [
+    "the radio, glowing in daylight"
+   ],
+   "attention": "the radio",
+   "evidence": [
+    "observer names the radio"
+   ]
+  }
+ },
+ {
+  "T0": 211.58333333333334,
+  "T1": 220,
+  "name": "credits",
+  "camera": {
+   "move": "establish",
+   "subject": [
+    1,
+    0.6,
+    1.3
+   ],
+   "dist": 6.4,
+   "az": -24,
+   "drift": 4,
+   "el": 14,
+   "lens": 24
+  },
+  "epistemic": {
+   "after": [
+    "the end"
+   ],
+   "communicate": [
+    "wide room, end card"
+   ],
+   "attention": "the room and the card",
+   "evidence": [
+    "observer reads the end card"
+   ]
+  }
+ }
+]

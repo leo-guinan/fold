@@ -135,6 +135,7 @@ CONDITIONS = [
     {'name': 'FL-cA', 'source': 'first-light-ca/lowpoly-draft'}, {'name': 'FL-cC', 'source': 'first-light-cc/lowpoly-draft'},
     {'name': 'OR-glimpse', 'source': 'the-ornithopter/lowpoly-glimpse'}, {'name': 'OR-tb-glimpse', 'source': 'the-ornithopter-tb/lowpoly-glimpse'},
     {'name': 'OR-tk-glimpse', 'source': 'the-ornithopter-tk/lowpoly-glimpse'},
+    {'name': 'SC', 'source': 'systematic-cinematic/pixel-mv'},  # Experiment 5
     {'name': 'FL-ctl-dark', 'source': 'first-light/lowpoly-draft', 'control': 'dark'}, {'name': 'FL-ctl-shuffle', 'source': 'first-light/lowpoly-draft', 'control': 'shuffle'},
     {'name': 'FL-ctl-missing', 'source': 'first-light/lowpoly-draft', 'control': 'missing'}, {'name': 'FL-ctl-repeat', 'source': 'first-light/lowpoly-draft', 'control': 'repeat'},
     {'name': 'FL-ctl-desync', 'source': 'first-light/lowpoly-draft', 'shift': 0.30, 'control_audio': 'desync+300ms'},

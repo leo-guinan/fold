@@ -106,7 +106,7 @@ def evaluate(cond):
             t = k[0] / spec['fps']
             if t == 0 or (j and k[1] == v['k'][j - 1][1]): continue   # only real changes of visibility
             if nd['asset'].startswith('vfx/'): continue
-            caused = [e for e in log if e['target'] == nid and abs(e['t'] - t) < 0.1]
+            caused = [e for e in log if e.get('target') == nid and abs(e['t'] - t) < 0.1]
             (deliberate if caused else unexplained).append({'node': nid, 't': round(t, 2), 'event': caused[0]['op'] if caused else None})
     R.append(check('Every appearance or disappearance has a cause in the log (object permanence)', not unexplained, {'deliberate': deliberate[:6], 'unexplained': unexplained[:6]}, 'no unexplained visibility change', kind='spec'))
     if cond.get('reference_lag_ms') is not None and '_lag' in cond:

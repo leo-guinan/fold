@@ -1,6 +1,6 @@
 # Directing knowledge (conditional, evidence-backed)
 
-Hypotheses about techniques in a specific context, with what was observed, what else could explain it, what it cost and how sure we are. None of these is a rule. Source experiments: `studio/eval/experiments/`.
+Hypotheses about techniques in a specific context: what was observed, what else could explain it, what it cost and how sure we are. None of these is a rule. Source experiments: `studio/eval/experiments/` (Experiment 2) and `studio/eval/exp3/` (Experiment 3). Retrieval: `studio/eval/exp3/retrieve.py <production>`.
 
 ## cause-before-effect-two-shot
 
@@ -14,6 +14,7 @@ Hypotheses about techniques in a specific context, with what was observed, what 
 **Cost.** no new assets; same render time per frame (draft ≈ 3.6 s/frame)
 **Confidence.** moderate (consistent across 4 judges and 2 graders; one film)
 **Next.** Isolate C3 alone; and test a version where light reaches the radio as the figure switches it on, to keep both causes
+**Later evidence (exp3).** Exp3: replicated in First Light variants B and C (figure → radio stated clearly by 6/6 observers). Transfer to The Ornithopter (one reach per bar while parts appear) did not read as building: the still-frame judge saw parts appear beside him. The hypothesis needs agent and effect touching in the same frame, not just coinciding in time.
 
 ## on-screen-minor-event
 
@@ -50,6 +51,7 @@ Hypotheses about techniques in a specific context, with what was observed, what 
 **Cost.** 0 assets, but 221 s extra render for the slower re-take
 **Confidence.** moderate that this execution failed; says little about reveals in general
 **Next.** Hold on the abacus for at least 1.5 s after the pan; separately, make the abacus asset legible (rods, depth) — direction alone can't fix an unreadable asset
+**Later evidence (exp3).** Exp3: L0 flags this deterministically (dwell 0.38 s, judder risk in Director's Cut shot 5) at no model cost.
 
 ## withhold-the-payoff
 
@@ -74,6 +76,7 @@ Hypotheses about techniques in a specific context, with what was observed, what 
 **Cost.** 0
 **Confidence.** high for this effect and frame rate
 **Next.** Audit every audio-reactive effect with the pixel-latency check
+**Later evidence (exp3).** Exp3 transfer: confirmed on The Ornithopter. Rings born large made the picture answer the kick (undetectable lag); the original and the knowledge-free revision showed no visible response. Confidence: high.
 
 ## exclude-unpaid-distractors
 
@@ -110,3 +113,64 @@ Hypotheses about techniques in a specific context, with what was observed, what 
 **Cost.** ≈ 5 min of preview render + 2 judge runs, against ≈ 30 min of draft
 **Confidence.** moderate
 **Next.** Repeat on The Ornithopter; add a low-sample Cycles thumbnail gate for light-carried events
+**Later evidence (exp3).** Exp3: a glimpse-tier (lighting-aware) blind judge ranked both Ornithopter revisions below the original. That stopped two drafts (about 80 min of rendering) before they were made. One judge, confidence 0.5.
+
+## motivation-is-inferred-on-demand
+
+**Technique.** Rely on the time of day (dawn) to motivate a character's action
+
+**Context.** First Light variants B and C; still-frame sequential observers with non-leading probes
+**Function.** higher-level cause (why now)
+**Observed.** Under a cued question ("why did things happen when they did?") 2/3 to 3/3 observers said morning prompted him. No observer formed it while watching (acquired 0/12), and none put it in a summary (salient 0/12). The link is built when asked, not held while watching.
+**Confounds.** the probe may construct the answer it measures; 3 observers per film
+**Cost.** 0 to produce; ~1.4M tokens to measure
+**Confidence.** moderate
+**Next.** If the motivation must be held unprompted, show him reacting to the light (look, pause) before he acts. Test that against the current version, with salience as the measure.
+
+## light-on-a-glowing-object-reads-as-its-glow
+
+**Technique.** Show "the sun reaches the device" with a warm spot light on a device that is about to glow
+
+**Context.** First Light variants A and C: spot beam on the radio before it lights up
+**Function.** make the light a visible cause
+**Observed.** Failed. 0 of 6 observers clearly saw the sun reach the radio (CX1 0–0.17). L1 read C as "the radio glows more strongly". Light on a self-lit object reads as the object's own light.
+**Confounds.** no visible shaft or source in frame; stills only
+**Cost.** 0 assets; ~20% slower render per frame
+**Confidence.** moderate
+**Next.** Make the source visible (a shaft through the window, a sunlit patch crossing the floor) and the light reach the object before it glows. Gate at glimpse tier with an L2 question.
+
+## removing-the-agent-invites-confabulation
+
+**Technique.** Show a device waking on its own while a character is nearby (variant A)
+
+**Context.** First Light variant A: the figure stays at his desk, partly in frame
+**Function.** non-agent cause
+**Observed.** Observers offered the figure as a possible cause anyway: 2.33 false radio explanations per transcript, versus 0–0.33 elsewhere. The intended cause (sunlight) was rarely given. Without a legible alternative, viewers fill the gap with the nearest agent.
+**Confounds.** the beam itself was illegible (see above)
+**Cost.** 0
+**Confidence.** moderate
+**Next.** Keep the agent out of frame when something else is the cause, or make the other cause legible first.
+
+## fixing-motion-flags-without-observation
+
+**Technique.** Revise shots to remove L0 motion flags (fast reveal, fast orbit) without checking what the old shots communicated
+
+**Context.** The Ornithopter: both directors replaced the wide reveal and fast orbits with slower, tighter moves
+**Function.** remove judder
+**Observed.** Both revisions lost geography and legibility (the room is never shown whole; gears and machine smaller). The blind judge preferred the original. L0 measures a defect stills can't see; it says nothing about what the shot was doing.
+**Confounds.** one judge, stills only, confidence 0.5; judder itself is invisible to that judge
+**Cost.** 2 plans (~205k tokens) + 2 glimpse renders
+**Confidence.** low to moderate
+**Next.** Slow a move down while keeping its framing: same start and end, longer duration or eased. Compare with L0 and an L2 question about what the shot shows.
+
+## observer-sampling-aliasing
+
+**Technique.** Sample frames for still-frame observers on a fixed 0.5 s step
+
+**Context.** The Ornithopter: wings driven by sin(2π·flap), one flap per beat at 120 BPM
+**Function.** observation design (not directing)
+**Observed.** Every sample showed the same wing pose, so "the wings beat" was lost by every observer in Evaluation v0.1. Both directors then changed the film to suit the observer. Fix the observer instead: the Experiment 3 libraries sample every 11 frames.
+**Confounds.** none identified
+**Cost.** 0 (L0 detects it)
+**Confidence.** high
+**Next.** Run the L0 aliasing check before any still-frame evaluation; never change a film only for a still-frame artefact.

@@ -1,0 +1,160 @@
+{
+ "predictions": {
+  "lenient (pre-specified analysis: accessible = graded >= 0.5)": {
+   "P-C1": false,
+   "P-C2": false,
+   "P-C3": true,
+   "P-C4": false,
+   "P-C5": true,
+   "P-C6": true,
+   "P-H2a": true,
+   "P-H2b": false,
+   "P-B1": true,
+   "P-B2": false,
+   "L4_decision": "tie fB=fC"
+  },
+  "strict (graded 1 = clearly stated, both graders)": {
+   "P-C1": true,
+   "P-C2": false,
+   "P-C3": true,
+   "P-C4": false,
+   "P-C5": true,
+   "P-C6": true,
+   "P-H2a": true,
+   "P-H2b": false,
+   "P-B1": true,
+   "P-B2": false,
+   "L4_decision": "fC"
+  },
+  "P-D2 (L0-L3 <= 20% of L4)": false
+ },
+ "false_radio_explanations_per_transcript": {
+  "fA": 2.33,
+  "fC": 0.0,
+  "fB": 0.33,
+  "f0": 0.33
+ },
+ "cascade": {
+  "L1_L2_tokens": 328031,
+  "L4_tokens": 1399544,
+  "ratio": 0.234,
+  "L2_choice": "C (weak)"
+ },
+ "cost_by_phase": {
+  "evaluation.L4": {
+   "tokens": 1399544,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "knowledge.retrieval": {
+   "tokens": 0,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "direction": {
+   "tokens": 205470,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "knowledge.validation": {
+   "tokens": 0,
+   "render_s": 0.0,
+   "basis": [
+    "estimated"
+   ]
+  },
+  "evaluation.L1": {
+   "tokens": 89707,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "evaluation.L2": {
+   "tokens": 238324,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "preview": {
+   "tokens": 0,
+   "render_s": 3076.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "final": {
+   "tokens": 0,
+   "render_s": 4313.0,
+   "basis": [
+    "measured"
+   ]
+  },
+  "evaluation.L3": {
+   "tokens": 106052,
+   "render_s": 0.0,
+   "basis": [
+    "measured"
+   ]
+  }
+ },
+ "reused_or_avoided": [
+  {
+   "ts": "2026-12-05T04:18:43Z",
+   "kind": "exp3-reuse",
+   "phase": "diagnosis",
+   "artifact": "exp2 diagnosis of First Light (sequential + 6 prefix observers)",
+   "saves_tokens": 573000,
+   "saves_render_s": 0.0,
+   "validated": "yes",
+   "note": "used as-is for the causal variants; validated in exp2 by the cut's outcome"
+  },
+  {
+   "ts": "2026-12-05T04:18:43Z",
+   "kind": "exp3-reuse",
+   "phase": "diagnosis",
+   "artifact": "evaluation v0.1 report on The Ornithopter (4 blind observers + 2 graders)",
+   "saves_tokens": 400000,
+   "saves_render_s": 0.0,
+   "validated": "no",
+   "note": "existing diagnosis reused for the transfer test; whether it is sufficient is tested in E"
+  },
+  {
+   "ts": "2026-12-05T06:04:46Z",
+   "kind": "exp3-reuse",
+   "phase": "final",
+   "artifact": "variant B draft = Director's Cut draft frames (spec byte-identical apart from metadata)",
+   "saves_tokens": 0,
+   "saves_render_s": 1786.0,
+   "validated": "yes",
+   "note": "validated by spec equality"
+  },
+  {
+   "ts": "2026-12-05T06:04:46Z",
+   "kind": "exp3-reuse",
+   "phase": "final",
+   "artifact": "variant C shots 1-2 = variant A shots 1-2 (render cache)",
+   "saves_tokens": 0,
+   "saves_render_s": 606.0,
+   "validated": "yes",
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T13:03:44Z",
+   "kind": "exp3-reuse",
+   "phase": "final",
+   "artifact": "Ornithopter revisions tb, tk not drafted: the glimpse-tier L3 judge ranked both below the original",
+   "saves_tokens": 0,
+   "saves_render_s": 4800.0,
+   "validated": "no",
+   "note": "omitted on one L3 judgement (confidence 0.5); the escalation to L4 the rule called for was not affordable"
+  }
+ ]
+}

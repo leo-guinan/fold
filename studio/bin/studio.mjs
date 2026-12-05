@@ -58,6 +58,14 @@ switch (cmd) {
     console.log('things:', Object.values(S.things).filter(o => !o.gone).map(o => `${o.id}=${o.asset}`).join(', '));
     break;
   }
+  case 'log': {   // event log + shot plans for the evaluation tools → studio/eval/logs/<id>.json, <id>.shots.json
+    const P = await loadProduction(id); const keep = ['id', 't', 'dur', 'op', 'actor', 'target', 'result', 'cause'];
+    const r3 = x => Math.round(x * 1000) / 1000;
+    const ev = P.production.world.log.events.filter(e => e.cause).map(e => (!e.target && e.args?.id ? { ...e, target: e.args.id } : e)).map(e => Object.fromEntries(keep.filter(k => e[k] !== undefined).map(k => [k, k === 't' || k === 'dur' ? r3(e[k]) : k === 'cause' && typeof e[k] === 'object' ? e[k].label : e[k]])));
+    const dir = path.join(STUDIO, 'eval', 'logs'); fs.writeFileSync(path.join(dir, `${P.id}.json`), JSON.stringify(ev));
+    if (P.shots) fs.writeFileSync(path.join(dir, `${P.id}.shots.json`), JSON.stringify(P.shots, null, 1));
+    console.log(`${P.id}: ${ev.length} events → studio/eval/logs/`); break;
+  }
   case 'spec': { const P = await loadProduction(id); const S = await spec(P); console.log(`${P.id}: ${S.frames} frames, ${Object.keys(S.nodes).length} nodes, ${Object.keys(S.lights).length} lights, ${S.cuts.length + 1} shots`); break; }
   case 'render': {
     const P = await loadProduction(id); const S = await spec(P);

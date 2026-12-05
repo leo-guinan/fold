@@ -1,0 +1,15 @@
+{
+ "decision": "Adopt neither Ornithopter revision; keep the original. Unresolved: L3 (one judge, confidence 0.5) ranked original > knowledge arm > baseline arm; L0 and the technical check favour the knowledge arm (no judder flags, picture answers the kick). The escalation rule called for L4; remaining budget (~60k tokens) could not pay for it, so the studio stops here and records the decision as provisional.",
+ "levels": {
+  "L0": "both revisions remove the original's fast-pan and wingbeat-aliasing flags (shots 1, 3, 5)",
+  "technical": "kick response: original and tb no visible response; tk undetectable lag (passes)",
+  "L3": "ranking o0 > tk > tb, confidence 0.5; deciding shots 1, 2, 4, 6 (the original's wide reveal, lamp timing, legible gears, big airborne machine)"
+ },
+ "predictions": {
+  "P-E1 both revisions preferred to the original": false,
+  "P-E2 tk vs tb no confident preference": "partly: tk ranked above tb, but the judge called the difference small (lamp timing in shot 2 only)",
+  "P-E3 kick response passes in tk only": true,
+  "P-E4 L0 flags removed in both": true,
+  "P-E5 knowledge value shows in measured sync, not judged comprehension": true
+ }
+}

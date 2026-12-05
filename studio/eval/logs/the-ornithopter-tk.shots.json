@@ -1,0 +1,142 @@
+[
+ {
+  "T0": 0,
+  "T1": 4.2412,
+  "name": "night-reveal",
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "writing-desk",
+    "offset": [
+     0,
+     0,
+     1
+    ]
+   },
+   "from": 5.2,
+   "to": 3.2,
+   "az": -30,
+   "el": 16,
+   "lens": 30
+  }
+ },
+ {
+  "T0": 4.2412,
+  "T1": 6.2411,
+  "name": "to-the-bench",
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "bench",
+    "offset": [
+     0,
+     0,
+     1
+    ]
+   },
+   "dist": 4.6,
+   "az": -35,
+   "el": 14,
+   "lens": 26
+  }
+ },
+ {
+  "T0": 6.2411,
+  "T1": 10.241,
+  "name": "first-parts",
+  "camera": {
+   "move": "orbit",
+   "subject": {
+    "node": "ornithopter",
+    "offset": [
+     0.6,
+     0.4,
+     0.3
+    ]
+   },
+   "dist": 3.8,
+   "az0": -50,
+   "az1": -32,
+   "el": 34,
+   "lens": 30
+  }
+ },
+ {
+  "T0": 10.241,
+  "T1": 12.2409,
+  "name": "gears",
+  "camera": {
+   "move": "inspect",
+   "subject": {
+    "node": "bench",
+    "offset": [
+     -0.3,
+     0.15,
+     1.15
+    ]
+   },
+   "dist": 2.4,
+   "az": -25,
+   "el": 24,
+   "drift": 6,
+   "lens": 38
+  }
+ },
+ {
+  "T0": 12.2409,
+  "T1": 18.2407,
+  "name": "machine-whole",
+  "camera": {
+   "move": "orbit",
+   "subject": {
+    "node": "ornithopter",
+    "offset": [
+     0.4,
+     0.2,
+     0.2
+    ]
+   },
+   "dist": 4.6,
+   "az0": 20,
+   "az1": 48,
+   "el": 26,
+   "lens": 28
+  }
+ },
+ {
+  "T0": 18.2407,
+  "T1": 22.2405,
+  "name": "lift-off",
+  "camera": {
+   "move": "crane",
+   "subject": [
+    0.7,
+    -0.8,
+    1.5
+   ],
+   "dist": 6.2,
+   "az": -20,
+   "el0": 4,
+   "el1": 14,
+   "lens": 28
+  }
+ },
+ {
+  "T0": 22.2405,
+  "T1": 25,
+  "name": "the-room-now",
+  "camera": {
+   "move": "dolly",
+   "subject": [
+    0.05,
+    -0.1,
+    1.9
+   ],
+   "from": 7.6,
+   "to": 5.8,
+   "az": 18,
+   "el": 12,
+   "lens": 24
+  }
+ }
+]

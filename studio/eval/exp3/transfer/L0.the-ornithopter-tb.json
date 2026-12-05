@@ -127,8 +127,8 @@
    "node": "ornithopter",
    "channel": "flap",
    "samples": 13,
-   "phase_spread_sampled": 0.923,
-   "phase_spread_true": 0.967,
+   "pose_spread_sampled": 0.995,
+   "pose_spread_true": 0.705,
    "flag": null
   }
  ],

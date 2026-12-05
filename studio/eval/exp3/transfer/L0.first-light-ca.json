@@ -1,0 +1,150 @@
+{
+ "production": "first-light-ca",
+ "observer_sample_s": 0.5,
+ "shots": [
+  {
+   "shot": 1,
+   "name": null,
+   "t": [
+    0.0,
+    3.0
+   ],
+   "hfov_deg": 69.4,
+   "kind": "look-at",
+   "max_pan_deg_s": 3.1,
+   "limit_7s_deg_s": 9.9,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 3.0,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 2,
+   "name": null,
+   "t": [
+    3.0,
+    5.5
+   ],
+   "hfov_deg": 50.7,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 7.2,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.5,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 3,
+   "name": null,
+   "t": [
+    5.5,
+    8.0
+   ],
+   "hfov_deg": 61.9,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 8.8,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.5,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 4,
+   "name": null,
+   "t": [
+    8.0,
+    10.5
+   ],
+   "hfov_deg": 58.7,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 8.4,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.5,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 5,
+   "name": null,
+   "t": [
+    10.5,
+    13.0
+   ],
+   "hfov_deg": 48.5,
+   "kind": "pan/reveal",
+   "max_pan_deg_s": 53.9,
+   "limit_7s_deg_s": 6.9,
+   "frames_over_7s": 45,
+   "frames_judder": 36,
+   "dwell_s": 0.38,
+   "discontinuities": [],
+   "flags": [
+    "judder risk: 36 frames pan faster than hfov/3 per s",
+    "subject dwell 0.38 s < 1.0 s"
+   ]
+  },
+  {
+   "shot": 6,
+   "name": null,
+   "t": [
+    13.0,
+    15.5
+   ],
+   "hfov_deg": 58.7,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 8.4,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.5,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 7,
+   "name": null,
+   "t": [
+    15.5,
+    18.0
+   ],
+   "hfov_deg": 65.5,
+   "kind": "look-at",
+   "max_pan_deg_s": 7.5,
+   "limit_7s_deg_s": 9.4,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.5,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 8,
+   "name": null,
+   "t": [
+    18.0,
+    21.0
+   ],
+   "hfov_deg": 69.4,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 9.9,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 3.0,
+   "discontinuities": [],
+   "flags": []
+  }
+ ],
+ "aliasing": [],
+ "flags": [
+  "shot 5: judder risk: 36 frames pan faster than hfov/3 per s",
+  "shot 5: subject dwell 0.38 s < 1.0 s"
+ ]
+}

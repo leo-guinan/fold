@@ -53,6 +53,9 @@ TRIGGERS = {
     'exclude-unpaid-distractors': lambda F: bool(F['establish_shots']) and
         f"Establishing shot(s) {F['establish_shots']}: keep out what doesn't pay off.",
     'over-the-shoulder-small-foreground': lambda F: F['over_shoulder'] and 'Over-the-shoulder with a faceless maquette read as an object.',
+    'observer-sampling-aliasing': lambda F: bool(F['aliasing']) and 'A periodic channel aliases at the observers\' sampling rate: fix the sampling, not the film.',
+    'fixing-motion-flags-without-observation': lambda F: bool(F['motion_flags']) and 'L0 motion flags present: if you slow a move, keep its framing, and check what the shot communicated before replacing it.',
+    'light-on-a-glowing-object-reads-as-its-glow': lambda F: any(i == 'sunbeam' for _, i in F['light_events']) and 'A light meant to show a cause falls on a self-lit object: make the source visible.',
     'preview-gate': lambda F: True and 'Use a blind pairwise gate on cheap previews before drafting; light-carried events need the glimpse tier.',
 }
 

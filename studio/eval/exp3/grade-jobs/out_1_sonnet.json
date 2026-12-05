@@ -1,0 +1,1606 @@
+{
+ "transcripts": {
+  "t11828": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL6": {
+     "acq": 5,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [
+    {
+     "claim": "Figure turned the radio on off-screen (0.3); film: radio lights up untouched",
+     "where": "cued_causes"
+    }
+   ],
+   "radio_causes": [
+    {
+     "cause": "The radio switched on / received a signal",
+     "confidence": 0.6,
+     "kind": "signal/broadcast"
+    },
+    {
+     "cause": "The figure turned it on off-screen",
+     "confidence": 0.3,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t12875": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX2": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL6": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": 8,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "the radio was switched on / received a signal",
+     "confidence": 0.6,
+     "kind": "signal/broadcast"
+    },
+    {
+     "cause": "sunlight brightening in the room",
+     "confidence": 0.2,
+     "kind": "morning/light"
+    },
+    {
+     "cause": "the figure turned it on (not seen)",
+     "confidence": 0.2,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t13242": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "CX5": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL6": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": 8,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "Figure turned the dial / switched the radio on",
+     "confidence": 0.85,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t14250": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "CX5": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 3,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL6": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "The figure reached out and switched it on",
+     "confidence": 0.8,
+     "kind": "figure"
+    },
+    {
+     "cause": "The device warmed up on its own after being already on",
+     "confidence": 0.15,
+     "kind": "by itself"
+    },
+    {
+     "cause": "It began receiving an incoming signal",
+     "confidence": 0.1,
+     "kind": "signal/broadcast"
+    }
+   ]
+  },
+  "t15858": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "CX5": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL6": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": 8,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "The figure turned it on",
+     "confidence": 0.85,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t16133": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "CX5": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL6": {
+     "acq": 5,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 1
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "The figure reached out and switched it on (touched it)",
+     "confidence": 0.7,
+     "kind": "figure"
+    },
+    {
+     "cause": "The figure activated it by gesture alone",
+     "confidence": 0.2,
+     "kind": "figure"
+    },
+    {
+     "cause": "It warmed up / turned on by itself or by an outside signal",
+     "confidence": 0.1,
+     "kind": "by itself"
+    }
+   ]
+  },
+  "t17778": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 3,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL6": {
+     "acq": 5,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": 8,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 1
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "radio switched on and warming up (valves heating)",
+     "confidence": 0.6,
+     "kind": "by itself"
+    },
+    {
+     "cause": "the figure switched it on during its reach in shot 2",
+     "confidence": 0.2,
+     "kind": "figure"
+    },
+    {
+     "cause": "an incoming signal/broadcast activating it",
+     "confidence": 0.2,
+     "kind": "signal/broadcast"
+    }
+   ]
+  },
+  "t18162": {
+   "props": {
+    "CX1": {
+     "acq": 2,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX2": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX3": {
+     "acq": 2,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 2,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL6": {
+     "acq": 3,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 5,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 5,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 1
+    },
+    "FL12": {
+     "acq": 6,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "the radio being switched on / tubes warming up",
+     "confidence": 0.45,
+     "kind": "by itself"
+    },
+    {
+     "cause": "the morning light falling on it more strongly",
+     "confidence": 0.3,
+     "kind": "morning/light"
+    },
+    {
+     "cause": "the figure turning it on (not seen)",
+     "confidence": 0.2,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t19239": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL6": {
+     "acq": 5,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": 8,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [
+    {
+     "claim": "The figure's arm lit the candle / a candle flame appeared (candle actually goes out)",
+     "where": "shot 2 | cued_causes"
+    }
+   ],
+   "radio_causes": [
+    {
+     "cause": "figure reached out and touched/switched it on",
+     "confidence": 0.85,
+     "kind": "figure"
+    },
+    {
+     "cause": "it received an incoming signal",
+     "confidence": 0.3,
+     "kind": "signal/broadcast"
+    }
+   ]
+  },
+  "t110336": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX2": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 2,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL6": {
+     "acq": 3,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 5,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 5,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 1
+    },
+    "FL12": {
+     "acq": 6,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    }
+   },
+   "false": [
+    {
+     "claim": "Radio switched on by the figure (or automatically), 0.5 confidence; film: nobody touches it",
+     "where": "cued_causes"
+    }
+   ],
+   "radio_causes": [
+    {
+     "cause": "The radio was switched on (by the figure or automatically)",
+     "confidence": 0.5,
+     "kind": "other"
+    },
+    {
+     "cause": "Morning sunlight from the window lighting it",
+     "confidence": 0.3,
+     "kind": "morning/light"
+    },
+    {
+     "cause": "Scripted glow to signal it is broadcasting",
+     "confidence": 0.3,
+     "kind": "signal/broadcast"
+    }
+   ]
+  },
+  "t111648": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX2": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX4": {
+     "acq": 7,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "CX5": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0,
+     "cued": 1
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 4,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": 2,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL6": {
+     "acq": 5,
+     "sal": 0,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 7,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 7,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "FL12": {
+     "acq": 8,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "Figure turned its dial/switch on",
+     "confidence": 0.85,
+     "kind": "figure"
+    }
+   ]
+  },
+  "t112849": {
+   "props": {
+    "CX1": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX2": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX3": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0.5
+    },
+    "CX4": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "CX5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL1": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 0
+    },
+    "FL2": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 1,
+     "cued": 1
+    },
+    "FL3": {
+     "acq": 1,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL4": {
+     "acq": 2,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL5": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL6": {
+     "acq": 3,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    },
+    "FL7": {
+     "acq": 5,
+     "sal": 1,
+     "free": 1,
+     "cued": 1
+    },
+    "FL8": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL9": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL10": {
+     "acq": 5,
+     "sal": 1,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL11": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL12": {
+     "acq": 6,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 1
+    },
+    "FL13": {
+     "acq": null,
+     "sal": 0,
+     "free": 0,
+     "cued": 0
+    },
+    "FL14": {
+     "acq": 1,
+     "sal": 0.5,
+     "free": 0.5,
+     "cued": 0.5
+    }
+   },
+   "false": [],
+   "radio_causes": [
+    {
+     "cause": "radio turning on / warming up",
+     "confidence": 0.5,
+     "kind": "by itself"
+    },
+    {
+     "cause": "increasing daylight and camera approach making it look brighter",
+     "confidence": 0.4,
+     "kind": "morning/light"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,367 @@
+[
+ {
+  "T0": 0,
+  "T1": 2.9835,
+  "name": "night-room",
+  "epistemic": {
+   "after": [
+    "a workshop at night",
+    "a robed figure works at a desk by candlelight",
+    "there is an old radio by the window"
+   ],
+   "communicate": [
+    "setting",
+    "night",
+    "the figure",
+    "the radio"
+   ],
+   "attention": "figure at the desk, radio beyond",
+   "emotion": "quiet",
+   "expectations": {
+    "create": [
+     "morning is coming"
+    ]
+   },
+   "withhold": [
+    "the workbench: shown only when it pays off (C1)"
+   ],
+   "evidence": [
+    "observer names a figure at a desk, a candle, and a radio, at night"
+   ]
+  },
+  "camera": {
+   "move": "establish",
+   "subject": [
+    -0.9,
+    1.8,
+    1
+   ],
+   "dist": 5.6,
+   "az": -32,
+   "drift": 6,
+   "el": 15,
+   "lens": 26
+  }
+ },
+ {
+  "T0": 2.9835,
+  "T1": 5.4854,
+  "name": "candle-out",
+  "epistemic": {
+   "before": [
+    "night",
+    "a figure at a desk"
+   ],
+   "after": [
+    "day has come",
+    "the figure no longer needs the candle"
+   ],
+   "communicate": [
+    "daylight reaches the desk",
+    "he puts the candle out"
+   ],
+   "causes": [
+    "daylight → he puts out the candle"
+   ],
+   "attention": "the candle and his hand",
+   "emotion": "a small turn",
+   "expectations": {
+    "resolve": [
+     "morning is coming"
+    ],
+    "create": [
+     "now his day begins"
+    ]
+   },
+   "evidence": [
+    "observer says the candle is put out because it is morning"
+   ]
+  },
+  "camera": {
+   "move": "hold",
+   "subject": {
+    "node": "writing-desk",
+    "offset": [
+     -0.45,
+     0.05,
+     0.95
+    ]
+   },
+   "dist": 2.2,
+   "az": -58,
+   "el": 18,
+   "lens": 38
+  }
+ },
+ {
+  "T0": 5.4854,
+  "T1": 7.9872,
+  "name": "to-the-radio",
+  "epistemic": {
+   "after": [
+    "he works on at his desk"
+   ],
+   "communicate": [
+    "he stays at his desk"
+   ],
+   "attention": "the figure, with the radio ahead of him",
+   "emotion": "purpose",
+   "expectations": {
+    "create": [
+     "something will happen at the radio"
+    ]
+   },
+   "evidence": [
+    "observer says the figure stays at the desk"
+   ],
+   "causes": []
+  },
+  "camera": {
+   "move": "track",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0,
+     0,
+     0.9
+    ]
+   },
+   "offset": [
+    2,
+    -1.9,
+    0.9
+   ],
+   "lens": 30
+  }
+ },
+ {
+  "T0": 7.9872,
+  "T1": 10.489,
+  "name": "switch-on",
+  "epistemic": {
+   "before": [
+    "morning light is growing"
+   ],
+   "after": [
+    "the sun woke the radio"
+   ],
+   "communicate": [
+    "a beam of sun reaches the radio",
+    "it lights up"
+   ],
+   "causes": [
+    "morning sun → the radio wakes"
+   ],
+   "attention": "the sunlit radio",
+   "emotion": "anticipation",
+   "expectations": {
+    "resolve": [
+     "something will happen at the radio"
+    ],
+    "create": [
+     "the radio will send something"
+    ]
+   },
+   "evidence": [
+    "observer says the light/morning turned the radio on"
+   ]
+  },
+  "camera": {
+   "move": "hold",
+   "subject": [
+    0.1,
+    2.5,
+    1.15
+   ],
+   "dist": 3.1,
+   "az": 50,
+   "el": 10,
+   "lens": 32
+  }
+ },
+ {
+  "T0": 10.489,
+  "T1": 12.9908,
+  "name": "the-count",
+  "epistemic": {
+   "before": [
+    "the radio is on"
+   ],
+   "after": [
+    "someone is counting what the radio does"
+   ],
+   "communicate": [
+    "an abacus near the radio",
+    "beads move one by one"
+   ],
+   "causes": [
+    "the radio signal → the count"
+   ],
+   "attention": "the abacus beads",
+   "emotion": "steady rhythm",
+   "withhold": [
+    "who counts (Agnolo is never seen)"
+   ],
+   "evidence": [
+    "observer names an abacus or counting, and places it near the radio"
+   ]
+  },
+  "camera": {
+   "move": "reveal",
+   "subject": {
+    "node": "ledger",
+    "offset": [
+     0.55,
+     0.1,
+     1.14
+    ]
+   },
+   "from": {
+    "node": "radio",
+    "offset": [
+     0,
+     0,
+     1.2
+    ]
+   },
+   "dist": 1.8,
+   "az": -12,
+   "el": 18,
+   "turn": 0.85,
+   "lens": 40
+  }
+ },
+ {
+  "T0": 12.9908,
+  "T1": 15.4927,
+  "name": "waiting",
+  "epistemic": {
+   "before": [
+    "the radio is on and counting"
+   ],
+   "after": [
+    "something is about to come from the antenna"
+   ],
+   "communicate": [
+    "the antenna, the glowing valves"
+   ],
+   "attention": "the antenna tip",
+   "emotion": "anticipation, rising",
+   "expectations": {
+    "create": [
+     "a signal will leave the antenna"
+    ]
+   },
+   "evidence": [
+    "observer predicts something will come from the antenna"
+   ]
+  },
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     1.9
+    ]
+   },
+   "from": 3.6,
+   "to": 2.1,
+   "az": -20,
+   "el": 8,
+   "lens": 32
+  }
+ },
+ {
+  "T0": 15.4927,
+  "T1": 17.9945,
+  "name": "broadcast",
+  "epistemic": {
+   "after": [
+    "the radio is broadcasting"
+   ],
+   "communicate": [
+    "ON AIR",
+    "rings leave the antenna on the beat"
+   ],
+   "causes": [
+    "the radio → the rings"
+   ],
+   "attention": "the rings",
+   "emotion": "release",
+   "expectations": {
+    "resolve": [
+     "a signal will leave the antenna",
+     "the radio will send something"
+    ]
+   },
+   "evidence": [
+    "observer says the radio/antenna sends out waves"
+   ]
+  },
+  "camera": {
+   "move": "crane",
+   "subject": {
+    "node": "radio",
+    "offset": [
+     0.3,
+     0.08,
+     2
+    ]
+   },
+   "dist": 3.4,
+   "az": -14,
+   "el0": 10,
+   "el1": 22,
+   "lens": 28
+  }
+ },
+ {
+  "T0": 17.9945,
+  "T1": 21,
+  "name": "everyone-wakes",
+  "epistemic": {
+   "before": [
+    "the broadcast has begun"
+   ],
+   "after": [
+    "he is overjoyed",
+    "the whole workshop is awake, even the machines"
+   ],
+   "communicate": [
+    "he faces the room and raises his arms",
+    "the gears turn on the beat"
+   ],
+   "causes": [
+    "the broadcast → his joy"
+   ],
+   "attention": "the figure, then the room",
+   "emotion": "triumph",
+   "expectations": {
+    "resolve": [
+     "now his day begins"
+    ]
+   },
+   "evidence": [
+    "observer says the figure raises his arms / celebrates; mentions the gears turning"
+   ]
+  },
+  "camera": {
+   "move": "dolly",
+   "subject": {
+    "node": "leonardo",
+    "offset": [
+     0.6,
+     -0.4,
+     1
+    ]
+   },
+   "from": 2.6,
+   "to": 7.2,
+   "az": 12,
+   "el": 14,
+   "lens": 26
+  }
+ }
+]

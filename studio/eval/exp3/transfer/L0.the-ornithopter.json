@@ -135,8 +135,8 @@
    "node": "ornithopter",
    "channel": "flap",
    "samples": 12,
-   "phase_spread_sampled": 0.0,
-   "phase_spread_true": 0.993,
+   "pose_spread_sampled": 0.001,
+   "pose_spread_true": 0.705,
    "flag": "aliased: still-frame observers see one pose"
   }
  ],

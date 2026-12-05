@@ -13,7 +13,7 @@ Registered 2026-12-04T19:24:22Z before any evaluation of the cut. Films: `first-
 | sync: technical pixel response to the kick within BT.1359 detectability | ✅ | original 166.7 ms (unacceptable) → cut 0.0 ms (undetectable) |
 | cost: draft render time within ±20% of the original's 1,958 s; zero new assets | ✅ | render 1958 s → 1788 s (-9%); assets unchanged: True |
 
-**5 of 6 passed.** Graded story retained rose 0.595 → 0.685 (+0.09), just short of the registered +0.10. Grader agreement on verdicts: 0.845.
+**5 of 6 passed.** (The cost row counts the final draft pass; with the shot 5 re-take the cut took 2,007 s, +2.5%, still inside ±20%.) Graded story retained rose 0.595 → 0.685 (+0.09), just short of the registered +0.10. Grader agreement on verdicts: 0.845.
 
 ## Blind comparison
 

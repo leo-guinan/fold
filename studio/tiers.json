@@ -38,5 +38,15 @@
   "denoise": true,
   "bounces": 2,
   "describe": "Lighting-aware preview: real light at a quarter of draft size. For events carried by light, which Workbench cannot show."
+ },
+ "mv": {
+  "engine": "CYCLES",
+  "w": 1280,
+  "h": 720,
+  "samples": 8,
+  "denoise": true,
+  "bounces": 3,
+  "describe": "Music-video tier (Experiment 5): draft settings at 1280x720, so the pixel look renders at 320x180 (the Gitwood Arcade canvas for this song). pixel_samples caps the pixel look's 32 samples at 10 (denoised): 3.4 s/frame measured at 32.",
+  "pixel_samples": 10
  }
 }

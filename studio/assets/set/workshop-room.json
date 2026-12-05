@@ -1,8 +1,8 @@
 {
  "id": "set/workshop-room",
- "version": 2,
+ "version": 3,
  "builder": "room",
- "describe": "The workshop's shell: plank floor, back wall with two tall windows, left wall, ceiling beams, a rug, and a bright backdrop outside the windows. v2: right wall with a door; `daylight` channel.",
+ "describe": "The workshop's shell: plank floor, back wall with two tall windows, left wall, ceiling beams, a rug, and a bright backdrop outside the windows. v2: right wall with a door; `daylight` channel. v3 (Experiment 5): the door opens (`door`), onto a daylit backdrop.",
  "params": {
   "w": 10,
   "d": 7,
@@ -14,7 +14,8 @@
   3.6
  ],
  "channels": {
-  "daylight": "brightness of the world outside the windows, 0 (night) .. 1 (full day)"
+  "daylight": "brightness of the world outside the windows, 0 (night) .. 1 (full day)",
+  "door": "door opening, 0 (shut, identical to v2) .. 1 (about 100\u00b0 into the room)"
  },
  "anchors": {
   "window_left": [

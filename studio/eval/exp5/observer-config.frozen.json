@@ -1,0 +1,16 @@
+{
+ "frozen": "2026-12-05T14:03:58Z",
+ "config": "observer-0.2: the Read-only observer agent (sonnet) running the Experiment 4 batched prompt; deterministic checks checks.py (incl. post-hoc 1.3 m cause_precedes), motion.py L0, technical.py; router route.py with observers.json v0.1",
+ "status": "frozen before any v0.2 case is built or shown to an observer; no threshold or prompt changes until v0.2 is scored",
+ "note": "technical.py was edited during Exp3 (log target fix); that version is the one frozen here",
+ "files": {
+  ".claude/agents/observer.md": "f9d085728b465a10d9782d98c98460f7843276d7bcb677bf3ced8e4f18fb87a5",
+  "studio/eval/exp4/checks.py": "686e1bf4ac24beec053feeed6dcc34411ccd6d1586482ade5743c3b5910b59b6",
+  "studio/eval/exp4/det.py": "0e81b3dbe129550c4a6439c8b886c3ff1966902421f8144daa6606086d2089b3",
+  "studio/eval/exp4/route.py": "98dd19936bfc1425f3e925549b83d4d36982ea8766f7ad8b3ea8f3e4b9646fb3",
+  "studio/eval/exp4/observers.json": "8990efef48ee7f6474197ae47edecf34f336d52f4857e52a6ce28dfe6c23351f",
+  "studio/eval/exp3/motion.py": "51a2e4db9913b3e948c26965aa6d574255d77eba17be028c0f72ecaac1f73971",
+  "studio/eval/technical.py": "b88a9c9ddda8eaa4a853cd3fad9f29a8dd88ccb7c69a7c1c743989df6a73ca2e",
+  "studio/eval/exp5/observer_prompt.txt": "0cef9d2dd6c41a3b30c592e71e16aea391686cb650a173340ddf1efb636fc8ce"
+ }
+}

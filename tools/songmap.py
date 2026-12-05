@@ -93,10 +93,34 @@ def onsets_of(sig, fps, thresh=0.25):
     return out
 
 
+def refine_beats(beats, o_low, fr, shift, period, reach=0.11, smooth=9):
+    """A real recording drifts (Experiment 5: SYSTEMATIC CINEMATIC is off a constant grid by up to ±60 ms per 30 s).
+    For each grid beat, take the strongest low-band attack within ±reach s; keep offsets only where the attack is
+    clear (above the median), then smooth them with a running median over `smooth` beats so single misses can't
+    move a beat. Beats stay strictly increasing. Returns the new beats and a report."""
+    B = np.array(beats); off = np.full(len(B), np.nan); n = len(o_low)
+    strength = np.zeros(len(B))
+    for k, b in enumerate(B):
+        i0, i1 = int((b - shift - reach) * fr), int((b - shift + reach) * fr) + 1
+        i0, i1 = max(i0, 0), min(i1, n)
+        if i1 - i0 < 3: continue
+        j = i0 + int(np.argmax(o_low[i0:i1])); off[k] = (j / fr + shift) - b; strength[k] = o_low[j]
+    good = strength > np.median(strength[strength > 0]) if (strength > 0).any() else strength > 0
+    raw = np.where(good, off, np.nan); sm = np.zeros(len(B)); h = smooth // 2
+    for k in range(len(B)):
+        w = raw[max(0, k - h):k + h + 1]; w = w[~np.isnan(w)]
+        sm[k] = float(np.median(w)) if len(w) else (sm[k - 1] if k else 0.0)
+    nb = B + sm
+    for k in range(1, len(nb)): nb[k] = max(nb[k], nb[k - 1] + 0.5 * period)
+    return [round(float(b), 4) for b in nb], {'method': f'low-band attack within ±{reach}s, running median over {smooth} beats',
+            'max_shift_ms': round(float(np.abs(sm).max()) * 1000, 1), 'mean_abs_shift_ms': round(float(np.abs(sm).mean()) * 1000, 1)}
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('audio'); ap.add_argument('--out', required=True)
     ap.add_argument('--stems'); ap.add_argument('--sections'); ap.add_argument('--fps', type=int, default=30)
     ap.add_argument('--bpb', type=int, default=4)
+    ap.add_argument('--refine', action='store_true', help='follow a drifting tempo: move each grid beat to the low-band attack near it (smoothed)')
     a = ap.parse_args(); t0 = time.time()
     x = decode(a.audio); dur = len(x) / SR
     S = stft_mag(x); fr = SR / HOP
@@ -114,6 +138,8 @@ def main():
     while first - period > start_music - 0.035: first -= period
     beats = [round(first + i * period, 4) for i in range(int((dur - first) / period) + 1)]
     beats = [b for b in beats if b <= end_music]
+    refined = None
+    if a.refine: beats, refined = refine_beats(beats, o_low, fr, shift, period)
     # downbeat: the beat phase (of bpb) where bars announce themselves. Two cues, each z-scored over phases:
     # low-band attack (kicks land on 1) and harmonic change (chords and bass notes change at the bar line).
     freqs = np.fft.rfftfreq(NFFT, 1 / SR); mid = (freqs >= 80) & (freqs < 2000)
@@ -175,7 +201,7 @@ def main():
         'beats': beats, 'sections': sections,
         'signals': {k: [round(float(v), 3) for v in s] for k, s in signals.items()},
         'onsets': onsets,
-        'made': {'tool': 'tools/songmap.py', 'from': os.path.basename(a.audio), 'stems': bool(a.stems), 'sections_guessed': guessed,
+        'made': {'tool': 'tools/songmap.py', 'from': os.path.basename(a.audio), 'stems': bool(a.stems), 'sections_guessed': guessed, 'refined': refined,
                  'seconds': round(time.time() - t0, 2)},
     }
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)

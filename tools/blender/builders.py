@@ -121,8 +121,16 @@ def room(k, p):
     k.box('wall_right_a', (t, (dy - dw / 2) + D / 2, H), (W / 2, (-D / 2 + dy - dw / 2) / 2, H / 2), 'plaster')
     k.box('wall_right_b', (t, D / 2 - (dy + dw / 2), H), (W / 2, (dy + dw / 2 + D / 2) / 2, H / 2), 'plaster')
     k.box('wall_right_top', (t, dw, H - dh), (W / 2, dy, (dh + H) / 2), 'plaster')
-    k.box('door', (0.06, dw, dh), (W / 2 + 0.05, dy, dh / 2), 'wood_dark')
-    for dz in (0.4, 1.6): k.box(f'door_strap{dz}', (0.08, dw * 0.9, 0.06), (W / 2 - 0.0, dy, dz), 'iron')
+    # v3: the door hangs on a hinge at its back edge; channel `door` (0 closed .. 1 open, about 100° into the room).
+    # Closed, every piece sits exactly where v2 put it. Beyond the doorway, a bright backdrop lit by `daylight`;
+    # it is scaled to nothing while the door is shut, so a closed room renders as before.
+    hinge = k.empty('door_hinge', (W / 2 + 0.05, dy + dw / 2, 0))
+    k.drive(hinge, 'rotation_euler', 'door', 'var*-1.75', index=2)
+    k.box('door', (0.06, dw, dh), (0, -dw / 2, dh / 2), 'wood_dark', parent=hinge)
+    for dz in (0.4, 1.6): k.box(f'door_strap{dz}', (0.08, dw * 0.9, 0.06), (-0.05, -dw / 2, dz), 'iron', parent=hinge)
+    beyond = k.box('beyond_door', (0.05, dw * 4, dh * 2.4), (W / 2 + 2.2, dy, dh), 'sky')
+    k.drive_emission(beyond, 'daylight', 'var*4')
+    for i in range(3): k.drive(beyond, 'scale', 'door', 'min(var*50, 1)', index=i)
     for i in range(4):
         k.box(f'beam{i}', (W, 0.18, 0.22), (0, -D / 2 + 2.2 + i * (D - 2.6) / 3, H - 0.11), 'wood_dark')
     k.box('rug', (3.2, 2.0, 0.02), (-0.4, 0.4, 0.01), 'cloth')

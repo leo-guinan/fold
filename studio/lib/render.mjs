@@ -24,7 +24,7 @@ export const loadTiers = () => JSON.parse(fs.readFileSync(path.join(STUDIO, 'tie
 /** The tier a look actually renders at (a pixel look renders small; the post step blows it up). */
 export function effectiveTier(look, tier) {
   const d = look.post?.downscale || 1;
-  return d > 1 ? { ...tier, w: Math.round(tier.w / d), h: Math.round(tier.h / d), samples: look.post.samples ?? tier.samples } : tier;
+  return d > 1 ? { ...tier, w: Math.round(tier.w / d), h: Math.round(tier.h / d), samples: tier.pixel_samples ?? look.post.samples ?? tier.samples } : tier;
 }
 
 function runBlender(args, label) {

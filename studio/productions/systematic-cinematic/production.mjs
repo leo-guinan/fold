@@ -29,8 +29,8 @@ export async function make({ store }) {
   const W = (e) => world.emit({ frame: 'workshop', dur: 0, ...e });
 
   for (const e of [
-    { op: 'SKY', args: { setup: true, color: [0.03, 0.04, 0.09], strength: 0.35 } },
-    { op: 'SET', target: 'room', args: { setup: true, ch: { daylight: 0.03, door: 0 } } },
+    { op: 'SKY', args: { setup: true, color: [0.02, 0.025, 0.06], strength: 0.2 } },   // R1: darker night (the gate observer read chorus 1 as dawn)
+    { op: 'SET', target: 'room', args: { setup: true, ch: { daylight: 0.0, door: 0 } } },
     { op: 'SET', target: 'writing-desk', args: { setup: true, ch: { flame: 1 } } },
     { op: 'SET', target: 'radio', args: { setup: true, ch: { glow: 0, on_air: 0 } } },
     { op: 'SET', target: 'ledger', args: { setup: true, ch: { tally: 0 } } },

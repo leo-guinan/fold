@@ -1,0 +1,14 @@
+{
+ "experiment": "exp5",
+ "limits": {
+  "model_tokens": 200000,
+  "render_wall_s": 13200,
+  "human_minutes": 0,
+  "money_usd": 0
+ },
+ "allocations": {
+  "observation": 200000,
+  "setup": 20000
+ },
+ "note": "mirror of prereg.json budget for cost.py: observation <= 200k reported tokens; render = preview 1800 + final 9000 + revisions 2400 s"
+}

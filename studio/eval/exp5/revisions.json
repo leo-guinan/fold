@@ -1,0 +1,11 @@
+[
+ {
+  "id": "R1",
+  "at": "2026-12-05T14:23:58Z",
+  "found_by": "gate observation (observer agent, batched, 7 questions, 30,631 tokens): \"Is it night, dawn or day in the room?\" at chorus 1 -> \"dawn\" (confidence 0.35); intended: night until the break",
+  "change": "night sky strength 0.35 -> 0.2 and darker; room daylight 0.03 -> 0.0 until the break",
+  "hypothesis": "the pale windows came from the outside backdrop (daylight 0.03 x 4 emission) and the sky; darker night keeps the dawn arc for later",
+  "cost": "invalidates every shot before the break and the dawn ramps; the full render had run ~10 min (lost)",
+  "verify": "re-ask the same question on the re-rendered chorus-1 wide (planned in benchmark v0.2)"
+ }
+]

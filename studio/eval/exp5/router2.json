@@ -1,0 +1,143 @@
+{
+ "frozen_router": "exp4/route.py + observers.json v0.1",
+ "kinds": {
+  "turnup": "causal_legibility",
+  "selfwake": "causal_legibility",
+  "doorcrack": "causal_legibility",
+  "handdoor": "causal_legibility",
+  "dawndoor": "light_source_legibility",
+  "night": "time_of_day",
+  "day": "time_of_day",
+  "flying": "object_motion",
+  "wings05": "sampling_aliasing",
+  "celebrate": "action_legibility",
+  "judder": "camera_judder",
+  "cutflash": "frame_continuity",
+  "null": "null_comparison",
+  "nearnull": "null_comparison",
+  "beat": "music_latency",
+  "feel": "perceived_musical_coherence",
+  "source": "narrative_reconstruction"
+ },
+ "routes": {
+  "turnup": {
+   "kind": "causal_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "selfwake": {
+   "kind": "causal_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "doorcrack": {
+   "kind": "causal_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "handdoor": {
+   "kind": "causal_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "dawndoor": {
+   "kind": "light_source_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "night": {
+   "kind": "time_of_day",
+   "observer": null,
+   "status": "no route: question kind not in the router",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "day": {
+   "kind": "time_of_day",
+   "observer": null,
+   "status": "no route: question kind not in the router",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "flying": {
+   "kind": "object_motion",
+   "observer": null,
+   "status": "no route: question kind not in the router",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "wings05": {
+   "kind": "sampling_aliasing",
+   "observer": "DET-motion",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "celebrate": {
+   "kind": "action_legibility",
+   "observer": "VIS-min-sonnet",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 3200
+  },
+  "judder": {
+   "kind": "camera_judder",
+   "observer": "DET-motion",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "cutflash": {
+   "kind": "frame_continuity",
+   "observer": null,
+   "status": "no route: question kind not in the router",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "null": {
+   "kind": "null_comparison",
+   "observer": "DET-pixel",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "nearnull": {
+   "kind": "null_comparison",
+   "observer": "DET-pixel",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "beat": {
+   "kind": "music_latency",
+   "observer": "DET-sync",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "feel": {
+   "kind": "perceived_musical_coherence",
+   "observer": "HUMAN",
+   "status": "prepared, no results: decision stays open",
+   "path": [],
+   "cost_tokens": 0
+  },
+  "source": {
+   "kind": "narrative_reconstruction",
+   "observer": "L4-sequential",
+   "status": "ok",
+   "path": [],
+   "cost_tokens": 117000
+  }
+ }
+}

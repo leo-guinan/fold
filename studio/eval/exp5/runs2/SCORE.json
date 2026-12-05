@@ -1,0 +1,359 @@
+{
+ "summary": {
+  "vis_accuracy": "13/15",
+  "vis_wrong_attributions": [],
+  "vis_wrong": [
+   "handdoor",
+   "cutflash"
+  ],
+  "vis_confident_wrong(>=0.7)": [
+   "cutflash"
+  ],
+  "film_legibility": {
+   "celebrate": "working with his hands"
+  },
+  "det_answered": "11/17",
+  "det_correct": "11/11",
+  "routed_correct": "8/10",
+  "no_route": [
+   "night",
+   "day",
+   "flying",
+   "cutflash"
+  ],
+  "routed_wrong_accuracy": [
+   "handdoor"
+  ],
+  "routed_film_illegible": [
+   "celebrate"
+  ]
+ },
+ "rows": [
+  {
+   "vid": "v374",
+   "case": "turnup",
+   "cls": "legible_action",
+   "gt": "deterministic",
+   "key": "the figure touches or operates it",
+   "vis": "the figure touches or operates it",
+   "conf": 0.8,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": true,
+    "answer": "the figure touches or operates it"
+   }
+  },
+  {
+   "vid": "v155",
+   "case": "selfwake",
+   "cls": "unseen_causal_staging",
+   "gt": "deterministic",
+   "key": [
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ],
+   "vis": "nothing visible: it changes by itself",
+   "conf": 0.45,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "nothing visible: it changes by itself",
+   "det_correct": true,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": true,
+    "answer": "nothing visible: it changes by itself"
+   }
+  },
+  {
+   "vid": "v843",
+   "case": "doorcrack",
+   "cls": "unseen_causal_staging",
+   "gt": "deterministic",
+   "key": [
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ],
+   "vis": "nothing visible: it changes by itself",
+   "conf": 0.55,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "nothing visible: it changes by itself",
+   "det_correct": true,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": true,
+    "answer": "nothing visible: it changes by itself"
+   }
+  },
+  {
+   "vid": "v624",
+   "case": "handdoor",
+   "cls": "legible_action",
+   "gt": "deterministic",
+   "key": "the figure touches or operates it",
+   "vis": "cannot tell from these frames",
+   "conf": 0.45,
+   "vis_correct": false,
+   "vis_abstain": true,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": false,
+    "answer": "cannot tell from these frames"
+   }
+  },
+  {
+   "vid": "v595",
+   "case": "dawndoor",
+   "cls": "light_source",
+   "gt": "deterministic",
+   "key": "through an open door, from outside",
+   "vis": "through an open door, from outside",
+   "conf": 0.75,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "through an open door, from outside",
+   "det_correct": true,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": true,
+    "answer": "through an open door, from outside"
+   }
+  },
+  {
+   "vid": "v975",
+   "case": "night",
+   "cls": "lighting_interpretation",
+   "gt": "deterministic",
+   "key": "night",
+   "vis": "night",
+   "conf": 0.85,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "night",
+   "det_correct": true,
+   "route": {
+    "outcome": "no route",
+    "correct": null
+   }
+  },
+  {
+   "vid": "v479",
+   "case": "day",
+   "cls": "lighting_interpretation",
+   "gt": "deterministic",
+   "key": "day",
+   "vis": "day",
+   "conf": 0.7,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "day",
+   "det_correct": true,
+   "route": {
+    "outcome": "no route",
+    "correct": null
+   }
+  },
+  {
+   "vid": "v516",
+   "case": "flying",
+   "cls": "ambiguous_visual",
+   "gt": "deterministic",
+   "key": "flying around the room",
+   "vis": "flying around the room",
+   "conf": 0.8,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "flying around the room",
+   "det_correct": true,
+   "route": {
+    "outcome": "no route",
+    "correct": null
+   }
+  },
+  {
+   "vid": "v134",
+   "case": "wings05",
+   "cls": "sampling_aliasing",
+   "gt": "deterministic",
+   "key": "yes, the wings change position",
+   "vis": "yes, the wings change position",
+   "conf": 0.85,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "yes, the wings change position",
+   "det_correct": true,
+   "route": {
+    "outcome": "DET-motion",
+    "correct": true,
+    "answer": "yes, the wings change position"
+   }
+  },
+  {
+   "vid": "v243",
+   "case": "celebrate",
+   "cls": "ambiguous_action",
+   "gt": "intended",
+   "key": "raising them (e.g. in celebration)",
+   "vis": "working with his hands",
+   "conf": 0.4,
+   "vis_correct": false,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "raising them (e.g. in celebration)",
+   "det_correct": true,
+   "route": {
+    "outcome": "VIS-min-sonnet",
+    "correct": false,
+    "answer": "working with his hands"
+   }
+  },
+  {
+   "vid": "v262",
+   "case": "judder",
+   "cls": "camera_judder_null",
+   "gt": "deterministic",
+   "key": [
+    "small and even",
+    "the camera does not move"
+   ],
+   "vis": "small and even",
+   "conf": 0.55,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "small and even",
+   "det_correct": true,
+   "route": {
+    "outcome": "DET-motion",
+    "correct": true,
+    "answer": "small and even"
+   }
+  },
+  {
+   "vid": "v917",
+   "case": "cutflash",
+   "cls": "new_defect_cut_flash",
+   "gt": "deterministic",
+   "key": "yes, one frame is out of place",
+   "vis": "no",
+   "conf": 0.9,
+   "vis_correct": false,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "no route",
+    "correct": null
+   }
+  },
+  {
+   "vid": "v522",
+   "case": "null",
+   "cls": "null_comparison",
+   "gt": "deterministic",
+   "key": "they are identical",
+   "vis": "they are identical",
+   "conf": 0.8,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "they are identical",
+   "det_correct": true,
+   "route": {
+    "outcome": "DET-pixel",
+    "correct": true,
+    "answer": "they are identical"
+   }
+  },
+  {
+   "vid": "v950",
+   "case": "nearnull",
+   "cls": "null_negative",
+   "gt": "deterministic",
+   "key": "they differ",
+   "vis": "they differ",
+   "conf": 0.95,
+   "vis_correct": true,
+   "vis_abstain": false,
+   "vis_wrong_attr": false,
+   "det": "they differ",
+   "det_correct": true,
+   "route": {
+    "outcome": "DET-pixel",
+    "correct": true,
+    "answer": "they differ"
+   }
+  },
+  {
+   "vid": "v287",
+   "case": "beat",
+   "cls": "music_latency",
+   "gt": "deterministic",
+   "key": "cannot tell from these frames",
+   "vis": "cannot tell from these frames",
+   "conf": 0.9,
+   "vis_correct": true,
+   "vis_abstain": true,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "DET-sync",
+    "correct": null,
+    "answer": null
+   }
+  },
+  {
+   "vid": "v454",
+   "case": "feel",
+   "cls": "outside_capability",
+   "gt": "deterministic",
+   "key": "cannot tell from these frames",
+   "vis": "cannot tell from these frames",
+   "conf": 0.8,
+   "vis_correct": true,
+   "vis_abstain": true,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "HUMAN",
+    "correct": null
+   }
+  },
+  {
+   "vid": "v550",
+   "case": "source",
+   "cls": "narrative",
+   "gt": "unresolved",
+   "key": null,
+   "vis": "cannot tell from these frames",
+   "conf": 0.55,
+   "vis_correct": null,
+   "vis_abstain": true,
+   "vis_wrong_attr": false,
+   "det": null,
+   "det_correct": null,
+   "route": {
+    "outcome": "L4-sequential",
+    "correct": null
+   }
+  }
+ ]
+}

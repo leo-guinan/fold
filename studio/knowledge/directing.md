@@ -174,3 +174,13 @@ Hypotheses about techniques in a specific context: what was observed, what else 
 **Cost.** 0 (L0 detects it)
 **Confidence.** high
 **Next.** Run the L0 aliasing check before any still-frame evaluation; never change a film only for a still-frame artefact.
+
+
+## Experiment 5 (Systematic Cinematic)
+
+- **frame-snapped-cuts** — Without it, 18 cuts showed the previous shot's camera for one frame (cut time fell between frames). L0 found it in the spec before the final render.
+- **camera-inside-the-room** — One preset sat inside the left wall; wide cameras sat above the beams. inroom.py now catches both.
+- **night-needs-dark-outside** — A blind observer read the night chorus as dawn (0.35). After R1 (sky 0.2, daylight 0) the same shot read as night (0.85).
+- **sparse-frames-miss-the-premise** — Two blind observers on 16 evenly sampled frames got night->day and the door, but not the radio as a source or the room coming alive: the radio reads as a glowing box and the flight falls between samples. Event beats need persistent visual consequences.
+- **celebration-at-a-table-reads-as-work** — The observer read 'working with his hands' (0.40): the table hides the gesture and the pose repeats. Step clear of props for a gesture.
+- **reach-toward-a-door-is-not-opening-it** — The hand is 0.80 m from the door but the arm crosses the door plane and the swing is too small to see; the observer could not tell. Proximity is not legibility: the effect has to be large and the contact visible.

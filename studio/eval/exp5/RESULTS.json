@@ -1,0 +1,141 @@
+{
+ "experiment": "exp5",
+ "scored": "2026-12-05",
+ "criteria": {
+  "P1": {
+   "result": "PASS",
+   "evidence": "systematic-cinematic-pixel-mv.mp4, 220.00 s, 1280x720, whole song, composed with the song; no human creative input after the upload"
+  },
+  "P2": {
+   "result": "PASS",
+   "evidence": "1 human intervention (the song question + upload)"
+  },
+  "P3": {
+   "result": "FAIL",
+   "evidence": "frozen technical.py: downbeat check failed (constant 40-bar grid against a 117-bar drifting song) and the kick check did not run (no channel named kick). Post-hoc v2 (song beat list, low channel) passes all six, kick response 41.7 ms. checks.py: no fail-level dwell or judder flags after the frame-snap fix. Registered form fails; the film itself measures clean under the corrected tool."
+  },
+  "P4": {
+   "result": "FAIL",
+   "evidence": "vision 13/15 = 0.87 on scorable cases (>= 0.8 passes); deterministic 11/11 on the classes it answers, but the 1.3 m causal threshold was exercised only on two true negatives (3.18 m, 2.06 m). On the one positive door case it does not run (level change), and measuring to the room node origin gives 4.2 m for a hand 0.80 m from the door: it would have answered wrongly. The registered claim included the threshold on new scenes, so P4 fails."
+  },
+  "P5": {
+   "result": "FAIL",
+   "evidence": "both blind observers: night workshop YES; signal through the radio NO (glowing box read as screen/lantern/lamp, radio named only as a possibility); room comes alive NO (the flying machine is in no sampled frame; gears read as the same); door opens onto daylight YES (one as interpretation). 2 of 4 beats each, threshold 3."
+  },
+  "P6": {
+   "result": "PASS",
+   "evidence": "136,559 reported tokens all observation incl. setup and evaluation (production-only: 45,558)"
+  },
+  "P7": {
+   "result": "PASS",
+   "evidence": "0 new assets; 1 asset revised (workshop-room v3: door hinge, beyond-door light); 8 new capabilities listed in REPORT"
+  },
+  "P8": {
+   "result": "PASS",
+   "evidence": "L0 (motion.py) flagged one-frame judder at 18 cuts in the spec before the final render: camera sampled before the cut; fixed by snapping shot bounds to the frame grid. inroom.py also caught a camera inside a wall and wide cameras above the beams before rendering."
+  }
+ },
+ "predictions": {
+  "T1": {
+   "result": "MISS",
+   "note": "no dwell flags: reveals were avoided up front (the knowledge was applied before the board, so the flag never had a chance to fire)"
+  },
+  "T2": {
+   "result": "HIT, wrong mechanism",
+   "note": "L0 flagged judder, but it was the cut-sampling bug, not orbits or reveals"
+  },
+  "T3": {
+   "result": "HIT",
+   "note": "gate 0.75; bench turnup 0.80"
+  },
+  "T4": {
+   "result": "HIT",
+   "note": "targeted 0.75 through an open door; spontaneously both blind observers mentioned light at the door"
+  },
+  "T5": {
+   "result": "MISS as registered",
+   "note": "the frozen check never ran (no kick channel); v2 passes at 41.7 ms"
+  },
+  "T6": {
+   "result": "HIT",
+   "note": "0 new assets; beat refinement needed for the drifting recording"
+  },
+  "T7": {
+   "result": "MISS",
+   "note": "5 observer calls but 136.6k; calls cost 22-46k each, not ~15k: overhead is per call, but batch content and images dominate"
+  },
+  "T8": {
+   "result": "MISS",
+   "note": "two rounds: R1 from targeted gate observation; R2 (end card, captions) after the final, from the director looking at a contact sheet"
+  }
+ },
+ "benchmark": {
+  "vis_accuracy": "13/15",
+  "vis_wrong_attributions": [],
+  "vis_wrong": [
+   "handdoor",
+   "cutflash"
+  ],
+  "vis_confident_wrong(>=0.7)": [
+   "cutflash"
+  ],
+  "film_legibility": {
+   "celebrate": "working with his hands"
+  },
+  "det_answered": "11/17",
+  "det_correct": "11/11",
+  "routed_correct": "8/10",
+  "no_route": [
+   "night",
+   "day",
+   "flying",
+   "cutflash"
+  ],
+  "routed_wrong_accuracy": [
+   "handdoor"
+  ],
+  "routed_film_illegible": [
+   "celebrate"
+  ]
+ },
+ "benchmark_audit": {
+  "cutflash": "VOID (construction error found after scoring, by inspecting the miss): replacing the first post-cut frame with the last pre-cut frame produces a cut one frame late, not a frame out of place. The observer's \"no\" is correct for those pixels. Only misses were audited, so the audit is biased toward rescuing the observer. Re-scored without it: vision 13/14.",
+  "handdoor": "kept as scored (wrong under the registered key). On inspection the arm extends across the door and the door motion is too small to see: the staging is not legible, so this is a film defect as much as an observer miss."
+ },
+ "router": {
+  "correct_routes": [
+   "turnup",
+   "selfwake",
+   "doorcrack",
+   "dawndoor",
+   "wings05",
+   "judder",
+   "null",
+   "nearnull",
+   "beat->DET-sync",
+   "feel->HUMAN",
+   "source->L4"
+  ],
+  "no_route": [
+   "night",
+   "day",
+   "flying",
+   "cutflash"
+  ],
+  "unnecessary_escalations": [
+   "selfwake",
+   "doorcrack",
+   "dawndoor: routed to vision; deterministic answered all three correctly at 0 tokens"
+  ],
+  "missed_defects": [
+   "cutflash class (no route, and the benchmark case was mis-built)",
+   "level-change causal staging (handdoor, turnup): no deterministic coverage"
+  ],
+  "inappropriate_confidence": "none after voiding cutflash; before voiding, cutflash at 0.90",
+  "abstentions": "beat, feel and source correct; handdoor contested",
+  "human_only": [
+   "feel (needs sound and a person): prepared in human/index.html?mv, no results"
+  ],
+  "cost": "one batched vision call 45,502 tokens for 17 cases (2,677/case); routing would send 6 cases to vision. The calls are per-batch, so the saving is fewer images, not fewer calls. Exp3 architecture asked every question of vision and ran L4 (1.4M)."
+ }
+}

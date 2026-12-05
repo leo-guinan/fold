@@ -58,7 +58,10 @@ def evaluate(cond):
     song = json.load(open(os.path.join(STUDIO, 'music', song_of(prod), 'song.map.json')))
     tp = song['tempo']; bar = tp['beat'] * tp['beats_per_bar']
     cuts = [s['f0'] / fps for s in shots[1:]]
-    off = [min(abs(c - (tp['first_downbeat'] + k * bar)) for k in range(-2, 40)) for c in cuts]
+    if cond.get('beat_list') and song.get('beats'):   # v2 (Exp5, post-hoc): the song's own beat list, any length, drift included
+        B = song['beats']; d0 = tp.get('downbeat_index', 0); downs = B[d0::tp['beats_per_bar']]
+        off = [min(abs(c - d) for d in downs) for c in cuts]
+    else: off = [min(abs(c - (tp['first_downbeat'] + k * bar)) for k in range(-2, 40)) for c in cuts]
     R.append(check('Every cut on a downbeat (within one frame)', all(o <= 1 / fps + 1e-6 for o in off), {'cuts': [round(c, 2) for c in cuts], 'worst_ms': round(max(off or [0]) * 1000, 1)}, f'{1000 / fps:.0f} ms'))
     # repetition: near-identical shots (by their thumbnails, without the reference)
     sig = [T[s['f0']:s['f1']].mean(axis=0) for s in shots]
@@ -78,7 +81,7 @@ def evaluate(cond):
                        [[round(a / fps, 2), round(b / fps, 2)] for a, b in spans[:8]]))
         if spans: flagged += [[a / fps, (b + 1) / fps] for a, b in spans[:3]]
     # visual response to the kick, from pixels: flashes in the top third vs kick onsets, best lag
-    on = [t + cond.get('shift', 0) for t in song['onsets'].get('kick', [])]
+    on = [t + cond.get('shift', 0) for t in song['onsets'].get(cond.get('kick_channel', 'kick'), [])]   # v2: channel per condition
     top = T[:, :TH // 3, :].mean(axis=(1, 2)); d = np.maximum(0, np.diff(top, prepend=top[0]))
     for s in shots: d[s['f0']] = 0                       # a cut is not a response
     window = [t for t in on if 7.0 <= t <= n / fps - 0.5]
@@ -135,7 +138,8 @@ CONDITIONS = [
     {'name': 'FL-cA', 'source': 'first-light-ca/lowpoly-draft'}, {'name': 'FL-cC', 'source': 'first-light-cc/lowpoly-draft'},
     {'name': 'OR-glimpse', 'source': 'the-ornithopter/lowpoly-glimpse'}, {'name': 'OR-tb-glimpse', 'source': 'the-ornithopter-tb/lowpoly-glimpse'},
     {'name': 'OR-tk-glimpse', 'source': 'the-ornithopter-tk/lowpoly-glimpse'},
-    {'name': 'SC', 'source': 'systematic-cinematic/pixel-mv'},  # Experiment 5
+    {'name': 'SC', 'source': 'systematic-cinematic/pixel-mv'},  # Experiment 5, as frozen
+    {'name': 'SC-v2', 'source': 'systematic-cinematic/pixel-mv', 'beat_list': True, 'kick_channel': 'low'},  # Exp5 post-hoc
     {'name': 'FL-ctl-dark', 'source': 'first-light/lowpoly-draft', 'control': 'dark'}, {'name': 'FL-ctl-shuffle', 'source': 'first-light/lowpoly-draft', 'control': 'shuffle'},
     {'name': 'FL-ctl-missing', 'source': 'first-light/lowpoly-draft', 'control': 'missing'}, {'name': 'FL-ctl-repeat', 'source': 'first-light/lowpoly-draft', 'control': 'repeat'},
     {'name': 'FL-ctl-desync', 'source': 'first-light/lowpoly-draft', 'shift': 0.30, 'control_audio': 'desync+300ms'},

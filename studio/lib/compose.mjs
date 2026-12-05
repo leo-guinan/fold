@@ -12,7 +12,7 @@ export async function bundleCompose() {
 export async function compose(P, { look, tier, dir, out }) {
   const t0 = Date.now();
   if (!fs.existsSync(path.join(dir, 'run.json'))) throw new Error(`nothing rendered in ${path.relative(REPO, dir)}; render first`);
-  const sections = (P.tempo?.song.sections || []).map(s => ({ label: s.name, start: s.start, end: s.end }));
+  const sections = P.overlays?.sections === false ? [] : (P.tempo?.song.sections || []).map(s => ({ label: s.name, start: s.start, end: s.end }));
   fs.writeFileSync(path.join(dir, 'overlay.json'), JSON.stringify({ ...(P.overlays || {}), sections, bug: 'FUTURE RADIO' }));
   await bundleCompose();
   const rel = p => path.relative(REPO, p);

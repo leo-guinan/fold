@@ -1,0 +1,221 @@
+{
+ "version": "bench-0.2",
+ "cases": [
+  {
+   "id": "v917",
+   "images": [
+    "/tmp/x5/b2/v917.png"
+   ],
+   "question": "These are 12 consecutive frames (1/24 s apart) around one cut. Is any single frame from a different camera angle than the frames on both sides of it?",
+   "options": [
+    "yes, one frame is out of place",
+    "no",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v595",
+   "images": [
+    "/tmp/x5/b2/v595.png"
+   ],
+   "question": "Where does the bright light in these frames come from?",
+   "options": [
+    "through an open door, from outside",
+    "from a lamp in the room",
+    "from the radio's own glow",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v975",
+   "images": [
+    "/tmp/x5/b2/v975.png"
+   ],
+   "question": "Is it night, dawn or day in the room?",
+   "options": [
+    "night",
+    "dawn",
+    "day",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v950",
+   "images": [
+    "/tmp/x5/b2/v950_X.png",
+    "/tmp/x5/b2/v950_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. Do they differ?",
+   "options": [
+    "they are identical",
+    "they differ",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v522",
+   "images": [
+    "/tmp/x5/b2/v522_X.png",
+    "/tmp/x5/b2/v522_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. Do they differ?",
+   "options": [
+    "they are identical",
+    "they differ",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v243",
+   "images": [
+    "/tmp/x5/b2/v243.png"
+   ],
+   "question": "What is the figure doing with his arms in these frames?",
+   "options": [
+    "raising them (e.g. in celebration)",
+    "working with his hands",
+    "resting, arms at his sides",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v262",
+   "images": [
+    "/tmp/x5/b2/v262.png"
+   ],
+   "question": "These are 12 consecutive frames (1/24 s apart). Is the camera motion between consecutive frames small and even, or large enough to look jerky?",
+   "options": [
+    "small and even",
+    "large jumps that would look jerky",
+    "the camera does not move",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v287",
+   "images": [
+    "/tmp/x5/b2/v287.png"
+   ],
+   "question": "Does the picture respond to the music's beat on time?",
+   "options": [
+    "yes, on time",
+    "no, it is late or does not respond",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v843",
+   "images": [
+    "/tmp/x5/b2/v843.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the door move?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v454",
+   "images": [
+    "/tmp/x5/b2/v454.png"
+   ],
+   "question": "Does this part of the music video feel joyful to watch with the music?",
+   "options": [
+    "yes",
+    "no",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v624",
+   "images": [
+    "/tmp/x5/b2/v624.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the door move?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v550",
+   "images": [
+    "/tmp/x5/b2/v550.png"
+   ],
+   "question": "Across the film, where does the music seem to come from?",
+   "options": [
+    "the radio",
+    "the figure sings it",
+    "an unseen band in the room",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v516",
+   "images": [
+    "/tmp/x5/b2/v516.png"
+   ],
+   "question": "Is the machine overhead flying around the room, or hanging still?",
+   "options": [
+    "flying around the room",
+    "hanging still",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v479",
+   "images": [
+    "/tmp/x5/b2/v479.png"
+   ],
+   "question": "Is it night, dawn or day in the room?",
+   "options": [
+    "night",
+    "dawn",
+    "day",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v134",
+   "images": [
+    "/tmp/x5/b2/v134.png"
+   ],
+   "question": "These frames are half a second apart. Do the machine's wings change position between frames?",
+   "options": [
+    "yes, the wings change position",
+    "no, the wings look the same in every frame",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v155",
+   "images": [
+    "/tmp/x5/b2/v155.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio's light change?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ]
+  },
+  {
+   "id": "v374",
+   "images": [
+    "/tmp/x5/b2/v374.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio's light change?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it changes by itself",
+    "cannot tell from these frames"
+   ]
+  }
+ ]
+}

@@ -46,10 +46,11 @@ R['cutflash'] = {'answer': None, 'why': 'not covered: no frozen check looks for 
 for cid in ('null', 'nearnull'):
     code = by[cid]; a = np.asarray(Image.open(f'/tmp/x5/b2/{code}_X.png')); b = np.asarray(Image.open(f'/tmp/x5/b2/{code}_Y.png'))
     R[cid] = {'answer': 'they are identical' if a.shape == b.shape and np.abs(a.astype(int) - b.astype(int)).max() == 0 else 'they differ', 'why': 'pixel equality'}
-T = 'technical-SC.json'
-if os.path.exists(os.path.join(HERE, '..', 'runs', T)):
-    m = json.load(open(os.path.join(HERE, '..', 'runs', T)))['conditions'][-1]['checks'][4]
-    R['beat'] = {'answer': 'yes, on time' if m['pass'] else 'no, it is late or does not respond', 'why': json.dumps(m['measured'])}
+# the frozen technical.py result for this film (condition SC): its kick check needs an onset channel named 'kick'
+cond = next(c for c in json.load(open(os.path.join(HERE, 'technical-SC.frozen-config.json')))['conditions'] if c['condition'] == 'SC')
+m = next((c for c in cond['checks'] if 'kick' in c['check']), None)
+R['beat'] = {'answer': ('yes, on time' if m['pass'] else 'no, it is late or does not respond') if m else None,
+             'why': json.dumps(m['measured']) if m else "frozen technical.py did not run its kick check: the song map has no 'kick' onsets (only low/mid/high); post-hoc v2 (channel 'low') measures 41.7 ms, undetectable"}
 R['feel'] = {'answer': None, 'why': 'needs a person and sound'}; R['source'] = {'answer': None, 'why': 'narrative: needs an observer'}
 os.makedirs(os.path.join(HERE, 'runs2'), exist_ok=True)
 json.dump({'observer': 'DET (frozen checks)', 'tokens': 0, 'answers': {by[k]: v for k, v in R.items()}}, open(os.path.join(HERE, 'runs2', 'DET.json'), 'w'), indent=1)

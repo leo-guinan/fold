@@ -453,3 +453,4 @@
 {"ts": "2026-12-05T16:33:16Z", "kind": "exp5-cost", "phase": "final", "tokens": 0, "render_wall_s": 7742.4, "basis": "measured", "energy_wh_estimate": 16.13, "note": "full film, pixel look, mv tier (320x180, 10 samples), 5280 frames"}
 {"ts": "2026-12-05T16:33:16Z", "kind": "exp5-cost", "phase": "revisions", "tokens": 0, "render_wall_s": 600.0, "basis": "estimated", "energy_wh_estimate": 1.25, "note": "R1: ~10 min of the first full-render attempt discarded (shots 1-? at old lighting)"}
 {"ts":"2026-12-05T16:39:09.591Z","kind":"compose","production":"systematic-cinematic","look":"pixel","tier":"mv","wall_s":352.444,"out":"studio/out/systematic-cinematic/systematic-cinematic-pixel-mv.mp4"}
+{"ts":"2026-12-05T17:52:36.562Z","kind":"compose","production":"systematic-cinematic","look":"pixel","tier":"mv","wall_s":360.183,"out":"studio/out/systematic-cinematic/systematic-cinematic-pixel-mv.mp4"}

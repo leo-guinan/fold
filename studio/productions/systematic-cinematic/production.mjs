@@ -215,6 +215,6 @@ export async function make({ store }) {
       { kind: 'brighter', name: 'Morning: the room is brighter after the door opens', from: [0, 240], to: [Math.ceil(A('final:1') * 24), Math.ceil(A('final:1') * 24) + 240], by: 0.04 },
       { kind: 'pulse', name: 'Rings answer the beat once the radio is up', prefix: 'ring', channel: 'glow', signal: 'low', frames: [Math.ceil(A('chorus1:1') * 24), Math.floor(A('chorus1:9') * 24)] },
     ],
-    overlays: { title: { text: 'SYSTEMATIC CINEMATIC', sub: 'Future Radio · the workshop', from: 0.6, to: 5.0 }, end: { text: 'THE FUTURE IS A PRODUCTION', from: A('coda:5') + 0.5, to: end } },
+    overlays: { title: { text: 'SYSTEMATIC CINEMATIC', sub: 'Future Radio · the workshop', from: 0.6, to: 5.0 }, end: { text: 'THE FUTURE', sub: 'is a production', from: A('coda:5') + 0.5, to: end }, sections: false },   // R2: the one-line card overflowed the frame; no section captions in a release cut
   };
 }

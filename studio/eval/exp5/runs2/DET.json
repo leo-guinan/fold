@@ -1,0 +1,78 @@
+{
+ "observer": "DET (frozen checks)",
+ "tokens": 0,
+ "answers": {
+  "v155": {
+   "answer": "nothing visible: it changes by itself",
+   "why": [
+    "radio switches on at 4.88s with no leonardo action within 1.5s and 1.3 m (reach 0.00, distance 3.18 m)"
+   ]
+  },
+  "v843": {
+   "answer": "nothing visible: it changes by itself",
+   "why": [
+    "room switches on at 64.21s with no leonardo action within 1.5s and 1.3 m (reach 0.00, distance 2.06 m)"
+   ]
+  },
+  "v374": {
+   "answer": null,
+   "why": "not covered: cause_precedes only examines onsets (0 -> on), this is a level change"
+  },
+  "v624": {
+   "answer": null,
+   "why": "not covered (level change). Measured: hand-to-door 0.80 m (< 1.3 m), but the check measures to the room node origin: 4.2 m"
+  },
+  "v975": {
+   "answer": "night",
+   "why": "daylight mean 0.00"
+  },
+  "v479": {
+   "answer": "day",
+   "why": "daylight mean 1.00"
+  },
+  "v595": {
+   "answer": "through an open door, from outside",
+   "why": "door max 1.00, doorway light on"
+  },
+  "v516": {
+   "answer": "flying around the room",
+   "why": "moved 1.24 m"
+  },
+  "v134": {
+   "answer": "yes, the wings change position",
+   "why": "sampled pose spread 0.379 at a 12-frame step"
+  },
+  "v243": {
+   "answer": "raising them (e.g. in celebration)",
+   "why": "staged reach (legibility not measured)"
+  },
+  "v262": {
+   "answer": "small and even",
+   "why": "max pan 1.3 deg/s"
+  },
+  "v917": {
+   "answer": null,
+   "why": "not covered: no frozen check looks for a one-frame camera change in pixels (L0 finds it in the spec, which this synthetic defect does not have)"
+  },
+  "v522": {
+   "answer": "they are identical",
+   "why": "pixel equality"
+  },
+  "v950": {
+   "answer": "they differ",
+   "why": "pixel equality"
+  },
+  "v287": {
+   "answer": null,
+   "why": "frozen technical.py did not run its kick check: the song map has no 'kick' onsets (only low/mid/high); post-hoc v2 (channel 'low') measures 41.7 ms, undetectable"
+  },
+  "v454": {
+   "answer": null,
+   "why": "needs a person and sound"
+  },
+  "v550": {
+   "answer": null,
+   "why": "narrative: needs an observer"
+  }
+ }
+}

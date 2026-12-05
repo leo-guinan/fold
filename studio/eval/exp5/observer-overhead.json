@@ -1,0 +1,12 @@
+{
+ "measured": "2026-12-05T13:38:56Z",
+ "agent": "observer (.claude/agents/observer.md: tools Read only, 4-line system prompt), model sonnet",
+ "task": "reply ok, no tools",
+ "subagent_tokens": 14927,
+ "duration_ms": 2172,
+ "compare": {
+  "statusline-setup (Read, Edit)": 20069,
+  "general-purpose": 70403
+ },
+ "note": "loaded only after the session re-read its agent definitions (copies placed in ~/.claude/agents); reported harness tokens, not billed tokens"
+}

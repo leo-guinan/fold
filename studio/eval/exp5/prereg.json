@@ -1,0 +1,172 @@
+{
+ "experiment": "exp5-autonomous-production",
+ "registered": "2026-12-05T13:42:19Z",
+ "status": "before any production work (only the song map and a drift measurement exist)",
+ "song": {
+  "file": "studio/music/systematic-cinematic/song.mp3",
+  "title": "SYSTEMATIC CINEMATIC",
+  "duration_s": 220.03,
+  "source": "uploaded by Leo 2026-12-05; earlier studio work on the same song: production/systematic-cinematic-c1.md, production/gitwood-001*.md"
+ },
+ "capabilities_before": {
+  "engine": "fold: event log, World/rules, TempoMap (beat-list aware), compileBoard, onTheMusic, Lens3D \u2192 SceneSpec \u2192 headless Blender 4.5.17; per-shot render cache; canon persistence",
+  "assets": [
+   "set/workshop-room@2 (door, daylight)",
+   "prop/writing-desk (candle)",
+   "prop/bookshelf",
+   "prop/ledger-station (abacus)",
+   "prop/radio (glow, on_air)",
+   "prop/invention-bench (gears)",
+   "char/maquette-leonardo (reach)",
+   "prop/ornithopter (flap)",
+   "vfx/ring",
+   "vfx/window-shaft"
+  ],
+  "looks": [
+   "lowpoly",
+   "clay",
+   "pixel"
+  ],
+  "tiers": [
+   "preview (Workbench)",
+   "glimpse",
+   "draft",
+   "eevee",
+   "final"
+  ],
+  "checks": [
+   "exp4/checks.py: dwell, velocity, roll, aliasing, beat_response, cause_precedes (1.3 m, post-hoc)",
+   "technical.py: luma, cuts on downbeats, repeats, spec match, kick response, permanence",
+   "motion.py L0"
+  ],
+  "observers": [
+   "observer agent (Read only): 14.9k reported tokens per call, measured",
+   "observers.json manifest v0.1 + route.py"
+  ],
+  "music": [
+   "tools/songmap.py: constant-tempo grid + novelty sections, no stems, no words (no whisper/demucs in this container)"
+  ],
+  "tests": "46/46 pass"
+ },
+ "budget": {
+  "human_interventions": {
+   "limit": 2,
+   "used_so_far": 1,
+   "note": "1 = the song question + upload. Creative decisions are not asked."
+  },
+  "directing_inference": {
+   "limit": "not metered (the director's own tokens are invisible to the harness); recorded as unmeasured"
+  },
+  "observation_inference_reported_tokens": 200000,
+  "asset_construction": {
+   "new_assets_limit": 2
+  },
+  "render_wall_s": {
+   "preview": 1800,
+   "final": 9000,
+   "revisions": 2400
+  },
+  "knowledge_compilation_reported_tokens": 0,
+  "billed_and_cached": "not observable here; reported harness tokens only"
+ },
+ "criteria": [
+  {
+   "id": "P1",
+   "name": "end-to-end",
+   "claim": "A complete music video of the whole song (220 s) is rendered and composed with the song, with no human creative input after the upload."
+  },
+  {
+   "id": "P2",
+   "name": "human intervention",
+   "claim": "<= 2 human interventions in total (1 used: song)."
+  },
+  {
+   "id": "P3",
+   "name": "technical correctness",
+   "claim": "Final render passes technical.py (no unreadable dark shots, every cut on a downbeat, no verbatim repeats, matches spec, picture answers the kick within BT.1359 acceptability) and checks.py has no fail-level dwell or judder flags."
+  },
+  {
+   "id": "P4",
+   "name": "benchmark generalization",
+   "claim": "On observer benchmark v0.2 (built from this production, frozen observer config): the deterministic checks are 100% correct on their classes (including the 1.3 m causal-staging threshold on new scenes), and the batched observer is >= 0.8 on scorable vision cases."
+  },
+  {
+   "id": "P5",
+   "name": "creative coherence",
+   "claim": "Two independent blind observers shown 16 sparse frames of the final film both describe its premise in terms matching the creative spec (a workshop at night receives a song/signal through the radio, the room comes alive, a door opens onto daylight) on >= 3 of its 4 beats."
+  },
+  {
+   "id": "P6",
+   "name": "observation efficiency",
+   "claim": "All observation for the production costs <= 200k reported tokens (vs 1.4M for Experiment 3's L4 alone)."
+  },
+  {
+   "id": "P7",
+   "name": "reuse",
+   "claim": "No new assets (0 of the 2 allowed); every new capability listed with why it was needed."
+  },
+  {
+   "id": "P8",
+   "name": "avoided work",
+   "claim": "At least one defect is caught by a compiled deterministic check before any observer or final render, and fixed."
+  }
+ ],
+ "transfer_predictions": [
+  {
+   "id": "T1",
+   "area": "subject dwell",
+   "prediction": "The first board has >= 1 shot that checks.py flags for dwell < 1.5 s (reveal-type moves); fixed before rendering.",
+   "source": "retrieved: reveal-pan-to-link-objects, compiled dwell check",
+   "p": 0.6
+  },
+  {
+   "id": "T2",
+   "area": "camera movement",
+   "prediction": "With cuts every 2-4 bars at 128 BPM, the first board has >= 1 fast-pan / judder flag (orbits or reveals).",
+   "source": "retrieved: fixing-motion-flags...; L0",
+   "p": 0.7
+  },
+  {
+   "id": "T3",
+   "area": "causal legibility",
+   "prediction": "\"Leonardo turns the radio up\" staged with his reach and the radio in one frame is read correctly (figure operates it) by the observer.",
+   "source": "retrieved: cause-before-effect (replicated twice)",
+   "p": 0.75
+  },
+  {
+   "id": "T4",
+   "area": "lighting interpretation",
+   "prediction": "Dawn through the opening door is read as daylight/morning entering through the door by the observer when asked targeted; spontaneously it may be missed.",
+   "source": "retrieved: light-on-a-glowing-object (negative), motivation-is-inferred-on-demand",
+   "p": 0.55
+  },
+  {
+   "id": "T5",
+   "area": "musical response",
+   "prediction": "Rings born large (birth 1.4) pass the kick-response check on the first measurement, despite the real song's drifting tempo.",
+   "source": "retrieved: effect-onset-at-the-beat (validated twice)",
+   "p": 0.7
+  },
+  {
+   "id": "T6",
+   "area": "asset reuse",
+   "prediction": "0 new assets; >= 1 new capability needed (beat tracking for a drifting real recording is already known to be missing).",
+   "source": "measured before registration: constant grid off by up to \u00b160 ms per 30 s window",
+   "p": 0.8
+  },
+  {
+   "id": "T7",
+   "area": "observation cost",
+   "prediction": "Total observation <= 120k reported tokens (8 or fewer observer calls at ~15k overhead).",
+   "source": "exp4 profile + observer agent 14.9k",
+   "p": 0.6
+  },
+  {
+   "id": "T8",
+   "area": "revision selection",
+   "prediction": "At most one revision round is needed after the gate, and it is chosen from targeted observations (no pairwise/L4).",
+   "source": "exp2-4 cascade",
+   "p": 0.5
+  }
+ ]
+}

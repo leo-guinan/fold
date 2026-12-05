@@ -1,0 +1,273 @@
+{
+ "production": "sc-persist-c",
+ "window_frames": [
+  1173,
+  1801
+ ],
+ "props": {
+  "W1-turn-up": {
+   "evidence": {
+    "reach": {
+     "occurred": true,
+     "active_s": 2.08,
+     "visible_s": 2.08,
+     "persistent_share": 0.09,
+     "survival": {
+      "uniform4": 0.32,
+      "uniform8": 0.64,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "dial-lit": {
+     "occurred": true,
+     "active_s": 21.17,
+     "visible_s": 13.67,
+     "persistent_share": 0.65,
+     "survival": {
+      "uniform4": 1.0,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "leonardo->radio"
+   ],
+   "best_survival": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W2-broadcast": {
+   "evidence": {
+    "rings": {
+     "occurred": true,
+     "active_s": 16.0,
+     "visible_s": 8.5,
+     "persistent_share": 0.46,
+     "survival": {
+      "uniform4": 0.85,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [],
+   "best_survival": {
+    "uniform4": 0.85,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W3-signal-reaches": {
+   "evidence": {
+    "packet-ledger": {
+     "occurred": true,
+     "active_s": 0.5,
+     "visible_s": 0.5,
+     "persistent_share": 0.03,
+     "survival": {
+      "uniform4": 0.08,
+      "uniform8": 0.15,
+      "uniform16": 0.31,
+      "event_aligned": 0.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "packet-ornithopter": {
+     "occurred": true,
+     "active_s": 0.5,
+     "visible_s": 0.08,
+     "persistent_share": 0.01,
+     "survival": {
+      "uniform4": 0.01,
+      "uniform8": 0.03,
+      "uniform16": 0.05,
+      "event_aligned": 0.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "packet-bench": {
+     "occurred": true,
+     "active_s": 0.5,
+     "visible_s": 0.42,
+     "persistent_share": 0.1,
+     "survival": {
+      "uniform4": 0.06,
+      "uniform8": 0.13,
+      "uniform16": 0.26,
+      "event_aligned": 0.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "halo-ledger": {
+     "occurred": true,
+     "active_s": 14.92,
+     "visible_s": 7.42,
+     "persistent_share": 0.5,
+     "survival": {
+      "uniform4": 0.85,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "halo-ornithopter": {
+     "occurred": true,
+     "active_s": 7.42,
+     "visible_s": 7.42,
+     "persistent_share": 1.0,
+     "survival": {
+      "uniform4": 1.0,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "halo-bench": {
+     "occurred": true,
+     "active_s": 3.67,
+     "visible_s": 3.67,
+     "persistent_share": 1.0,
+     "survival": {
+      "uniform4": 0.56,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "radio->halo-bench",
+    "radio->halo-ledger",
+    "radio->halo-ornithopter",
+    "radio->packet-bench",
+    "radio->packet-ledger",
+    "radio->packet-ornithopter"
+   ],
+   "best_survival": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W4-alive": {
+   "evidence": {
+    "machine-down": {
+     "occurred": true,
+     "active_s": 6.54,
+     "visible_s": 6.54,
+     "persistent_share": 1.0,
+     "survival": {
+      "uniform4": 0.15,
+      "uniform8": 0.28,
+      "uniform16": 0.56,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "wings": {
+     "occurred": true,
+     "active_s": 7.54,
+     "visible_s": 7.5,
+     "persistent_share": 0.99,
+     "survival": {
+      "uniform4": 1.0,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "gears": {
+     "occurred": true,
+     "active_s": 1.54,
+     "visible_s": 1.5,
+     "persistent_share": 0.4,
+     "survival": {
+      "uniform4": 0.23,
+      "uniform8": 0.4,
+      "uniform16": 0.79,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    },
+    "lit-receivers": {
+     "occurred": true,
+     "active_s": 7.42,
+     "visible_s": 7.42,
+     "persistent_share": 1.0,
+     "survival": {
+      "uniform4": 1.0,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "radio->bench",
+    "radio->halo-bench",
+    "radio->halo-ledger",
+    "radio->halo-ornithopter",
+    "radio->ornithopter"
+   ],
+   "best_survival": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W5-door-control": {
+   "evidence": {
+    "door-ajar": {
+     "occurred": true,
+     "active_s": 10.75,
+     "visible_s": 7.0,
+     "persistent_share": 0.65,
+     "survival": {
+      "uniform4": 0.64,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "song->room"
+   ],
+   "best_survival": {
+    "uniform4": 0.64,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  }
+ }
+}

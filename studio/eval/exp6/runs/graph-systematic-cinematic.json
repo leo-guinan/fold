@@ -1,0 +1,205 @@
+{
+ "production": "systematic-cinematic",
+ "window_frames": [
+  1173,
+  1801
+ ],
+ "props": {
+  "W1-turn-up": {
+   "evidence": {
+    "reach": {
+     "occurred": true,
+     "active_s": 2.08,
+     "visible_s": 2.08,
+     "persistent_share": 0.09,
+     "survival": {
+      "uniform4": 0.32,
+      "uniform8": 0.64,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "dial-lit": {
+     "occurred": true,
+     "active_s": 21.17,
+     "visible_s": 9.92,
+     "persistent_share": 0.47,
+     "survival": {
+      "uniform4": 1.0,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "leonardo->radio"
+   ],
+   "best_survival": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W2-broadcast": {
+   "evidence": {
+    "rings": {
+     "occurred": true,
+     "active_s": 16.0,
+     "visible_s": 8.5,
+     "persistent_share": 0.46,
+     "survival": {
+      "uniform4": 0.85,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [],
+   "best_survival": {
+    "uniform4": 0.85,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  },
+  "W3-signal-reaches": {
+   "evidence": {
+    "packet-ledger": {
+     "occurred": false
+    },
+    "packet-ornithopter": {
+     "occurred": false
+    },
+    "packet-bench": {
+     "occurred": false
+    },
+    "halo-ledger": {
+     "occurred": false
+    },
+    "halo-ornithopter": {
+     "occurred": false
+    },
+    "halo-bench": {
+     "occurred": false
+    }
+   },
+   "links": [],
+   "best_survival": {
+    "uniform4": 0,
+    "uniform8": 0,
+    "uniform16": 0,
+    "event_aligned": 0,
+    "contact_sheet": 0
+   },
+   "flags": [
+    "no evidence occurs in the world in this window",
+    "declared cause has no logged causal edge to the evidence objects"
+   ]
+  },
+  "W4-alive": {
+   "evidence": {
+    "machine-down": {
+     "occurred": false,
+     "active_s": 0.0,
+     "visible_s": 0.0,
+     "persistent_share": 0,
+     "survival": {
+      "uniform4": 0.0,
+      "uniform8": 0.0,
+      "uniform16": 0.0,
+      "event_aligned": 0.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "wings": {
+     "occurred": false,
+     "active_s": 0.0,
+     "visible_s": 0.0,
+     "persistent_share": 0,
+     "survival": {
+      "uniform4": 0.0,
+      "uniform8": 0.0,
+      "uniform16": 0.0,
+      "event_aligned": 0.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "gears": {
+     "occurred": false,
+     "active_s": 0.0,
+     "visible_s": 0.0,
+     "persistent_share": 0,
+     "survival": {
+      "uniform4": 0.0,
+      "uniform8": 0.0,
+      "uniform16": 0.0,
+      "event_aligned": 0.0,
+      "contact_sheet": 0.0
+     }
+    },
+    "lit-receivers": {
+     "occurred": false,
+     "active_s": 0.0,
+     "visible_s": 0.0,
+     "persistent_share": 0,
+     "survival": {
+      "uniform4": 0.0,
+      "uniform8": 0.0,
+      "uniform16": 0.0,
+      "event_aligned": 0.0,
+      "contact_sheet": 0.0
+     }
+    }
+   },
+   "links": [],
+   "best_survival": {
+    "uniform4": 0,
+    "uniform8": 0,
+    "uniform16": 0,
+    "event_aligned": 0,
+    "contact_sheet": 0
+   },
+   "flags": [
+    "no evidence occurs in the world in this window"
+   ]
+  },
+  "W5-door-control": {
+   "evidence": {
+    "door-ajar": {
+     "occurred": true,
+     "active_s": 10.75,
+     "visible_s": 7.0,
+     "persistent_share": 0.65,
+     "survival": {
+      "uniform4": 0.64,
+      "uniform8": 1.0,
+      "uniform16": 1.0,
+      "event_aligned": 1.0,
+      "contact_sheet": 1.0
+     }
+    }
+   },
+   "links": [
+    "song->room"
+   ],
+   "best_survival": {
+    "uniform4": 0.64,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "flags": []
+  }
+ }
+}

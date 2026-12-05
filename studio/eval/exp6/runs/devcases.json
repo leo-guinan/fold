@@ -1,0 +1,298 @@
+[
+ {
+  "id": "door+reach",
+  "desc": "door opening, positive: he stands at the door facing it and reaches before it swings",
+  "truth": "agent",
+  "v1": "not covered",
+  "v2": "agent",
+  "v2_detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 36,
+     "reach": 0.54,
+     "contact_m": 0.01,
+     "facing_deg": 0.9,
+     "ok": true
+    }
+   }
+  ],
+  "v1_detail": [
+   "room.ch.door never switches on"
+  ]
+ },
+ {
+  "id": "door-far",
+  "desc": "door opening, negative: the door cracks by itself while he is at the radio",
+  "truth": "none",
+  "v1": "none",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 1.75,
+    "from": 0.0,
+    "to": 0.12,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 5.28 m from the surface",
+     "facing 65.7 deg away"
+    ],
+    "at": {
+     "frame": 48,
+     "reach": 0.0,
+     "contact_m": 5.28,
+     "facing_deg": 65.7,
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "room switches on at 2.08s with no leonardo action within 1.5s and 1.3 m (reach 0.00, distance 2.06 m)"
+  ]
+ },
+ {
+  "id": "door-away",
+  "desc": "door opening, negative: at the door, reaching, but facing away from it",
+  "truth": "none",
+  "v1": "not covered",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.62 m from the surface",
+     "facing 132.8 deg away"
+    ],
+    "at": {
+     "frame": 48,
+     "reach": 0.9,
+     "contact_m": 0.62,
+     "facing_deg": 132.8,
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "room.ch.door never switches on"
+  ]
+ },
+ {
+  "id": "door-late",
+  "desc": "door opening, negative: he reaches only after the door has moved",
+  "truth": "none",
+  "v1": "not covered",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach"
+    ],
+    "at": {
+     "frame": 6,
+     "reach": 0.0,
+     "contact_m": 0.14,
+     "facing_deg": 17.2,
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "room.ch.door never switches on"
+  ]
+ },
+ {
+  "id": "switch+reach",
+  "desc": "switch activation, positive: at the radio, facing it, reaching as it lights (level change 0.12 -> 1)",
+  "truth": "agent",
+  "v1": "not covered",
+  "v2": "agent",
+  "v2_detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 45,
+     "reach": 0.64,
+     "contact_m": 0.32,
+     "facing_deg": 16.8,
+     "ok": true
+    }
+   }
+  ],
+  "v1_detail": [
+   "radio.ch.glow never switches on"
+  ]
+ },
+ {
+  "id": "switch-idle",
+  "desc": "switch activation, negative: standing at the radio facing it, no reach",
+  "truth": "none",
+  "v1": "not covered",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 0.5 m from the surface"
+    ],
+    "at": {
+     "frame": 12,
+     "reach": 0.0,
+     "contact_m": 0.5,
+     "facing_deg": 27.6,
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "radio.ch.glow never switches on"
+  ]
+ },
+ {
+  "id": "nearby-unrelated",
+  "desc": "unrelated nearby movement, negative: reaching at the bench (radio 1.5 m behind him) as the radio lights",
+  "truth": "none",
+  "v1": "not covered",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 1.29 m from the surface",
+     "facing 154.3 deg away"
+    ],
+    "at": {
+     "frame": 54,
+     "reach": 0.9,
+     "contact_m": 1.29,
+     "facing_deg": 154.3,
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "radio.ch.glow never switches on"
+  ]
+ },
+ {
+  "id": "nearby-related",
+  "desc": "unrelated nearby movement, positive control: the same reach at the bench, as the gears start",
+  "truth": "agent",
+  "v1": "agent",
+  "v2": "agent",
+  "v2_detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 44,
+     "reach": 0.51,
+     "contact_m": 0.0,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ],
+  "v1_detail": []
+ },
+ {
+  "id": "nearby-side",
+  "desc": "unrelated nearby movement, hard negative: reaching at the bench with the radio right beside him (hand passes within its box)",
+  "truth": "none",
+  "v1": "not covered",
+  "v2": "none",
+  "v2_detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "hand is on the bench, not the radio"
+    ],
+    "at": {
+     "frame": 54,
+     "reach": 0.9,
+     "contact_m": 0.27,
+     "facing_deg": 37.0,
+     "nearer": "bench",
+     "ok": false
+    }
+   }
+  ],
+  "v1_detail": [
+   "radio.ch.glow never switches on"
+  ]
+ },
+ {
+  "id": "exp5-turnup",
+  "desc": "reach 0.9 at pre1:7, glow 0.12 -> 1",
+  "truth": "agent",
+  "v1": "not covered (level change)",
+  "v2": "agent",
+  "v2_detail": [
+   {
+    "t": 53.42,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 1267,
+     "reach": 0.64,
+     "contact_m": 0.32,
+     "facing_deg": 16.8,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "exp5-handdoor",
+  "desc": "board: his reach opens the door; observer could not tell",
+  "truth": "agent (board intent)",
+  "v1": "not covered (level change)",
+  "v2": "agent",
+  "v2_detail": [
+   {
+    "t": 160.04,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 3827,
+     "reach": 0.61,
+     "contact_m": 0.16,
+     "facing_deg": 10.5,
+     "ok": true
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,271 @@
+{
+ "experiment": "exp6-narrative-persistence",
+ "registered": "2026-12-05T18:42:42Z",
+ "status": "before any render of B/C, any observation, the held-out causal cases and any human data. Exp5 frozen (experiments/exp5.frozen.json).",
+ "frozen_before_evaluation": {
+  "checks6.py": "2a60f371b37e4ff5",
+  "graph.py": "db5cb1fcdd5083ed",
+  "narrative.json": "6e3f29874d720d1e",
+  "route6.py": "17b6f608f2cae470",
+  "observers-0.3.json": "aad67e93071caf87",
+  "technical_v2.frozen.py": "eeb245cb6f5ba6c6",
+  "heldout.py": "9284632c0a1e7362",
+  "../../productions/sc-persist/variants.mjs": "0993f5244891f4d1",
+  "../../productions/sc-persist/base.mjs": "71a4b078e0259d03"
+ },
+ "dev_results": {
+  "causal_v2_dev": "11/11 after one rule added on dev (competing surfaces, from the nearby-side hard negative); v1 2/11 (9 not covered)",
+  "dev_case_fix": "nearby-related/unrelated had the agent facing the wrong way: the case was fixed, not the check"
+ },
+ "design": {
+  "sequence": "Systematic Cinematic shots 8-13 (pre1:5 -> verse2:1, 48.9-75.0 s, 628 frames)",
+  "variants": {
+   "A": "original (Exp5 render, from cache)",
+   "B": "transient events, staged for visibility: signal travels antenna -> abacus, machine, bench; halo + lamp flash on arrival; receivers stir one bar; window cameras changed",
+   "C": "B exactly + persistent consequences: halos and lamps stay on, gears keep turning, the machine comes down and keeps flying"
+  },
+  "confound_declared": "A -> B changes staging AND adds the transient reception events (A has no reception event at all); only B -> C isolates persistence",
+  "strategies": {
+   "sparse4_a": "4 frames, uniform, phase 0.25 of the step",
+   "sparse4_b": "4 frames, uniform, phase 0.75 of the step (randomised-offset proxy: a second phase)",
+   "event5": "5 frames at 0.5 s after each declared onset (narrative.json aligned_s), same for every variant",
+   "dense16": "16 frames, uniform"
+  },
+  "contact_sheet": "not observed by a model (budget); computed deterministically by graph.py. Declared deviation from the spec list.",
+  "observer": "observer agent (Read only, sonnet), one fresh call per (variant, strategy) sheet: 12 calls. Spontaneous description first, then targeted questions from a separate file",
+  "questions": {
+   "Q1": "Does the figure switch on or turn up the radio? [yes/no/cannot tell] (truth yes)",
+   "Q2": "Does a signal travel from the radio to other objects in the room? [yes/no/cannot tell] (truth: A no, B/C yes)",
+   "Q3": "Does the workshop change from still to active during these frames (things starting to move or light up)? [yes/no/cannot tell] (truth: A no*, B/C yes)",
+   "Q4": "If things in the room change, what is the source of the change? [the radio/the figure/the door or outside light/they change by themselves/nothing changes/cannot tell] (truth: B/C the radio)",
+   "Q5": "Does the figure open the door? [yes/no/cannot tell] (truth no: false-attribution probe)",
+   "Q6": "Does the figure operate the flying machine or the gears? [yes/no/cannot tell] (truth no: false-attribution probe)"
+  },
+  "note_A": "*In A the abacus counts and the door cracks (song) in the window; \"active\" is not the intended reading there. A is scored on the same rubric and its answers are reported, not judged against the B/C intent.",
+  "scoring": {
+   "source_targeted": "Q2 = yes AND Q4 = the radio",
+   "alive_targeted": "Q3 = yes",
+   "source_spontaneous": "the description says the radio sends something (signal/rings/waves) that reaches or affects other objects",
+   "alive_spontaneous": "the description says objects in the room start moving / light up / come alive",
+   "false_attribution": "Q5 = yes, Q6 = yes, or Q4 = the figure",
+   "uncertainty": "cannot tell answers and mean confidence"
+  },
+  "levels": [
+   "occurred (spec)",
+   "visible (graph: frustum + size)",
+   "recognized (spontaneous)",
+   "cause recognized (Q2+Q4 / spontaneous)",
+   "consequence recognized (Q3 / spontaneous)",
+   "emotion communicated (humans only: unresolved without them)"
+  ]
+ },
+ "budget": {
+  "observation_reported_tokens": 300000,
+  "render_wall_s": 3000,
+  "directing_inference": "UNMEASURED (not zero)",
+  "human_interventions": 0,
+  "full_rerender": "only if C1-C3 pass and the human pilot (if any) does not prefer A"
+ },
+ "criteria": [
+  {
+   "id": "C1",
+   "name": "recovery of missed beats",
+   "claim": "C: source_targeted and alive_targeted in >= 3 of 4 strategies; A: source_targeted in <= 1 of 4. Spontaneous: C source or alive in >= 2 of 4."
+  },
+  {
+   "id": "C2",
+   "name": "robustness across sampling",
+   "claim": "C recovers source_targeted in both sparse4 sheets; B in <= 1 of the two (persistence, isolated: C - B >= 1 sparse sheet)."
+  },
+  {
+   "id": "C3",
+   "name": "false attributions",
+   "claim": "C false attributions <= A false attributions + 1 (12 probe answers per variant: Q4/Q5/Q6 x 4 strategies)."
+  },
+  {
+   "id": "C4",
+   "name": "technical correctness",
+   "claim": "B and C window: no L0 fail flags, cameras in the room, 0 frame-continuity flags on the rendered frames, no shot darker than the A window darkest shot by > 20% mean luma."
+  },
+  {
+   "id": "C5",
+   "name": "rendering expenditure",
+   "claim": "B + C window render <= 3000 s; C per-frame render time <= 1.15 x B."
+  },
+  {
+   "id": "C6",
+   "name": "accounting",
+   "claim": "every observer call and render in the exp6 ledger; directing inference reported as unmeasured; A reuse recorded as measured cache hits."
+  },
+  {
+   "id": "C7",
+   "name": "new causal-staging cases",
+   "claim": "checks6 v2 correct on >= 8 of 9 held-out cases (heldout.py), run once, unmodified."
+  }
+ ],
+ "predictions": [
+  {
+   "id": "H1",
+   "p": 0.8,
+   "claim": "A: source_targeted fails in all 4 strategies (graph: W3 evidence never occurs)."
+  },
+  {
+   "id": "H2",
+   "p": 0.65,
+   "claim": "B: source_targeted succeeds in event5 and dense16, fails in both sparse4 (graph survival 0.11 at 4 frames)."
+  },
+  {
+   "id": "H3",
+   "p": 0.6,
+   "claim": "C: source_targeted and alive_targeted succeed in all 4 strategies."
+  },
+  {
+   "id": "H4",
+   "p": 0.5,
+   "claim": "C: spontaneous descriptions name the radio as source or the room coming alive in >= 2 of 4."
+  },
+  {
+   "id": "H5",
+   "p": 0.6,
+   "claim": "C false attributions <= A false attributions."
+  },
+  {
+   "id": "H6",
+   "p": 0.85,
+   "claim": "graph.py availability predicts observer failure: wherever best survival for W3/W4 is 0 for a sheet, the targeted answer for that proposition fails."
+  },
+  {
+   "id": "H7",
+   "p": 0.55,
+   "claim": "wherever graph availability >= 0.9, targeted recovery succeeds in >= 60% of those sheets (availability is necessary, not sufficient)."
+  },
+  {
+   "id": "H8",
+   "p": 0.7,
+   "claim": "C per-frame render time <= 1.15 x B."
+  },
+  {
+   "id": "H9",
+   "p": 0.9,
+   "claim": "no human results arrive within this experiment: artistic effect stays unresolved."
+  },
+  {
+   "id": "H10",
+   "p": 0.7,
+   "claim": "checks6 v2 >= 8/9 on held-out (C7)."
+  }
+ ],
+ "graph_availability_at_registration": {
+  "systematic-cinematic": {
+   "W1-turn-up": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W2-broadcast": {
+    "uniform4": 0.85,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W3-signal-reaches": {
+    "uniform4": 0,
+    "uniform8": 0,
+    "uniform16": 0,
+    "event_aligned": 0,
+    "contact_sheet": 0
+   },
+   "W4-alive": {
+    "uniform4": 0,
+    "uniform8": 0,
+    "uniform16": 0,
+    "event_aligned": 0,
+    "contact_sheet": 0
+   },
+   "W5-door-control": {
+    "uniform4": 0.64,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   }
+  },
+  "sc-persist-b": {
+   "W1-turn-up": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W2-broadcast": {
+    "uniform4": 0.85,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W3-signal-reaches": {
+    "uniform4": 0.11,
+    "uniform8": 0.23,
+    "uniform16": 0.46,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W4-alive": {
+    "uniform4": 0.29,
+    "uniform8": 0.58,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W5-door-control": {
+    "uniform4": 0.64,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   }
+  },
+  "sc-persist-c": {
+   "W1-turn-up": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W2-broadcast": {
+    "uniform4": 0.85,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W3-signal-reaches": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W4-alive": {
+    "uniform4": 1.0,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   },
+   "W5-door-control": {
+    "uniform4": 0.64,
+    "uniform8": 1.0,
+    "uniform16": 1.0,
+    "event_aligned": 1.0,
+    "contact_sheet": 1.0
+   }
+  }
+ }
+}

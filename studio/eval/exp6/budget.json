@@ -1,0 +1,3 @@
+{"experiment": "exp6", "limits": {"model_tokens": 300000, "render_wall_s": 3000, "human_minutes": 0, "money_usd": 0},
+ "allocations": {"observation": 300000},
+ "note": "small budget (spec part 11): observation <= 300k reported tokens (12 single-sheet observer calls + slack); render <= 3000 s for the window of variants B and C (A comes from the Exp5 cache). Directing inference is UNMEASURED, not zero. No full re-render unless the registered criteria say C improves the film."}

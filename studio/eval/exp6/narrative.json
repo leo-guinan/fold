@@ -1,0 +1,317 @@
+{
+ "version": "narrative-evidence-0.1 (Experiment 6, part 3)",
+ "note": "Narrative propositions with evidence specifications. Evidence items are what a viewer could see; kind: state (readable in one frame), motion (needs frames close together), transition (needs a frame before and a frame after). 'point' is a world point or {node, offset}; radius is the evidence's rough size in metres (for a minimum on-screen size). Geometric visibility is a frustum-and-size test only: no occlusion, and visibility never implies the meaning is read.",
+ "window": {
+  "from_s": 48.875,
+  "to_s": 75.0417,
+  "shots": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "aligned_s": [
+   53.7,
+   56.8,
+   60.5,
+   68.0,
+   71.8
+  ],
+  "aligned_note": "event-aligned sampling: 0.5 s after each declared onset (turn-up, broadcast, ledger reception, machine reception, bench reception); one schedule for every variant"
+ },
+ "propositions": [
+  {
+   "id": "W1-turn-up",
+   "event": "Leonardo turns the radio up",
+   "prior": "radio dial faint (glow 0.12)",
+   "result": "radio fully lit (glow 1)",
+   "cause": "leonardo (reach) -> radio.glow",
+   "evidence": [
+    {
+     "id": "reach",
+     "kind": "state",
+     "node": "leonardo",
+     "channel": "reach",
+     "thr": 0.5,
+     "point": {
+      "node": "leonardo",
+      "offset": [
+       0,
+       0,
+       1.0
+      ]
+     },
+     "radius": 0.5
+    },
+    {
+     "id": "dial-lit",
+     "kind": "state",
+     "node": "radio",
+     "channel": "glow",
+     "thr": 0.5,
+     "point": [
+      0.64,
+      2.73,
+      1.12
+     ],
+     "radius": 0.4
+    }
+   ],
+   "onset_s": 53.2,
+   "duration_s": "glow persists to the end",
+   "persistent": [
+    "radio stays lit"
+   ],
+   "intended": "he switches the radio on / turns it up",
+   "alternatives": [
+    "the radio comes on by itself",
+    "he is listening to it"
+   ]
+  },
+  {
+   "id": "W2-broadcast",
+   "event": "the radio broadcasts",
+   "prior": "no rings",
+   "result": "rings leave the antenna on the kick",
+   "cause": "radio -> rings",
+   "evidence": [
+    {
+     "id": "rings",
+     "kind": "motion",
+     "node_prefix": "ring",
+     "channel": "glow",
+     "thr": 0.15,
+     "point": [
+      0.7,
+      3.03,
+      2.9
+     ],
+     "radius": 0.9
+    }
+   ],
+   "onset_s": 56.2,
+   "persistent": [],
+   "intended": "the radio sends out a signal",
+   "alternatives": [
+    "a lamp",
+    "decoration"
+   ],
+   "declared_link": "rings are a lens effect (broadcastRings) gated on radio.glow > 0.5: not in the event log by design"
+  },
+  {
+   "id": "W3-signal-reaches",
+   "event": "the signal reaches objects in the room",
+   "prior": "objects quiet",
+   "result": "objects respond",
+   "cause": "radio -> ledger, ornithopter, bench",
+   "evidence": [
+    {
+     "id": "packet-ledger",
+     "kind": "motion",
+     "node": "packet-ledger",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "packet-ledger"
+     },
+     "radius": 0.25
+    },
+    {
+     "id": "packet-ornithopter",
+     "kind": "motion",
+     "node": "packet-ornithopter",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "packet-ornithopter"
+     },
+     "radius": 0.25
+    },
+    {
+     "id": "packet-bench",
+     "kind": "motion",
+     "node": "packet-bench",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "packet-bench"
+     },
+     "radius": 0.25
+    },
+    {
+     "id": "halo-ledger",
+     "kind": "state",
+     "node": "halo-ledger",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "halo-ledger"
+     },
+     "radius": 0.5
+    },
+    {
+     "id": "halo-ornithopter",
+     "kind": "state",
+     "node": "halo-ornithopter",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "halo-ornithopter"
+     },
+     "radius": 0.8
+    },
+    {
+     "id": "halo-bench",
+     "kind": "state",
+     "node": "halo-bench",
+     "channel": "glow",
+     "thr": 0.3,
+     "point": {
+      "node": "halo-bench"
+     },
+     "radius": 0.5
+    }
+   ],
+   "link": "the same ring shape at the antenna and round each receiver",
+   "onset_s": [
+    60.04,
+    67.54,
+    71.29
+   ],
+   "persistent": [
+    "C only: halos stay lit"
+   ],
+   "intended": "the radio's signal is what wakes the objects",
+   "alternatives": [
+    "unrelated lights",
+    "the figure's doing",
+    "the music in general"
+   ]
+  },
+  {
+   "id": "W4-alive",
+   "event": "the workshop comes alive",
+   "prior": "machine hanging still, gears still",
+   "result": "machine flying lower, gears turning, objects lit",
+   "cause": "the signal",
+   "evidence": [
+    {
+     "id": "machine-down",
+     "kind": "transition",
+     "node": "ornithopter",
+     "moved": 0.2,
+     "point": {
+      "node": "ornithopter"
+     },
+     "radius": 1.0
+    },
+    {
+     "id": "wings",
+     "kind": "motion",
+     "node": "ornithopter",
+     "channel": "flap",
+     "point": {
+      "node": "ornithopter"
+     },
+     "radius": 1.0
+    },
+    {
+     "id": "gears",
+     "kind": "motion",
+     "node": "bench",
+     "channel": "spin",
+     "point": [
+      2.42,
+      -0.91,
+      1.15
+     ],
+     "radius": 0.3
+    },
+    {
+     "id": "lit-receivers",
+     "kind": "state",
+     "node_prefix": "halo-",
+     "channel": "glow",
+     "thr": 0.3,
+     "min_count": 2,
+     "point": [
+      2.0,
+      0.5,
+      1.8
+     ],
+     "radius": 2.0
+    }
+   ],
+   "onset_s": [
+    67.54,
+    71.29
+   ],
+   "persistent": [
+    "C only: machine stays down and flying, halos and lamps stay on, gears keep turning"
+   ],
+   "intended": "the room has come alive because of the broadcast",
+   "alternatives": [
+    "nothing changes",
+    "the figure did it"
+   ]
+  },
+  {
+   "id": "W5-door-control",
+   "event": "the door opens a crack by itself (the song)",
+   "prior": "door shut",
+   "result": "door ajar, light behind",
+   "cause": "song (no visible agent)",
+   "evidence": [
+    {
+     "id": "door-ajar",
+     "kind": "state",
+     "node": "room",
+     "channel": "door",
+     "thr": 0.06,
+     "point": [
+      4.95,
+      0.3,
+      1.2
+     ],
+     "radius": 0.6
+    }
+   ],
+   "onset_s": 63.8,
+   "persistent": [
+    "door stays ajar"
+   ],
+   "intended": "the door opens with no one near it",
+   "alternatives": [
+    "the figure opens it"
+   ],
+   "false_attribution_probe": "the figure opens the door"
+  }
+ ],
+ "film_beats": [
+  {
+   "id": "F1-night-workshop",
+   "matched_exp5": true
+  },
+  {
+   "id": "F2-radio-source",
+   "matched_exp5": false,
+   "window_proxy": [
+    "W2-broadcast",
+    "W3-signal-reaches"
+   ]
+  },
+  {
+   "id": "F3-room-alive",
+   "matched_exp5": false,
+   "window_proxy": [
+    "W4-alive"
+   ]
+  },
+  {
+   "id": "F4-door-daylight",
+   "matched_exp5": true
+  }
+ ]
+}

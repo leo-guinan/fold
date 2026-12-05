@@ -460,3 +460,7 @@
 {"ts": "2026-12-05T17:56:47Z", "kind": "exp5-reuse", "phase": "preview", "artifact": "gate-before-final", "saves_tokens": 0, "saves_render_s": 7742.0, "validated": "yes", "note": "R1 (night read as dawn) found on a 7-shot gate (1238 s) instead of after the final; the restarted final lost ~10 min, not a full re-render"}
 {"ts": "2026-12-05T17:56:47Z", "kind": "exp5-reuse", "phase": "direction", "artifact": "knowledge-retrieval", "saves_tokens": 0, "saves_render_s": 0.0, "validated": "no", "note": "dwell/reveal, cause-before-effect, birth-large rings, aliasing-safe sampling retrieved from directing.jsonl and applied up front; T1 shows no dwell flags occurred, but nobody ran the counterfactual board, so this is probably-avoided, not demonstrated"}
 {"ts": "2026-12-05T17:56:47Z", "kind": "exp5-reuse", "phase": "evaluation.L4", "artifact": "skip-pairwise-L4", "saves_tokens": 1400000, "saves_render_s": 0.0, "validated": "no", "note": "Exp3 L4 cost 1.4M; no pairwise/L4 run here. Omitted without validation: nobody checked the film would survive it"}
+{"ts":"2026-12-05T18:37:22.382Z","kind":"sample","production":"sc-persist-b","frames":5280,"wall_s":1.147,"bytes":857696}
+{"ts":"2026-12-05T18:37:23.977Z","kind":"sample","production":"sc-persist-c","frames":5280,"wall_s":1.386,"bytes":873547}
+{"ts":"2026-12-05T18:37:35.317Z","kind":"sample","production":"sc-persist-b","frames":5280,"wall_s":1.433,"bytes":857649}
+{"ts":"2026-12-05T18:37:37.048Z","kind":"sample","production":"sc-persist-c","frames":5280,"wall_s":1.519,"bytes":873012}

@@ -1,0 +1,38 @@
+{
+ "qgateAB": {
+  "X": "f7a1v",
+  "Y": "fdc1v",
+  "order": "AB",
+  "dir": "/tmp/seq/qgateAB"
+ },
+ "qgateBA": {
+  "X": "fdc1v",
+  "Y": "f7a1v",
+  "order": "BA",
+  "dir": "/tmp/seq/qgateBA"
+ },
+ "qdrAB": {
+  "X": "f7a1",
+  "Y": "fdc1",
+  "order": "AB",
+  "dir": "/tmp/seq/qdrAB"
+ },
+ "qdrBA": {
+  "X": "fdc1",
+  "Y": "f7a1",
+  "order": "BA",
+  "dir": "/tmp/seq/qdrBA"
+ },
+ "qnulAB": {
+  "X": "fdc1",
+  "Y": "fdc1",
+  "order": "AB",
+  "dir": "/tmp/seq/qnulAB"
+ },
+ "qnulBA": {
+  "X": "fdc1",
+  "Y": "fdc1",
+  "order": "BA",
+  "dir": "/tmp/seq/qnulBA"
+ }
+}

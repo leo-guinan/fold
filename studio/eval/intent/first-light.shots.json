@@ -1,0 +1,143 @@
+{
+ "production": "first-light",
+ "note": "Reconstructed after the fact from the board and its comments: the original was made before epistemic specs existed.",
+ "shots": [
+  {
+   "shot": 1,
+   "name": "dawn-wide",
+   "after": [
+    "this is a workshop at night",
+    "a figure is working by candlelight",
+    "morning is coming"
+   ],
+   "communicate": [
+    "setting",
+    "night",
+    "dawn begins"
+   ],
+   "causes": [],
+   "attention": "the room and the windows",
+   "emotion": "quiet, waiting",
+   "expectations": {
+    "create": [
+     "something will wake with the day"
+    ]
+   },
+   "evidence": [
+    "observer names a workshop/study, night, a figure at a desk, light beginning outside"
+   ]
+  },
+  {
+   "shot": 2,
+   "name": "radio-push",
+   "after": [
+    "the radio is waking up"
+   ],
+   "communicate": [
+    "the radio's valves and dial glow"
+   ],
+   "causes": [
+    "day arrives \u2192 the radio wakes (implied)"
+   ],
+   "attention": "the radio",
+   "emotion": "curiosity",
+   "expectations": {
+    "create": [
+     "the radio will do something"
+    ]
+   },
+   "evidence": [
+    "observer says a radio/device turns on or lights up"
+   ]
+  },
+  {
+   "shot": 3,
+   "name": "abacus",
+   "after": [
+    "someone is counting the signal"
+   ],
+   "communicate": [
+    "beads move one at a time on the abacus"
+   ],
+   "causes": [
+    "the signal \u2192 the count"
+   ],
+   "attention": "the abacus beads",
+   "emotion": "steady rhythm",
+   "evidence": [
+    "observer mentions an abacus or counting"
+   ]
+  },
+  {
+   "shot": 4,
+   "name": "over-leonardo",
+   "after": [
+    "the figure is watching the radio"
+   ],
+   "communicate": [
+    "the figure's relation to the radio"
+   ],
+   "causes": [],
+   "attention": "the radio, over the figure's shoulder",
+   "emotion": "anticipation",
+   "expectations": {
+    "create": [
+     "a broadcast is about to start"
+    ]
+   },
+   "evidence": [
+    "observer says the figure watches or waits for the radio"
+   ]
+  },
+  {
+   "shot": 5,
+   "name": "antenna-crane",
+   "after": [
+    "the broadcast has started"
+   ],
+   "communicate": [
+    "rings leave the antenna",
+    "ON AIR"
+   ],
+   "causes": [
+    "the radio \u2192 the rings"
+   ],
+   "attention": "the antenna rings",
+   "emotion": "release, celebration",
+   "expectations": {
+    "resolve": [
+     "a broadcast is about to start",
+     "the radio will do something"
+    ]
+   },
+   "evidence": [
+    "observer says the radio/antenna sends out signals or waves"
+   ]
+  },
+  {
+   "shot": 6,
+   "name": "pull-out",
+   "after": [
+    "the whole workshop is awake and broadcasting"
+   ],
+   "communicate": [
+    "the figure raises his arms",
+    "the gears turn",
+    "the room in daylight"
+   ],
+   "causes": [
+    "the broadcast \u2192 the figure's joy"
+   ],
+   "attention": "the figure and the room",
+   "emotion": "triumph",
+   "expectations": {
+    "resolve": [
+     "something will wake with the day"
+    ]
+   },
+   "evidence": [
+    "observer mentions the figure's reaction and the whole room"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "job": "e2a_f7a1_opus1",
+  "kind": "absolute",
+  "film": "f7a1",
+  "model": "opus",
+  "out": "/tmp/obs-out/e2a_f7a1_opus1.json"
+ },
+ {
+  "job": "e2a_f7a1_opus2",
+  "kind": "absolute",
+  "film": "f7a1",
+  "model": "opus",
+  "out": "/tmp/obs-out/e2a_f7a1_opus2.json"
+ },
+ {
+  "job": "e2a_f7a1_sonnet1",
+  "kind": "absolute",
+  "film": "f7a1",
+  "model": "sonnet",
+  "out": "/tmp/obs-out/e2a_f7a1_sonnet1.json"
+ },
+ {
+  "job": "e2a_fdc1_opus1",
+  "kind": "absolute",
+  "film": "fdc1",
+  "model": "opus",
+  "out": "/tmp/obs-out/e2a_fdc1_opus1.json"
+ },
+ {
+  "job": "e2a_fdc1_opus2",
+  "kind": "absolute",
+  "film": "fdc1",
+  "model": "opus",
+  "out": "/tmp/obs-out/e2a_fdc1_opus2.json"
+ },
+ {
+  "job": "e2a_fdc1_sonnet1",
+  "kind": "absolute",
+  "film": "fdc1",
+  "model": "sonnet",
+  "out": "/tmp/obs-out/e2a_fdc1_sonnet1.json"
+ },
+ {
+  "job": "qdrAB_opus",
+  "kind": "pairwise",
+  "pair": "dr",
+  "order": "AB",
+  "X": "f7a1",
+  "Y": "fdc1",
+  "model": "opus",
+  "out": "/tmp/obs-out/qdrAB_opus.json"
+ },
+ {
+  "job": "qdrAB_sonnet",
+  "kind": "pairwise",
+  "pair": "dr",
+  "order": "AB",
+  "X": "f7a1",
+  "Y": "fdc1",
+  "model": "sonnet",
+  "out": "/tmp/obs-out/qdrAB_sonnet.json"
+ },
+ {
+  "job": "qdrBA_opus",
+  "kind": "pairwise",
+  "pair": "dr",
+  "order": "BA",
+  "X": "fdc1",
+  "Y": "f7a1",
+  "model": "opus",
+  "out": "/tmp/obs-out/qdrBA_opus.json"
+ },
+ {
+  "job": "qdrBA_sonnet",
+  "kind": "pairwise",
+  "pair": "dr",
+  "order": "BA",
+  "X": "fdc1",
+  "Y": "f7a1",
+  "model": "sonnet",
+  "out": "/tmp/obs-out/qdrBA_sonnet.json"
+ },
+ {
+  "job": "qnulAB_opus",
+  "kind": "pairwise",
+  "pair": "nul",
+  "order": "AB",
+  "X": "fdc1",
+  "Y": "fdc1",
+  "model": "opus",
+  "out": "/tmp/obs-out/qnulAB_opus.json"
+ },
+ {
+  "job": "qnulBA_opus",
+  "kind": "pairwise",
+  "pair": "nul",
+  "order": "BA",
+  "X": "fdc1",
+  "Y": "fdc1",
+  "model": "opus",
+  "out": "/tmp/obs-out/qnulBA_opus.json"
+ },
+ {
+  "job": "sdc1o",
+  "kind": "sequential",
+  "film": "fdc1",
+  "model": "opus"
+ }
+]

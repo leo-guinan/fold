@@ -30,6 +30,14 @@ def reference(src):
     return _ref[src]
 
 
+def song_of(prod):
+    """The song a production declares (SONG = '...'), else its base production's (first-light-r1 → first-light)."""
+    import re
+    f = os.path.join(STUDIO, 'productions', prod, 'production.mjs')
+    m = re.search(r"SONG = '([\w-]+)'", open(f).read()) if os.path.exists(f) else None
+    return m.group(1) if m else re.sub(r'-(dc|r\d+)$', '', prod)
+
+
 def check(name, passed, measured, threshold, evidence=None, kind='measured'):
     return {'check': name, 'pass': bool(passed), 'measured': measured, 'threshold': threshold, 'evidence': evidence or [], 'kind': kind}
 
@@ -47,7 +55,7 @@ def evaluate(cond):
                    [[round(s['f0'] / fps, 2), round(s['f1'] / fps, 2)] for s in dark]))
     flagged = [[s['f0'] / fps, s['f1'] / fps] for s in dark]
     # cuts on downbeats
-    song = json.load(open(os.path.join(STUDIO, 'music', prod, 'song.map.json')))
+    song = json.load(open(os.path.join(STUDIO, 'music', song_of(prod), 'song.map.json')))
     tp = song['tempo']; bar = tp['beat'] * tp['beats_per_bar']
     cuts = [s['f0'] / fps for s in shots[1:]]
     off = [min(abs(c - (tp['first_downbeat'] + k * bar)) for k in range(-2, 40)) for c in cuts]
@@ -122,6 +130,7 @@ CONDITIONS = [
     {'name': 'FL-lowpoly', 'source': 'first-light/lowpoly-draft'}, {'name': 'FL-pixel', 'source': 'first-light/pixel-draft'},
     {'name': 'FL-preview', 'source': 'first-light/lowpoly-preview'}, {'name': 'OR-lowpoly', 'source': 'the-ornithopter/lowpoly-draft'},
     {'name': 'OR-preview', 'source': 'the-ornithopter/lowpoly-preview'},
+    {'name': 'FL-dc', 'source': 'first-light-dc/lowpoly-draft'},
     {'name': 'FL-ctl-dark', 'source': 'first-light/lowpoly-draft', 'control': 'dark'}, {'name': 'FL-ctl-shuffle', 'source': 'first-light/lowpoly-draft', 'control': 'shuffle'},
     {'name': 'FL-ctl-missing', 'source': 'first-light/lowpoly-draft', 'control': 'missing'}, {'name': 'FL-ctl-repeat', 'source': 'first-light/lowpoly-draft', 'control': 'repeat'},
     {'name': 'FL-ctl-desync', 'source': 'first-light/lowpoly-draft', 'shift': 0.30, 'control_audio': 'desync+300ms'},

@@ -1,0 +1,24 @@
+{
+ "id": "exp2-directors-cut", "registered": "2026-12-04T19:24:22Z", "registered_before_results": true,
+ "hypothesis": "First Light can communicate substantially more, with no new assets and the same render configuration, by changing the sequence of observations: cause before effect, legible actions, and motivated camera movement.",
+ "constraints": {"assets": "none added or changed (asset store hashes must be identical before and after)", "world": "same canon start, same props, lights and music", "major_events": "dawn; candle out; radio wakes; abacus counts; rings broadcast; figure raises arms; gears turn — all kept", "duration": "21.0 s", "render": "lowpoly look, draft tier (Cycles 640×360, 8 samples)"},
+ "diagnosis_basis": "progressive observers on the original: 1 sequential (shot-gated) + 6 independent prefixes; plus evaluation v0.1 findings",
+ "changes": [
+  {"id": "C1", "shot": "1", "change": "Opening wide frames the desk, the figure, the radio and the windows, and leaves out the workbench", "fixes": "gears read as a 'golden heap', an expectation never paid off; the figure was tiny", "predicts": "observers name a figure at a desk and a radio in shot 1"},
+  {"id": "C2", "shot": "2", "change": "The candle goes out on screen, in a medium shot, as daylight reaches the desk (the event moves from 7.98 s to 4.23 s)", "fixes": "candle out was never on screen (FL5)", "predicts": "FL5 transmitted"},
+  {"id": "C3", "shot": "3–4", "change": "The figure crosses to the radio (tracking shot), reaches, and only then does the radio wake (the glow moves from 5.48 s to 8.6 s)", "fixes": "radio waking without a cause ('switching on or catching the sun? did the figure turn it on?')", "predicts": "observers say the figure turns the radio on; causal understanding rises"},
+  {"id": "C4", "shot": "5", "change": "A reveal pans from the radio to the abacus, which a lamp lights from the front and frames closer; the count starts when the radio wakes", "fixes": "abacus read as a 'board of lights', with no geography and no link to the radio", "predicts": "FL6 (counting) transmitted at least partially; abacus or counting named"},
+  {"id": "C5", "shot": "6", "change": "Anticipation: a slow push toward the antenna tip before the broadcast", "fixes": "keeps the waiting function of the old shot 4 with a readable subject", "predicts": "observers predict something will come from the antenna"},
+  {"id": "C6", "shot": "7", "change": "Broadcast crane with less tilt; rings born large and bright on the kick", "fixes": "camera roll confusion; pixel response peaking 167 ms after the kick", "predicts": "measured visual response within BT.1359 detectability (−125…+45 ms)"},
+  {"id": "C7", "shot": "8", "change": "The figure turns to face the room and raises his arms; pull-out reveals the gears turning on the beat", "fixes": "raised arms read as 'writing at the desk'; gears never identified", "predicts": "FL8 (arms) and FL9 (gears) transmitted more often"}
+ ],
+ "success_criteria": {
+  "pairwise": "Director's Cut preferred over the original in both orders by two judge models (4 judgements); a null pair (cut vs identical cut) yields no consistent preference",
+  "graded_retained": "graded story retained ≥ original + 0.10 (blind graders, reconstructions mixed and shuffled)",
+  "graded_causal": "graded causal propositions (FL10, FL11) higher than the original",
+  "targets": "at least 3 of FL5, FL6, FL8, FL9 move up (lost → partial or better) in a majority of graded reconstructions",
+  "sync": "technical pixel response to the kick within BT.1359 detectability",
+  "cost": "draft render time within ±20% of the original's 1,958 s; zero new assets"
+ },
+ "matched_observation": "both films observed with the same sampling (a frame every 0.5 s, grouped by shot), so the cut's extra shots don't buy it extra pictures"
+}

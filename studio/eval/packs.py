@@ -32,6 +32,7 @@ SOURCES = {
     'first-light/pixel-draft': {'production': 'first-light', 'look': 'pixel', 'tier': 'draft'},
     'first-light/lowpoly-preview': {'production': 'first-light', 'look': 'lowpoly', 'tier': 'preview', 'note': 'rendered before the abacus shot was widened (shot 3 differs from the draft)'},
     'first-light-r1/lowpoly-draft': {'production': 'first-light-r1', 'look': 'lowpoly', 'tier': 'draft', 'note': 'revision 1: shot 4 re-boarded from evaluation v0.1 evidence'},
+    'first-light-dc/lowpoly-draft': {'production': 'first-light-dc', 'look': 'lowpoly', 'tier': 'draft', 'note': "Director's Cut (Experiment 2)"},
     'the-ornithopter/lowpoly-draft': {'production': 'the-ornithopter', 'look': 'lowpoly', 'tier': 'draft'},
     'the-ornithopter/lowpoly-preview': {'production': 'the-ornithopter', 'look': 'lowpoly', 'tier': 'preview'},
 }

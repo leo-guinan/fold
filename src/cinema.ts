@@ -31,12 +31,53 @@ export interface MoveSpec {
   [param: string]: unknown;
 }
 
+/** Why a shot exists, from the observer's side: what they should know, feel and expect before and after it.
+ * It is deliberately separate from the camera (how the shot is made) and from the world (what happens), so a
+ * director can state the purpose first and choose the implementation after, and an evaluator can test the
+ * purpose against what observers actually report. Nothing here affects rendering or cache keys. */
+export interface EpistemicSpec {
+  /** What the observer should already know or feel coming in. */
+  before?: string[];
+  /** What they should know or feel when the shot ends. */
+  after?: string[];
+  /** New information this shot must carry. */
+  communicate?: string[];
+  /** Cause → effect links the shot must make visible. */
+  causes?: string[];
+  /** What the eye should be on. */
+  attention?: string;
+  /** Emotional purpose ('quiet', 'anticipation', 'release'...). */
+  emotion?: string;
+  /** Expectations this shot sets up or pays off. */
+  expectations?: { create?: string[]; resolve?: string[] };
+  /** Information deliberately held back here (and why). */
+  withhold?: string[];
+  /** Observable evidence that the shot worked: what a blind observer should be able to say afterwards. */
+  evidence?: string[];
+}
+
 export interface ShotPlan {
   /** Output-time span. */
   T0: number; T1: number;
   /** Name for logs, boards and evaluation ("wide", "radio-push"). */
   name?: string;
   camera: MoveSpec;
+  /** Why the shot exists (optional; never read by the renderer). */
+  epistemic?: EpistemicSpec;
+}
+
+/** Problems with a shot list's epistemic specs: a shot that claims to communicate nothing and evoke nothing,
+ * or that resolves an expectation no earlier shot created. Returns readable sentences. */
+export function checkEpistemics(shots: ShotPlan[]): string[] {
+  const errs: string[] = []; const created = new Set<string>();
+  shots.forEach((s, i) => {
+    const e = s.epistemic; if (!e) return;
+    if (!e.communicate?.length && !e.causes?.length && !e.emotion && !e.expectations?.create?.length) errs.push(`shot ${i + 1} (${s.name ?? ''}): no stated purpose`);
+    for (const r of e.expectations?.resolve ?? []) if (!created.has(r)) errs.push(`shot ${i + 1}: resolves "${r}" which no earlier shot set up`);
+    for (const c of e.expectations?.create ?? []) created.add(c);
+    if (e.communicate?.length && !e.evidence?.length) errs.push(`shot ${i + 1}: says what to communicate but not how to tell whether it did`);
+  });
+  return errs;
 }
 
 /** Where a subject is in a posed frame: the node's position (walked up through its parents) plus any offset. */

@@ -1,6 +1,6 @@
 {
  "observer": "fold-eval/technical@0.1",
- "at": "2026-12-04T15:49:49Z",
+ "at": "2026-12-04T20:03:42Z",
  "conditions": [
   {
    "condition": "FL-lowpoly",
@@ -89,7 +89,7 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 5.4
+   "seconds": 4.86
   },
   {
    "condition": "FL-pixel",
@@ -178,7 +178,7 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 1.46
+   "seconds": 1.38
   },
   {
    "condition": "FL-preview",
@@ -191,10 +191,10 @@
      "measured": {
       "shot@0.00s": 0.297,
       "shot@5.50s": 0.469,
-      "shot@10.50s": 0.24,
+      "shot@10.50s": 0.277,
       "shot@13.00s": 0.331,
       "shot@15.50s": 0.406,
-      "shot@18.00s": 0.338
+      "shot@18.00s": 0.339
      },
      "threshold": 0.08,
      "evidence": [],
@@ -245,8 +245,8 @@
      "measured": {
       "sound_advanced_ms": 166.7,
       "bt1359": "unacceptable",
-      "response": 0.00165,
-      "baseline": 0.00033,
+      "response": 0.00178,
+      "baseline": 0.00034,
       "onsets": 14,
       "resolution_ms": 41.7
      },
@@ -267,7 +267,7 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 3.19
+   "seconds": 2.98
   },
   {
    "condition": "OR-lowpoly",
@@ -364,7 +364,7 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 6.36
+   "seconds": 5.84
   },
   {
    "condition": "OR-preview",
@@ -461,7 +461,100 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 4.0
+   "seconds": 3.81
+  },
+  {
+   "condition": "FL-dc",
+   "source": "first-light-dc/lowpoly-draft",
+   "control": null,
+   "checks": [
+    {
+     "check": "No shot too dark to read (mean luma \u2265 0.08)",
+     "pass": true,
+     "measured": {
+      "shot@0.00s": 0.213,
+      "shot@3.00s": 0.312,
+      "shot@5.50s": 0.353,
+      "shot@8.00s": 0.434,
+      "shot@10.50s": 0.559,
+      "shot@13.00s": 0.692,
+      "shot@15.50s": 0.68,
+      "shot@18.00s": 0.583
+     },
+     "threshold": 0.08,
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Every cut on a downbeat (within one frame)",
+     "pass": true,
+     "measured": {
+      "cuts": [
+       3.0,
+       5.5,
+       8.0,
+       10.5,
+       13.0,
+       15.5,
+       18.0
+      ],
+      "worst_ms": 16.5
+     },
+     "threshold": "42 ms",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "No shot repeated verbatim",
+     "pass": true,
+     "measured": {
+      "pairs": []
+     },
+     "threshold": "mean abs thumbnail difference \u2265 0.004",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Output matches the spec'd edit frame by frame",
+     "pass": true,
+     "measured": {
+      "frames": 504,
+      "expected": 504,
+      "mismatched_frames": 0
+     },
+     "threshold": "thumbnail difference \u2264 0.01",
+     "evidence": [],
+     "kind": "measured"
+    },
+    {
+     "check": "Picture answers the kick within ITU-R BT.1359 detectability (+45/\u2212125 ms), from pixels",
+     "pass": true,
+     "measured": {
+      "sound_advanced_ms": 0.0,
+      "bt1359": "undetectable",
+      "response": 0.00766,
+      "baseline": 0.00161,
+      "onsets": 14,
+      "resolution_ms": 41.7
+     },
+     "threshold": "visible response (> 2\u00d7 baseline) and \u2212125 \u2264 lag \u2264 +45 ms",
+     "evidence": [],
+     "kind": "measured (approximation: BT.1359 is defined for programme sound/vision timing)"
+    },
+    {
+     "check": "Every appearance or disappearance has a cause in the log (object permanence)",
+     "pass": true,
+     "measured": {
+      "deliberate": [],
+      "unexplained": []
+     },
+     "threshold": "no unexplained visibility change",
+     "evidence": [],
+     "kind": "spec"
+    }
+   ],
+   "flagged_intervals": [],
+   "seconds": 5.28
   },
   {
    "condition": "FL-ctl-dark",
@@ -574,7 +667,7 @@
      15.5
     ]
    ],
-   "seconds": 3.07
+   "seconds": 2.49
   },
   {
    "condition": "FL-ctl-shuffle",
@@ -683,7 +776,7 @@
      21.0
     ]
    ],
-   "seconds": 2.7
+   "seconds": 2.72
   },
   {
    "condition": "FL-ctl-missing",
@@ -788,7 +881,7 @@
      13.5
     ]
    ],
-   "seconds": 1.7
+   "seconds": 1.62
   },
   {
    "condition": "FL-ctl-repeat",
@@ -928,7 +1021,7 @@
      21.0
     ]
    ],
-   "seconds": 4.06
+   "seconds": 3.19
   },
   {
    "condition": "FL-ctl-desync",
@@ -1027,7 +1120,7 @@
     }
    ],
    "flagged_intervals": [],
-   "seconds": 2.8
+   "seconds": 2.39
   }
  ],
  "persistence": [
@@ -1052,5 +1145,5 @@
    "kind": "spec"
   }
  ],
- "seconds": 34.74
+ "seconds": 36.57
 }

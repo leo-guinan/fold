@@ -1,0 +1,56 @@
+[
+ {
+  "job": "e2c_opus",
+  "model": "opus",
+  "labels": {
+   "S1": "pre:f7a1:2",
+   "S2": "seq:fdc1:8",
+   "S3": "seq:f7a1:5",
+   "S4": "seq:f7a1:4",
+   "S5": "pre:f7a1:6",
+   "S6": "seq:f7a1:6",
+   "S7": "pre:f7a1:3",
+   "S8": "seq:f7a1:1",
+   "S9": "seq:f7a1:2",
+   "S10": "seq:fdc1:3",
+   "S11": "seq:f7a1:3",
+   "S12": "seq:fdc1:6",
+   "S13": "seq:fdc1:5",
+   "S14": "seq:fdc1:4",
+   "S15": "pre:f7a1:4",
+   "S16": "pre:f7a1:5",
+   "S17": "seq:fdc1:7",
+   "S18": "seq:fdc1:1",
+   "S19": "seq:fdc1:2",
+   "S20": "pre:f7a1:1"
+  },
+  "out": "/tmp/obs-out/e2c_opus.json"
+ },
+ {
+  "job": "e2c_sonnet",
+  "model": "sonnet",
+  "labels": {
+   "S1": "seq:fdc1:7",
+   "S2": "pre:f7a1:4",
+   "S3": "seq:f7a1:4",
+   "S4": "seq:fdc1:2",
+   "S5": "seq:f7a1:5",
+   "S6": "pre:f7a1:5",
+   "S7": "seq:fdc1:1",
+   "S8": "pre:f7a1:3",
+   "S9": "pre:f7a1:6",
+   "S10": "seq:f7a1:1",
+   "S11": "seq:fdc1:3",
+   "S12": "seq:fdc1:5",
+   "S13": "pre:f7a1:1",
+   "S14": "seq:f7a1:2",
+   "S15": "seq:fdc1:4",
+   "S16": "pre:f7a1:2",
+   "S17": "seq:f7a1:3",
+   "S18": "seq:fdc1:8",
+   "S19": "seq:fdc1:6",
+   "S20": "seq:f7a1:6"
+  },
+  "out": "/tmp/obs-out/e2c_sonnet.json"
+ }
+]

@@ -1,0 +1,10 @@
+char/maquette-leonardo@1 9956710387edc6e3
+prop/bookshelf@1 3a922330dd32cc14
+prop/invention-bench@1 32e91e0939c1c878
+prop/ledger-station@1 5b3c3a9930859106
+prop/ornithopter@1 908eaaac565b5ea6
+prop/radio@1 5cd05f060ab44511
+prop/writing-desk@1 2d555c82f8df7298
+set/workshop-room@2 0e2d01ace4cc7c68
+vfx/ring@1 6f0b395eaf901ffd
+vfx/window-shaft@1 5ed3aabee4856ebe

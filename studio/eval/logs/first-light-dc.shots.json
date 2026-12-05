@@ -1,0 +1,303 @@
+[
+ {
+  "shot": 1,
+  "name": "night-room",
+  "move": "establish",
+  "T0": 0,
+  "T1": 2.983,
+  "lens": 26,
+  "epistemic": {
+   "after": [
+    "a workshop at night",
+    "a robed figure works at a desk by candlelight",
+    "there is an old radio by the window"
+   ],
+   "communicate": [
+    "setting",
+    "night",
+    "the figure",
+    "the radio"
+   ],
+   "attention": "figure at the desk, radio beyond",
+   "emotion": "quiet",
+   "expectations": {
+    "create": [
+     "morning is coming"
+    ]
+   },
+   "withhold": [
+    "the workbench: shown only when it pays off (C1)"
+   ],
+   "evidence": [
+    "observer names a figure at a desk, a candle, and a radio, at night"
+   ]
+  },
+  "events": [
+   "SKY",
+   "SET room",
+   "LIGHT sun",
+   "LIGHT fill"
+  ]
+ },
+ {
+  "shot": 2,
+  "name": "candle-out",
+  "move": "hold",
+  "T0": 2.983,
+  "T1": 5.485,
+  "lens": 38,
+  "epistemic": {
+   "before": [
+    "night",
+    "a figure at a desk"
+   ],
+   "after": [
+    "day has come",
+    "the figure no longer needs the candle"
+   ],
+   "communicate": [
+    "daylight reaches the desk",
+    "he puts the candle out"
+   ],
+   "causes": [
+    "daylight → he puts out the candle"
+   ],
+   "attention": "the candle and his hand",
+   "emotion": "a small turn",
+   "expectations": {
+    "resolve": [
+     "morning is coming"
+    ],
+    "create": [
+     "now his day begins"
+    ]
+   },
+   "evidence": [
+    "observer says the candle is put out because it is morning"
+   ]
+  },
+  "events": [
+   "SET leonardo",
+   "SET writing-desk",
+   "LIGHT candle",
+   "SKY",
+   "SET room",
+   "LIGHT sun",
+   "MOVE leonardo"
+  ]
+ },
+ {
+  "shot": 3,
+  "name": "to-the-radio",
+  "move": "track",
+  "T0": 5.485,
+  "T1": 7.987,
+  "lens": 30,
+  "epistemic": {
+   "after": [
+    "he is going to the radio"
+   ],
+   "communicate": [
+    "he crosses the room to the radio"
+   ],
+   "attention": "the figure, with the radio ahead of him",
+   "emotion": "purpose",
+   "expectations": {
+    "create": [
+     "he will use the radio"
+    ]
+   },
+   "evidence": [
+    "observer says the figure walks or goes to the radio"
+   ]
+  },
+  "events": [
+   "MOVE leonardo",
+   "SET leonardo"
+  ]
+ },
+ {
+  "shot": 4,
+  "name": "switch-on",
+  "move": "hold",
+  "T0": 7.987,
+  "T1": 10.489,
+  "lens": 32,
+  "epistemic": {
+   "before": [
+    "he is at the radio"
+   ],
+   "after": [
+    "he turned the radio on"
+   ],
+   "communicate": [
+    "he reaches to the radio",
+    "it lights up"
+   ],
+   "causes": [
+    "his reach → the radio wakes"
+   ],
+   "attention": "his hand and the radio, in one frame",
+   "emotion": "anticipation",
+   "expectations": {
+    "resolve": [
+     "he will use the radio"
+    ],
+    "create": [
+     "the radio will send something"
+    ]
+   },
+   "evidence": [
+    "observer says the figure switches the radio on"
+   ]
+  },
+  "events": [
+   "SET radio",
+   "LIGHT radio-glow",
+   "LIGHT bench-lamp",
+   "SET ledger"
+  ]
+ },
+ {
+  "shot": 5,
+  "name": "the-count",
+  "move": "reveal",
+  "T0": 10.489,
+  "T1": 12.991,
+  "lens": 40,
+  "epistemic": {
+   "before": [
+    "the radio is on"
+   ],
+   "after": [
+    "someone is counting what the radio does"
+   ],
+   "communicate": [
+    "an abacus near the radio",
+    "beads move one by one"
+   ],
+   "causes": [
+    "the radio signal → the count"
+   ],
+   "attention": "the abacus beads",
+   "emotion": "steady rhythm",
+   "withhold": [
+    "who counts (Agnolo is never seen)"
+   ],
+   "evidence": [
+    "observer names an abacus or counting, and places it near the radio"
+   ]
+  },
+  "events": [
+   "SET leonardo",
+   "SET ledger"
+  ]
+ },
+ {
+  "shot": 6,
+  "name": "waiting",
+  "move": "dolly",
+  "T0": 12.991,
+  "T1": 15.493,
+  "lens": 32,
+  "epistemic": {
+   "before": [
+    "the radio is on and counting"
+   ],
+   "after": [
+    "something is about to come from the antenna"
+   ],
+   "communicate": [
+    "the antenna, the glowing valves"
+   ],
+   "attention": "the antenna tip",
+   "emotion": "anticipation, rising",
+   "expectations": {
+    "create": [
+     "a signal will leave the antenna"
+    ]
+   },
+   "evidence": [
+    "observer predicts something will come from the antenna"
+   ]
+  },
+  "events": [
+   "SET ledger"
+  ]
+ },
+ {
+  "shot": 7,
+  "name": "broadcast",
+  "move": "crane",
+  "T0": 15.493,
+  "T1": 17.994,
+  "lens": 28,
+  "epistemic": {
+   "after": [
+    "the radio is broadcasting"
+   ],
+   "communicate": [
+    "ON AIR",
+    "rings leave the antenna on the beat"
+   ],
+   "causes": [
+    "the radio → the rings"
+   ],
+   "attention": "the rings",
+   "emotion": "release",
+   "expectations": {
+    "resolve": [
+     "a signal will leave the antenna",
+     "the radio will send something"
+    ]
+   },
+   "evidence": [
+    "observer says the radio/antenna sends out waves"
+   ]
+  },
+  "events": [
+   "SET radio",
+   "SET ledger",
+   "SET bench",
+   "MOVE leonardo",
+   "SET leonardo"
+  ]
+ },
+ {
+  "shot": 8,
+  "name": "everyone-wakes",
+  "move": "dolly",
+  "T0": 17.994,
+  "T1": 21,
+  "lens": 26,
+  "epistemic": {
+   "before": [
+    "the broadcast has begun"
+   ],
+   "after": [
+    "he is overjoyed",
+    "the whole workshop is awake, even the machines"
+   ],
+   "communicate": [
+    "he faces the room and raises his arms",
+    "the gears turn on the beat"
+   ],
+   "causes": [
+    "the broadcast → his joy"
+   ],
+   "attention": "the figure, then the room",
+   "emotion": "triumph",
+   "expectations": {
+    "resolve": [
+     "now his day begins"
+    ]
+   },
+   "evidence": [
+    "observer says the figure raises his arms / celebrates; mentions the gears turning"
+   ]
+  },
+  "events": [
+   "SET bench"
+  ]
+ }
+]

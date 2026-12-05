@@ -1,0 +1,28 @@
+[
+ {
+  "job": "e2g_opus",
+  "model": "opus",
+  "labels": {
+   "R1": "e2a_f7a1_sonnet1",
+   "R2": "e2a_fdc1_sonnet1",
+   "R3": "e2a_f7a1_opus1",
+   "R4": "e2a_fdc1_opus2",
+   "R5": "e2a_f7a1_opus2",
+   "R6": "e2a_fdc1_opus1"
+  },
+  "out": "/tmp/obs-out/e2g_opus.json"
+ },
+ {
+  "job": "e2g_sonnet",
+  "model": "sonnet",
+  "labels": {
+   "R1": "e2a_fdc1_opus2",
+   "R2": "e2a_f7a1_opus1",
+   "R3": "e2a_f7a1_opus2",
+   "R4": "e2a_fdc1_opus1",
+   "R5": "e2a_f7a1_sonnet1",
+   "R6": "e2a_fdc1_sonnet1"
+  },
+  "out": "/tmp/obs-out/e2g_sonnet.json"
+ }
+]

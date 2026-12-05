@@ -1,0 +1,114 @@
+{
+ "events": [
+  {"t": 0.0, "text": "Wide high-angle view of an attic-like room with sloped ceiling, two windows, a small table with a lit candle and papers, a red rug, a boxy cabinet on a stand, and a figure in a long red robe and red cap standing beside the table. The room is dim and bluish.", "kind": "literal", "confidence": 0.9},
+  {"t": 1.5, "text": "The windows grow brighter and the room warms from bluish-grey toward warm orange-beige.", "kind": "literal", "confidence": 0.85},
+  {"t": 2.5, "text": "Windows are near-white; the room is fully warm-lit.", "kind": "literal", "confidence": 0.85},
+  {"t": 2.5, "text": "The brightening reads as dawn arriving / night turning to morning.", "kind": "interpretation", "confidence": 0.6},
+  {"t": 3.0, "text": "Close shot of the tabletop: a white candle with a pale flame, loose papers, a quill in an inkwell; the red robe edge is at frame right.", "kind": "literal", "confidence": 0.9},
+  {"t": 4.5, "text": "A red arm extends across the table from the right; at the same time the candle flame looks smaller and orange rather than white.", "kind": "literal", "confidence": 0.7},
+  {"t": 4.5, "text": "The figure appears to snuff or reach past the candle now that daylight has come.", "kind": "interpretation", "confidence": 0.4},
+  {"t": 5.5, "text": "Medium shot from behind/side of the red figure standing at the table, bookshelves on the left.", "kind": "literal", "confidence": 0.85},
+  {"t": 6.5, "text": "The view shifts right to reveal a wooden box device with a glass/tube row on top and a tall thin rod (antenna) on a stand.", "kind": "literal", "confidence": 0.8},
+  {"t": 7.5, "text": "The device is fully in frame at right; the figure stands between the desk and the device.", "kind": "literal", "confidence": 0.8},
+  {"t": 8.0, "text": "Medium shot of the figure facing the device; the device's front panel is dark red.", "kind": "literal", "confidence": 0.85},
+  {"t": 8.5, "text": "The figure raises an arm toward the device.", "kind": "literal", "confidence": 0.85},
+  {"t": 9.5, "text": "The device's front panel brightens to pink and its round dial starts to glow.", "kind": "literal", "confidence": 0.85},
+  {"t": 10.0, "text": "The panel is bright pink-white, the dial glows white, and small sparks/glows appear on the tubes on top.", "kind": "literal", "confidence": 0.8},
+  {"t": 10.0, "text": "The figure has switched on a machine, perhaps a radio or transmitter.", "kind": "interpretation", "confidence": 0.65},
+  {"t": 10.5, "text": "The camera begins moving right past the glowing device toward the window.", "kind": "literal", "confidence": 0.75},
+  {"t": 12.0, "text": "The view lands on a slanted board/table with a long thin tool on it and a pegboard on the wall with rows of red and green pegs.", "kind": "literal", "confidence": 0.75},
+  {"t": 13.0, "text": "Wider shot of the glowing device, its antenna rod, and the bright window; the figure's red cap is barely visible at lower left.", "kind": "literal", "confidence": 0.8},
+  {"t": 14.0, "text": "The view rises/pushes toward the top of the device and the tip of the antenna.", "kind": "literal", "confidence": 0.7},
+  {"t": 15.5, "text": "A thin glowing white ring/ellipse appears in the air above the antenna.", "kind": "literal", "confidence": 0.8},
+  {"t": 16.0, "text": "The glow is a large flat bright band near the top of frame; at 16.5 it looks like a flat beige disc.", "kind": "literal", "confidence": 0.6},
+  {"t": 17.0, "text": "The glowing ring is clearly elliptical, hovering above the antenna, with a second faint arc higher near the ceiling.", "kind": "literal", "confidence": 0.7},
+  {"t": 17.0, "text": "The ring suggests a signal or wave being emitted by the machine.", "kind": "interpretation", "confidence": 0.6},
+  {"t": 18.0, "text": "Medium-wide shot: figure stands in front of the glowing device, facing camera-left.", "kind": "literal", "confidence": 0.85},
+  {"t": 18.5, "text": "The figure's arms/body shift (arms out from the body).", "kind": "literal", "confidence": 0.6},
+  {"t": 19.0, "text": "The camera pulls back, showing more of the room.", "kind": "literal", "confidence": 0.8},
+  {"t": 19.5, "text": "A glowing ring hovers near the ceiling; cream-coloured gear/cog shapes appear on a table in the right foreground.", "kind": "literal", "confidence": 0.75},
+  {"t": 20.5, "text": "Wide view of whole room: bookshelf, desk, small figure by the device, rings near the ceiling, gears on a foreground table.", "kind": "literal", "confidence": 0.8},
+  {"t": 20.5, "text": "Ending reads as a calm reveal of a workshop where the morning's work has begun.", "kind": "interpretation", "confidence": 0.45}
+ ],
+ "important": [
+  {"thing": "Red-robed figure with red cap", "why": "Only character; triggers the main change by reaching toward the device (8.5-10.0). Featureless face makes emotion hard to read."},
+  {"thing": "Wooden box device with dial, tubes and antenna", "why": "Its glowing state change (9.5-10.0) is the central event; later shots (13.0-17.5) follow its antenna up to the rings."},
+  {"thing": "Glowing ring(s) above the antenna", "why": "The payoff visual (15.5-20.5), suggesting emission of a signal."},
+  {"thing": "Windows / daylight", "why": "Light change from dim to bright opens the film (0.0-2.5) and sets the time of day."},
+  {"thing": "Candle", "why": "Featured in close-up at 3.0-5.0; its flame appears to change as the arm crosses, possibly marking the switch from night work to day."},
+  {"thing": "Pegboard and gears", "why": "Workshop details (12.0-12.5, 19.5-20.5) that establish setting; their purpose is unexplained."}
+ ],
+ "changes": [
+  {"t": 1.5, "what": "Room light shifts from dim bluish to warm and bright; windows go from grey to white (0.0-2.5).", "cause": "no visible cause (implied sunrise outside)", "cause_confidence": 0.5},
+  {"t": 4.5, "what": "Candle flame goes from white/pale to smaller and orange.", "cause": "Figure's arm reaching across the table at the same moment (possible snuffing)", "cause_confidence": 0.35},
+  {"t": 8.5, "what": "Figure raises arm toward the device.", "cause": "Figure's own action", "cause_confidence": 0.8},
+  {"t": 9.5, "what": "Device panel and dial go from dark red to glowing pink/white; tubes spark at 10.0.", "cause": "Figure's outstretched arm touching/operating the device (8.5-10.0)", "cause_confidence": 0.7},
+  {"t": 15.5, "what": "Glowing ring appears above antenna and changes size/shape through 17.5.", "cause": "Device now active; ring is positioned over the antenna", "cause_confidence": 0.55},
+  {"t": 19.5, "what": "Gears appear in foreground and room geography widens.", "cause": "Camera pull-back reveals them (not an object change)", "cause_confidence": 0.6}
+ ],
+ "mood": {"trajectory": "Quiet, solitary and dim at the start (0.0-1.0), warming into calm morning (2.0-5.0), then a gentle rise of anticipation and wonder as the machine lights (9.5-10.0) and rings rise (15.5-17.5), ending on a calm, slightly magical overview (20.5). Interpretation; the figure's face gives no emotional cue.", "evidence": [0.0, 1.0, 2.5, 4.5, 9.5, 10.0, 15.5, 17.0, 20.5]},
+ "confusing": [
+  {"t": 4.5, "what": "Unclear whether the arm snuffs the candle, reaches for the quill, or just passes; flame change is subtle."},
+  {"t": 12.0, "what": "Camera drifts to a slanted board and pegboard with no action; their purpose is unclear."},
+  {"t": 16.0, "what": "The glow at top of frame at 16.0-16.5 reads as a flat bar or disc, not clearly the same ring seen at 15.5 and 17.0."},
+  {"t": 17.0, "what": "Whether the rings are emitted by the antenna, are light effects, or physical objects is ambiguous."},
+  {"t": 19.5, "what": "Gears appear in the foreground without introduction; unclear if they are new or were always there."},
+  {"t": 0.0, "what": "Figure has no facial features, so intent and emotion must be inferred from action only."}
+ ],
+ "attention": [
+  {"shot": 1, "t": 0.0, "focus": "Whole room; brightening windows upper left and candle-lit table with figure lower centre."},
+  {"shot": 2, "t": 3.0, "focus": "Candle and papers on tabletop; red arm entering at 4.5."},
+  {"shot": 3, "t": 5.5, "focus": "Red figure centre frame; device revealed at right by 7.5."},
+  {"shot": 4, "t": 8.0, "focus": "Figure's arm and the device's panel as it lights (9.5-10.0)."},
+  {"shot": 5, "t": 10.5, "focus": "Glowing device, then window, then slanted board and pegboard (12.0-12.5)."},
+  {"shot": 6, "t": 13.0, "focus": "Device top, antenna rod and bright window; drifting upward."},
+  {"shot": 7, "t": 15.5, "focus": "Glowing ring above the antenna."},
+  {"shot": 8, "t": 18.0, "focus": "Figure by glowing device, widening to whole room with ring and gears (20.5)."}
+ ],
+ "engagement": {
+  "strongest": [
+   {"t": 2.5, "why": "Clear, attractive night-to-morning light change in a single wide shot."},
+   {"t": 10.0, "why": "Clear cause-and-effect: arm reaches, machine lights up and tubes glow."},
+   {"t": 17.0, "why": "Glowing ring above antenna is the most novel, curiosity-driving image."},
+   {"t": 20.5, "why": "Wide reveal ties the space together with ring and gears visible."}
+  ],
+  "weakest": [
+   {"t": 12.0, "why": "Camera lands on a slanted board and pegboard where nothing happens; loses the subject."},
+   {"t": 14.0, "why": "Slow drift on static device/window with no event before the ring appears."},
+   {"t": 4.5, "why": "Candle action is too subtle to read."},
+   {"t": 16.5, "why": "Ring effect reads as a flat disc/bar, muddling the key image."}
+  ],
+  "repetitive": [
+   {"t0": 13.0, "t1": 15.0, "why": "Nearly identical framing of device, antenna and window with only slow camera creep."},
+   {"t0": 15.5, "t1": 17.5, "why": "Same composition as shot 6 with only the ring added and changing."}
+  ],
+  "curiosity": [
+   {"t": 6.5, "why": "Reveal of an unusual antenna machine."},
+   {"t": 9.5, "why": "Machine begins glowing: what does it do?"},
+   {"t": 15.5, "why": "Ring appears in the air above the antenna."},
+   {"t": 19.5, "why": "Gears appear in the foreground."}
+  ],
+  "attention_decline": [
+   {"t": 12.0, "why": "Pan away from the action to an unexplained board."},
+   {"t": 14.5, "why": "Static, slow push with no new event."}
+  ]
+ },
+ "scores": {
+  "narrative_clarity": {"score": 3, "evidence": [0.0, 2.5, 8.5, 10.0, 15.5, 20.5], "explanation": "Main beats readable in order: morning comes, figure goes to machine, switches it on, machine emits rings. The purpose of the machine and the candle beat are not clear.", "confidence": 0.7, "limitations": "Stills every 0.5 s; no audio, which may carry narrative.", "suggested_improvement": "Make the candle action explicit and give a visible consequence or reaction to the rings so the point lands."},
+  "causal_clarity": {"score": 3, "evidence": [8.5, 9.5, 10.0, 15.5], "explanation": "Arm-to-machine-to-glow is directly shown; ring emission is inferable from antenna placement; light change and candle change lack shown causes.", "confidence": 0.65, "limitations": "Cannot see continuous contact between hand and device.", "suggested_improvement": "Show the hand pressing a specific switch in close-up, and link the ring visually to the antenna tip (emanating from it)."},
+  "composition": {"score": 3, "evidence": [0.0, 3.0, 8.0, 12.0, 17.0, 20.5], "explanation": "Conventional, generally sound placement; shot 4 and 8 frame figure and device well. Shot 5 ending and shot 6/7 leave the subject cut at frame bottom.", "confidence": 0.65, "limitations": "Judged from small thumbnails.", "suggested_improvement": "Keep the device or figure fully in frame in shots 5-7, or give the off-subject frames a clear focal object."},
+  "subject_visibility": {"score": 3, "evidence": [0.0, 4.5, 10.0, 12.0, 13.0, 16.0], "explanation": "Figure and device clear in most shots; figure small and dark at 0.0; in 12.0-17.5 the figure is cut to a cap at the edge and the ring is faint at 16.0-16.5.", "confidence": 0.65, "limitations": "Thumbnail resolution.", "suggested_improvement": "Increase ring brightness/contrast against the beige wall; keep the figure readable when relevant."},
+  "camera_framing": {"score": 3, "evidence": [0.0, 3.0, 8.0, 12.0, 15.5, 20.5], "explanation": "Establishing wide, insert close-up on candle, medium on interaction, wide reveal all suit their content. Shot 5's framing of the board does not match any action.", "confidence": 0.6, "limitations": "Framing intent inferred from stills.", "suggested_improvement": "Frame shot 7 tighter on antenna tip and ring; cut or justify the board framing in shot 5."},
+  "camera_movement": {"score": "unavailable", "evidence": [5.5, 10.5, 13.0, 19.0], "explanation": "Frames show the camera moves (reveal in shot 3, pan in shot 5, rise in shot 6, pull-back in shot 8), but smoothness cannot be judged from stills.", "confidence": 0.2, "limitations": "Only stills at 0.5 s intervals.", "suggested_improvement": "Motivate the shot 5 pan with an object or glance."},
+  "lighting": {"score": 4, "evidence": [0.0, 1.5, 2.5, 9.5, 10.0], "explanation": "Lighting carries the opening transition from night to morning and the machine's glow directs attention. Later shots are evenly lit and flatter.", "confidence": 0.7, "limitations": "Thumbnail resolution.", "suggested_improvement": "Let the machine/ring cast visible light on nearby surfaces to strengthen the later beats."},
+  "color_coherence": {"score": 4, "evidence": [0.0, 2.5, 5.5, 10.0, 20.5], "explanation": "Coherent warm palette of wood browns, beige walls and saturated red figure/rug; cool-to-warm shift at the start is expressive; pink glow fits.", "confidence": 0.7, "limitations": "Compressed thumbnails.", "suggested_improvement": "Give the emitted ring a distinct accent hue so it separates from the beige wall."},
+  "readability": {"score": 3, "evidence": [3.0, 7.5, 12.0, 16.5, 19.5], "explanation": "Candle, papers, quill, books, window, figure readable. Device is recognisable as a machine but not a specific thing; pegboard, slanted board and ring at 16.5 are ambiguous.", "confidence": 0.65, "limitations": "Small frames.", "suggested_improvement": "Add clearer detail to the device and pegboard; keep ring shape consistent."},
+  "visual_hierarchy": {"score": 3, "evidence": [3.0, 9.5, 12.0, 17.0, 20.5], "explanation": "Focal point clear in shots 2, 4, 7; shot 5's end and shot 8's foreground gears compete or lead away.", "confidence": 0.6, "limitations": "Stills only.", "suggested_improvement": "Use light/contrast to keep the eye on the device and ring; soften foreground gears at 19.5-20.5 or introduce them."},
+  "stylistic_consistency": {"score": 4, "evidence": [0.0, 5.5, 10.0, 17.0, 20.5], "explanation": "Consistent low-poly, simple-shaped 3D style with soft lighting throughout; distinctive toy-like figure.", "confidence": 0.7, "limitations": "None major.", "suggested_improvement": "Match the ring effect's rendering to the rest of the style (it looks flat at 16.0-16.5)."},
+  "shot_transitions": {"score": 3, "evidence": [2.5, 3.0, 5.0, 5.5, 12.5, 13.0, 17.5, 18.0], "explanation": "Cuts keep geography clear since the room is consistent and most shots share landmarks (device, window). The cut from the board (12.5) to the device (13.0) jumps back with little motivation.", "confidence": 0.55, "limitations": "Cannot see exact cut timing within 0.5 s.", "suggested_improvement": "End shot 5 on the device rather than the board, or use the board as a motivated cutaway."},
+  "world_coherence": {"score": 4, "evidence": [0.0, 7.5, 13.0, 18.0, 20.5], "explanation": "Room layout, objects and lighting state persist across shots; the device stays lit after 10.0. Minor issue: gears and ring appearance unexplained.", "confidence": 0.65, "limitations": "Stills only.", "suggested_improvement": "Establish the gear table earlier."},
+  "emotional_transmission": {"score": 3, "evidence": [0.0, 2.5, 10.0, 17.0, 20.5], "explanation": "Clear calm, warm, gently wondrous mood with a dawn-to-discovery trajectory, but the faceless figure gives no emotional reaction, so the arc is mild.", "confidence": 0.55, "limitations": "No audio; music would heavily shape mood.", "suggested_improvement": "Add a body reaction from the figure when the rings appear (looking up, stepping back)."},
+  "pacing": {"score": "unavailable", "evidence": [12.0, 14.0], "explanation": "Shot lengths are roughly 2.5 s each, which seems even, and 12.0-15.0 looks slow, but felt pacing depends on motion and sound not available.", "confidence": 0.3, "limitations": "Stills, no audio.", "suggested_improvement": "Consider trimming the drift in shots 5-6."},
+  "repetition": {"score": 3, "evidence": [13.0, 15.0, 15.5, 17.5], "explanation": "Shots 6 and 7 share nearly the same framing; tolerable because the ring is added in 7.", "confidence": 0.55, "limitations": "Stills only.", "suggested_improvement": "Merge shots 6 and 7 or vary the angle on the ring."}
+ }
+}

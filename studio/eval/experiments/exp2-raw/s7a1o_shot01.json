@@ -1,0 +1,29 @@
+{"shot": 1,
+ "new_information": [
+  "A wide, static view of a wooden-floored room under a sloped/beamed ceiling: tall bookshelf on the left, two windows on the back wall, a dark door on the right, a red rug, a small desk with a candle and papers at left-center, a cabinet with a red box or radio on it against the back wall, a low table at right with a heap of golden/yellow objects and papers on it.",
+  "A small figure in red stands at the desk near the candle, apparently facing the desk.",
+  "Over 5 seconds the light changes from dark blue night to warm bright amber; the windows go from grey to bright white.",
+  "The camera seems not to move; the figure barely changes position."
+ ],
+ "understanding_changes": [
+  "First shot: I start by reading it as night turning into morning in a study or workroom, because the window light grows and the color warms steadily from blue to amber (interpretation)."
+ ],
+ "causal_relations": [
+  {"cause": "Time passing (night to dawn/morning)", "effect": "Room brightens and turns warm; windows glow white", "confidence": 0.7},
+  {"cause": "The figure working at the desk all night (interpretation)", "effect": "Candle still lit as daylight arrives", "confidence": 0.35}
+ ],
+ "predictions": [
+  "A closer shot of the red figure or of what is on the desk.",
+  "The golden pile on the right table may matter (treasure, coins, or a creature/object), so the film may cut to it.",
+  "Someone may come in through the door on the right."
+ ],
+ "confusion": [
+  "Who the red figure is and what they are doing at the desk.",
+  "What the golden heap on the right table is.",
+  "Whether the light change is dawn or something else, such as a light source inside the room.",
+  "What the red box on the back cabinet is."
+ ],
+ "emotion": "Mild, calm curiosity; a quiet, cozy feeling as the warmth grows. Low intensity.",
+ "focal_subject": "The brightening windows, then the small red figure at the desk and the golden heap on the right table.",
+ "story_so_far": "In a book-lined room, a small figure in red stands at a candlelit desk while the room goes from dark night to warm morning light. Nothing else visibly happens yet."
+}

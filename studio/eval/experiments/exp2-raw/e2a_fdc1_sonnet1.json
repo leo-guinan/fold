@@ -1,0 +1,94 @@
+{
+"events": [
+{"t":0.0,"text":"Dim room at dusk/night: a red-robed low-poly figure stands at a desk with a lit candle and papers; two windows, a wooden radio-like box on a crate, a red rug.","kind":"literal","confidence":0.9},
+{"t":0.0,"text":"Window light brightens steadily from grey-blue to near white while the candle glow stays warm (0-2.5 s).","kind":"literal","confidence":0.9},
+{"t":3.0,"text":"Close-up of the desk: candle, papers, a quill in an inkwell; red figure at the right edge.","kind":"literal","confidence":0.85},
+{"t":4.5,"text":"The figure's red arm swings into frame over the desk toward the papers; candle flame shrinks/turns orange.","kind":"literal","confidence":0.7},
+{"t":5.5,"text":"Wider view: the figure stands facing away at the desk, bookshelf at left; the wooden radio box enters at right (7.5 s).","kind":"literal","confidence":0.85},
+{"t":8.0,"text":"Figure turns toward the radio box on its crate; the box has a red panel, dial, tall antenna and small glass tubes on top.","kind":"literal","confidence":0.85},
+{"t":8.5,"text":"Figure extends an arm toward the box; at 9.5-10.0 s the panel turns pinkish and a round dial/lamp lights up, tubes glow.","kind":"literal","confidence":0.8},
+{"t":10.5,"text":"Figure's arm reaches the box, which is fully glowing pink/white; window is bright.","kind":"literal","confidence":0.8},
+{"t":12.0,"text":"Camera swings away to a tilted desk-like surface and a wall board with rows of red and green dots (12.0-12.5 s).","kind":"literal","confidence":0.7},
+{"t":13.0,"text":"Camera on box top and antenna, red figure's hat at lower left; box glows, window bright; slow upward/rightward drift to 15.0 s.","kind":"literal","confidence":0.8},
+{"t":15.5,"text":"A glowing white ring/arc of light appears near the ceiling above the antenna, moves and re-forms (15.5-17.5 s).","kind":"literal","confidence":0.75},
+{"t":18.0,"text":"Wide shot pulls back; figure stands beside the glowing box with the antenna and ring overhead; by 20.0-20.5 s cog-like golden gears appear in the lower right foreground.","kind":"literal","confidence":0.7},
+{"t":null,"text":"The figure (a scholar/inventor?) powers on a device, which emits a light signal upward; gears hint at a machine or mechanism.","kind":"interpretation","confidence":0.4}
+],
+"important": [
+{"thing":"Red-robed figure","why":"Only character; present or implied in nearly every shot (0.0, 3.0-5.0, 5.5-11.5, 18.0-20.5 s)."},
+{"thing":"Radio-like box with antenna","why":"Becomes the focus, lights up 9.5-10.5 s and is held in frame 13.0-20.5 s."},
+{"thing":"Candle and desk with papers/quill","why":"Opening focus 0.0-5.0 s; suggests writing/work, flame changes at 4.5 s."},
+{"thing":"Window light","why":"Brightens 0-2.5 s and stays bright, marks time/mood shift."},
+{"thing":"Glowing ring and gears","why":"Late payoff elements (15.5-17.5 s ring; 20.0-20.5 s gears) but unexplained."}
+],
+"changes": [
+{"t":"0.0-2.5","what":"Window light brightens from dim blue to white","cause":"no visible cause","cause_confidence":0.7},
+{"t":"4.5-5.0","what":"Candle flame turns smaller/orange, arm enters","cause":"no visible cause (possibly the figure's movement)","cause_confidence":0.3},
+{"t":"8.0-10.5","what":"Radio box lights up (panel pink, dial glows, tubes glow)","cause":"figure reaches toward box with arm (8.5-10.5 s); contact not clearly shown","cause_confidence":0.6},
+{"t":"15.5-17.5","what":"Glowing ring appears near ceiling and moves","cause":"plausibly emitted by the lit box/antenna; not directly shown","cause_confidence":0.4},
+{"t":"18.0-20.5","what":"Camera pulls back; gears appear at right foreground","cause":"no visible cause (camera move reveals them)","cause_confidence":0.5},
+{"t":"5.5-18.0","what":"Overall lighting goes from dim, moody blue/warm to bright warm beige","cause":"no visible cause beyond the window brightening","cause_confidence":0.5}
+],
+"mood": {"trajectory":"Quiet, dim and intimate, shifting to bright, hopeful wonder as the device powers on and light rings out; ends calm and observational.","evidence":[0.0,2.5,4.5,10.0,15.5,17.0,20.0]},
+"confusing": [
+{"t":"12.0-12.5","what":"Tilted surface and dotted board appear with no context; unclear what they are or how they relate to the box."},
+{"t":"15.5-17.5","what":"The glowing ring's meaning and origin unclear; it is partly cropped at frame top."},
+{"t":"20.0-20.5","what":"Gears appear suddenly in foreground; unexplained."},
+{"t":"4.5-5.0","what":"Red arm enters over desk; unclear what it does."},
+{"t":"0.0-2.5","what":"Why the window brightens so fast (time passing? magic?)."}
+],
+"attention": [
+{"shot":1,"t":"0.0-2.5","focus":"Candle-lit desk and red figure, with large window bright at upper left"},
+{"shot":2,"t":"3.0-5.0","focus":"Candle and papers on desk; arm enters at right"},
+{"shot":3,"t":"5.5-7.5","focus":"Figure from behind at centre; desk left, radio box entering right"},
+{"shot":4,"t":"8.0-10.0","focus":"Radio box and the figure's reaching arm; glow draws the eye"},
+{"shot":5,"t":"10.5-12.5","focus":"Lit box, then swing to tilted surface and dot board"},
+{"shot":6,"t":"13.0-15.0","focus":"Top of box, antenna and tubes; bright window competes at upper right"},
+{"shot":7,"t":"15.5-17.5","focus":"Glowing ring overhead above antenna, window at right"},
+{"shot":8,"t":"18.0-20.5","focus":"Figure and glowing box in a wide room; gears foreground"}
+],
+"engagement": {
+"strongest":[
+{"t":"9.5-10.5","why":"Box visibly lights up as the figure reaches; clearest event with cause and effect."},
+{"t":"0.0-2.5","why":"Moody lit opening with strong contrast between warm candle and cool window."},
+{"t":"17.0","why":"Glowing ring is a distinctive, striking image."}
+],
+"weakest":[
+{"t":"12.0-12.5","why":"Disorienting camera swing to unreadable objects."},
+{"t":"13.0-15.0","why":"Slow drift over box top and bright window; little happens."},
+{"t":"20.0-20.5","why":"Gears appear without setup, ending feels unresolved."}
+],
+"repetitive":[
+{"t0":13.0,"t1":17.5,"why":"Two shots of the same box top/window framing with slow drift; similar content."},
+{"t0":5.5,"t1":10.0,"why":"Similar medium views of the figure beside furniture, small changes."}
+],
+"curiosity":[
+{"t":"9.5-10.5","why":"The device lighting up prompts what it does."},
+{"t":"12.0-12.5","why":"Dotted board hints at data or code."},
+{"t":"15.5-17.5","why":"Light ring overhead raises what the signal is."},
+{"t":"20.0","why":"Gears hint at a machine."}
+],
+"attention_decline":[
+{"t":"13.0-15.0","why":"Static-feeling bright framing, no figure."},
+{"t":"5.5-7.5","why":"Figure stands still facing away."}
+]
+},
+"scores": {
+"narrative_clarity":{"score":2,"evidence":[0.0,8.5,10.0,15.5,20.0],"explanation":"Reader can see a figure activates a glowing device, but purpose and the later ring/gears/board are unclear.","confidence":0.6,"limitations":"Stills only, no audio, no intent given.","suggested_improvement":"Show what the box does with a clear consequence and tie the ring, board and gears to it."},
+"causal_clarity":{"score":2,"evidence":[8.5,10.0,15.5,0.0],"explanation":"Figure reaching toward the box plausibly causes the glow, but contact is not shown; ring and window change have no shown cause.","confidence":0.55,"limitations":"Motion between frames unseen.","suggested_improvement":"Show a hand on a switch or dial and a beam leaving the antenna toward the ring."},
+"composition":{"score":3,"evidence":[0.0,3.0,8.0,10.5,18.0],"explanation":"Competent, mostly centred or thirds placement with a good wide opening; some frames crop the subject (12.0, 15.5-17.5).","confidence":0.6,"limitations":"Small thumbnails.","suggested_improvement":"Keep the ring fully in frame and hold the figure and box together."},
+"subject_visibility":{"score":3,"evidence":[0.0,5.5,10.0,13.0,15.5,18.0],"explanation":"Figure and box are clear in most shots but absent or tiny in shots 5 (12.0-12.5), 6 and 7.","confidence":0.6,"limitations":"Unknown which subject is intended per shot.","suggested_improvement":"Keep the figure in frame during the glow and ring shots."},
+"camera_framing":{"score":3,"evidence":[0.0,3.0,8.0,13.0,18.0],"explanation":"Establishing wide, desk close-up, then medium and wide again fit content; shots 5-6 framing is odd.","confidence":0.55,"limitations":"Stills only.","suggested_improvement":"Replace the tilted-surface swing with a clearer insert."},
+"camera_movement":{"score":"unavailable","evidence":[],"explanation":"Cannot judge continuous motion from half-second stills.","confidence":0.2,"limitations":"Only sampled frames; shot 5 appears to pan and shot 6 to drift but smoothness is unknown.","suggested_improvement":"Review the motion directly."},
+"lighting":{"score":4,"evidence":[0.0,2.5,4.0,10.0,17.0],"explanation":"Warm candle against cool window light is well modelled, and the box glow carries the beat; later frames get flat and bright.","confidence":0.65,"limitations":"Thumbnails.","suggested_improvement":"Keep some contrast in later shots so the glow still pops."},
+"color_coherence":{"score":4,"evidence":[0.0,5.5,10.0,18.0],"explanation":"Warm wood, beige and red palette is cohesive and the red figure stands out; pink glow fits.","confidence":0.7,"limitations":"None major.","suggested_improvement":"Make the ring and the board dots part of the palette on purpose."},
+"readability":{"score":3,"evidence":[3.0,8.0,10.0,12.0,17.0,20.0],"explanation":"Candle, desk, bookshelf and radio box read well; the tilted surface, dot board, ring and gears are ambiguous.","confidence":0.6,"limitations":"Low-poly style may hide intent.","suggested_improvement":"Give ambiguous props context or a clear first view."},
+"visual_hierarchy":{"score":3,"evidence":[0.0,3.0,10.0,13.0,15.0],"explanation":"Focal point usually clear (candle, glowing box) but the bright window competes in shots 6-7.","confidence":0.55,"limitations":"Thumbnails.","suggested_improvement":"Dim the window or frame it out when the box and ring matter."},
+"stylistic_consistency":{"score":4,"evidence":[0.0,5.5,13.0,20.5],"explanation":"One stylised low-poly look and palette throughout; lighting mood shifts but style holds.","confidence":0.7,"limitations":"Small sheets.","suggested_improvement":"None needed beyond keeping lighting contrast consistent."},
+"shot_transitions":{"score":3,"evidence":[2.5,3.0,5.0,5.5,7.5,8.0,12.0,12.5,13.0,15.0,15.5,17.5,18.0],"explanation":"Cuts mostly keep the room geography (desk, box, window recurring), but 12.0-13.0 cut loses place.","confidence":0.5,"limitations":"Cut timing is only known to half-second resolution.","suggested_improvement":"Add an establishing beat after the board insert."},
+"world_coherence":{"score":3,"evidence":[0.0,5.5,13.0,18.0,20.5],"explanation":"Room objects persist and layout stays consistent; gears, ring and the dotted board are unexplained additions.","confidence":0.55,"limitations":"Cannot confirm some objects are the same across shots.","suggested_improvement":"Plant the gears and board earlier."},
+"emotional_transmission":{"score":3,"evidence":[0.0,4.5,10.0,17.0,20.0],"explanation":"Cosy, quiet mood moves toward wonder when the device lights; arc is gentle and fairly generic.","confidence":0.5,"limitations":"No audio.","suggested_improvement":"Give a stronger beat or reaction from the figure at the glow."},
+"pacing":{"score":3,"evidence":[0.0,3.0,5.5,8.0,10.5,13.0,15.5,18.0],"explanation":"Roughly 2.5-3 s shots, even and acceptable; mid-section drifts and the ending is abrupt.","confidence":0.4,"limitations":"Only stills with timing; no sound or motion.","suggested_improvement":"Shorten shot 6 and let the final wide hold longer."},
+"repetition":{"score":3,"evidence":[5.5,7.5,13.0,17.5],"explanation":"Several shots revisit the same box and window; tolerable and gives continuity but shots 6-7 feel similar.","confidence":0.5,"limitations":"Stills only.","suggested_improvement":"Vary angle or content between shots 6 and 7."}
+}
+}

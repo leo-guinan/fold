@@ -1,0 +1,29 @@
+{"shot": 1,
+ "new_information": [
+  "A single static wide shot of an interior room with wooden floorboards, a ceiling beam, two windows on the back wall, a tall bookshelf on the left, a dark door on the right.",
+  "A figure in red (a long red robe or dress) stands at a small desk/writing table near the back-left, with something white on the desk (paper, possibly a candle or quill).",
+  "A red rug lies on the floor in the centre; a low wooden table sits at right with a pile of yellow/gold objects (possibly coins or a yellow cloth/hay bundle) and a white sheet of paper on it.",
+  "There is a small cabinet or object with a red/framed front against the back wall between the windows (possibly a radio, clock or small shrine).",
+  "Over 0-5 s the lighting shifts from dark bluish night to warm orange-brown light; the windows go from dim to bright white. The camera and figure appear not to move."
+ ],
+ "understanding_changes": [
+  "First shot, so everything is new; the change in light suggests time passing from night/dawn into day (interpretation), so the film opens with a passage-of-time establishing shot."
+ ],
+ "causal_relations": [
+  {"cause": "Sunrise or time passing outside", "effect": "Room brightens from cold blue to warm amber light through the windows", "confidence": 0.6},
+  {"cause": "The figure working at the desk through the night", "effect": "Figure is still at the desk as day arrives (they stayed up / are absorbed in work)", "confidence": 0.35}
+ ],
+ "predictions": [
+  "A cut closer to the red-robed figure or to the desk to show what they are doing (writing or reading).",
+  "Someone may enter through the door on the right, or attention will shift to the yellow pile on the table."
+ ],
+ "confusion": [
+  "Who the red-robed figure is and what they are doing at the desk.",
+  "What the yellow pile on the right-hand table is.",
+  "What the boxy object on the back wall is.",
+  "Whether the light change is dawn, a lamp, or a stylistic transition."
+ ],
+ "emotion": "Mild calm curiosity; a quiet, cozy, slightly lonely mood. Low intensity (about 3/10).",
+ "focal_subject": "The small red figure at the desk, then the brightening windows.",
+ "story_so_far": "In a book-lined wooden room, a small figure in red stands at a desk while the light turns from night-blue to warm daylight. Nothing else visibly happens yet; it reads as an establishing shot of someone at work as morning arrives."
+}

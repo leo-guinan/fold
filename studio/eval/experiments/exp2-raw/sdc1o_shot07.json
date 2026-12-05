@@ -1,0 +1,30 @@
+{"shot": 7,
+ "new_information": [
+  "Wider view again of the glowing radio with its antenna, the window, and the figure's red cap at the lower left.",
+  "Glowing white flat rings (ellipses) appear around the top of the antenna and expand outward and upward toward the ceiling, fading to a pale tan as they grow.",
+  "New rings keep appearing at the antenna tip (15.50 s, again around 17.00 s and 17.50 s) while earlier ones grow larger and move higher, some passing out of frame at the top.",
+  "The radio's panel and dial stay lit throughout."
+ ],
+ "understanding_changes": [
+  "Confirms the radio is actively broadcasting or receiving: the rings read as a visualisation of radio waves spreading from the antenna.",
+  "Because the rings spread outward from the antenna, the radio seems to be sending something out (interpretation), not only listening, though the effect could also stand for sound or signal in general."
+ ],
+ "causal_relations": [
+  {"cause": "Radio switched on by the figure", "effect": "Rings (radio waves) pulse out from the antenna", "confidence": 0.8},
+  {"cause": "Repeated rings from the antenna", "effect": "A continuous signal/broadcast is going out into the wider world (interpretation)", "confidence": 0.6}
+ ],
+ "predictions": [
+  "The waves will travel beyond the room (through the ceiling or window) and reach somewhere or someone else.",
+  "A cut outside or to a receiver/listener elsewhere.",
+  "The red/green dot board or the slanted desk may respond to the signal."
+ ],
+ "confusion": [
+  "What message or content is being broadcast, and to whom.",
+  "Whether the waves are outgoing or represent incoming sound.",
+  "The roles of the slanted desk and dot board.",
+  "The figure's identity and motive."
+ ],
+ "emotion": "Pleasant wonder and building excitement, moderate; the glowing rings are the first clearly 'magical' visible event.",
+ "focal_subject": "The glowing rings rising and expanding from the tip of the antenna.",
+ "story_so_far": "At dawn in a book-lined study, a stylized figure in a red robe and cap switches on an old vacuum-tube radio, which glows as it warms up. After the camera surveys the room, including a slanted desk and a board of red and green dots, it rises along the antenna, and glowing rings start pulsing out from its tip and spreading upward, like radio waves being broadcast."
+}

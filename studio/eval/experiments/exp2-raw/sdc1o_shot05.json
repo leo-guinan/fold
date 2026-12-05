@@ -1,0 +1,32 @@
+{"shot": 5,
+ "new_information": [
+  "Starts on the figure with arm outstretched toward the radio, which is still glowing (pink panel, bright dial, small white lights on the tubes).",
+  "The camera pans right, away from the figure and radio, past a large bright window.",
+  "It arrives at a slanted/drafting-style desk with a long sheet of paper and a thin dark rod or pen lying on it, on top of a wooden base.",
+  "Behind it on the wall is a board with rows of small coloured dots or knobs: red and green, arranged in roughly four rows (interpretation: indicator lights, a tally board, or a pegboard/abacus).",
+  "The figure is out of frame from about 11.50 s onward."
+ ],
+ "understanding_changes": [
+  "The room contains more equipment than a simple study: a second, slanted work surface and a board of coloured indicators, suggesting a workshop or a kind of station.",
+  "The camera seems to be following something from the radio to this desk (interpretation: the signal or its effect travels across the room), so the radio being on may be connected to this board and desk.",
+  "The red/green dots may be status lights that respond to the radio, though nothing in these frames shows them changing."
+ ],
+ "causal_relations": [
+  {"cause": "Radio switched on", "effect": "Camera turns attention to the slanted desk and indicator board (interpretation: they are linked)", "confidence": 0.45},
+  {"cause": "Board of red and green dots", "effect": "Some kind of status, count or score is being tracked (interpretation)", "confidence": 0.4}
+ ],
+ "predictions": [
+  "The dots on the board will change (lights turning on/off or switching colour) in response to the radio.",
+  "The pen/rod on the slanted desk may start writing or the figure will come over and use it.",
+  "The figure may walk over to this desk next."
+ ],
+ "confusion": [
+  "What the board of red and green dots is and whether it is connected to the radio.",
+  "What the thin rod on the slanted desk is (pen, ruler, pointer, stylus).",
+  "Why the camera left the figure; whether the figure is still at the radio.",
+  "How the radio, the writing table and this second desk relate to each other."
+ ],
+ "emotion": "Curiosity, moderate and growing; a slight puzzle-box feeling as more unexplained objects appear.",
+ "focal_subject": "The camera's pan from the glowing radio to the slanted desk and the board of red and green dots.",
+ "story_so_far": "At dawn in a book-lined study, a stylized figure in a red robe and cap turns from a writing table to an old vacuum-tube radio and switches it on, making it glow. The camera then pans across the room, past a window, to a slanted desk with a sheet of paper and a pen-like rod and a wall board covered in rows of red and green dots."
+}

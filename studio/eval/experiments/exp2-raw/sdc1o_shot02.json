@@ -1,0 +1,32 @@
+{"shot": 2,
+ "new_information": [
+  "Closer view of the table: a white candle on the left, several loose sheets of paper spread out, and a quill standing upright in a small dark inkwell.",
+  "The red-robed figure is at the right edge of the frame, partly cut off; the robe is a strong orange-red.",
+  "At 4.50 s and 5.00 s a red sleeved arm reaches out horizontally over the papers toward the quill/paper area.",
+  "The candle flame looks pale/white at 3.00-4.00 s and smaller and more orange at 4.50-5.00 s.",
+  "Background: the cabinet with small objects, a dark box or chest, and a yellow-gold faceted round object (possibly a globe or ornament) on the right.",
+  "Light is warm daylight; the room is brighter than at the start of shot 1."
+ ],
+ "understanding_changes": [
+  "The figure is not just standing still: they are now reaching toward the table, so the work at the desk is about to begin or continue (interpretation: about to write).",
+  "Confirms the table holds writing tools (quill and inkwell), strengthening the idea that this is a writer or scholar."
+ ],
+ "causal_relations": [
+  {"cause": "Figure reaches across the table", "effect": "Figure will pick up the quill or handle the papers", "confidence": 0.65},
+  {"cause": "Daylight now filling the room", "effect": "Candle flame appears smaller/dimmer (possibly about to go out or be put out)", "confidence": 0.35}
+ ],
+ "predictions": [
+  "The figure picks up the quill and writes, or moves/reads the papers.",
+  "A close-up of what is written on the paper.",
+  "The candle may go out."
+ ],
+ "confusion": [
+  "Whether the arm is reaching for the quill, the papers, or the candle.",
+  "Why the candle flame changes between frames (real dimming, or just rendering/flicker).",
+  "What the yellow faceted object in the background is.",
+  "Still no face or identity for the figure."
+ ],
+ "emotion": "Mild anticipation, low-to-moderate; calm morning mood with a small sense that something is about to start.",
+ "focal_subject": "The tabletop (papers, quill, candle) and then the red arm reaching in from the right.",
+ "story_so_far": "In an old-fashioned study, dawn light fills the room around a figure in a red robe and cap standing at a candlelit writing table. The camera moves closer to the papers, quill and inkwell, and the figure reaches out across the table, apparently about to start working."
+}

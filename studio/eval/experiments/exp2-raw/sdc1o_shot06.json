@@ -1,0 +1,31 @@
+{"shot": 6,
+ "new_information": [
+  "Back on the radio, seen from a slightly higher angle; its front panel and dial still glow pink/white.",
+  "The top of the figure's red cap is visible at the lower left at 13.00-13.50 s, then leaves frame.",
+  "Over the shot the camera moves upward/closer, framing the top of the radio: a short upright brass post, three small clear glass tubes, and the tall thin antenna rod with a small knob at its tip, rising toward the ceiling beside the window.",
+  "The tube glow is no longer sparkly; they look like plain clear glass in these frames.",
+  "Large bright window behind; plain warm wall."
+ ],
+ "understanding_changes": [
+  "The camera's upward movement along the antenna suggests attention to the signal going out or coming in through the air (interpretation), rather than to the board seen in shot 5.",
+  "The radio is still on; the figure seems to remain near it."
+ ],
+ "causal_relations": [
+  {"cause": "Radio is on", "effect": "Antenna is emphasised as the camera rises (interpretation: a signal is being received or transmitted)", "confidence": 0.5},
+  {"cause": "Camera tilts up the antenna toward the window", "effect": "Next shot may move outside or show the signal travelling", "confidence": 0.35}
+ ],
+ "predictions": [
+  "The camera continues up the antenna or out the window, showing where the signal goes or comes from (sky, other places, other listeners).",
+  "Some visual sign of a broadcast (waves, light) appears at the antenna tip.",
+  "Alternatively, a cut back to the figure reacting."
+ ],
+ "confusion": [
+  "Whether the radio is receiving or sending.",
+  "Why the tubes sparkled in shot 4 but not now.",
+  "How the slanted desk and red/green dot board in shot 5 fit in.",
+  "Still no face, name or goal for the figure."
+ ],
+ "emotion": "Steady, quiet anticipation, moderate; the slow rising camera feels like a build-up.",
+ "focal_subject": "The top of the glowing radio and its tall antenna rising toward the window.",
+ "story_so_far": "At dawn in a book-lined study, a stylized figure in a red robe and cap switches on an old vacuum-tube radio, which glows as it warms up. The camera wanders across the room to a slanted desk and a board of red and green dots, then returns to the radio and rises slowly along its tall antenna toward the window."
+}

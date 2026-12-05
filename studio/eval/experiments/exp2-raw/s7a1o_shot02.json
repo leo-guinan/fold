@@ -1,0 +1,31 @@
+{"shot": 2,
+ "new_information": [
+  "The camera is now close on the red box from the back cabinet: it is an old-style radio or transmitter with a reddish panel, a round white dial, knobs, small glass tubes (valves) on top and two upright rods or antennas.",
+  "The camera slowly pushes in on it over 4.5 seconds, drifting slightly to the left.",
+  "The panel and dial get brighter, almost glowing pink/white. The first frames show a small lit red strip on top. This may be the radio switching on or warming up (interpretation), or it may just be morning light washing over it.",
+  "The window beside it is blown-out white with daylight."
+ ],
+ "understanding_changes": [
+  "The red box is not a decoration. The film is singling out the radio, so it is probably central to the story (interpretation).",
+  "I now read the brightening in shot 1 partly as the radio or the day 'waking up', not only as dawn (low confidence)."
+ ],
+ "causal_relations": [
+  {"cause": "Radio being switched on or warming up (its valves heating)", "effect": "Its dial and panel begin to glow", "confidence": 0.45},
+  {"cause": "Morning sunlight through the adjacent window", "effect": "Radio appears washed out and bright", "confidence": 0.45},
+  {"cause": "The radio's importance to the story", "effect": "Camera pushes in on it", "confidence": 0.6}
+ ],
+ "predictions": [
+  "The radio will play or receive something, such as a broadcast or a signal, and this will drive the story.",
+  "A cut back to the red figure reacting to it, or the figure going to the radio.",
+  "The golden heap on the right table is still unexplained and may come back."
+ ],
+ "confusion": [
+  "Whether the radio is actually on, or only lit by the sun.",
+  "How the red figure relates to the radio. Did they turn it on?",
+  "What the second tall rod is: an antenna or something else.",
+  "No sound, so I can't tell what the radio might be saying."
+ ],
+ "emotion": "Rising anticipation, moderate: the slow push-in makes the radio feel like it is about to do something.",
+ "focal_subject": "The radio's glowing panel and round white dial.",
+ "story_so_far": "Night turns to morning in a book-lined room where a small red figure stands at a candlelit desk. The camera then moves in slowly on an old radio set on a cabinet, which grows bright as if coming to life."
+}

@@ -1,0 +1,101 @@
+{
+ "events": [
+  {"t": 0.0, "text": "Wide high-angle view of a dim, blue-grey attic-like room: bookshelf at left, two windows, a door at right, a small figure in red at a desk on a red rug, a radio-like box on a stand behind, and a table at right with a golden object on it.", "kind": "literal", "confidence": 0.85},
+  {"t": 1.5, "text": "The room brightens and warms; windows go from pale to bright white.", "kind": "literal", "confidence": 0.9},
+  {"t": 3.0, "text": "The room is fully lit in warm orange/tan tones; the composition stays the same through 5.0 s.", "kind": "literal", "confidence": 0.9},
+  {"t": 1.5, "text": "The light change reads as dawn or the room 'waking up'.", "kind": "interpretation", "confidence": 0.6},
+  {"t": 5.5, "text": "Cut to a closer view of the box on its stand: a vintage radio with a rectangular dial, a round knob/light, small tubes on top, and a tall thin antenna.", "kind": "literal", "confidence": 0.85},
+  {"t": 6.0, "text": "The radio's dial face shows red and the round element is now light; by 6.5 s the whole front is pale pink and glowing.", "kind": "literal", "confidence": 0.7},
+  {"t": 6.5, "text": "The camera moves in on the radio through 10.0 s until it fills much of the frame.", "kind": "literal", "confidence": 0.85},
+  {"t": 6.5, "text": "The radio appears to switch on / power up.", "kind": "interpretation", "confidence": 0.6},
+  {"t": 10.5, "text": "Cut to a desk surface with a paper sheet and a dark bar/ruler next to a brown panel with rows of red and green dots; little visible change through 12.5 s.", "kind": "literal", "confidence": 0.75},
+  {"t": 13.0, "text": "Cut to a view of the glowing radio from behind a red round object (likely the red figure's hat) in the lower-left foreground; static through 15.0 s.", "kind": "literal", "confidence": 0.7},
+  {"t": 15.5, "text": "Cut to a low angle on the radio's antenna: a small white ring hovers at its tip.", "kind": "literal", "confidence": 0.8},
+  {"t": 16.0, "text": "Larger pale rings/arcs appear above the antenna and spread outward toward the ceiling through 17.5 s; the camera tilts.", "kind": "literal", "confidence": 0.75},
+  {"t": 16.0, "text": "The rings read as a broadcast signal leaving the antenna.", "kind": "interpretation", "confidence": 0.7},
+  {"t": 18.0, "text": "Cut to a view from behind/beside the red figure at the desk, one arm extended toward the desk; the radio glows in the background.", "kind": "literal", "confidence": 0.8},
+  {"t": 19.0, "text": "The camera pulls back and rises, revealing the bookshelf, rug and right-hand table with golden gear-like objects; rings still hang near the ceiling (19.5-20.5 s).", "kind": "literal", "confidence": 0.8},
+  {"t": 20.5, "text": "Ends on a wide view of the warm room similar to the opening composition.", "kind": "literal", "confidence": 0.85}
+ ],
+ "important": [
+  {"thing": "Radio on the stand", "why": "It is the subject of shots 2, 4 and 5 (5.5-17.5 s), visibly lights up (6.0-6.5 s) and emits rings (16.0-17.5 s)."},
+  {"thing": "Small figure in red robe and hat", "why": "The only character; present at the desk in shots 1 and 6 (0.0-5.0 s, 18.0-20.5 s) and possibly in foreground of shot 4 (13.0 s). Its arm is extended toward the desk at 18.0 s, suggesting it operates something."},
+  {"thing": "Room lighting / windows", "why": "The large dark-to-warm change in shot 1 (0.0-3.0 s) is the first event."},
+  {"thing": "Rings above antenna", "why": "Only overtly 'magical'/signal element (15.5-20.5 s)."},
+  {"thing": "Panel of red and green lights on desk", "why": "Given its own shot (10.5-12.5 s), implying it is a control or indicator, but its role is unclear."},
+  {"thing": "Golden gear-like objects on the right table", "why": "Visible from 1.5 s and prominent in foreground at 19.0-20.5 s; purpose not shown."}
+ ],
+ "changes": [
+  {"t": 1.5, "what": "Room goes from dark blue-grey to bright warm light.", "cause": "no visible cause (possibly sunrise through windows, but no sun or source shown)", "cause_confidence": 0.3},
+  {"t": 6.0, "what": "Radio front changes from dark brown/red to glowing pale pink with a lit round element.", "cause": "no visible cause in shot; possibly the figure or panel switched it on, but not shown", "cause_confidence": 0.3},
+  {"t": 7.0, "what": "Camera moves closer to the radio.", "cause": "camera move (directorial emphasis)", "cause_confidence": 0.8},
+  {"t": 15.5, "what": "A ring appears at the antenna tip; rings expand upward through 17.5 s.", "cause": "the glowing radio / antenna appears to emit them", "cause_confidence": 0.6},
+  {"t": 19.0, "what": "Camera pulls back from figure to wide room.", "cause": "camera move", "cause_confidence": 0.8},
+  {"t": 18.0, "what": "Figure's arm is extended toward the desk (in shot 1 the pose reads as seated/standing at desk without clear arm extension).", "cause": "no visible cause; figure's own action", "cause_confidence": 0.4}
+ ],
+ "mood": {"trajectory": "From dim, quiet and still (0.0-1.0 s) to warm and calm (3.0-5.0 s), then gentle anticipation/wonder as the radio lights and broadcasts (6.0-17.5 s), ending in a cosy, settled wide view (20.5 s). (interpretation)", "evidence": [0.0, 1.5, 3.0, 6.5, 10.0, 16.0, 17.5, 20.5]},
+ "confusing": [
+  {"t": 1.5, "what": "What brightens the room: daylight, a lamp, or the radio? No source shown."},
+  {"t": 6.0, "what": "Nobody is seen turning the radio on; it lights in a shot without the figure."},
+  {"t": 10.5, "what": "Shot 3's paper, bar and red/green dot panel: what they are and whether anything changes is unclear; the dots look essentially the same across 10.5-12.5 s."},
+  {"t": 13.0, "what": "The red round foreground object is likely the figure's hat but is cropped and ambiguous; the spatial relationship to the radio is unclear."},
+  {"t": 16.0, "what": "Rings drift toward the ceiling and appear as partial arcs; the camera tilt makes it hard to tell whether they expand or the camera moves."},
+  {"t": 19.0, "what": "Golden gear-like objects on the table are never explained."}
+ ],
+ "attention": [
+  {"shot": 1, "t": 0.0, "focus": "Whole room; brightest areas are windows; the red figure is small mid-frame."},
+  {"shot": 2, "t": 5.5, "focus": "Radio centred, growing in frame as the camera pushes in (to 10.0 s)."},
+  {"shot": 3, "t": 10.5, "focus": "Panel of red/green dots and paper on the desk; focal point split."},
+  {"shot": 4, "t": 13.0, "focus": "Glowing radio, with red foreground object pulling eye lower-left."},
+  {"shot": 5, "t": 15.5, "focus": "Antenna tip and rings near the top of frame; bright window competes."},
+  {"shot": 6, "t": 18.0, "focus": "Red figure in foreground at desk, then the whole room as camera pulls back (20.5 s)."}
+ ],
+ "engagement": {
+  "strongest": [
+   {"t": 1.5, "why": "Clear, attractive dark-to-warm lighting transformation of the whole set."},
+   {"t": 6.5, "why": "Radio visibly comes alive with a glow; push-in gives it importance."},
+   {"t": 16.0, "why": "Rings emanating from the antenna: the most surprising, clearly 'event-like' image."},
+   {"t": 18.0, "why": "First close look at the character, connecting it to the desk and glowing radio."}
+  ],
+  "weakest": [
+   {"t": 10.5, "why": "Shot 3 is static and unclear; the panel and paper don't read as meaningful and nothing visibly changes."},
+   {"t": 13.0, "why": "Shot 4 is static and largely repeats the radio view, with an awkwardly cropped foreground object."},
+   {"t": 3.5, "why": "After lighting settles (3.0-5.0 s) the wide shot holds with no further action."}
+  ],
+  "repetitive": [
+   {"t0": 3.0, "t1": 5.0, "why": "Unchanged wide shot after the lighting completes."},
+   {"t0": 7.0, "t1": 15.0, "why": "Radio dominates shots 2 and 4 with few new events (slow push-in, then a near-static repeat)."},
+   {"t0": 10.5, "t1": 12.5, "why": "Static panel shot."}
+  ],
+  "curiosity": [
+   {"t": 0.0, "why": "Dark room with a lone small figure invites questions."},
+   {"t": 6.0, "why": "Radio lighting up with no visible operator."},
+   {"t": 15.5, "why": "Ring at antenna tip suggests something is being transmitted."},
+   {"t": 19.5, "why": "Gear objects revealed on the table."}
+  ],
+  "attention_decline": [
+   {"t": 4.0, "why": "Wide shot holds after lighting settles."},
+   {"t": 9.0, "why": "Long push-in on radio with no new event."},
+   {"t": 11.5, "why": "Static, unclear panel shot."},
+   {"t": 14.0, "why": "Static repeat of glowing radio."}
+  ]
+ },
+ "scores": {
+  "narrative_clarity": {"score": 3, "evidence": [1.5, 6.5, 16.0, 18.0], "explanation": "Main beats readable in order: room brightens, radio powers on, radio broadcasts rings, figure at desk revealed. The purpose and shot 3's role are unclear.", "confidence": 0.65, "limitations": "Stills at 0.5 s; no audio, which likely carries much of the meaning for a radio.", "suggested_improvement": "Show the figure's action that turns the radio on and make shot 3's panel change visibly (lights switching)."},
+  "causal_clarity": {"score": 2, "evidence": [1.5, 6.0, 10.5, 16.0], "explanation": "Rings plausibly come from the radio, but the lighting change and the radio switching on have no visible cause; the panel shot shows no causal action.", "confidence": 0.65, "limitations": "Small changes between sampled frames could be missed.", "suggested_improvement": "Cut from the figure's hand pressing the panel to the radio lighting; show a light source for the room brightening."},
+  "composition": {"score": 3, "evidence": [0.0, 7.5, 10.0, 13.0, 16.0, 20.5], "explanation": "Wide shots and radio push-in are well arranged; shot 4 has a cropped, awkward foreground blob and shot 5 crops the radio at the bottom while the window competes.", "confidence": 0.6, "limitations": "Judged from small thumbnails.", "suggested_improvement": "Reframe shot 4 so the foreground object reads as the figure's head; keep rings and radio both in shot 5."},
+  "subject_visibility": {"score": 3, "evidence": [0.0, 6.0, 10.5, 13.0, 18.0], "explanation": "Radio and figure are clear when featured; figure is tiny and dark in the opening, and shot 3's subject is ambiguous.", "confidence": 0.65, "limitations": "Thumbnail resolution.", "suggested_improvement": "Give the figure more contrast or a closer establishing view early."},
+  "camera_framing": {"score": 3, "evidence": [0.0, 10.0, 15.5, 18.0], "explanation": "Wide establishing, push-in on key prop, low angle on antenna and over-shoulder on the figure suit their content; shot 3's angle doesn't clarify what the panel is.", "confidence": 0.6, "limitations": "Stills only.", "suggested_improvement": "Frame the panel with the figure's hand to give it scale and purpose."},
+  "camera_movement": {"score": "unavailable", "evidence": [7.0, 16.0, 19.0], "explanation": "Push-in (shot 2), tilt (shot 5) and pull-back (shot 6) are inferable from stills but smoothness cannot be judged.", "confidence": 0.2, "limitations": "No continuous motion visible.", "suggested_improvement": "Review in motion."},
+  "lighting": {"score": 4, "evidence": [0.0, 1.5, 3.0, 6.5, 16.0], "explanation": "The dark-to-warm transformation is the opening event and sets the mood; the radio's glow draws attention. Lighting after 3.0 s is fairly flat and windows blow out.", "confidence": 0.7, "limitations": "Compressed thumbnails.", "suggested_improvement": "Let the radio's glow visibly light its surroundings; control window blow-out."},
+  "color_coherence": {"score": 4, "evidence": [0.0, 3.0, 9.0, 20.5], "explanation": "Consistent warm wood/tan palette with red accents (figure, rug, radio dial) after a cool opening; coherent and expressive of warmth.", "confidence": 0.7, "limitations": "Thumbnails.", "suggested_improvement": "Use the cool-to-warm shift more deliberately as a motif linked to the radio."},
+  "readability": {"score": 3, "evidence": [5.5, 10.5, 13.0, 19.5], "explanation": "Radio, bookshelf, windows, door, desk and figure recognisable; the panel, paper/bar, red foreground object and gear objects are ambiguous.", "confidence": 0.65, "limitations": "Low resolution.", "suggested_improvement": "Add clearer detail or context to the panel and gear objects."},
+  "visual_hierarchy": {"score": 3, "evidence": [0.0, 10.0, 13.0, 16.0, 18.0], "explanation": "Focal point clear in shots 2 and 6; competes in shot 1 (windows brighter than figure), shot 3 and shot 5 (window vs rings).", "confidence": 0.6, "limitations": "Stills.", "suggested_improvement": "Dim windows relative to the subject; brighten the rings."},
+  "stylistic_consistency": {"score": 4, "evidence": [0.0, 9.0, 12.0, 17.0, 20.5], "explanation": "Uniform low-poly 3D style with soft lighting and warm materials throughout.", "confidence": 0.75, "limitations": "None major.", "suggested_improvement": "Maintain; give the rings a style that matches the set's materials."},
+  "shot_transitions": {"score": 3, "evidence": [5.5, 10.5, 13.0, 15.5, 18.0], "explanation": "Cuts mostly keep the radio as an anchor so geography holds; the cut to shot 3 loses orientation (where is that desk?) and shot 4's position is unclear.", "confidence": 0.5, "limitations": "Cannot see cut timing in motion or audio motivation.", "suggested_improvement": "Establish the panel's location relative to the figure before cutting to it."},
+  "world_coherence": {"score": 4, "evidence": [0.0, 5.5, 18.0, 20.5], "explanation": "Room layout, props and figure persist consistently between wide shots and inserts; rings remain visible near the ceiling in the final wide (19.5-20.5 s).", "confidence": 0.65, "limitations": "Unexplained light/radio changes could be intended.", "suggested_improvement": "Show the source of the room's brightening."},
+  "emotional_transmission": {"score": 3, "evidence": [0.0, 3.0, 6.5, 16.0, 20.5], "explanation": "Clear warm, gentle, wonder-tinged mood; a modest trajectory from dark stillness to warmth and broadcast, but no strong emotional beat from the character.", "confidence": 0.55, "limitations": "No audio; character face not readable.", "suggested_improvement": "Show the figure's reaction to the broadcast."},
+  "pacing": {"score": 2, "evidence": [3.0, 5.0, 10.5, 15.0], "explanation": "Several holds with little change (3.0-5.0 s, shots 3 and 4) make the middle feel slow relative to the few events.", "confidence": 0.4, "limitations": "Timing judged from 0.5 s stills without audio, which may justify the holds.", "suggested_improvement": "Trim the static tail of shot 1 and shots 3-4, or add changes within them."},
+  "repetition": {"score": 3, "evidence": [7.0, 13.0, 15.0], "explanation": "Radio is revisited in three shots; returns serve the story but shot 4 adds little over shot 2.", "confidence": 0.5, "limitations": "Stills only.", "suggested_improvement": "Make each radio return show a new state."}
+ }
+}

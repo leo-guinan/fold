@@ -1,0 +1,25 @@
+{
+  "overall": "Y",
+  "confidence": 0.75,
+  "by_dimension": {
+    "narrative_clarity": "Y",
+    "causal_clarity": "Y",
+    "subject_readability": "Y",
+    "character_legibility": "Y",
+    "anticipation": "Y",
+    "emotional_transmission": "Y",
+    "cinematic_quality": "Y",
+    "predicted_engagement": "Y"
+  },
+  "story_X": "A small red-robed figure stands in a cluttered study for five seconds while nothing visibly happens; the camera then slowly pushes in on a radio-like apparatus with an antenna, cuts to a panel of red and green lights, and shows the apparatus again past the figure's red hat. A ring rises/appears above the antenna, and the camera pulls back to the figure, whose arm is briefly raised, in the room. What the figure does to cause the ring is not shown.",
+  "story_Y": "A red-robed figure stands at a writing desk with paper, pen and candle, reaches toward the papers, then turns and walks to the radio-like apparatus and reaches out to it with an arm. The apparatus responds: a panel of red/green lights changes and a ring forms and rises above its antenna. The camera pulls back to show the figure standing beside the device in the room.",
+  "differences": [
+    {"X": "0.0-5.0 s shot 1: one static wide shot, figure tiny and motionless for 5 s", "Y": "0.0-2.5 s shot 1: closer wide shot of figure at desk, then 3.0-5.0 s shot 2 close-up of desk (paper, quill, candle) with the figure's red arm reaching in at 4.5 s"},
+    {"X": "No shot shows the figure moving toward or touching the apparatus", "Y": "5.5-7.5 s shot 3: figure turns away from desk, apparatus comes into frame; 8.0-10.5 s shot 4/5: figure extends arm toward the apparatus"},
+    {"X": "5.5-10.0 s shot 2: slow 5 s push-in on the apparatus alone, no agent present", "Y": "Apparatus is introduced in relation to the figure (8.0 s shot 4), so the following light panel and ring read as its response"},
+    {"X": "10.5-12.5 s shot 3: light panel appears without established link to anything", "Y": "11.0-12.5 s shot 5: whip/pan from apparatus to the light panel in one shot, linking them spatially and causally"},
+    {"X": "18.0-18.5 s shot 6: figure's arm briefly out, then pullback to wide", "Y": "18.0-19.5 s shot 8: figure standing next to apparatus as camera pulls back, consistent with having operated it"},
+    {"X": "6 shots, long holds", "Y": "8 shots, varied framings and closer coverage of the character"}
+  ],
+  "reasons": "Both versions share the same ending (light panel, ring rising above the antenna, pullback). X never shows the figure doing anything that causes the apparatus to activate: it opens with a long static wide shot and then holds on the device alone, so the ring and lights appear without a cause. Y adds the desk close-up, the figure turning and walking to the device, and the arm reaching toward it before the lights and ring, giving a readable action-reaction chain, closer views of the character, and more varied pacing. Y's character is still very simple and expressionless, so emotional gain is modest."
+}

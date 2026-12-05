@@ -1,0 +1,28 @@
+{"shot": 1,
+ "new_information": [
+  "Dim interior room with wooden floorboards and dark beams; two multi-pane windows on the back walls.",
+  "A figure in a long dark-red robe and red cap stands at a small table on the left.",
+  "On the table: a lit candle, papers, and what looks like a quill or pen.",
+  "A dark red rug on the floor; in the background a cabinet or shelf with small objects, a second table/desk, and a barrel or stool.",
+  "Over the 3 seconds the windows brighten from grey to near-white and the room warms; the camera drifts slightly right/closer.",
+  "The figure appears to stay in place at the table across all frames."
+ ],
+ "understanding_changes": ["First shot: no prior understanding. Interpretation: an old-fashioned (perhaps Renaissance-era) study or workshop at dawn, with a scholar or writer at work."],
+ "causal_relations": [
+  {"cause": "Time passing (interpretation: sunrise)", "effect": "Windows brighten and room light warms", "confidence": 0.6},
+  {"cause": "Figure standing at table with quill and papers", "effect": "Figure is writing or working on a document (interpretation)", "confidence": 0.5}
+ ],
+ "predictions": [
+  "Closer shot of the figure or what is on the papers.",
+  "The figure may turn, react to the daylight, or be interrupted.",
+  "The candle may be put out now that daylight has arrived."
+ ],
+ "confusion": [
+  "Who the figure is and what they are writing or doing.",
+  "Whether the brightening is sunrise or something else (e.g. a magical or symbolic light).",
+  "Whether the figure is moving at all; frames show little change in pose."
+ ],
+ "emotion": "Quiet calm and mild curiosity; low intensity, a contemplative early-morning mood.",
+ "focal_subject": "The red-robed figure at the candlelit table, and the windows as they brighten.",
+ "story_so_far": "In a dim, old-fashioned study, a figure in a red robe and cap stands at a candlelit table with papers and a quill. As the shot goes on, daylight grows in the windows, suggesting dawn breaking over someone working through the night."
+}

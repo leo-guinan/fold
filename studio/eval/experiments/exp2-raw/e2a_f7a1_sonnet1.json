@@ -1,0 +1,103 @@
+{
+ "events": [
+  {"t": 0.0, "text": "Wide shot of a dim, blue-lit room: a small red-robed figure stands or sits at a small desk at left, a radio-like box on a cabinet sits at center, a low table at right, a bookshelf at far left, a door at back right, two windows.", "kind": "literal", "confidence": 0.9},
+  {"t": 0.0, "text": "Window light is pale and the room is dark and bluish.", "kind": "literal", "confidence": 0.9},
+  {"t": 2.5, "text": "Room has warmed to an amber tone and a golden gear-like object becomes visible on the table at right.", "kind": "literal", "confidence": 0.7},
+  {"t": 5.0, "text": "By the end of shot 1 the room is fully warm and evenly lit; the red figure has not visibly moved from the desk.", "kind": "literal", "confidence": 0.8},
+  {"t": 5.5, "text": "Cut to a close shot of the radio; its panel is a dark red and a small red bar glows at the top.", "kind": "literal", "confidence": 0.85},
+  {"t": 6.5, "text": "The radio panel and round dial brighten from dark red to pink and white; three small glass tubes on top are visible.", "kind": "literal", "confidence": 0.85},
+  {"t": 7.0, "text": "The camera pushes in toward the radio, which grows larger in frame through 10.0 s.", "kind": "literal", "confidence": 0.8},
+  {"t": 10.5, "text": "Cut to a desk edge with a sheet of paper and a dark wooden board with rows of red and green dots (lights or pegs).", "kind": "literal", "confidence": 0.8},
+  {"t": 11.0, "text": "The pattern of lit dots appears to shift slightly between 10.5 s, 11.0 s and 12.5 s (the middle row changes), suggesting a display updating.", "kind": "interpretation", "confidence": 0.4},
+  {"t": 13.0, "text": "Cut to the glowing radio again, now from a side angle with a red rounded object (hat, cushion or stool top) in the lower-left foreground; this shot looks nearly static through 15.0 s.", "kind": "literal", "confidence": 0.7},
+  {"t": 15.5, "text": "Cut to a tilted, upward view past the radio's antenna: a thin glowing ring appears above the antenna tip.", "kind": "literal", "confidence": 0.85},
+  {"t": 16.0, "text": "A curved band or arc sweeps across the top of the frame; the ring and arc move position through 17.5 s while the window tilts (camera roll or tilt).", "kind": "literal", "confidence": 0.7},
+  {"t": 17.5, "text": "The glowing ring floats above the antenna; it may be a signal or broadcast being transmitted or received.", "kind": "interpretation", "confidence": 0.4},
+  {"t": 18.0, "text": "Cut to a wider view: the red figure stands at the desk in the left foreground with an arm extended outward, radio and window behind.", "kind": "literal", "confidence": 0.8},
+  {"t": 19.0, "text": "The camera pulls back and rises; the figure turns and shrinks in frame; the golden gear objects and a small stool appear at lower right.", "kind": "literal", "confidence": 0.75},
+  {"t": 20.0, "text": "Full room is visible again, warm and bright, with bookshelf at left, figure at the desk, radio at center with a glowing ring/arc above, and gears on the table in the foreground.", "kind": "literal", "confidence": 0.85},
+  {"t": null, "text": "Overall the piece may show a person in a study whose radio receives or sends something that fills the room with warm light.", "kind": "interpretation", "confidence": 0.3}
+ ],
+ "important": [
+  {"thing": "Radio / tuner box with glass tubes and antenna", "why": "It is the subject of shots 2, 4 and 5 and is the only object whose state visibly changes (dark red to glowing pink)."},
+  {"thing": "Red-robed figure at the desk", "why": "The only character; seen small in shot 1 and large at 18.0 s; the human anchor, but little visible action."},
+  {"thing": "Board of red and green dots", "why": "Occupies a whole shot (10.5-12.5 s) so it is presumably meaningful, but its purpose is not stated."},
+  {"thing": "Glowing ring and arc above the antenna", "why": "The only fantastical element, appearing at 15.5-20.5 s; it reads as the payoff or climax."},
+  {"thing": "Golden gear-like objects on the table", "why": "Appear at 2.5 s and again at 19.0-20.5 s; they are a recurring but unexplained prop."},
+  {"thing": "Window light", "why": "Brightens in shot 1 and carries the time-of-day or warming change."}
+ ],
+ "changes": [
+  {"t": 0.0, "what": "Room light goes from dim blue to warm amber (0.0 to about 4.0 s).", "cause": "Window brightness rises visibly (0.0-2.5 s), implying sunrise or lamp-like light coming in", "cause_confidence": 0.6},
+  {"t": 5.5, "what": "Radio panel and dial brighten from dark red to pink/white (5.5-7.0 s).", "cause": "no visible cause", "cause_confidence": 0.7},
+  {"t": 7.0, "what": "Camera pushes in on the radio.", "cause": "camera move, no in-world cause", "cause_confidence": 0.6},
+  {"t": 11.0, "what": "Dot pattern on the board shifts slightly (10.5-12.5 s).", "cause": "no visible cause", "cause_confidence": 0.5},
+  {"t": 15.5, "what": "Glowing ring and arc appear above antenna and move (15.5-17.5 s).", "cause": "no visible cause; coincides with the radio being on, so the radio is a plausible but unshown cause", "cause_confidence": 0.4},
+  {"t": 18.0, "what": "The figure changes from arm-outstretched pose to a turned, smaller pose as camera pulls back (18.0-20.5 s).", "cause": "no visible cause (possibly reacting to the radio or ring, but not shown)", "cause_confidence": 0.3}
+ ],
+ "mood": {
+  "trajectory": "Quiet, hushed and cool at the start, warming into a calm, glowing, gently wondrous or contemplative feeling; ends settled and warm rather than climactic. (interpretation)",
+  "evidence": [0.0, 2.5, 5.0, 7.0, 10.0, 15.5, 17.5, 20.5]
+ },
+ "confusing": [
+  {"t": 0.0, "what": "Whether the light change is dawn or a lamp turning on; no source is shown."},
+  {"t": 5.5, "what": "Why the radio switches on, and what it is doing (receiving, sending, tuning)."},
+  {"t": 10.5, "what": "What the board of red and green dots is and how it relates to the radio."},
+  {"t": 13.0, "what": "The red rounded object in the foreground is hard to identify (hat, cushion, stool?) and its role is unclear."},
+  {"t": 15.5, "what": "What the glowing ring and arc are and why they appear."},
+  {"t": 18.0, "what": "What the figure is doing with the extended arm; the figure is not clearly shown reacting to anything."},
+  {"t": 19.0, "what": "What the golden gear-like objects are."}
+ ],
+ "attention": [
+  {"shot": 1, "t": "0.0-5.0", "focus": "Whole room, with eye drawn first to the bright windows and then to the small red figure and the lamp-lit area at the desk; figure is small and low contrast at the start."},
+  {"shot": 2, "t": "5.5-10.0", "focus": "Radio panel and dial, centered and brightest area; the window at right competes slightly."},
+  {"shot": 3, "t": "10.5-12.5", "focus": "Board of dots at right of frame; paper and desk edge at left are blank and take up space."},
+  {"shot": 4, "t": "13.0-15.0", "focus": "Glowing radio, upper left of center; red object in the lower-left corner is a strong competing color."},
+  {"shot": 5, "t": "15.5-17.5", "focus": "Ring and arc at top, with antenna leading the eye up; bright window at right competes."},
+  {"shot": 6, "t": "18.0-20.5", "focus": "Red figure at left first (large at 18.0 s), then the whole room; radio and ring stay small at center."}
+ ],
+ "engagement": {
+  "strongest": [
+   {"t": "0.0-4.0", "why": "Clear transformation of light from cold blue to warm amber gives a readable opening beat."},
+   {"t": "5.5-7.0", "why": "The radio visibly comes alive; clear object-state change with a push-in."},
+   {"t": "15.5-17.5", "why": "The glowing ring above the antenna is the one unusual, magical image and the clearest hook."},
+   {"t": "19.0-20.5", "why": "Pull back to a full-room view re-establishes the space and ties the radio, ring and figure together."}
+  ],
+  "weakest": [
+   {"t": "10.5-12.5", "why": "Tiny dot board near the edge of frame, with a large empty desk area; the subject is small and its meaning is unclear."},
+   {"t": "13.0-15.0", "why": "Nearly static, repeats the radio view from shot 2 without new information; red foreground object is distracting."},
+   {"t": "0.0-1.5", "why": "Dark frame; the figure is small and hard to see."}
+  ],
+  "repetitive": [
+   {"t0": 5.5, "t1": 15.0, "why": "Radio is shown three times (shots 2, 4, and partly 5) with the same glowing pink look and only small differences in angle, with the board shot between."}
+  ],
+  "curiosity": [
+   {"t": 0.0, "why": "A small figure alone in a dark room, with a light change."},
+   {"t": 5.5, "why": "The radio brightens with no visible cause."},
+   {"t": 10.5, "why": "The pattern of red and green lights hints at some code or readout."},
+   {"t": 15.5, "why": "A glowing ring appears over the antenna."}
+  ],
+  "attention_decline": [
+   {"t": 13.0, "why": "Static shot of the already-seen radio."},
+   {"t": 11.5, "why": "Board shot shows little change and no character."},
+   {"t": 3.5, "why": "After the light change completes, the wide shot holds with little movement until 5.0 s."}
+  ]
+ },
+ "scores": {
+  "narrative_clarity": {"score": 2, "evidence": [0.0, 5.5, 10.5, 15.5, 20.0], "explanation": "A room lights up, a radio switches on, a ring appears over the antenna and the room is shown again; the events are readable but the point is not.", "confidence": 0.6, "limitations": "Stills only and no audio, so narration or speech that could carry the story is missing.", "suggested_improvement": "Show the figure noticing the radio and reacting, and show what the board and ring mean."},
+  "causal_clarity": {"score": 2, "evidence": [0.0, 5.5, 11.0, 15.5, 18.0], "explanation": "The window brightening plausibly explains the room warming, but the radio turning on, the dot changes and the ring have no visible cause.", "confidence": 0.6, "limitations": "Frames are half a second apart, so brief triggering actions could be missed.", "suggested_improvement": "Show a hand or signal that switches the radio on and a visible link from radio to ring."},
+  "composition": {"score": 3, "evidence": [0.0, 7.0, 10.5, 15.5, 20.0], "explanation": "Competent, mostly centered framings; shot 3 has a big empty area and shot 4 has a distracting corner object, while shot 6 is well balanced.", "confidence": 0.6, "limitations": "Judged from small thumbnails.", "suggested_improvement": "Reframe the board shot tighter and move the red foreground object out of shot 4."},
+  "subject_visibility": {"score": 3, "evidence": [0.0, 1.0, 7.0, 10.5, 17.0, 20.0], "explanation": "Radio is clear in shots 2, 4, 5; the figure is tiny and dark in the first seconds and small again by the end; the board is small.", "confidence": 0.6, "limitations": "Thumbnail size.", "suggested_improvement": "Brighten or enlarge the figure early and tighten shot 3."},
+  "camera_framing": {"score": 3, "evidence": [0.0, 5.5, 10.5, 15.5, 18.0], "explanation": "Wide establishing shot, close-ups for the radio and a pull-back finish are conventional and suit the content; the tilted shot 5 is a less explained choice.", "confidence": 0.55, "limitations": "Only stills are given.", "suggested_improvement": "Give shot 3 a reason to be close, such as the figure's hand at the board."},
+  "camera_movement": {"score": "unavailable", "evidence": [7.0, 16.0, 19.0], "explanation": "Stills suggest a push-in (shot 2), a tilt or roll (shot 5) and a pull-back (shot 6), but smoothness cannot be judged from stills.", "confidence": 0.2, "limitations": "No continuous motion.", "suggested_improvement": "Judge from the video itself."},
+  "lighting": {"score": 4, "evidence": [0.0, 2.5, 5.0, 7.0, 17.0], "explanation": "Lighting carries the opening, going from cold blue to warm amber, and the radio glow stands out against the warm wall.", "confidence": 0.65, "limitations": "Thumbnail compression, and later shots are bright and flat.", "suggested_improvement": "Keep some contrast in later shots so the radio glow still reads against the bright wall."},
+  "color_coherence": {"score": 4, "evidence": [0.0, 5.0, 7.0, 13.0, 20.0], "explanation": "A warm amber, wood and cream palette with red and pink accents on the figure and radio forms a coherent signature; the blue start contrasts purposefully.", "confidence": 0.65, "limitations": "Thumbnails.", "suggested_improvement": "Echo the red of the figure in a clearer link to the radio's pink."},
+  "readability": {"score": 3, "evidence": [0.0, 7.0, 10.5, 13.0, 17.0, 19.0], "explanation": "Room, window, radio, desk, bookshelf read well; the board, red foreground object, ring, and gear objects are ambiguous.", "confidence": 0.6, "limitations": "Small frames.", "suggested_improvement": "Add clearer silhouettes or context for the ambiguous props."},
+  "visual_hierarchy": {"score": 3, "evidence": [0.0, 7.0, 13.0, 15.5, 18.0], "explanation": "Focal point is usually clear (radio, ring), but bright windows and a red corner object compete in some shots.", "confidence": 0.55, "limitations": "Only stills.", "suggested_improvement": "Dim windows or reduce their size near the key subject."},
+  "stylistic_consistency": {"score": 4, "evidence": [0.0, 7.0, 10.5, 15.5, 20.0], "explanation": "A consistent low-poly, soft-lit, stylized 3D look across all six shots.", "confidence": 0.7, "limitations": "Thumbnails.", "suggested_improvement": "None needed beyond keeping the same level of detail on the props."},
+  "shot_transitions": {"score": 3, "evidence": [5.0, 5.5, 10.0, 10.5, 12.5, 13.0, 15.0, 15.5, 17.5, 18.0], "explanation": "Cuts mostly stay in one room and the radio is a recurring anchor; the cut to the board (10.5 s) and to the tilted shot (15.5 s) do not clearly say where in the room they are.", "confidence": 0.5, "limitations": "Shot durations are only seen as stills; match of motion across cuts cannot be judged.", "suggested_improvement": "Use a wide or establishing glimpse to place the board relative to the radio."},
+  "world_coherence": {"score": 4, "evidence": [0.0, 5.0, 13.0, 20.0], "explanation": "The room geometry, radio, windows, bookshelf and props persist consistently between shots; unexplained elements are the ring and the gear objects.", "confidence": 0.6, "limitations": "Position of the board in the room is never established.", "suggested_improvement": "Show the board in a wide shot."},
+  "emotional_transmission": {"score": 3, "evidence": [0.0, 2.5, 5.0, 17.0, 20.5], "explanation": "A clear quiet, warm, hopeful or contemplative mood with a mild move from cold to warm; no strong peak or specific emotional beat from the figure.", "confidence": 0.55, "limitations": "No audio; the figure's face is not readable.", "suggested_improvement": "Give the figure a visible reaction at the ring moment."},
+  "pacing": {"score": 3, "evidence": [0.0, 5.0, 10.0, 12.5, 15.0, 17.5, 20.5], "explanation": "Shots run about 5, 5, 2.5, 2.5, 2.5 and 3 s; this is evenly measured, and the static 13-15 s and 10.5-12.5 s sections feel slow for the little information they give.", "confidence": 0.5, "limitations": "Timing only inferred from half-second stills.", "suggested_improvement": "Shorten shots 3 and 4 or give them more happening."},
+  "repetition": {"score": 3, "evidence": [5.5, 10.0, 13.0, 15.0, 15.5], "explanation": "The glowing radio is shown in three separate shots with similar content, but each adds a small variation, so repetition is tolerable.", "confidence": 0.5, "limitations": "Judged from stills only.", "suggested_improvement": "Make each return to the radio show a different state or reaction."}
+ }
+}

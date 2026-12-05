@@ -1,0 +1,30 @@
+{"shot": 3,
+ "new_information": [
+  "A new close view, about 2.5 seconds long, in warm daylight. At left is the corner of a table or desk with a pale sheet (paper or a slab) and a dark grey bar or ruler lying across it.",
+  "Behind it, against the wall corner, is a brown upright board fitted with rows of small red and green lights or pegs, roughly four rows of about five or six.",
+  "The red/green pattern appears to shift slightly between frames (e.g. the third row and the green rows differ at 11.00 s and 12.00 s). This suggests indicator lights changing state, though it could be render noise or slight camera drift.",
+  "The camera drifts only a little; a bright window edge shows at top left near the end."
+ ],
+ "understanding_changes": [
+  "The room seems to hold a small system of equipment (radio, then a light panel), not just a study. It may be a home workshop, signal station or lab (interpretation).",
+  "The changing lights after the radio 'woke up' suggest the devices are connected or responding to something (low-moderate confidence)."
+ ],
+ "causal_relations": [
+  {"cause": "Radio switching on / receiving a signal", "effect": "Indicator panel lights change pattern", "confidence": 0.35},
+  {"cause": "Morning arriving (systems starting up for the day)", "effect": "Radio and panel come alive in sequence", "confidence": 0.3}
+ ],
+ "predictions": [
+  "More inserts of equipment or objects in the room (perhaps the golden heap or the desk), building up a picture of what is going on here.",
+  "Eventually a return to the red figure, who will act on what the radio or panel shows.",
+  "The paper and ruler on the table may be a map, chart or plan the figure works on."
+ ],
+ "confusion": [
+  "What the red/green board is: indicator lights, a pegboard tally, a score or a counter.",
+  "Which table this is (the right-side table near the golden heap, or the desk) and what the sheet and bar are.",
+  "Whether the light pattern is really changing on purpose.",
+  "Still nothing on who the red figure is or what the golden heap is."
+ ],
+ "emotion": "Curious and slightly puzzled, low-moderate. The film is laying out details without explaining them yet.",
+ "focal_subject": "The board of red and green lights and how its pattern changes.",
+ "story_so_far": "Morning comes to a book-lined room where a small red figure stands at a candlelit desk. An old radio on a cabinet glows as if switching on. Then we see a board of red and green lights beside a table, its pattern seeming to shift, as if the room's devices are starting up or reacting to something."
+}

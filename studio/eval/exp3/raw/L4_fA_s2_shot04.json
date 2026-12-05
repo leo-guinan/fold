@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Close-up of the old radio on a wooden box, with antenna wire and small tubes on top","Radio gradually lights up: panels turn from dark red to bright pink/glowing, a round dial glows white by 10.29s","Quill on table at left edge","Radio appears to be turning on"],
+ "causal_relations": [{"cause": "something activates the radio (unseen)","effect": "radio glows and lights up","confidence": 0.6}],
+ "predictions": ["Radio sound/transmission starts; figure reacts"],
+ "confusion": ["What turned the radio on; no figure visible"],
+ "story_so_far": "A scholar's room with a table and quill has an old radio that begins to glow brighter. It seems to switch on by itself or from off-screen."}

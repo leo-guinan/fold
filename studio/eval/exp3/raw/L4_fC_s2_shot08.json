@@ -1,0 +1,6 @@
+{"shot": 8,
+ "new_this_shot": ["Camera pulls back to a wide view of the whole room","Figure stands near the glowing radio; rings still above antenna","Foreground table with a cluster of golden gears/cogs and a book (new)","Bookshelf, slanted desk with board, window all visible in wide shot","Figure raises/moves arms slightly at 18.46s"],
+ "causal_relations": [{"cause": "radio broadcasting", "effect": "figure remains beside it as camera retreats", "confidence": 0.3}],
+ "predictions": ["Film ends"],
+ "confusion": ["Meaning of the gears"],
+ "story_so_far": "A red-robed figure in a study turns on a radio that broadcasts rings out the window while the room brightens. The final wide view reveals gears on a foreground table, hinting at a mechanism or machine theme."}

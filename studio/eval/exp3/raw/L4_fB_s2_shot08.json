@@ -1,0 +1,6 @@
+{"shot": 8,
+ "new_this_shot": ["Camera pulls back to wide view of the whole room", "Figure stands by glowing radio, rings above", "Foreground table holds golden gears/cogs and a book (a mechanism)", "Slanted desk with board at right", "Bookshelf at left; bright windows"],
+ "causal_relations": [{"cause": "radio signal on", "effect": "room scene is set into a mechanism/work context (gears)", "confidence": 0.2}],
+ "predictions": ["End of film"],
+ "confusion": ["Meaning of gears"],
+ "story_so_far": "A robed figure switches on a radio at dawn, signal rings rise from its antenna, and the camera pulls back to show the full room with gears on a table. Meaning is unclear."}

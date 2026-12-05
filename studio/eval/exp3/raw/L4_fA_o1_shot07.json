@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["glowing rings/ellipses appear at the top of the radio's antenna", "rings emanate from the antenna tip and expand outward/upward, then fade into dimmer tan rings near the ceiling", "new rings keep appearing repeatedly (at ~15.5, ~16.9, ~17.3 s) - a pulsing pattern", "radio still glowing below; camera pulled back to show radio, antenna and window", "no figure in frame"],
+ "causal_relations": [{"cause": "radio operating / transmitting or receiving", "effect": "glowing rings pulse out from the antenna tip (visual representation of radio waves)", "confidence": 0.7}, {"cause": "rings expanding over time", "effect": "they dim and fade as they grow larger", "confidence": 0.6}],
+ "predictions": ["waves will spread through the room or out the window", "the figure or the dot board will respond to the waves", "final shot may show the figure listening or writing, or an exterior/broader view of the signal"],
+ "confusion": ["whether the radio is transmitting or receiving", "what the message is", "where the figure went"],
+ "story_so_far": "A red-robed figure stands at a writing table in a study that brightens from candlelight to daylight. An old valve radio glows to life and, after the camera passes a board of red and green dots, its antenna pulses out glowing rings like radio waves."}

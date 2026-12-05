@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["Glowing white rings/ellipses radiate from the top of the antenna, expanding outward and upward like broadcast waves", "Rings appear to be wide golden/white discs that grow and drift", "Radio still glowing; window bright"],
+ "causal_relations": [{"cause": "radio on with antenna", "effect": "rings of signal emitted into the room", "confidence": 0.8}],
+ "predictions": ["Signal will reach out to the world or someone else"],
+ "confusion": ["What the signal contains"],
+ "story_so_far": "The radio emits expanding rings from its antenna, depicting broadcast. The figure turned the radio on at dawn to send or receive something."}

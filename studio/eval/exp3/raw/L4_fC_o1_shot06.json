@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera tilts/rises upward from the glowing radio box toward its tall antenna and the window", "Radio dial still glowing; three glass tubes on top; a short post with a square cap on the left of the box", "The figure's red cap is visible at bottom-left early, then out of frame", "The tall thin antenna extends up nearly to the top of the frame, with a small knob at its tip", "Window is very bright (strong daylight outside)"],
+ "causal_relations": [{"cause": "camera following the antenna upward", "effect": "emphasises the antenna as reaching outward/upward (interpretation: receiving or sending a signal)", "confidence": 0.5}],
+ "predictions": ["A signal will be shown going out of or coming into the antenna", "The view may go outside through the window", "The board of lights will respond"],
+ "confusion": ["Why the camera is moving up the antenna - is something arriving from outside?", "Whether the radio is transmitting or receiving"],
+ "story_so_far": "A red-robed figure in a sunlit study switched on an old radio-like box that now glows, and the camera revealed a slanted desk and a wall board of red and green dots. Now the camera rises along the radio's tall antenna toward the bright window, suggesting a signal going out or coming in."}

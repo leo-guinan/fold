@@ -131,18 +131,24 @@ CONDITIONS = [
     {'name': 'FL-preview', 'source': 'first-light/lowpoly-preview'}, {'name': 'OR-lowpoly', 'source': 'the-ornithopter/lowpoly-draft'},
     {'name': 'OR-preview', 'source': 'the-ornithopter/lowpoly-preview'},
     {'name': 'FL-dc', 'source': 'first-light-dc/lowpoly-draft'},
+    # Experiment 3
+    {'name': 'FL-cA', 'source': 'first-light-ca/lowpoly-draft'}, {'name': 'FL-cC', 'source': 'first-light-cc/lowpoly-draft'},
+    {'name': 'OR-glimpse', 'source': 'the-ornithopter/lowpoly-glimpse'}, {'name': 'OR-tb-glimpse', 'source': 'the-ornithopter-tb/lowpoly-glimpse'},
+    {'name': 'OR-tk-glimpse', 'source': 'the-ornithopter-tk/lowpoly-glimpse'},
     {'name': 'FL-ctl-dark', 'source': 'first-light/lowpoly-draft', 'control': 'dark'}, {'name': 'FL-ctl-shuffle', 'source': 'first-light/lowpoly-draft', 'control': 'shuffle'},
     {'name': 'FL-ctl-missing', 'source': 'first-light/lowpoly-draft', 'control': 'missing'}, {'name': 'FL-ctl-repeat', 'source': 'first-light/lowpoly-draft', 'control': 'repeat'},
     {'name': 'FL-ctl-desync', 'source': 'first-light/lowpoly-draft', 'shift': 0.30, 'control_audio': 'desync+300ms'},
 ]
 
 if __name__ == '__main__':
-    t0 = time.time(); res = []
+    import sys
+    t0 = time.time(); res = []; only = sys.argv[1:]
     for c in CONDITIONS:
+        if only and c['name'] not in only and not c['name'].startswith('FL-lowpoly'): continue
         if c['name'].startswith('FL-ctl'): c['reference_lag_ms'] = CONDITIONS[0].get('_lag')
         res.append(evaluate(c))
     out = {'observer': 'fold-eval/technical@0.1', 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'conditions': res, 'persistence': persistence(), 'seconds': round(time.time() - t0, 2)}
-    os.makedirs(os.path.join(HERE, 'runs'), exist_ok=True); json.dump(out, open(os.path.join(HERE, 'runs', 'technical.json'), 'w'), indent=1)
+    os.makedirs(os.path.join(HERE, 'runs'), exist_ok=True); json.dump(out, open(os.path.join(HERE, 'runs', 'technical' + ('-' + '-'.join(only) if only else '') + '.json'), 'w'), indent=1)
     for r in res:
         print(f"{r['condition']:16s} " + ' '.join('✓' if c['pass'] else '✗' for c in r['checks']) + f"  flagged {r['flagged_intervals'][:2]}")
     for c in out['persistence']: print('persistence', '✓' if c['pass'] else '✗', c['check'])

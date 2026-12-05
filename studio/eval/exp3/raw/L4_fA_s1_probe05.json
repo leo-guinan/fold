@@ -1,0 +1,6 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Radio dial, knob and tubes lit up", "explanations": [{"cause": "the radio was switched on / received a signal", "confidence": 0.6}, {"cause": "sunlight brightening in the room", "confidence": 0.2}, {"cause": "the figure turned it on (not seen)", "confidence": 0.2}]},
+{"change": "Candle flame went out or dimmed", "explanations": [{"cause": "the figure's arm moving near it / air movement", "confidence": 0.3}, {"cause": "daylight made the flame unneeded or less visible", "confidence": 0.4}, {"cause": "candle burned down", "confidence": 0.2}]},
+{"change": "Glowing rings rose from the antenna", "explanations": [{"cause": "the radio transmitting/broadcasting a signal", "confidence": 0.65}, {"cause": "a stylised effect for the radio being on", "confidence": 0.3}]},
+{"change": "Room brightened and sun patch moved", "explanations": [{"cause": "sunrise / time passing", "confidence": 0.7}]}
+]}

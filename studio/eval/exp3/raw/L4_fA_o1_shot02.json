@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["closer view of the table: several loose sheets of paper, a quill standing in an inkwell, a lit candle", "the red-robed figure is at right edge, mostly out of frame", "at ~4.4-4.8 s a red-sleeved arm extends over the papers toward the table", "by 5.29 s the arm is withdrawn again", "candle flame looks bright white early, then smaller/orange from ~4.8 s (possibly dimming or a different light balance)", "papers appear the same before and after the reach; no visible writing", "overall lighting warmer than in shot 1", "a small yellowish faceted object (a lamp or fruit?) on the right shelf"],
+ "causal_relations": [{"cause": "figure reaches arm over the table", "effect": "possibly moves or touches papers (no clear change visible)", "confidence": 0.3}, {"cause": "unclear (arm movement creating draught? time passing?)", "effect": "candle flame becomes smaller/orange", "confidence": 0.2}],
+ "predictions": ["figure picks up the quill and writes", "candle may go out", "close-up on the papers or the figure's face"],
+ "confusion": ["what the arm did over the papers", "why the candle flame changed appearance"],
+ "story_so_far": "A red-robed figure stands at a small candlelit writing table in an attic-like room as daylight grows. In a closer shot the figure reaches across the papers and withdraws; the candle flame seems to shrink."}

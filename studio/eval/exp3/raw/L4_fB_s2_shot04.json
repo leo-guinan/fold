@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Figure raises arm toward the radio and appears to turn its dial", "Radio lights up: panel glows pink/white, dial becomes bright, tubes on top glow with sparkles by 10.3s", "Radio has a long antenna and a small brass antenna", "Room warms/brightens as the radio glows"],
+ "causal_relations": [{"cause": "figure reaches to the radio dial", "effect": "radio switches on and glows", "confidence": 0.85}],
+ "predictions": ["Sound/voice or something will emerge from the radio; figure will react"],
+ "confusion": ["What the radio broadcasts"],
+ "story_so_far": "A robed figure turns on an old radio, which glows brightly. Something is presumably being received."}

@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Dim 3D-rendered attic-like room with wooden plank floor, two windows, slanted ceiling edges", "Figure in long red robe and red cap stands at a small wooden table with papers and a lit candle", "Red rug on floor", "Old radio-like box with antenna-like prongs on a shelf behind the table", "Small desk/dresser and a box at the right", "Over about 2.75s the room brightens: windows turn from dim to bright white, light warms the walls (dawn/daylight impression)", "Camera appears to drift/move slightly closer or shift angle", "Figure seems to be writing or standing at the table"],
+ "causal_relations": [{"cause": "light increasing through windows", "effect": "room brightens", "confidence": 0.7}],
+ "predictions": ["The figure will write or interact with the radio", "Something will come from the radio or window"],
+ "confusion": ["Who the figure is", "Purpose of the radio-like object"],
+ "story_so_far": "A robed figure stands at a candlelit table in a dim room as morning light grows. A radio-like object sits behind."}

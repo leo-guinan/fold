@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Brighter daylight room with bookshelf full of books","Figure is a simple low-poly red robe with red cap, seen from behind/side, standing still","Camera moves/pans right revealing the radio with antenna and glass items on top","Candle on table seems out/white again; quill in inkwell"],
+ "causal_relations": [{"cause": "camera pan", "effect": "radio revealed on the right", "confidence": 0.8}],
+ "predictions": ["Figure turns to the radio","Radio will play or be used"],
+ "confusion": ["Figure faces away; unclear what they look at"],
+ "story_so_far": "A red-robed figure stands in a now-bright study with books, a writing table and a radio. The camera pans toward the radio."}

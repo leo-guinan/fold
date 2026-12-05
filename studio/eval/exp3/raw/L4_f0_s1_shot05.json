@@ -1,0 +1,8 @@
+{"shot": 5,
+ "new_this_shot": ["Camera tilts up from the radio along its tall antenna wire to a glowing ring at the top",
+ "The ring/halo at the tip of the antenna appears, grows into a larger wide ellipse/ribbon of light sweeping toward the ceiling and past the window, like a signal wave radiating outward",
+ "Camera rolls/tilts as it follows, window skews"],
+ "causal_relations": [{"cause": "radio operating (interpretation)", "effect": "antenna emits expanding ring of light/signal", "confidence": 0.65}],
+ "predictions": ["Signal travels out of the room or reaches something/someone", "Cut to outside or to a receiver"],
+ "confusion": ["What the ring signifies and where it goes"],
+ "story_so_far": "A study room brightens to morning with a glowing radio, a changing dot board and a red-clad figure watching. Now the camera follows the antenna up where rings of light expand outward, as if the radio is broadcasting a signal. The destination is unknown."}

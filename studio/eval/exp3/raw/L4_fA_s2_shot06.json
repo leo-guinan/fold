@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera tilts/moves toward the top of the radio: antenna, three glass tubes, small knob","Bright window beside it; radio dial still glowing","Camera drifts down-right, moving closer to the radio top","No figure visible"],
+ "causal_relations": [{"cause": "camera approach","effect": "radio fills frame, emphasized","confidence": 0.5}],
+ "predictions": ["Cut to the figure listening or writing the signal"],
+ "confusion": ["Where the scholar went"],
+ "story_so_far": "The radio keeps glowing while the camera slowly examines its antenna and tubes beside a bright window. The scholar is absent from view."}

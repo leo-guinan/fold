@@ -1,0 +1,11 @@
+{"shot": 1,
+ "new_this_shot": ["Single wide static view of a wooden-floored room with a plank floor, a bookshelf on the left, two windows on the back wall, a dark door on the right",
+ "Figure in a red robe/dress stands at a small writing desk at left-center with a lit candle (apparent), on a dark red rug",
+ "A wooden table on the right holds papers and a golden spiky object (possibly a sleeping animal or a golden sculpture)",
+ "A small box-like object (maybe a radio or lantern, reddish) on a stand at back center",
+ "Over the 5 seconds the lighting brightens from dark bluish night to warm orange daylight; the windows go from dim to bright white",
+ "The red figure appears to stay in place; the golden object on the table becomes more visible as light rises"],
+ "causal_relations": [{"cause": "light entering through windows / time passing toward dawn", "effect": "room brightens and warms", "confidence": 0.8}],
+ "predictions": ["The red figure will move or turn, perhaps writing or interacting with the golden object", "Camera may cut closer to the figure or desk"],
+ "confusion": ["What the golden spiky object is", "What the red figure is doing at the desk", "Who or what the boxy device is"],
+ "story_so_far": "A quiet study room goes from night to morning light while a red-clad figure stands at a desk with a candle. A golden object rests on a table nearby. Nothing else has happened yet."}

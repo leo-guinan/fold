@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera tilts up from the glowing radio toward its antenna and a bright window","Figure's red cap visible at bottom-left, lowering out of frame","Radio dial glowing bright; tubes on top visible","Window overexposed white"],
+ "causal_relations": [{"cause": "radio powered", "effect": "antenna/tubes emphasised as camera tilts up (signal reaching out the window, interpretation)", "confidence": 0.3}],
+ "predictions": ["Cut to outside or to something the signal reaches"],
+ "confusion": ["Why the camera looks up at the antenna"],
+ "story_so_far": "The figure turned on a radio and the camera now tilts up its antenna toward a bright window. It may suggest a signal leaving the room."}

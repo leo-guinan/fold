@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Wider view: figure in red robe and red cap with round head stands still beside the table","Large bookshelf full of books on left wall","Bright window; sunlight patch moves across the floor","Table has papers and an ink bottle; candle not visible","Camera slowly orbits/pushes"],
+ "causal_relations": [{"cause": "sun moving / time passing", "effect": "light patch shifts on floor", "confidence": 0.5}],
+ "predictions": ["Figure will start writing or pick a book"],
+ "confusion": ["Figure is static; what is it doing"],
+ "story_so_far": "A red-robed figure in a book-filled study stands by a table of papers. Daylight shifts through the window as time seems to pass."}

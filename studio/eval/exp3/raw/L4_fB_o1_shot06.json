@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Shot of the top of the glowing device and the tall golden antenna rod, with the window behind", "Camera moves/tilts up and in, framing the device's top: three glass tubes, a small golden post/cup at left, and the tall thin rod rising to a small knob at the top", "The figure's red cap/head is just visible at bottom-left early in the shot, then leaves frame", "The dial still glows white; tubes appear faintly lit", "No visible new event besides the camera move (interpretation: emphasis on the antenna, suggesting reception or transmission)"],
+ "causal_relations": [{"cause": "device being on", "effect": "dial keeps glowing and tubes stay lit", "confidence": 0.6}],
+ "predictions": ["Something will come through the antenna (signal shown as visual effect, e.g. sparks or waves at the rod tip)", "The red/green board may update", "The figure will write a received message"],
+ "confusion": ["Why the camera lingers on the antenna", "Whether the device is receiving or sending"],
+ "story_so_far": "A red-robed figure in a sunlit attic study switches on a radio-like wooden device that glows and sparks. The camera surveys the room, finding a slanted desk and a red/green dot board, then rises along the device's tall antenna toward the window."}

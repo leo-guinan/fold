@@ -1,0 +1,10 @@
+{"shot": 2,
+ "new_this_shot": ["Camera pushes in toward the boxy device, which is a vintage radio on a wooden stand with antenna, knobs, a dial, a rectangular panel and small glass tubes on top",
+ "The radio's panel and dial glow: a red indicator at the start, then a pink/bright panel and white round dial by the end",
+ "Light from a window at right is strong; the radio looks brighter/paler as the camera approaches",
+ "A candle/small object at left edge early in the shot leaves frame"],
+ "causal_relations": [{"cause": "camera push-in", "effect": "radio fills more of frame (emphasis)", "confidence": 0.9},
+ {"cause": "radio warming up / being turned on (interpretation)", "effect": "panel and dial glow brighter", "confidence": 0.5}],
+ "predictions": ["Radio will play or transmit something; maybe the red figure reacts", "Cut to the figure or the golden object"],
+ "confusion": ["Whether the radio is actually on or just lit by daylight", "Its relation to the red figure"],
+ "story_so_far": "A study room brightens from night to morning with a red-clad figure at a desk. The camera then pushes in on a vintage radio whose panel and dial glow brighter. The radio seems to be the point of focus."}

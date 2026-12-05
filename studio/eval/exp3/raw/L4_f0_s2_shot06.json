@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera pulls back to a wide view of the whole room: red-robed figure at desk with arm extended toward papers/writing, radio glowing on shelf with rings above, bookshelf, red rug", "The golden object on the low table looks like a sleeping/curled creature or gear-like spiky shape (interpretation: a cat or a cog)", "Camera moves around/back showing the room more fully, ending wide"],
+ "causal_relations": [{"cause": "radio signal rings", "effect": "none visible yet on the figure", "confidence": 0.2}],
+ "predictions": ["Figure may respond to what the radio says, or film ends on the wide room"],
+ "confusion": ["What the figure is writing; what the golden object is; what the red/green lights mean"],
+ "story_so_far": "Night turns to morning in a book-filled room where a red-robed figure writes at a desk. A vintage radio switches on and sends out ring-shaped signals, while a board of red and green lights is briefly shown. The film ends on a wide view of the room."}

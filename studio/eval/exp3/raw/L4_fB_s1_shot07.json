@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["Glowing rings/ellipses emanate from the antenna top and expand outward (broadcast waves, interpretation)","Rings grow larger and become tan/translucent as they spread across the room","Radio remains glowing"],
+ "causal_relations": [{"cause": "radio on / antenna", "effect": "rings of signal radiate outward", "confidence": 0.7}],
+ "predictions": ["Waves reach outside or something in the room reacts"],
+ "confusion": ["What the signal carries"],
+ "story_so_far": "The radio, switched on by the figure, sends expanding rings from its antenna into the room. It looks like a broadcast."}

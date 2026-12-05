@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["Close view of table: candle, quill in inkwell, loose papers","Red-sleeved arm of the figure extends over the table toward the papers at ~4.4s","Candle flame appears to go out / dim by 4.8s (interpretation)","Light warm and bright from the window"],
+ "causal_relations": [{"cause": "figure reaches over table", "effect": "candle flame goes out or papers moved", "confidence": 0.3}],
+ "predictions": ["Figure will pick up the quill or papers and write"],
+ "confusion": ["Why the candle flame disappears"],
+ "story_so_far": "A red-robed figure stands at a table with papers, candle and quill in a wooden room. The figure reaches out an arm toward the papers as the candle dims."}

@@ -1,0 +1,6 @@
+{"shot": 8,
+ "new_this_shot": ["Wide pull-back of the whole room: figure small at the table, radio glowing, bookshelf, windows","Rings still floating near ceiling","Gears on a table in the right foreground","Figure raises an arm slightly in early frames"],
+ "causal_relations": [{"cause": "camera pulls back", "effect": "room and figure shown as small, isolated", "confidence": 0.4}],
+ "predictions": ["Film ends on the establishing wide view"],
+ "confusion": ["What the gears are for","What the signal means"],
+ "story_so_far": "A red-robed figure works in a book-filled study with a candle, papers and a radio. The radio lights up and sends rings from its antenna while the camera pulls back to show the whole room."}

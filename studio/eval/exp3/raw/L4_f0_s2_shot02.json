@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["The small item on the shelf is a vintage radio set with antenna, dial/knobs, a speaker/panel and small glass tubes on top", "Camera pushes in slowly toward the radio", "Radio panel starts dark red and becomes glowing pink/bright (appears to switch on) as the camera approaches; dial lights up white"],
+ "causal_relations": [{"cause": "radio powering on", "effect": "panel and dial glow", "confidence": 0.6}],
+ "predictions": ["Radio will play something; figure may react"],
+ "confusion": ["Is the radio the subject of the film, and what does it broadcast"],
+ "story_so_far": "Morning comes to a book-filled room where a red-robed figure sits at a desk. The camera moves in on a vintage radio that lights up."}

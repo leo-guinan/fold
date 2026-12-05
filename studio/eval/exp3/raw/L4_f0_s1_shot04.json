@@ -1,0 +1,8 @@
+{"shot": 4,
+ "new_this_shot": ["Radio again, seen from lower left, glowing pinkish with white dial, window at right",
+ "A red rounded shape (top of the red figure's head/hood, or a red hat) in the foreground lower left, apparently the figure seen from behind facing the radio",
+ "Scene mostly static; slight camera drift"],
+ "causal_relations": [{"cause": "figure faces/attends radio (interpretation)", "effect": "radio is the focus of the scene", "confidence": 0.5}],
+ "predictions": ["Radio will produce sound/message that the figure responds to", "Figure turns or moves"],
+ "confusion": ["Whether the red shape is the figure's head", "Relation of the dot board to the radio"],
+ "story_so_far": "A study room brightens to morning; a glowing vintage radio is the focus, and a board of red/green dots changes nearby. Now the red figure is seen in foreground apparently watching the radio. The meaning of the signals remains unclear."}

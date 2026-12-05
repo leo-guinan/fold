@@ -1,0 +1,7 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Candle flame went out", "explanations": [{"cause": "Figure snuffed it with the reaching arm", "confidence": 0.5}, {"cause": "Daylight made it unnecessary (symbolic or narrative choice)", "confidence": 0.3}, {"cause": "Candle burned out/animation timing", "confidence": 0.2}]},
+{"change": "Room brightened from dim to bright", "explanations": [{"cause": "Sunrise/dawn light through windows", "confidence": 0.8}, {"cause": "Lighting animation as a time-passing device", "confidence": 0.3}]},
+{"change": "Radio lit up and its tubes sparkled", "explanations": [{"cause": "Figure turned its dial/switch on", "confidence": 0.85}]},
+{"change": "Rings expanded from the antenna", "explanations": [{"cause": "Radio on, broadcasting or receiving a signal", "confidence": 0.7}, {"cause": "Visual metaphor for the message spreading", "confidence": 0.3}]},
+{"change": "Red/green dot pattern on the board shifted", "explanations": [{"cause": "Radio signal being displayed or decoded", "confidence": 0.35}, {"cause": "Animation of a counter or ledger updating", "confidence": 0.3}]}
+]}

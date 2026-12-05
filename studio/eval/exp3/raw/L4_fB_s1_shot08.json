@@ -1,0 +1,6 @@
+{"shot": 8,
+ "new_this_shot": ["Camera pulls back to a wide view of the whole room","Figure stands near the glowing radio, turning slightly, arm moves","Gears (brass cogs) on a table in foreground right","Rings still hover near ceiling","Bookshelf, slanted desk with board, rug all visible"],
+ "causal_relations": [],
+ "predictions": ["Film ends on this wide view"],
+ "confusion": ["Meaning of the gears; what the figure received"],
+ "story_so_far": "The red-robed figure turned on the radio, which broadcasts rings of signal, and the camera pulls back to show the whole study with gears in the foreground. The meaning remains unclear."}

@@ -1,0 +1,6 @@
+{"shot": 8,
+ "new_this_shot": ["Wide shot: the red-robed scholar stands near the table, facing the room, with the glowing radio on its box behind","Camera pulls back and rises; bookshelf, windows, rings of light near the ceiling","Gears/cogs on a table in foreground right (new object)","Scholar shrinks in frame, small in a big room"],
+ "causal_relations": [{"cause": "camera pulling back","effect": "scholar appears small, isolated with radio","confidence": 0.5}],
+ "predictions": ["End of film / fade"],
+ "confusion": ["Purpose of the gears","Whether scholar is receiving the signal"],
+ "story_so_far": "A scholar in a book-filled room works at a table while time passes and an old radio lights up and radiates rings of signal. The final wide shot shows the scholar small in the room with the glowing radio and some gears."}

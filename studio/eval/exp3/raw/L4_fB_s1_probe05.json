@@ -1,0 +1,7 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Radio lit up and glowed with sparkles", "explanations": [{"cause": "figure reached out and touched/switched it on", "confidence": 0.85}, {"cause": "it received an incoming signal", "confidence": 0.3}]},
+{"change": "Candle flame appeared", "explanations": [{"cause": "figure's arm reached over and lit it", "confidence": 0.45}, {"cause": "flame simply became visible as lighting changed", "confidence": 0.3}]},
+{"change": "Room brightened and warmed", "explanations": [{"cause": "sunrise / morning light through windows", "confidence": 0.6}, {"cause": "scene lighting changed (film device)", "confidence": 0.3}]},
+{"change": "Red and green dots on the board changed", "explanations": [{"cause": "radio signal updating a tally", "confidence": 0.35}, {"cause": "unknown or independent display animation", "confidence": 0.3}]},
+{"change": "Rings expanded from the antenna", "explanations": [{"cause": "radio transmitting/broadcasting", "confidence": 0.7}]}
+]}

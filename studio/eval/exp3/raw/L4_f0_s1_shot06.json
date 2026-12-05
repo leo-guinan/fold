@@ -1,0 +1,9 @@
+{"shot": 6,
+ "new_this_shot": ["Camera pulls back to reveal the whole room again: red-robed figure with a red cap-like head standing at a desk with papers, arm extended toward the desk",
+ "The golden spiky object on the right table is a gear/cog-like or spiny coiled thing (maybe a sleeping creature), now clearer; a wooden stump/barrel beside it",
+ "The radio glows on its stand behind the desk; ring of light remains at the top of the antenna and near ceiling",
+ "Room is fully daylit, warm; bookshelf at left, door at right"],
+ "causal_relations": [{"cause": "camera pulling back", "effect": "reveals figure, radio, and golden object in one frame (links the elements)", "confidence": 0.7}],
+ "predictions": ["Figure continues working at the desk; ends"],
+ "confusion": ["Nature of the golden object", "What the figure writes or does in response to the radio"],
+ "story_so_far": "A study room brightens from night to day while a red-robed figure works at a desk beside a glowing radio. The radio emits expanding rings of light from its antenna, and a board of dots changes. The final wide shot shows the figure, radio and a golden object all in the lit room."}

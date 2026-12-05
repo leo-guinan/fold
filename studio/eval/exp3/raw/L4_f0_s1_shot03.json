@@ -1,0 +1,9 @@
+{"shot": 3,
+ "new_this_shot": ["Close view of a low desk/table edge with a flat pale sheet (paper or slab) and a dark strip/ruler on it",
+ "Beside it, a brown wooden board standing upright with rows of small dots: red dots in rows and green dots in rows, like a pegboard or indicator panel",
+ "The dots shift between frames: red and green positions change, suggesting counting, tallying or blinking lights",
+ "Static camera, slight drift; no figure visible"],
+ "causal_relations": [{"cause": "unknown signal/process (interpretation: related to radio)", "effect": "dot pattern on the board changes", "confidence": 0.35}],
+ "predictions": ["Board shows a count or message; cut back to figure or radio"],
+ "confusion": ["What the dots represent", "Where this board is in the room", "Whether the sheet is a paper receiving output"],
+ "story_so_far": "A study room brightens to morning, the camera finds a glowing vintage radio, then a board of red and green dots that change pattern next to a paper-topped desk. It seems like a signal or tally is being displayed. The red figure is not shown now."}

@@ -1,0 +1,6 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Candle flame went from bright white to small orange/dim", "explanations": [{"cause": "Figure snuffed or touched the candle", "confidence": 0.4}, {"cause": "Rising daylight made the flame look weaker", "confidence": 0.4}, {"cause": "Candle burning down", "confidence": 0.15}]},
+{"change": "Radio panel and dial lit up bright", "explanations": [{"cause": "Figure turned the dial / switched the radio on", "confidence": 0.85}]},
+{"change": "Rings radiated from the radio antenna", "explanations": [{"cause": "Radio was on and broadcasting/receiving a signal", "confidence": 0.7}, {"cause": "Stylised visual effect representing sound", "confidence": 0.3}]},
+{"change": "Room brightened, windows turned white", "explanations": [{"cause": "Sunrise / morning", "confidence": 0.7}, {"cause": "Lighting change by the film's design", "confidence": 0.3}]}
+]}

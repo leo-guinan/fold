@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Camera orbits around the red-robed figure (peg-like body, round head, red cap) seen from behind/side","Large bookshelf full of books on the left wall","Radio with dial and antennas on a dark stand at right","Table with papers and inkwell/quill; window with sunlight casting patches on floor","Figure stands still facing the table, not writing"],
+ "causal_relations": [{"cause": "camera orbit", "effect": "reveals bookshelf and radio positions around figure", "confidence": 0.7}],
+ "predictions": ["Figure turns to radio or books"],
+ "confusion": ["Why the figure just stands"],
+ "story_so_far": "A red-robed figure stands in a study with bookshelf, table of papers and a radio in morning light. The camera circles it while it stays still."}

@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["camera tilts/pushes up along the radio toward its top: the three glass tubes and the tall antenna rod beside the window", "radio still glowing (pink grille, bright dial)", "a small lamp/bulb-like fixture on a post at the radio's left top corner", "the antenna rod reaches up toward the ceiling; camera follows it upward", "bright window next to the antenna; room very bright", "no figure in frame"],
+ "causal_relations": [{"cause": "camera following the antenna upward (directorial)", "effect": "suggests the signal comes from outside/above", "confidence": 0.4}],
+ "predictions": ["camera continues up the antenna to the roof or sky / exterior", "a view outside the window or of a broadcast source", "return to the figure reacting"],
+ "confusion": ["where the radio's signal is coming from", "whether the figure is still in the room", "how the dot board connects"],
+ "story_so_far": "A red-robed figure stands at a writing table in a study that brightens from candlelight to daylight. An old valve radio glows to life, the camera passes a wall board of red and green dots, then rises along the radio's tall antenna toward the window."}

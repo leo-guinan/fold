@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["The figure has turned to face the radio-like box", "The figure raises an arm and extends it toward the box (8.46 s onward), holding it out", "The box's red front panel and round dial grow brighter/glow over the shot", "By 10.29 s the round dial is glowing white and the top elements (tubes/glass) appear lit", "A tall thin rod/antenna rises from the box toward the ceiling; a second shorter rod with a knob on top", "Overall scene brightens and warms toward the end"],
+ "causal_relations": [{"cause": "figure reaches out to/touches the box", "effect": "box lights up / switches on (dial glows)", "confidence": 0.7}],
+ "predictions": ["The radio will produce something - a signal, voice, or message (no sound, so maybe visual)", "The figure will react to what the radio transmits, perhaps by writing it down with the quill", "Something may appear or change in the room because of the radio"],
+ "confusion": ["Whether the figure touched a knob or just gestured", "What the box actually is (radio, receiver, machine)", "What the glowing means"],
+ "story_so_far": "A red-robed figure in a sunlit study with books, a writing table and candle hesitated over its papers, then turned to an old wooden radio-like box. Reaching out to it, the figure seems to switch it on, and its dial and tubes begin to glow."}

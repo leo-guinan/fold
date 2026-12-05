@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Glowing radio again, seen from behind/over the shoulder of the red-clad figure (red shoulders/hood in foreground, bottom left)", "Figure is looking toward the lit radio; mostly static shot with slight drift", "Radio stays lit, window bright"],
+ "causal_relations": [{"cause": "radio lit up", "effect": "figure faces/attends to it", "confidence": 0.4}],
+ "predictions": ["Figure will react, turn a dial, or write down what radio says"],
+ "confusion": ["Whether the figure is listening or waiting"],
+ "story_so_far": "A red-robed figure in a bright, book-filled room watches a vintage radio that has lit up. A board of red and green lights was also shown."}

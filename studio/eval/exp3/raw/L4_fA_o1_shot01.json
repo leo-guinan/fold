@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["dim interior room with wooden plank floor, plain walls, sloped ceiling beam (attic-like)", "two windows; light through them brightens over the shot (or camera exposure rises)", "small wooden table with papers and a lit candle", "figure in long red robe and red cap standing at the table, back/side to camera", "a quill or stick-like object near the table edge in early frames", "dark red rug on floor", "cabinet/shelf behind table with small objects on top; desk/chest in far corner", "camera slowly moves/pushes in and rotates slightly"],
+ "causal_relations": [{"cause": "light increasing through windows (interpretation: dawn or time passing)", "effect": "room gradually becomes brighter and warmer", "confidence": 0.5}],
+ "predictions": ["figure will sit or write at the table", "closer shot of the papers or the figure's face"],
+ "confusion": ["who the red-robed figure is", "whether the brightening is time passing or a camera/exposure effect"],
+ "story_so_far": "A red-robed figure stands at a small candlelit writing table in a dim attic-like room. Light through the windows grows brighter as the camera slowly moves in."}

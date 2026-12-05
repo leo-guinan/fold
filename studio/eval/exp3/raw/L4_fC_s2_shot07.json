@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["Glowing rings/ellipses radiate outward from the antenna tip, expanding and growing larger across frames","Rings look like broadcast waves (interpretation)","Radio still glowing, figure's cap at bottom-left"],
+ "causal_relations": [{"cause": "radio on, antenna", "effect": "signal rings emitted outward", "confidence": 0.8}],
+ "predictions": ["Shot shows signal reaching elsewhere or ending"],
+ "confusion": ["Who receives it"],
+ "story_so_far": "The figure turns on a radio in a study, and rings radiate from its antenna like a broadcast. Earlier a board of red/green dots was shown."}

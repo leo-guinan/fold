@@ -1,0 +1,7 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Radio panel and dial went from dim red indicator to bright glowing pink panel and white dial", "explanations": [{"cause": "radio turning on / warming up", "confidence": 0.5}, {"cause": "increasing daylight and camera approach making it look brighter", "confidence": 0.4}]},
+{"change": "Red and green dots on the wooden board changed pattern", "explanations": [{"cause": "board displays signal or count received through the radio", "confidence": 0.4}, {"cause": "it is a blinking indicator or tally mechanism", "confidence": 0.35}]},
+{"change": "Ring of light at antenna tip grew into large expanding ribbons of light", "explanations": [{"cause": "radio transmitting/broadcasting a signal", "confidence": 0.6}, {"cause": "stylized visual of the radio's operation", "confidence": 0.3}]},
+{"change": "Room went from dark and blue to bright and warm", "explanations": [{"cause": "sun rising (dawn to morning)", "confidence": 0.8}, {"cause": "lighting change for a time-passing effect", "confidence": 0.2}]},
+{"change": "Golden spiky object became more visible on the table", "explanations": [{"cause": "increasing light", "confidence": 0.8}]}
+]}

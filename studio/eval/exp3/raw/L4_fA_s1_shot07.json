@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["Glowing rings/halos appear above the antenna, expanding and rising","Rings look like signal waves emitted from antenna (interpretation)","Radio still lit, window bright"],
+ "causal_relations": [{"cause": "radio on / antenna", "effect": "rings emitted upward", "confidence": 0.6}],
+ "predictions": ["Rings travel out and reach something or someone elsewhere"],
+ "confusion": ["Where signal goes"],
+ "story_so_far": "A figure's study has a radio that lit up. The radio's antenna now sends out glowing rings, seemingly broadcasting a signal."}

@@ -1,0 +1,22 @@
+{"probe": "cued_causes", "changes": [
+ {"change": "Candle flame went from bright white to small orange, then appeared out/near out by the daylight shots", "explanations": [
+   {"cause": "the figure put out / pinched the candle when it reached over the table", "confidence": 0.3},
+   {"cause": "candle burning down / guttering over time (time passing)", "confidence": 0.3},
+   {"cause": "draught from the figure's arm movement", "confidence": 0.15},
+   {"cause": "only appears weaker relative to the growing daylight (lighting/exposure effect, no real change)", "confidence": 0.25}]},
+ {"change": "Room went from dim to bright warm daylight; sunlight patch on floor grew", "explanations": [
+   {"cause": "night/dawn turning to morning (time passing)", "confidence": 0.65},
+   {"cause": "camera exposure / grading change only", "confidence": 0.2},
+   {"cause": "somehow caused by the radio switching on", "confidence": 0.1}]},
+ {"change": "Radio's grille, dial and tubes lit up progressively brighter", "explanations": [
+   {"cause": "radio switched on and warming up (valves heating)", "confidence": 0.6},
+   {"cause": "the figure switched it on during its reach in shot 2", "confidence": 0.2},
+   {"cause": "an incoming signal/broadcast activating it", "confidence": 0.2}]},
+ {"change": "Glowing rings appeared and pulsed outward from the antenna tip", "explanations": [
+   {"cause": "the radio transmitting or receiving; rings are a visual stand-in for radio waves", "confidence": 0.7},
+   {"cause": "the figure sending a message via the radio", "confidence": 0.15}]},
+ {"change": "Red/green dot pattern on the wall board possibly changed", "explanations": [
+   {"cause": "board updating in response to the radio signal", "confidence": 0.2},
+   {"cause": "no real change; my misreading / camera angle", "confidence": 0.4},
+   {"cause": "someone off-screen marking it", "confidence": 0.05}]}
+]}

@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Camera pans from the glowing radio to the right, past a bright window","Slanted writing desk/lectern with a pen on it","Wooden board on the wall with rows of red and green dots/pegs (tally or code-like pattern)","Rows of red and green dots change slightly between 12.33 and 12.79s"],
+ "causal_relations": [{"cause": "radio signal (interpretation)","effect": "board's red/green dots display pattern","confidence": 0.3}],
+ "predictions": ["Figure records the dot pattern at the desk"],
+ "confusion": ["Meaning of the red/green dots","Link between radio and board"],
+ "story_so_far": "The radio glows, and the camera sweeps to a desk and a wall board with rows of red and green dots that shift. Perhaps the radio's signal is being recorded or decoded."}

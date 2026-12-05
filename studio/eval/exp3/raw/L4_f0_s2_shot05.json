@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Camera tilts up from the radio along its tall antenna", "A glowing white ring/halo appears at the top of the antenna and then expands into wider rings/arcs going upward and outward (interpretation: broadcast signal waves emitted from the antenna)", "Camera rotates/tilts (window appears slanted)"],
+ "causal_relations": [{"cause": "radio on", "effect": "signal rings radiate from antenna", "confidence": 0.6}],
+ "predictions": ["Signal will travel out of the room, reaching something elsewhere"],
+ "confusion": ["Where the signal goes"],
+ "story_so_far": "A figure in red sits in a book-lined room as morning arrives and a vintage radio powers on. The radio's antenna sends out glowing rings, like a broadcast."}

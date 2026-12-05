@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["Close-up of table: papers, a quill in holder, a candle","Red-robed figure's arm extends toward the papers at ~4.4s then withdraws","Candle flame appears at 4.83s (small orange flame) - candle seems lit/ignited, or flame becomes visible","Light continues to warm"],
+ "causal_relations": [{"cause": "figure's arm reaches toward candle/table", "effect": "candle flame appears", "confidence": 0.4}],
+ "predictions": ["Figure will write with the quill","Candle light will matter"],
+ "confusion": ["Whether arm lit the candle or reached for paper"],
+ "story_so_far": "A red-robed figure at a table with papers, quill and candle reaches out and a candle flame appears. The room keeps warming."}

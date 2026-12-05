@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["Close view of table: candle, quill in inkwell, loose sheets of paper","Red-robed figure at right edge; a red arm extends over the table at 4.38-4.83s then withdraws","Candle flame appears to go out or dim (flame orange then gone by 5.29s)","Radio box with red panel behind"],
+ "causal_relations": [{"cause": "figure reaches toward table","effect": "candle flame changes/goes out","confidence": 0.4}],
+ "predictions": ["Figure writes with the quill or touches the papers"],
+ "confusion": ["Whether the candle was snuffed or just flickered","What the figure is doing with the arm"],
+ "story_so_far": "A red-robed figure at a table with candle, quill and papers reaches an arm over the desk. The candle seems to dim afterward."}

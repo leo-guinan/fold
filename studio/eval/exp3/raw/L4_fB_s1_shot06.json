@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera tilts/moves up along the radio antenna and glass tubes toward a bright window","Radio still glowing; figure's red cap visible at bottom-left early on","Three small glass tubes with glints on radio top"],
+ "causal_relations": [],
+ "predictions": ["Camera will go out the window or reveal outside/sky"],
+ "confusion": ["Why focus on antenna and window"],
+ "story_so_far": "The glowing radio stays on while the camera rises along its antenna toward the bright window. Maybe the signal goes outward."}

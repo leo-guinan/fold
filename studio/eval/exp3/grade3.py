@@ -97,7 +97,7 @@ def ingest():
     json.dump(G, open(os.path.join(HERE, 'l4.grades.json'), 'w'), indent=1); print(len(G), 'graded transcripts')
 
 
-def analyse():
+def analyse(th=0.5, out='l4.result.json'):
     G = json.load(open(os.path.join(HERE, 'l4.grades.json'))); props = list(PRE['propositions'])
     films = sorted({g['film'] for g in G}); R = {'per_film': {}, 'observers': {}}
     # average the two graders per observer
@@ -120,7 +120,7 @@ def analyse():
     for o, gs in by.items():
         if len(gs) < 2: continue
         for p in props:
-            a = [max(g['props'].get(p, {}).get(k, 0) or 0 for k in ('sal', 'free', 'cued')) >= 0.5 for g in gs[:2]]; agree.append(a[0] == a[1])
+            a = [max(g['props'].get(p, {}).get(k, 0) or 0 for k in ('sal', 'free', 'cued')) >= th for g in gs[:2]]; agree.append(a[0] == a[1])
     R['grader_agreement_accessible'] = round(sum(agree) / max(len(agree), 1), 3)
     for f in films:
         O = [v for v in obs.values() if v['film'] == f]; n = len(O)
@@ -133,19 +133,19 @@ def analyse():
         # loss decomposition over FL props: share of (observer, prop) cells by where they were lost
         cells = [(o['props'][p]) for o in O for p in FL]
         R['per_film'][f]['loss'] = {
-            'never_acquired_or_expressed': round(sum(1 for c in cells if c['acq'] < 0.5 and c['acc'] < 0.5) / len(cells), 3),
-            'acquired_not_accessible': round(sum(1 for c in cells if c['acq'] >= 0.5 and c['acc'] < 0.5) / len(cells), 3),
-            'accessible_only_when_cued': round(sum(1 for c in cells if c['acc'] >= 0.5 and max(c['sal'], c['free']) < 0.5) / len(cells), 3),
-            'accessible_not_salient': round(sum(1 for c in cells if c['acc'] >= 0.5 and c['sal'] < 0.5) / len(cells), 3),
-            'salient': round(sum(1 for c in cells if c['sal'] >= 0.5) / len(cells), 3)}
+            'never_acquired_or_expressed': round(sum(1 for c in cells if c['acq'] < th and c['acc'] < th) / len(cells), 3),
+            'acquired_not_accessible': round(sum(1 for c in cells if c['acq'] >= th and c['acc'] < th) / len(cells), 3),
+            'accessible_only_when_cued': round(sum(1 for c in cells if c['acc'] >= th and max(c['sal'], c['free']) < th) / len(cells), 3),
+            'accessible_not_salient': round(sum(1 for c in cells if c['acc'] >= th and c['sal'] < th) / len(cells), 3),
+            'salient': round(sum(1 for c in cells if c['sal'] >= th) / len(cells), 3)}
         # causal coexistence: an observer holds both the figure and a morning link to the radio
         both = []
         for o in O:
-            P = o['props']; fig = P['CX2']['acc'] >= 0.5; dawn = max(P['CX3']['acc'], P['CX4']['acc']) >= 0.5
-            both.append({'figure': fig, 'dawn': dawn, 'both': fig and dawn, 'chain': P['CX5']['acc'] >= 0.5,
-                         'dawn_salient': max(P['CX3']['sal'], P['CX4']['sal']) >= 0.5, 'figure_salient': P['CX2']['sal'] >= 0.5})
+            P = o['props']; fig = P['CX2']['acc'] >= th; dawn = max(P['CX3']['acc'], P['CX4']['acc']) >= th
+            both.append({'figure': fig, 'dawn': dawn, 'both': fig and dawn, 'chain': P['CX5']['acc'] >= th,
+                         'dawn_salient': max(P['CX3']['sal'], P['CX4']['sal']) >= th, 'figure_salient': P['CX2']['sal'] >= th})
         R['per_film'][f]['causal'] = {k: round(sum(b[k] for b in both) / n, 3) for k in both[0]}
-    json.dump(R, open(os.path.join(HERE, 'l4.result.json'), 'w'), indent=1)
+    R['threshold'] = th; json.dump(R, open(os.path.join(HERE, out), 'w'), indent=1)
     for f in films:
         F = R['per_film'][f]; print(f, 'n', F['n'], 'FL', F['FL_mean'], 'causal', F['causal'], 'false', F['false_claims_mean']); print('   loss', F['loss'])
     print('grader agreement', R['grader_agreement_accessible'])
@@ -155,4 +155,4 @@ if __name__ == '__main__':
     c = sys.argv[1]
     if c == 'jobs': jobs(sys.argv[2:])
     elif c == 'ingest': ingest()
-    elif c == 'analyse': analyse()
+    elif c == 'analyse': analyse(float(sys.argv[2]) if len(sys.argv) > 2 else 0.5, sys.argv[3] if len(sys.argv) > 3 else 'l4.result.json')

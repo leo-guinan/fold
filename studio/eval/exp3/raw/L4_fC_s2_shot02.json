@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["Closer view of table: candle, loose papers, quill in inkwell","Red-robed figure at right edge; at 4.38s a red arm extends toward the table","Candle flame goes from bright white to small orange / seems to go out or dim by 4.83s","Room still bright, low-poly stylised look"],
+ "causal_relations": [{"cause": "figure reaches toward table", "effect": "candle flame changes/extinguishes", "confidence": 0.4}],
+ "predictions": ["Figure picks up quill or papers"],
+ "confusion": ["Whether the candle was snuffed or just daylight washing it out"],
+ "story_so_far": "A red-robed figure stands at a table with candle, papers and quill in a brightening room. The figure reaches out toward the table and the candle seems to dim."}

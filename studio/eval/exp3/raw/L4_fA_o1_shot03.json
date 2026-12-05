@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["reverse/different angle: the room has a large bookshelf full of books on the left wall", "the figure in red robe and red cap stands beside the table, seen from behind/side; head is a simple round shape", "table has papers, quill/inkwell, and a candle (candle looks unlit or very small flame here)", "room is now bright and warm with daylight; a patch of sunlight on the floor grows/sharpens over the shot", "the figure appears stationary throughout the shot", "camera drifts slightly right"],
+ "causal_relations": [{"cause": "daylight coming through the window (interpretation: morning advancing)", "effect": "sunlight patch on floor becomes stronger; room warms", "confidence": 0.5}, {"cause": "daylight now sufficient", "effect": "candle no longer needed / appears out (interpretation)", "confidence": 0.3}],
+ "predictions": ["figure turns to the bookshelf or sits down to write", "time continues to pass via lighting changes"],
+ "confusion": ["whether the candle was extinguished deliberately", "what the figure is doing standing still", "who the figure is (scholar? cleric?)"],
+ "story_so_far": "A red-robed, red-capped figure stands at a small writing table in a study with a large bookshelf. Over the shots the room goes from dim candlelight to bright daylight, and the figure reached once across the papers while the candle dwindled."}

@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Close view of a wooden panel/board with rows of small red and green dots (lights or pegs) in groups, next to the edge of a desk with a paper/sheet and dark strip", "Some dots appear to shift between red and green across frames (interpretation: status indicators changing)", "Camera slightly drifting"],
+ "causal_relations": [],
+ "predictions": ["Indicators will keep changing; link to radio or the figure's writing"],
+ "confusion": ["What the lights/board represent and where it is relative to the room"],
+ "story_so_far": "Morning in a book-filled room with a red-robed figure at a desk and a radio that switched on. A board of red and green lights is now shown, perhaps a status display."}

@@ -1,0 +1,6 @@
+{"probe": "cued_causes", "changes": [
+{"change": "Radio panel and dial went from dark red to glowing pink/white", "explanations": [{"cause": "The radio was switched on (by the figure or automatically)", "confidence": 0.5}, {"cause": "Morning sunlight from the window lighting it", "confidence": 0.3}, {"cause": "Scripted glow to signal it is broadcasting", "confidence": 0.3}]},
+{"change": "Glowing rings expanded from the radio antenna", "explanations": [{"cause": "The radio transmitting a broadcast signal", "confidence": 0.6}, {"cause": "Visual effect meant to show sound or magic", "confidence": 0.3}]},
+{"change": "Red and green dots on the wooden board shifted between red and green", "explanations": [{"cause": "The board is a status display responding to the radio or signal", "confidence": 0.3}, {"cause": "Just animated blinking with no cause shown", "confidence": 0.3}]},
+{"change": "Room light changed from dark blue to warm bright", "explanations": [{"cause": "Dawn, passage of time", "confidence": 0.6}, {"cause": "Lighting set to brighten as the radio starts", "confidence": 0.2}]}
+]}

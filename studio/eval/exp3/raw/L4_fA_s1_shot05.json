@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Camera pans from glowing radio to the right","Slanted writing desk/lectern with a pen on it","Wooden board on the wall with rows of red and green dots/pegs, like a tally or chart","Dot pattern appears to be a few rows: red/green mix"],
+ "causal_relations": [{"cause": "radio on", "effect": "camera attention moves to desk and board (editorial)", "confidence": 0.3}],
+ "predictions": ["Board will change as radio signal arrives; figure will update it"],
+ "confusion": ["What the red/green dots represent"],
+ "story_so_far": "A red-robed figure's study has a radio that has switched on. The camera turns to a desk and a board of red and green dots, perhaps a record of something."}

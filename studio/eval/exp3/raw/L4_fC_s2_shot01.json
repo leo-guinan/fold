@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Dim attic-like room with wooden plank floor, two windows on left/back wall","Figure in a red robe and red cap stands beside a small wooden table with papers and a lit candle/quill","Old radio-like box on a shelf/cabinet behind the table","Dark red rug on floor","Small desk and box in right background","Over ~2.75s the room brightens: windows get whiter, wall goes from dark blue-gray to warm beige (interpretation: dawn or lights rising)","Camera seems to drift slightly/pull; figure appears nearly still"],
+ "causal_relations": [{"cause": "light rising through windows", "effect": "room brightens", "confidence": 0.5}],
+ "predictions": ["Figure starts writing or interacts with the radio","Day-time scene continues"],
+ "confusion": ["Who is the figure","Purpose of the radio"],
+ "story_so_far": "A red-robed figure stands at a writing table in a dim wooden room with a radio-like box. The room gradually brightens."}

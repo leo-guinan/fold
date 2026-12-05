@@ -1,0 +1,6 @@
+{"shot": 7,
+ "new_this_shot": ["Radio with antenna; glowing rings/ellipses of light appear above the antenna and expand/rise upward","Rings look like radiating signal waves emitted from the antenna","Window remains bright; camera pulls back"],
+ "causal_relations": [{"cause": "radio antenna transmitting (interpretation)","effect": "glowing rings radiate upward","confidence": 0.6}],
+ "predictions": ["Signal travels out; final shot shows result or scholar"],
+ "confusion": ["What is being transmitted and to whom"],
+ "story_so_far": "The glowing radio sends visible rings of light up from its antenna. It seems the device broadcasts or receives a signal in the scholar's room."}

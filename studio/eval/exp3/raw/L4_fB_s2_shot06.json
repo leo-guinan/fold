@@ -1,0 +1,6 @@
+{"shot": 6,
+ "new_this_shot": ["Camera tilts/moves upward along the radio's antenna toward the bright window", "Radio's top shows small glass tubes and brass knob, antenna rises tall", "Window is very bright white", "Figure's red cap just visible at bottom left initially"],
+ "causal_relations": [{"cause": "radio antenna", "effect": "signal reaching outward through the window (symbolic, interpretation)", "confidence": 0.3}],
+ "predictions": ["Camera will go outside through the window"],
+ "confusion": ["Why the camera follows the antenna"],
+ "story_so_far": "After tuning the radio, the camera rises along its antenna toward the bright window. This may suggest the signal travels outward."}

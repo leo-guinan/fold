@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["A wooden-floored room with bookshelf at left, two windows on back wall, dark door at right, a desk at left with a small red-clad figure seated at it, a red rug, a low table at right with a golden fluffy object (maybe a sleeping animal or hay-like item) and papers, a small framed/red item on a shelf in back", "Room starts dark and bluish (night) and gradually brightens to warm orange daylight over ~5 s; windows turn bright white", "Candle-like light on the desk at start", "Camera appears static"],
+ "causal_relations": [{"cause": "time passing (dawn / light turning on)", "effect": "room brightens and warms", "confidence": 0.6}],
+ "predictions": ["Figure at desk will move or write", "Something will happen with the golden object on the table"],
+ "confusion": ["Who the red figure is and what they are doing", "What the golden object is"],
+ "story_so_far": "A figure in red sits at a desk in a book-filled room as night turns to morning. Nothing else has happened yet."}

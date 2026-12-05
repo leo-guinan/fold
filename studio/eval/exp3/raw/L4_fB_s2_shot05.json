@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Radio glowing, figure's arm still extended to it", "Camera pans away from radio past the window to a slanted writing desk/lectern with a pen/paper", "Beside the desk, a wooden board with rows of red and green dots (like pegs/lights/tally marks), pattern changes slightly between frames"],
+ "causal_relations": [{"cause": "radio on", "effect": "board of red/green dots displays a pattern (possible received data)", "confidence": 0.4}],
+ "predictions": ["Someone will record the pattern on the desk"],
+ "confusion": ["Meaning of red/green dots, perhaps signals or marks"],
+ "story_so_far": "The figure tunes the radio, then the camera moves to a desk and a board showing rows of red and green dots. The dots may be signals from the radio, interpretation."}

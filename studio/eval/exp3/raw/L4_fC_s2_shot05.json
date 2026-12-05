@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Radio glowing white/pink, figure's hand still at dial","Camera pans away right past window to a slanted writing desk/lectern with a pen","Behind the desk, a wooden board with rows of red and green dots/pegs (about 4 rows, mixed red/green) - looks like a tally or status board","Dot pattern appears identical across last two frames"],
+ "causal_relations": [{"cause": "radio switched on", "effect": "camera moves to a board showing red/green indicators (possibly data from the radio)", "confidence": 0.3}],
+ "predictions": ["Board dots change as the radio plays; figure records them"],
+ "confusion": ["Meaning of red vs green dots"],
+ "story_so_far": "The figure turns on a glowing radio, and the camera swings to a slanted desk and a board of red and green dots. The dots may be a tally of something the radio reports."}

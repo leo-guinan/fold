@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Vintage radio on a wooden box with antenna and tubes","Radio dial/panel lights up pink-white and a round knob glows by ~10s","Tubes on top seem to light/sparkle at end","Quill on table at left edge"],
+ "causal_relations": [{"cause": "radio powered on", "effect": "dial and tubes glow", "confidence": 0.7}],
+ "predictions": ["Radio will emit sound/signal; figure reacts"],
+ "confusion": ["Who turned the radio on"],
+ "story_so_far": "A red-robed figure is in a study with a table of papers and a vintage radio. The radio switches on and glows."}

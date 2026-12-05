@@ -1,0 +1,6 @@
+{"shot": 5,
+ "new_this_shot": ["Camera pans away from glowing radio past window to a slanted drafting desk/lectern with a pen/ruler","A board next to it with rows of small red and green dots/pegs (interpretation: a tally or data display, or a scoreboard)","Rows of dots differ between 12.33 and 12.79 (some red changes)"],
+ "causal_relations": [{"cause": "radio signal (interpretation)", "effect": "dots on board change", "confidence": 0.35}],
+ "predictions": ["Figure will record or update the board based on the radio"],
+ "confusion": ["Meaning of red/green dots"],
+ "story_so_far": "After the radio glows, the camera pans to a slanted desk and a board of red and green dots that seem to change. Possibly the radio's signals are tallied there."}

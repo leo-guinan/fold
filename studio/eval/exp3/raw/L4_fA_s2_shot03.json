@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Wider, brighter daylight view: large bookshelf full of books, window with bright light","Red-robed figure with round head and red cap stands beside the table, back/side to camera","Table with papers and a dark inkwell/candle stub","Sunlight patches move across the floor (time passing, daytime)"],
+ "causal_relations": [{"cause": "sun moving","effect": "light patches shift on floor/table","confidence": 0.6}],
+ "predictions": ["Figure turns or sits to write","Time keeps passing"],
+ "confusion": ["Is it later the same day or next day vs shot 1"],
+ "story_so_far": "A red-robed scholar in a book-filled room stands by a table with papers as daylight sweeps across the floor. Earlier the candle went out, suggesting time has passed."}

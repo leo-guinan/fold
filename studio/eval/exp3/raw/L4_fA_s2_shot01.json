@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Dim attic-like room with wooden plank floor, two windows with pale light","Figure in dark red robe and red cap standing at a small wooden table","Table has papers and a lit candle or small white item","Small radio-like box with dials on a shelf behind the table","Dark red rug on floor","Desk and box in background right","Light through windows gets brighter over the 2.75s; camera drifts slightly"],
+ "causal_relations": [{"cause": "light increasing / camera drift","effect": "room appears brighter and framing shifts","confidence": 0.5}],
+ "predictions": ["The figure writes or interacts with the radio","Another character or event appears"],
+ "confusion": ["Who the figure is","What the radio-like box is for"],
+ "story_so_far": "A red-robed figure stands at a table with a candle and papers in a dim wooden room with a radio-like device. Light grows brighter through the windows."}

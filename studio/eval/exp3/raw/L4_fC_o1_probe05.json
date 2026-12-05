@@ -1,0 +1,24 @@
+{"probe": "cued_causes", "changes": [
+ {"change": "The radio-like box's red panel and round dial went from dark to glowing (dial bright white, tubes lit)", "explanations": [
+   {"cause": "The figure reached out and switched it on (touched a knob or the box)", "confidence": 0.7},
+   {"cause": "The figure activated it by gesture alone, without contact", "confidence": 0.2},
+   {"cause": "It warmed up / turned on by itself or by an outside signal arriving", "confidence": 0.1}]},
+ {"change": "Glowing rings appeared at the antenna tip and expanded outward in repeated pulses", "explanations": [
+   {"cause": "The switched-on radio broadcasting a signal (visualised radio waves)", "confidence": 0.75},
+   {"cause": "The radio receiving an incoming signal", "confidence": 0.15},
+   {"cause": "Purely decorative effect showing the machine is active", "confidence": 0.1}]},
+ {"change": "The room's light went from dim and cool to bright, warm daylight", "explanations": [
+   {"cause": "Time passing from dawn/early morning to full day (sun rising)", "confidence": 0.55},
+   {"cause": "Stylistic lighting change marking the start of activity, not literal time", "confidence": 0.3},
+   {"cause": "Camera exposure adjusting", "confidence": 0.15}]},
+ {"change": "The candle flame looked white early in the close-up and more orange/dim at the end of it", "explanations": [
+   {"cause": "Normal flicker or rendering variation", "confidence": 0.4},
+   {"cause": "The candle going out/being less needed as daylight grew", "confidence": 0.3},
+   {"cause": "Draught from the figure's arm movement over the table", "confidence": 0.2}]},
+ {"change": "The papers on the writing table may have been slightly rearranged after the figure reached over them (uncertain)", "explanations": [
+   {"cause": "The figure touched or moved them", "confidence": 0.35},
+   {"cause": "No real change; only camera angle differences", "confidence": 0.5}]},
+ {"change": "The red/green dot pattern on the wall board may have differed between frames (uncertain)", "explanations": [
+   {"cause": "Lights changing in response to the radio being on", "confidence": 0.3},
+   {"cause": "No real change; perspective as the camera moved", "confidence": 0.6}]}
+]}

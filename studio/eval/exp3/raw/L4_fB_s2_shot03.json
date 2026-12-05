@@ -1,0 +1,6 @@
+{"shot": 3,
+ "new_this_shot": ["Wider view from other side: bookshelf full of books on left wall, window, table with papers/quill/inkwell and candle", "Red-robed figure with red cap and round face stands still, facing away/sideways, near table", "Camera pans right revealing the radio on a dark stand with dials and antennae at right", "Candle appears unlit/white stub", "Figure stationary, not writing"],
+ "causal_relations": [],
+ "predictions": ["Figure will turn to the radio and tune it"],
+ "confusion": ["Why the figure stands idle"],
+ "story_so_far": "A robed scholar-like figure stands in a bookish daylit room between a writing table and a radio. The camera pans toward the radio."}

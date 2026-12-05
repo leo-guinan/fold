@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Figure extends arm toward the radio and touches it","Radio glows: dial and panel light up pink/white, small sparkles above it at ~10.3s","Radio sits on a dark box/stand, has antenna and glass tubes on top"],
+ "causal_relations": [{"cause": "figure reaches and touches radio", "effect": "radio turns on and glows", "confidence": 0.85}],
+ "predictions": ["Radio will broadcast something; figure will react or write it down"],
+ "confusion": ["What the radio emits"],
+ "story_so_far": "The red-robed figure turns on the radio by reaching to it, and it glows with sparkles. Something is presumably being received."}

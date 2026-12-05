@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Room interior, wooden plank floor, dim blue-grey walls, two paned windows","Small table with paper and a lit candle or quill-like white item","Figure in red robe/cloak and red cap standing beside the table","Old radio-like box with dials on a shelf/cabinet near the table","Red rug on floor","Dark desk and box in the back corner","Lighting brightens over the shot: windows glow brighter, room warms from blue to warm (interpretation: dawn or lights coming up)","Camera seems to move slightly/pan"],
+ "causal_relations": [{"cause": "light increasing through windows", "effect": "room becomes warmer and brighter", "confidence": 0.6}],
+ "predictions": ["The figure will write or interact with the table/radio","Scene continues in same room"],
+ "confusion": ["What the figure is doing","Purpose of the radio-like box"],
+ "story_so_far": "A red-robed figure stands at a table with paper and a candle in a dim wooden room with a radio-like box. The room brightens as if morning arrives."}

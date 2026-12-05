@@ -1,0 +1,6 @@
+{"shot": 4,
+ "new_this_shot": ["Figure turns toward the radio and extends its arm toward the dial","Radio's speaker panel and dial progressively glow brighter; by 10.29s dial is a bright white circle (radio turned on, interpretation)","Glass tubes/antennas on top of radio visible"],
+ "causal_relations": [{"cause": "figure reaches toward radio dial", "effect": "radio lights up / turns on", "confidence": 0.8}],
+ "predictions": ["Radio plays something (unheard); something appears or figure reacts"],
+ "confusion": ["What the radio broadcasts"],
+ "story_so_far": "A red-robed figure in a study turns to a radio and switches it on, its panel glowing. The earlier candle and papers suggest a writer's room."}

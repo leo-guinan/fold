@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Dim interior room with wooden plank floor and plain walls", "Two windows letting in pale light; the light brightens across the shot", "A figure in a long red robe and red cap stands beside a small wooden table", "On the table: papers/sheets and a white quill or feather, possibly a candle", "Background: a wooden cabinet/box on a stand with an object on top (looks like an old radio or reliquary), a small desk/table in the corner", "Dark red rug on floor", "Camera slowly moves/pushes in toward the figure and table", "Room gets lighter over time (interpretation: dawn or lighting change)"],
+ "causal_relations": [{"cause": "light through windows increasing", "effect": "room becomes brighter and warmer over the shot", "confidence": 0.6}],
+ "predictions": ["The red-robed figure will write with the quill at the table", "The object on the cabinet may become important"],
+ "confusion": ["Who the figure is", "What the box-like object on the cabinet is", "Whether the brightening is time passing or a camera/exposure effect"],
+ "story_so_far": "A red-robed figure stands at a writing table in a dim, sparse room as light grows through the windows. The camera slowly approaches."}

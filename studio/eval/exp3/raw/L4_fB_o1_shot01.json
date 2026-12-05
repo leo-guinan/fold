@@ -1,0 +1,6 @@
+{"shot": 1,
+ "new_this_shot": ["Interior of a dim attic-like room with wooden plank floor and sloped/angled walls", "Two windows letting in pale light", "A figure in a long red robe with a red cap stands beside a small wooden table", "On the table: papers and a white candle or quill", "A dark red rug on the floor", "Against the back wall: a cabinet/shelf with small objects (possibly bottles or instruments), and another small desk/stand with a box and a stool or barrel", "Over the shot the light brightens: windows grow brighter and walls warmer (interpretation: dawn or day arriving)", "Camera slowly moves/pushes in toward the figure; figure appears mostly still"],
+ "causal_relations": [{"cause": "light coming through the windows increases", "effect": "room becomes brighter and warmer-toned", "confidence": 0.7}],
+ "predictions": ["The robed figure will begin working at the table (writing or reading the papers)", "Closer shots of the figure or the table objects"],
+ "confusion": ["Who the figure is and what era/setting this is", "What the objects on the back cabinet are", "Whether the brightening is time passing or a lighting effect"],
+ "story_so_far": "A robed figure in red stands at a small table in a dim attic room as light through the windows grows brighter."}

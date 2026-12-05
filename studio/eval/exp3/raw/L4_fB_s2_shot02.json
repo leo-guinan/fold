@@ -1,0 +1,6 @@
+{"shot": 2,
+ "new_this_shot": ["Close view of table: papers, a quill in an inkwell, a candle", "Red-robed figure at right edge; a red arm reaches across toward the papers at ~4.4-4.8s then withdraws", "Candle flame goes out / is gone by 4.83s (wick glows, no flame), perhaps snuffed", "Light is bright daylight now", "Radio box behind on shelf"],
+ "causal_relations": [{"cause": "figure's arm reaches toward the candle", "effect": "candle flame extinguished", "confidence": 0.5}, {"cause": "daylight arrived", "effect": "candle no longer needed", "confidence": 0.4}],
+ "predictions": ["Figure will write with the quill"],
+ "confusion": ["Whether arm reached for paper or candle"],
+ "story_so_far": "A robed figure at a table reaches across the papers as morning light fills the room. The candle flame is out."}

@@ -1,0 +1,163 @@
+{
+ "ca-B": {
+  "kind": "causal_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ca-C": {
+  "kind": "causal_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ca-A": {
+  "kind": "causal_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ca-0": {
+  "kind": "causal_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ls-C": {
+  "kind": "light_source_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ls-A": {
+  "kind": "light_source_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "ls-B": {
+  "kind": "light_source_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "act-arms0": {
+  "kind": "action_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "act-armsB": {
+  "kind": "action_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "act-candle": {
+  "kind": "action_legibility",
+  "observer": "VIS-min-sonnet",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 3200
+ },
+ "dw-dc5": {
+  "kind": "subject_dwell",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "dw-hold": {
+  "kind": "subject_dwell",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "jd-dc5": {
+  "kind": "camera_judder",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "jd-tk1": {
+  "kind": "camera_judder",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "al-05": {
+  "kind": "sampling_aliasing",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "al-11": {
+  "kind": "sampling_aliasing",
+  "observer": "DET-motion",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "mu-0": {
+  "kind": "music_latency",
+  "observer": "DET-sync",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "mu-tk": {
+  "kind": "music_latency",
+  "observer": "DET-sync",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "nr-why": {
+  "kind": "narrative_reconstruction",
+  "observer": "L4-sequential",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 117000
+ },
+ "nu-dc": {
+  "kind": "null_comparison",
+  "observer": "DET-pixel",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "nu-or": {
+  "kind": "null_comparison",
+  "observer": "DET-pixel",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 0
+ },
+ "pr-dc": {
+  "kind": "revision_preference",
+  "observer": "PAIR",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 85000
+ },
+ "pr-or": {
+  "kind": "revision_preference",
+  "observer": "PAIR",
+  "status": "ok",
+  "path": [],
+  "cost_tokens": 85000
+ }
+}

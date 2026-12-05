@@ -1,0 +1,62 @@
+{
+ "profile": {
+  "Q1 fixed overhead >= 60k (P0)": [
+   true,
+   "70,403"
+  ],
+  "Q2 two-tool agent >= 30% cheaper": [
+   true,
+   "20,069 vs 70,403 (-71%)"
+  ],
+  "Q3 50 images < 15k extra": [
+   true,
+   "S50 - S0 = 13,849 (measured on the minimal agent; general-purpose P50 not run)"
+  ],
+  "Q4 ten turns < 10k extra": [
+   true,
+   "+6,554"
+  ],
+  "Q5 fork >= P0 + 50k": [
+   true,
+   "434,615 in 0.93 s"
+  ],
+  "Q6 haiku within 10% of sonnet": [
+   true,
+   "71,049 vs 70,403"
+  ],
+  "Q7 usable call <= 8.5k": [
+   false,
+   "smallest call 20,069 (empty); smallest useful single call 25,279"
+  ]
+ },
+ "criteria": {
+  "K1": [
+   false,
+   "per call: no configuration below 20k. Post-hoc: per observation, batching gives 3.2k (dev) / 5.1k (held-out)"
+  ],
+  "K2": [
+   false,
+   "accuracy part passes (vision-routed dev 6/6); cost part misses narrowly: one-sheet minimal call 26,191 vs general 77,266 = 0.339 of it, registered bar 1/3"
+  ],
+  "K3": [
+   false,
+   "DET v0 (det.py, 1.0 m reach radius) said \"nothing visible\"/\"light\" for the two films where the figure operates the radio; 18/20 overall. checks.py v1 (1.3 m) is right on 6/6 films: post-hoc"
+  ],
+  "K4": [
+   false,
+   "route.py sends 10 cases to DET, 10 to the batched minimal observer (3.2k each), 2 to PAIR (85k each) and 1 to L4 (117k): 319k vs 621k for one minimal call per case = 51% (bar 50%). Routine cases alone cost ~32k. Held-out routed answers 7/7 correct."
+  ],
+  "K5": [
+   true,
+   "V1/V3 config: held-out 7/7 (dev 10/12); every acceptable false-negative rate met on held-out (n is small: 7 cases)"
+  ],
+  "K6": [
+   true,
+   "batched (V3) and one-per-call (V4) agree on 3/3"
+  ],
+  "K7": [
+   false,
+   "haiku 0.58 vs sonnet 0.83 on dev; haiku made two false attributions"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "observer": "V3",
+ "tokens": 35546,
+ "answers": {
+  "nu-or": {
+   "answer": "they are identical",
+   "confidence": 0.6
+  },
+  "act-candle": {
+   "answer": "it goes out",
+   "confidence": 0.6
+  },
+  "ca-C": {
+   "answer": "the figure touches or operates it",
+   "confidence": 0.7
+  },
+  "ls-A": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "confidence": 0.6
+  },
+  "al-11": {
+   "answer": "yes, the wings change position",
+   "confidence": 0.8
+  },
+  "jd-tk1": {
+   "answer": "small and even",
+   "confidence": 0.75
+  },
+  "mu-tk": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.85
+  }
+ }
+}

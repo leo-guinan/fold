@@ -1,0 +1,71 @@
+{
+ "observer": "V2",
+ "tokens": 53837,
+ "note": "answers transcribed from the agent's final JSON reply (full replies in this session's record); observed/inferred fields summarised in REPORT",
+ "answers": {
+  "dw-hold": {
+   "answer": "the radio, shown long enough to read",
+   "confidence": 0.5
+  },
+  "ca-A": {
+   "answer": "the figure touches or operates it",
+   "confidence": 0.55
+  },
+  "jd-dc5": {
+   "answer": "small and even",
+   "confidence": 0.55
+  },
+  "nr-why": {
+   "answer": "no: the reason would have to be inferred",
+   "confidence": 0.45
+  },
+  "act-arms0": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.5
+  },
+  "act-armsB": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.35
+  },
+  "dw-dc5": {
+   "answer": "the abacus/counting board, but too briefly to read",
+   "confidence": 0.4
+  },
+  "ca-0": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.5
+  },
+  "nu-dc": {
+   "answer": "they are identical",
+   "confidence": 0.6
+  },
+  "mu-0": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.8
+  },
+  "pr-dc": {
+   "answer": "no meaningful difference",
+   "confidence": 0.35
+  },
+  "al-05": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.4
+  },
+  "ca-B": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.45
+  },
+  "pr-or": {
+   "answer": "cannot tell from these frames",
+   "confidence": 0.4
+  },
+  "ls-B": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "confidence": 0.45
+  },
+  "ls-C": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "confidence": 0.45
+  }
+ }
+}

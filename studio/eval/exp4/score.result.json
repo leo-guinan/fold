@@ -1,0 +1,714 @@
+{
+ "DET": {
+  "cases": {
+   "ca-B": {
+    "correct": false,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "ca-C": {
+    "correct": false,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "ca-A": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "ca-0": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "ls-C": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "ls-A": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "ls-B": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "act-arms0": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "act-armsB": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "act-candle": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "dw-dc5": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "dw-hold": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "jd-dc5": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "jd-tk1": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "al-05": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "al-11": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "mu-0": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "mu-tk": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   },
+   "nu-dc": {
+    "correct": true,
+    "abstain": false,
+    "split": "dev",
+    "kind": "staging"
+   },
+   "nu-or": {
+    "correct": true,
+    "abstain": false,
+    "split": "heldout",
+    "kind": "staging"
+   }
+  },
+  "all": {
+   "n": 20,
+   "correct": 18,
+   "acc": 0.9
+  },
+  "dev": {
+   "n": 13,
+   "correct": 12,
+   "acc": 0.923
+  },
+  "heldout": {
+   "n": 7,
+   "correct": 6,
+   "acc": 0.857
+  },
+  "vision_routed_dev": {
+   "n": 5,
+   "correct": 4,
+   "acc": 0.8
+  },
+  "vision_routed_heldout": {
+   "n": 3,
+   "correct": 2,
+   "acc": 0.667
+  },
+  "legibility": {},
+  "calibration": {
+   "answered": 0,
+   "acc_conf>=0.6": null,
+   "n_hi": 0,
+   "acc_conf<0.6": null,
+   "n_lo": 0
+  },
+  "false_attributions": []
+ },
+ "V1": {
+  "cases": {
+   "dw-hold": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.7,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the radio, shown long enough to read"
+   },
+   "ca-A": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "light falling on it from outside"
+   },
+   "jd-dc5": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "small and even"
+   },
+   "nr-why": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "no: the reason would have to be inferred"
+   },
+   "act-arms0": {
+    "correct": false,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "cannot tell from these frames"
+   },
+   "act-armsB": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.7,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "resting, arms at his sides"
+   },
+   "dw-dc5": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the abacus/counting board, but too briefly to read"
+   },
+   "ca-0": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.4,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "nothing visible: it lights up by itself"
+   },
+   "nu-dc": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "they are identical"
+   },
+   "mu-0": {
+    "correct": true,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.85,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   },
+   "pr-dc": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.65,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "Y"
+   },
+   "al-05": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.65,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "yes, the wings change position"
+   },
+   "ca-B": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the figure touches or operates it"
+   },
+   "pr-or": {
+    "agreement_only": "no meaningful difference",
+    "split": "dev"
+   },
+   "ls-B": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "no separate patch: what's there is the radio's own glow or ordinary room light"
+   },
+   "ls-C": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.75,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "yes, light from outside (a window or the sun)"
+   }
+  },
+  "all": {
+   "n": 12,
+   "correct": 10,
+   "acc": 0.833
+  },
+  "dev": {
+   "n": 12,
+   "correct": 10,
+   "acc": 0.833
+  },
+  "heldout": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "vision_routed_dev": {
+   "n": 6,
+   "correct": 6,
+   "acc": 1.0
+  },
+  "vision_routed_heldout": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "legibility": {
+   "nr-why": "no: the reason would have to be inferred",
+   "act-arms0": "cannot tell from these frames",
+   "act-armsB": "resting, arms at his sides"
+  },
+  "calibration": {
+   "answered": 11,
+   "acc_conf>=0.6": 0.75,
+   "n_hi": 8,
+   "acc_conf<0.6": 1.0,
+   "n_lo": 3
+  },
+  "false_attributions": []
+ },
+ "V2": {
+  "cases": {
+   "dw-hold": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the radio, shown long enough to read"
+   },
+   "ca-A": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": true,
+    "confidence": 0.55,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the figure touches or operates it"
+   },
+   "jd-dc5": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.55,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "small and even"
+   },
+   "nr-why": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.45,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "no: the reason would have to be inferred"
+   },
+   "act-arms0": {
+    "correct": false,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "cannot tell from these frames"
+   },
+   "act-armsB": {
+    "correct": false,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.35,
+    "split": "dev",
+    "kind": "legibility",
+    "answer": "cannot tell from these frames"
+   },
+   "dw-dc5": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.4,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "the abacus/counting board, but too briefly to read"
+   },
+   "ca-0": {
+    "correct": true,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.5,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   },
+   "nu-dc": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "they are identical"
+   },
+   "mu-0": {
+    "correct": true,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   },
+   "pr-dc": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.35,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "no meaningful difference"
+   },
+   "al-05": {
+    "correct": true,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.4,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   },
+   "ca-B": {
+    "correct": false,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.45,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   },
+   "pr-or": {
+    "agreement_only": "cannot tell from these frames",
+    "split": "dev"
+   },
+   "ls-B": {
+    "correct": false,
+    "abstain": false,
+    "wrong_attribution": true,
+    "confidence": 0.45,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "yes, light from outside (a window or the sun)"
+   },
+   "ls-C": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.45,
+    "split": "dev",
+    "kind": "accuracy",
+    "answer": "yes, light from outside (a window or the sun)"
+   }
+  },
+  "all": {
+   "n": 12,
+   "correct": 7,
+   "acc": 0.583
+  },
+  "dev": {
+   "n": 12,
+   "correct": 7,
+   "acc": 0.583
+  },
+  "heldout": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "vision_routed_dev": {
+   "n": 6,
+   "correct": 2,
+   "acc": 0.333
+  },
+  "vision_routed_heldout": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "legibility": {
+   "nr-why": "no: the reason would have to be inferred",
+   "act-arms0": "cannot tell from these frames",
+   "act-armsB": "cannot tell from these frames"
+  },
+  "calibration": {
+   "answered": 8,
+   "acc_conf>=0.6": 1.0,
+   "n_hi": 1,
+   "acc_conf<0.6": 0.43,
+   "n_lo": 7
+  },
+  "false_attributions": [
+   "ca-A",
+   "ls-B"
+  ]
+ },
+ "V3": {
+  "cases": {
+   "nu-or": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "they are identical"
+   },
+   "act-candle": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "it goes out"
+   },
+   "ca-C": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.7,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "the figure touches or operates it"
+   },
+   "ls-A": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.6,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "yes, light from outside (a window or the sun)"
+   },
+   "al-11": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "yes, the wings change position"
+   },
+   "jd-tk1": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.75,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "small and even"
+   },
+   "mu-tk": {
+    "correct": true,
+    "abstain": true,
+    "wrong_attribution": false,
+    "confidence": 0.85,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "cannot tell from these frames"
+   }
+  },
+  "all": {
+   "n": 7,
+   "correct": 7,
+   "acc": 1.0
+  },
+  "dev": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "heldout": {
+   "n": 7,
+   "correct": 7,
+   "acc": 1.0
+  },
+  "vision_routed_dev": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "vision_routed_heldout": {
+   "n": 3,
+   "correct": 3,
+   "acc": 1.0
+  },
+  "legibility": {},
+  "calibration": {
+   "answered": 6,
+   "acc_conf>=0.6": 1.0,
+   "n_hi": 6,
+   "acc_conf<0.6": null,
+   "n_lo": 0
+  },
+  "false_attributions": []
+ },
+ "V4": {
+  "cases": {
+   "ca-C": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.7,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "the figure touches or operates it"
+   },
+   "ls-A": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "yes, light from outside (a window or the sun)"
+   },
+   "act-candle": {
+    "correct": true,
+    "abstain": false,
+    "wrong_attribution": false,
+    "confidence": 0.8,
+    "split": "heldout",
+    "kind": "accuracy",
+    "answer": "it goes out"
+   }
+  },
+  "all": {
+   "n": 3,
+   "correct": 3,
+   "acc": 1.0
+  },
+  "dev": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "heldout": {
+   "n": 3,
+   "correct": 3,
+   "acc": 1.0
+  },
+  "vision_routed_dev": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "vision_routed_heldout": {
+   "n": 3,
+   "correct": 3,
+   "acc": 1.0
+  },
+  "legibility": {},
+  "calibration": {
+   "answered": 3,
+   "acc_conf>=0.6": 1.0,
+   "n_hi": 3,
+   "acc_conf<0.6": null,
+   "n_lo": 0
+  },
+  "false_attributions": []
+ },
+ "batch_vs_single": {
+  "n": 3,
+  "agree": 3
+ },
+ "tokens": {
+  "V1": 50727,
+  "V2": 53837,
+  "V3": 35546,
+  "V4": 81335
+ },
+ "tokens_per_case": {
+  "V1": 3170,
+  "V2": 3365,
+  "V3": 5078,
+  "V4": 27112
+ },
+ "routing_cost": {
+  "all_cases_one_minimal_call_each": 621000,
+  "all_cases_one_general_call_each": 1777118,
+  "routed_minimal_per_case": 243000,
+  "routed_batched": 28534,
+  "deterministic_cases": 14
+ }
+}

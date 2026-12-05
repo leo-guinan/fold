@@ -1,0 +1,18 @@
+{
+ "observer": "V4",
+ "tokens": 81335,
+ "answers": {
+  "ca-C": {
+   "answer": "the figure touches or operates it",
+   "confidence": 0.7
+  },
+  "ls-A": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "confidence": 0.8
+  },
+  "act-candle": {
+   "answer": "it goes out",
+   "confidence": 0.8
+  }
+ }
+}

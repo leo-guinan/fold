@@ -1,0 +1,101 @@
+{
+ "observer": "DET",
+ "seconds": 0.17,
+ "tokens": 0,
+ "answers": {
+  "ca-B": {
+   "answer": "nothing visible: it lights up by itself",
+   "why": "glow onset 9.00s; figure far (1.08 m), reach yes, sunbeam off"
+  },
+  "ca-C": {
+   "answer": "light falling on it from outside",
+   "why": "glow onset 9.00s; figure far (1.08 m), reach yes, sunbeam on"
+  },
+  "ca-A": {
+   "answer": "light falling on it from outside",
+   "why": "glow onset 9.00s; figure far (3.18 m), reach no, sunbeam on"
+  },
+  "ca-0": {
+   "answer": "nothing visible: it lights up by itself",
+   "why": "glow onset 5.88s; figure far (3.18 m), reach no, sunbeam off"
+  },
+  "ls-C": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "why": "sunbeam energy max 5589"
+  },
+  "ls-A": {
+   "answer": "yes, light from outside (a window or the sun)",
+   "why": "sunbeam energy max 5589"
+  },
+  "ls-B": {
+   "answer": "no separate patch: what's there is the radio's own glow or ordinary room light",
+   "why": "sunbeam energy max 0"
+  },
+  "act-arms0": {
+   "answer": "raising them (e.g. in celebration)",
+   "why": "reach max 1.00 (staged; legibility not measured)"
+  },
+  "act-armsB": {
+   "answer": "raising them (e.g. in celebration)",
+   "why": "reach max 1.20 (staged; legibility not measured)"
+  },
+  "act-candle": {
+   "answer": "it goes out",
+   "why": "flame 1.00 -> 0.00"
+  },
+  "dw-dc5": {
+   "answer": "the abacus/counting board, but too briefly to read",
+   "why": "L0 dwell 0.38 s (pan/reveal)"
+  },
+  "dw-hold": {
+   "answer": "the radio, shown long enough to read",
+   "why": "L0 dwell 2.5 s (look-at)"
+  },
+  "jd-dc5": {
+   "answer": "large jumps that would look jerky",
+   "why": "max pan 46.6 deg/s vs hfov/3 = 16.2"
+  },
+  "jd-tk1": {
+   "answer": "small and even",
+   "why": "max pan 0.0 deg/s vs hfov/3 = 20.6"
+  },
+  "al-05": {
+   "answer": "no, the wings look the same in every frame",
+   "why": "sampled wing-pose spread 0.001 (true motion present: 0.71)",
+   "staged_motion": true
+  },
+  "al-11": {
+   "answer": "yes, the wings change position",
+   "why": "sampled wing-pose spread 0.474 (true motion present: 0.71)",
+   "staged_motion": true
+  },
+  "mu-0": {
+   "answer": "no, it is late or does not respond",
+   "why": "measured 166.7 ms, unacceptable"
+  },
+  "mu-tk": {
+   "answer": "yes, on time",
+   "why": "measured 0.0 ms, undetectable"
+  },
+  "nu-dc": {
+   "answer": "they are identical",
+   "why": "pixel equality"
+  },
+  "nu-or": {
+   "answer": "they are identical",
+   "why": "pixel equality"
+  },
+  "nr-why": {
+   "answer": null,
+   "why": "not a staging question: needs an observer"
+  },
+  "pr-dc": {
+   "answer": null,
+   "why": "not a staging question: needs an observer"
+  },
+  "pr-or": {
+   "answer": null,
+   "why": "not a staging question: needs an observer"
+  }
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "version": "observers-0.1 (Experiment 4)",
+ "note": "Consult before commissioning an observation. Accuracies are from bench-0.1 (n is small: read them as evidence, not guarantees). Token costs are the harness's subagent_tokens.",
+ "observers": {
+  "DET-motion": {
+   "deterministic": true,
+   "modalities": [
+    "spec",
+    "motion"
+   ],
+   "detects": [
+    "camera judder / velocity (hfov/3, 7-second rule)",
+    "subject dwell (<1.0 s fail, <1.5 s caution)",
+    "camera roll",
+    "periodic-channel aliasing at an observer sampling step"
+   ],
+   "cannot": [
+    "whether a viewer reads the subject",
+    "motion of things not driven by spec channels"
+   ],
+   "failure_modes": [
+    "the dwell subject is guessed from look-at geometry (pan/reveal vs look-at)"
+   ],
+   "accuracy": {
+    "camera_judder": {
+     "value": 1.0,
+     "n": 2
+    },
+    "subject_dwell": {
+     "value": 1.0,
+     "n": 2
+    },
+    "sampling_aliasing": {
+     "value": 1.0,
+     "n": 2
+    }
+   },
+   "cost_tokens": 0,
+   "cost_cpu_s": 0.2,
+   "escalate_when": "never for staging; legibility questions go to a vision observer",
+   "evidence": [
+    "exp3 motion.py",
+    "exp4 bench"
+   ]
+  },
+  "DET-sync": {
+   "deterministic": true,
+   "modalities": [
+    "audio",
+    "pixels"
+   ],
+   "detects": [
+    "picture response latency to the kick (ITU-R BT.1359)"
+   ],
+   "cannot": [
+    "whether the music feels right"
+   ],
+   "failure_modes": [
+    "needs a render; onsets from songmap"
+   ],
+   "accuracy": {
+    "music_latency": {
+     "value": 1.0,
+     "n": 2
+    }
+   },
+   "cost_tokens": 0,
+   "cost_cpu_s": 20,
+   "escalate_when": "perceived musical coherence -> HUMAN"
+  },
+  "DET-pixel": {
+   "deterministic": true,
+   "modalities": [
+    "pixels"
+   ],
+   "detects": [
+    "identical vs different renders"
+   ],
+   "cannot": [
+    "whether a difference matters"
+   ],
+   "accuracy": {
+    "null_comparison": {
+     "value": 1.0,
+     "n": 2
+    }
+   },
+   "cost_tokens": 0,
+   "escalate_when": "differences found -> pairwise judge if it matters"
+  },
+  "DET-staging": {
+   "deterministic": true,
+   "modalities": [
+    "spec"
+   ],
+   "detects": [
+    "what the board stages: who acts before an effect, light/candle/reach events"
+   ],
+   "cannot": [
+    "whether it is visible or read as intended"
+   ],
+   "failure_modes": [
+    "v0 (det.py, 1.0 m reach radius) missed the figure operating the radio in 2/4 cases; checks.py v1 uses 1.3 m (post-hoc fix, validated on 6 films, not on held-out)"
+   ],
+   "accuracy": {
+    "causal_staging": {
+     "value": 0.5,
+     "n": 4,
+     "note": "v0 as registered"
+    },
+    "event_staging": {
+     "value": 1.0,
+     "n": 6
+    }
+   },
+   "cost_tokens": 0,
+   "escalate_when": "always pair with a legibility observer when the question is about viewers"
+  },
+  "VIS-min-sonnet": {
+   "deterministic": false,
+   "modalities": [
+    "stills",
+    "light"
+   ],
+   "agent": "statusline-setup (Read/Edit tools only), model sonnet, cases batched one call",
+   "detects": [
+    "causal legibility from frame sheets",
+    "light-source legibility (when asked directly)",
+    "legible actions",
+    "object legibility",
+    "revision preference on a targeted criterion"
+   ],
+   "cannot": [
+    "judder or motion quality from consecutive frames (said \"small and even\" on a 46 deg/s pan)",
+    "motion under aliased sampling (said the wings change, misled by camera movement)",
+    "sound, music timing (abstains correctly)",
+    "emotion"
+   ],
+   "failure_modes": [
+    "confidence not calibrated: 0.75 correct at >= 0.6, 1.0 below (n = 11)",
+    "arm poses on a faceless maquette often unreadable"
+   ],
+   "accuracy": {
+    "causal_legibility": {
+     "value": 1.0,
+     "n": 5
+    },
+    "light_source_legibility": {
+     "value": 1.0,
+     "n": 4
+    },
+    "action_legibility": {
+     "value": 1.0,
+     "n": 2,
+     "note": "candle; raised arms were unreadable in the film itself"
+    },
+    "revision_preference": {
+     "value": 1.0,
+     "n": 1
+    }
+   },
+   "bar": 0.8,
+   "escalate_below_confidence": 0.5,
+   "cost_tokens": 3200,
+   "cost_note": "per case when batched (16 cases in one 50.7k call); one case alone ~27k",
+   "escalate_when": "confidence < 0.5, a decision rests on it, or the question needs motion/sound"
+  },
+  "VIS-min-haiku": {
+   "deterministic": false,
+   "modalities": [
+    "stills"
+   ],
+   "agent": "statusline-setup, haiku",
+   "accuracy": {
+    "causal_legibility": {
+     "value": 0.33,
+     "n": 3
+    },
+    "light_source_legibility": {
+     "value": 0.5,
+     "n": 2
+    }
+   },
+   "bar": 0.8,
+   "escalate_below_confidence": 0.5,
+   "failure_modes": [
+    "false credit to the figure (ca-A)",
+    "false beam on a film without one (ls-B)",
+    "copied observations between cases in one batch"
+   ],
+   "cost_tokens": 3400,
+   "escalate_when": "do not use for decisions (below bar)"
+  },
+  "PAIR": {
+   "deterministic": false,
+   "modalities": [
+    "stills"
+   ],
+   "agent": "blind pairwise judges, both orders",
+   "accuracy": {
+    "revision_preference": {
+     "value": 1.0,
+     "n": 3,
+     "note": "agreed with L4 on 3/3 earlier decisions (one weakly)"
+    }
+   },
+   "bar": 0.8,
+   "escalate_below_confidence": 0.7,
+   "cost_tokens": 85000,
+   "escalate_when": "judges disagree or confidence < 0.7"
+  },
+  "L4-sequential": {
+   "deterministic": false,
+   "modalities": [
+    "stills"
+   ],
+   "agent": "shot-gated sequential observers + probes + 2 graders",
+   "accuracy": {
+    "narrative_reconstruction": {
+     "value": null,
+     "n": 12,
+     "note": "ground truth instrument of Exp3; probes can construct answers"
+    }
+   },
+   "bar": 0.0,
+   "escalate_below_confidence": 0.0,
+   "cost_tokens": 117000,
+   "cost_note": "per observer incl. grading share",
+   "escalate_when": "only for narrative questions no cheaper observer covers"
+  },
+  "HUMAN": {
+   "deterministic": false,
+   "modalities": [
+    "stills",
+    "motion",
+    "audio",
+    "person",
+    "light"
+   ],
+   "detects": [
+    "perceived motion quality",
+    "musical coherence",
+    "emotion",
+    "preference"
+   ],
+   "results": null,
+   "protocol": "human/index.html",
+   "cost_tokens": 0,
+   "cost_note": "~10 min of a person per session",
+   "escalate_when": "terminal"
+  }
+ }
+}

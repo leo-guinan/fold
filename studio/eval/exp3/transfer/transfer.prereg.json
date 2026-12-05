@@ -1,0 +1,60 @@
+{
+ "experiment": "exp3",
+ "part": "E (knowledge transfer to The Ornithopter)",
+ "registered": "2026-12-05T04:50:24Z",
+ "status": "registered after both plans were written and implemented, before any revision was rendered or evaluated",
+ "arms": {
+  "tb": "matched baseline: fresh opus director; production, intent, the v0.1 evaluation report, L0 motion analysis; no studio knowledge",
+  "tk": "same inputs + directing.md + retrieval.txt (9 hypotheses, 8 retrieved as applicable)"
+ },
+ "plan_comparison": {
+  "shared": [
+   "K1 slow dolly-in on the figure at the desk instead of the fast reveal (both)",
+   "K2 lock the camera on the bench so he walks in and the lamp comes on (both)",
+   "K3 one reach per bar of the build, timed to the parts (both: the baseline derived cause-before-effect without the knowledge base)",
+   "K4 shorter, wider gear close-up; longer machine orbit (both)",
+   "K5 flap advanced half a cycle per beat, so stills catch different wing poses (both: from the L0 aliasing flag)"
+  ],
+  "only_knowledge": [
+   "rings born large (effect-onset hypothesis; the baseline explicitly left the kick-response failure unchanged)",
+   "ending: slow push towards the machine (baseline: hold arms up longer, wider establish)"
+  ],
+  "diagnosis": {
+   "tb_needed_not_skipped": [],
+   "tk_needed_not_skipped": [
+    "Render one Workbench frame per new camera (shots 1, 2, 3, 5, 6, 7 at their midpoints and last frame) to confirm the subject points and azimuths frame what the plan says (desk+figure in 1; bench+lamp+arriving figure in 2; figure+machine in 3 and 6; radio still in frame in 7)",
+    "Low-sample Cycles thumbnail of shot 2 at 5.5 s and 6.1 s",
+    "Check the parameter name broadcastRings uses for ring birth size in lib/effects.mjs"
+   ]
+  },
+  "reading": "With the same diagnosis and L0 report, the knowledge base changed one of six changes (rings) and made the director ask for preview checks; most of what it encodes was re-derived from the evaluation report."
+ },
+ "predictions": [
+  {
+   "id": "P-E1",
+   "claim": "Both revisions are preferred to the original by a blind pairwise judge (glimpse, shots all).",
+   "p": 0.7
+  },
+  {
+   "id": "P-E2",
+   "claim": "tk vs tb: no confident preference (judge confidence < 0.7 or \"no meaningful difference\").",
+   "p": 0.55
+  },
+  {
+   "id": "P-E3",
+   "claim": "Measured picture response to the kick passes BT.1359 detectability in tk and fails in tb and the original.",
+   "p": 0.8
+  },
+  {
+   "id": "P-E4",
+   "claim": "L0: neither revision has the wingbeat aliasing flag; both remove the original's fast-pan flags in shots 1, 3, 5.",
+   "p": 0.9
+  },
+  {
+   "id": "P-E5",
+   "claim": "The knowledge arm's value, if any, shows in measured sync (rings), not in judged comprehension.",
+   "p": 0.6
+  }
+ ],
+ "evaluation_plan": "L0 (motion, deterministic) and the technical evaluator (sync from pixels) on glimpse renders; L3 blind pairwise: tk vs original and tk vs tb (one opus judge each, order randomised). No L4: escalate only if L3 contradicts L0/technical or is uncertain on tk vs original."
+}

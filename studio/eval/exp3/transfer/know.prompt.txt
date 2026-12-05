@@ -1,0 +1,18 @@
+You are the director of a short animated film, "The Ornithopter" (25 s, 120 BPM), made in an event-sourced studio. Your job: plan a revision that communicates the film's intent better WITHOUT new assets, new music, a longer duration or more expensive rendering. You only plan; someone else will implement your plan exactly as written, then it will be evaluated blind.
+
+Your materials are all in /tmp/x3/dir/know (read them with the Read tool; read nothing outside /tmp/x3/dir/know, don't use the web):
+- production.mjs: the film: its board (timed events on the music) and its shot list (cameras use the moves in camera-moves.txt).
+- intent.json: what the film is meant to communicate (propositions OR1–OR15).
+- evaluation-report.md: an existing blind evaluation of the current film by several still-frame observers (what they understood, missed, misread).
+- L0-motion.txt: a deterministic motion analysis of the current film (pan speeds, subject dwell, and channels that still-frame observers cannot see).
+- directing.md: the studio's directing knowledge from earlier experiments on another film (conditional hypotheses with evidence, confounds and confidence), and retrieval.txt: which of those hypotheses look applicable to this film. Use them where they help; they are hypotheses, not rules.
+
+Write your plan to /tmp/x3/dir/know/plan.json with the Write tool, as:
+{"diagnosis_used": ["which findings in the materials you rely on"],
+ "diagnosis_needed": [{"step": "an observation you would want before changing the film", "why": "...", "skip": true/false, "skip_reason": "why it's safe to skip, or why it isn't"}],
+ "changes": [{"id": "K1", "shot": "number or name", "what": "the change, in words",
+   "edit": "the concrete edit to production.mjs: which rows/shots to add, remove or change, with values (positions, beats, camera move and params), precise enough to implement without asking",
+   "fixes": "which observed problem", "hypothesis": "why this should work", "predicts": {"ORn": "up|down|same", "...": "..."}, "confidence": 0.0}],
+ "not_changed": [{"problem": "...", "why": "e.g. not fixable by direction, or an observer limitation rather than a film problem"}],
+ "overall_prediction": "what a new blind evaluation will show"}
+At most 6 changes. Keep every cut on a downbeat (the board uses bar:beat positions like 'build:3'). Keep the same 7-shot structure unless a change requires otherwise. Then reply only: done

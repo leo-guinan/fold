@@ -1,0 +1,158 @@
+{
+ "diagnosis_used": [
+  "Eval table: OR9 (wings beat) lost for all 4 observers x 2 graders; OR12 (arms raised) lost for all; OR4 (bench lamp) lost/distorted for all; OR3 (walk) partial/lost; OR2 partial; OR11 partial/lost.",
+  "L0-motion: flap channel is aliased, phase_spread_sampled 0.0 vs true 0.993 -> every still shows the same wing pose, because the board advances flap by exactly 1 whole cycle per beat (flap: k+1).",
+  "L0-motion: fast pans over the limit in shot 1 (17.1 vs 9.4 deg/s), shot 3 (13.9 vs 8.4), shot 5 (14.6 vs 9.4), shot 6 (10.2 vs 9.9).",
+  "Observers: shot 1 opens on an empty wall/window with the figure barely visible (reveal starts aimed away); 'nothing happens' 2.75 -> 4.0 s.",
+  "Observers (3): shot 3 very dark low-angle frame, subjects muddy, figure's relation to the sticks unclear; parts 'appear on their own' (causal_clarity flagged by 4 observers).",
+  "Observers (2-3): shot 4 gear close-up held ~4 s with little change and disconnected from the build; pacing uneven (shot 4 too long, shots 5-6 too packed).",
+  "Observers (3): shot 6 camera tilts up and the ceiling beam crops the object and figure; how the machine rises is unclear; figure not seen reacting.",
+  "Observers (2): shot 7 static wide with the machine small and far away; climax dissipates.",
+  "Board: leonardo reach=1 runs only flight:1 -> flight:3 and is reset to 0 exactly at the cut into shot 7, so the only shot where arms are up (6) frames the machine, not him.",
+  "Board: bench lamp comes on at night:3.3 (5.25 s) while shot 2 is a track on leonardo from a fixed offset, which need not include the lamp."
+ ],
+ "diagnosis_needed": [
+  {
+   "step": "World positions of writing-desk, bench, bench-lamp and radio nodes (workshop world.mjs) to confirm the new shot 2 and shot 7 framings contain them.",
+   "why": "Shot 2 must show both the walk and the lamp; shot 7 should include the radio's rings.",
+   "skip": true,
+   "skip_reason": "Leonardo's bench mark [1.3,-0.55,0] and the gear offset on the bench node show the bench is within ~1 m of his mark; a dist 4.2 / 28 mm hold covers roughly +-2 m around it. Moderate risk; the implementer can verify with one preview still."
+  },
+  {
+   "step": "The still-sampling times used by the blind observers.",
+   "why": "To be sure the new flap phase step (0.5 cycle/beat) doesn't alias again at the sampling interval.",
+   "skip": true,
+   "skip_reason": "Observer stills in the report fall at ~1.2 s spacing (2.4 beats), which with 0.5 cycle/beat gives a 0.2-cycle phase step: distinct poses. Even beat-aligned samples now alternate up/down. Safe."
+  },
+  {
+   "step": "Whether a rig 'reach' of 1 reads as raised arms in the lowpoly figure.",
+   "why": "OR12 depends on the pose being visible, not just framed.",
+   "skip": true,
+   "skip_reason": "Cannot change the asset anyway; the plan fixes framing and duration, which is all direction can do."
+  },
+  {
+   "step": "Floor-level luminance on the build spot in shot 3.",
+   "why": "Darkness complaint might be lighting rather than camera angle.",
+   "skip": true,
+   "skip_reason": "Raising the camera elevation (looking down onto the lit floor) and brighter bench lamp address both causes without a new light."
+  }
+ ],
+ "changes": [
+  {
+   "id": "K1",
+   "shot": "1 (night-reveal)",
+   "what": "Replace the fast reveal that starts on an empty wall with a slow push-in on the figure at the candle-lit desk, so the figure and candle are in frame from the first still.",
+   "edit": "In shots[0] replace camera with { move: 'dolly', subject: { node: 'writing-desk', offset: [0, 0, 1.0] }, from: 5.0, to: 3.2, az: -30, el: 16, lens: 30 }. Keep T0: 0, T1: A('night:3'), name 'night-reveal'.",
+   "fixes": "Empty-wall opening, figure barely visible, 17.1 deg/s pan over limit, 'nothing happens' between 2.75 and 4.0 s.",
+   "hypothesis": "A dolly has no pan and changes framing continuously, so every still contains the robed figure, desk and candle, and successive stills differ (slow approach = concentration).",
+   "predicts": {
+    "OR1": "same",
+    "OR2": "up",
+    "OR14": "same",
+    "OR15": "up"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "K2",
+   "shot": "2 (to-the-bench)",
+   "what": "Lock the camera on the bench so the figure walks into frame from the desk side and the bench lamp is visibly off then on; make the lamp brighter so the change and the floor build area read.",
+   "edit": "In shots[1] replace camera with { move: 'hold', subject: { node: 'bench', offset: [0, 0, 1.0] }, dist: 4.2, az: -35, el: 14, lens: 28 }. In rows, change the LIGHT bench-lamp row ({ at: 'night:3.3', ... }) to args: { id: 'bench-lamp', energy: 400 } (was 260); keep at 'night:3.3' and beats 1.",
+   "fixes": "OR3 (walk) partial/lost and OR4 (lamp) lost/distorted: the track kept Leonardo at a fixed screen position (looks static) and need not show the lamp.",
+   "hypothesis": "With a fixed camera the walk appears as a change in the figure's screen position between stills (4.33 s vs ~5.5 s), and the lamp is in frame before (4.33 s) and after (5.25 s+) it turns on; higher energy makes the on-state unmistakable and lights the floor for shot 3.",
+   "predicts": {
+    "OR3": "up",
+    "OR4": "up",
+    "OR14": "up"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "K3",
+   "shot": "3 (first-parts)",
+   "what": "Make the first-parts orbit higher, slower and framed on the space between Leonardo and the machine so his reaching arm and the first pieces share every frame; pulse his reach with each bar so his gesture accompanies the parts.",
+   "edit": "In shots[2] replace camera with { move: 'orbit', subject: [0.7, -1.0, 0.6], dist: 3.6, az0: -40, az1: -25, el: 34, lens: 30 }. In rows, add 6 non-persistent rows, for b = 1..6: { at: `build:${b}`, on: 'bar', op: 'SET', actor: 'leonardo', target: 'leonardo', beats: 1, args: { ch: { reach: 0.7 } } } and { at: `build:${b}.3`, op: 'SET', actor: 'leonardo', target: 'leonardo', beats: 1, args: { ch: { reach: 0.3 } } } (the existing build:1 reach 0.7 row is replaced by the b=1 row). Keep the flight:1 reach 1 row as is.",
+   "fixes": "Shot 3 dark low-angle and muddy (3 observers), 13.9 deg/s pan over the 8.4 limit, parts appearing 'on their own', causal_clarity weakness.",
+   "hypothesis": "Looking down at 34 deg onto the lamp-lit floor (K2) lifts visibility; 15 deg of sweep over 4 s (~4 deg/s) is under the limit; framing the midpoint puts the figure's arm and the parts together, and his arm moving in rhythm with each bar reads as the agent placing them.",
+   "predicts": {
+    "OR5": "same",
+    "OR6": "up",
+    "OR14": "same"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "K4",
+   "shot": "4 (gears) and 5 (machine-whole)",
+   "what": "Shorten the gear close-up to one bar and widen it so the gears read as part of the same bench, giving the extra bar to the whole-machine orbit, which is also slowed.",
+   "edit": "shots[3]: T1 = A('build:4') (was build:5); camera { move: 'inspect', subject: { node: 'bench', offset: [-0.3, 0.15, 1.15] }, dist: 2.4, az: -25, el: 24, drift: 8, lens: 35 }. shots[4]: T0 = A('build:4') (was build:5), T1 = A('flight:1'); camera { move: 'orbit', subject: { node: 'ornithopter', offset: [0, 0, 0.3] }, dist: 4.0, az0: 20, az1: 45, el: 24, lens: 28 }. Cut at build:4 is a downbeat; 7 shots kept.",
+   "fixes": "Shot 4 held ~4 s with little change and disconnected (2 observers, pacing weakness); shot 5 pan 14.6 deg/s over the 9.4 limit and too packed.",
+   "hypothesis": "2 s on the gears keeps them (OR7 already transmits) without the attention dip; a wider 35 mm frame shows bench context; shot 5 at 6 s with 25 deg of sweep (~4 deg/s) shows more of the piece-by-piece completion and the wings before lift-off.",
+   "predicts": {
+    "OR5": "up",
+    "OR7": "same",
+    "OR8": "up",
+    "OR14": "same"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "K5",
+   "shot": "6 (lift-off) and 7",
+   "what": "Make the wing beat visible in stills by advancing the flap by half a cycle per beat (up on one beat, down on the next) instead of a whole cycle, and continue the beating into shot 7.",
+   "edit": "Replace the flap loop with: for (let k = 0; k < 14; k++) rows.push({ at: `flight:${1 + Math.floor(k / 4)}.${1 + (k % 4)}`, op: 'SET', actor: 'ornithopter', target: 'ornithopter', beats: 1, args: { ch: { flap: (k + 1) * 0.5 }, ease: 'linear' } }); (14 rows: flight:1.1 to flight:4.2, which ends at 25.0 s.)",
+   "fixes": "OR9 lost for every observer; L0 shows flap aliased (sampled phase spread 0.0) because the pose returns exactly to the same phase every beat.",
+   "hypothesis": "With a half-cycle per beat, consecutive beat-aligned samples alternate wing-up/wing-down, and non-aligned samples get distinct phases; stills now show different wing poses, so observers can infer flapping. Wings still stroke on the beat.",
+   "predicts": {
+    "OR9": "up",
+    "OR8": "up",
+    "OR10": "same"
+   },
+   "confidence": 0.65
+  },
+  {
+   "id": "K6",
+   "shot": "6 (lift-off) and 7 (the-room-now)",
+   "what": "Frame the lift-off wider on a fixed point between the figure and the rising machine (no ceiling crop, figure with raised arms in frame), hold his arms up into the final shot, and bring the final establishing shot closer so the machine is bigger under the beams.",
+   "edit": "shots[5] camera: { move: 'crane', subject: [0.6, -1.0, 1.4], dist: 5.6, az: -20, el0: 4, el1: 16, lens: 24 }. In rows, change the reset row { at: 'flight:3', ... reach: 0, persist: true } to at: 'flight:3.3' (beats 2, persist true unchanged), so arms stay raised for the first beats of shot 7. shots[6] camera: { move: 'establish', subject: [0.3, -0.5, 1.8], dist: 6.2, az: 18, drift: -6, el: 10, lens: 24 }.",
+   "fixes": "OR12 lost (arms raised only while camera tracks the machine, reset at the cut); shot 6 ceiling-beam crop and 10.2 deg/s pan (3 observers); shot 7 machine small and static (2 observers); mechanism of the rise unclear.",
+   "hypothesis": "A fixed look point removes the tracking pan; the wide 24 mm frame at modest elevation holds the figure on the floor and the machine up to ~2.75 m together, so his reaction and the lift read as cause/effect; arms remaining up in shot 7 doubles the chance OR12 is seen; a closer final frame makes the machine under the beams the subject.",
+   "predicts": {
+    "OR10": "same",
+    "OR12": "up",
+    "OR13": "same",
+    "OR15": "up",
+    "OR11": "same"
+   },
+   "confidence": 0.5
+  }
+ ],
+ "not_changed": [
+  {
+   "problem": "Kick-response check fails (rings give no measurable pixel response to kicks).",
+   "why": "Ring brightness/size lives in the broadcastRings effect, not in the board or shot list; changing it is effect re-engineering, out of scope for direction with existing assets."
+  },
+  {
+   "problem": "OR11 radio rings partial/lost.",
+   "why": "Radio position is unknown from the allowed materials; K6 widens shot 7 slightly which may include it, but no dedicated framing is added to stay within 7 shots and 6 changes."
+  },
+  {
+   "problem": "Figure has no facial expression; emotional arc weak.",
+   "why": "Asset limitation of the lowpoly figure; not fixable without new assets. Addressed indirectly via pose (reach) and framing."
+  },
+  {
+   "problem": "Observers judged motion/camera only from stills.",
+   "why": "Observer limitation; the changes instead make motion visible as differences between stills (flap phase, fixed-camera walk, lamp on/off)."
+  },
+  {
+   "problem": "Overlays (title, 'IT STAYS').",
+   "why": "Already support OR13 and the arc; left as is."
+  }
+ ],
+ "overall_prediction": "OR9 moves from lost to partial/transmitted for most observers (distinct wing poses across stills); OR12 and OR4 move from lost to partial for at least half; OR3 and OR2 improve to partial/transmitted; OR5-OR8, OR10, OR13, OR14 stay transmitted; OR11 roughly unchanged. Observer complaints about the dark shot 3, the empty opening, the ceiling crop and the long gear hold should disappear or shrink; L0 should report no fast pans over the limit; the kick-response check still fails.",
+ "implementation_notes": [
+  "implemented verbatim as studio/productions/the-ornithopter-tb",
+  "flight:4.1-4.2 rows lie past the last bar; the tempo map extrapolates them (24.25-25.0 s), as the plan intended (\"ends at 25.0 s\")",
+  "the director skipped all diagnosis steps"
+ ]
+}

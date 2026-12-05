@@ -1,0 +1,129 @@
+{
+ "production": "the-ornithopter",
+ "features": {
+  "moves": [
+   "reveal",
+   "track",
+   "orbit",
+   "inspect",
+   "orbit",
+   "crane",
+   "establish"
+  ],
+  "shot_names": [
+   "night-reveal",
+   "to-the-bench",
+   "first-parts",
+   "gears",
+   "machine-whole",
+   "lift-off",
+   "the-room-now"
+  ],
+  "reveal_shots": [
+   1
+  ],
+  "over_shoulder": false,
+  "establish_shots": [
+   7
+  ],
+  "rings": true,
+  "rings_birth_set": false,
+  "light_events": [
+   [
+    "leonardo",
+    "bench-lamp"
+   ],
+   [
+    "agnolo",
+    "radio-glow"
+   ]
+  ],
+  "agent_changes": true,
+  "agent_reach_count": 3,
+  "reaction_beat": true,
+  "epistemic_specs": false,
+  "motion_flags": [
+   "shot 1: fast pan: 36 frames over the 7-second rule",
+   "shot 3: fast pan: 56 frames over the 7-second rule",
+   "shot 5: fast pan: 53 frames over the 7-second rule",
+   "shot 6: fast pan: 15 frames over the 7-second rule",
+   "ornithopter.flap: aliased: still-frame observers see one pose"
+  ],
+  "aliasing": [
+   {
+    "node": "ornithopter",
+    "channel": "flap",
+    "samples": 12,
+    "phase_spread_sampled": 0.0,
+    "phase_spread_true": 0.993,
+    "flag": "aliased: still-frame observers see one pose"
+   }
+  ],
+  "short_dwell_shots": []
+ },
+ "retrieved": [
+  {
+   "id": "cause-before-effect-two-shot",
+   "applies": true,
+   "implication": "The character changes things but acts on screen only once or twice: show his action and its effect in one frame before the effect explains itself.",
+   "confidence_source": "moderate (consistent across 4 judges and 2 graders; one film)",
+   "context_source": "First Light, 21 s, maquette figure, stills-based observers; effect previously shown alone (push-in on the radio)"
+  },
+  {
+   "id": "on-screen-minor-event",
+   "applies": true,
+   "implication": "Light-carried events (bench-lamp, radio-glow): put them on screen in a medium shot; gate with a light-aware preview, not Workbench.",
+   "confidence_source": "moderate for the draft; the preview is not a valid gate for light-carried events",
+   "context_source": "First Light; event previously happened off screen"
+  },
+  {
+   "id": "face-the-camera-for-reaction",
+   "applies": true,
+   "implication": "There is a reaction beat (arms raised): stage it facing the camera, in a shot that holds him.",
+   "confidence_source": "low to moderate",
+   "context_source": "maquette without a face; original showed the reaction from behind"
+  },
+  {
+   "id": "reveal-pan-to-link-objects",
+   "applies": true,
+   "implication": "Reveal in shot(s) [1]: hold the revealed subject at least 1.5 s after the pan settles.",
+   "confidence_source": "moderate that this execution failed; says little about reveals in general",
+   "context_source": "abacus asset reads as a board of lights; reveal turned slowly (85% of a 2.5 s shot) after a faster version made judder"
+  },
+  {
+   "id": "withhold-the-payoff",
+   "applies": true,
+   "implication": "Keep the payoff effect off screen until its beat.",
+   "confidence_source": "low",
+   "context_source": "in the original, rings were already active during the signal section"
+  },
+  {
+   "id": "effect-onset-at-the-beat",
+   "applies": true,
+   "implication": "Rings use the default birth size: the picture will answer the kick late. Birth them large.",
+   "confidence_source": "high for this effect and frame rate",
+   "context_source": "rings brightened the frame only as they grew; measured from pixels"
+  },
+  {
+   "id": "exclude-unpaid-distractors",
+   "applies": true,
+   "implication": "Establishing shot(s) [7]: keep out what doesn't pay off.",
+   "confidence_source": "low",
+   "context_source": "original opening made observers expect the 'golden heap' to matter"
+  },
+  {
+   "id": "over-the-shoulder-small-foreground",
+   "applies": false,
+   "implication": null,
+   "confidence_source": "moderate for this context only",
+   "context_source": "maquette without a face; foreground crop at the frame edge"
+  },
+  {
+   "id": "preview-gate",
+   "applies": true,
+   "implication": "Use a blind pairwise gate on cheap previews before drafting; light-carried events need the glimpse tier.",
+   "confidence_source": "moderate",
+   "context_source": "Experiment 2"
+  }
+ ]
+}

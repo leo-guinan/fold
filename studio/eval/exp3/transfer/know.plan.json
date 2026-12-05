@@ -1,0 +1,168 @@
+{
+ "diagnosis_used": [
+  "evaluation-report graded table: OR9 wings beat (lost in all 4 runs, 8/8 cells), OR12 arms raised (lost 8/8), OR4 bench lamp (lost/distorted/partial), OR3 walk (lost/partial), OR11 radio+rings (partial/lost), OR2 figure at desk (partial); OR5/OR6/OR10/OR13/OR14 already transmitted and must be protected",
+  "L0-motion: ornithopter.flap is aliased (phase_spread_sampled 0.0 vs true 0.993): flap advances exactly one full cycle per beat, so beat-locked samples show one pose; this explains OR9 better than any framing problem",
+  "L0-motion: fast pans over the limit in shot 1 (reveal, 17.1 deg/s vs 9.4), shot 3 (orbit 40 deg in 4 s, 13.9 vs 8.4), shot 5 (orbit 40 deg in 4 s, 14.6 vs 9.4), shot 6 (crane, 10.2 vs 9.9); shot 2 track has 0 deg/s pan, so the figure is fixed in frame and the walk reads as standing",
+  "Improvement table: shot 3 very dark low angle, sticks unreadable, parts appear with no visible agent (3+2 observers); shot 6 crane tilts into the ceiling beam, figure and object cropped (3 observers); shot 4 gear close-up held 4 s, disconnected from the build (2+2); shot 7 static 2.5 s with the machine small (2)",
+  "Whole-production weaknesses: causal_clarity (4 observers: parts appear without a visible agent, figure passive), pacing (3: shot 4 and shot 1 hold ~4 s with little change while shots 5-6 are crowded)",
+  "Board: reach is set to 0.7 only once at build:1 (no gesture per part), so the figure does nothing visible during 24 part-steps; reach 1 at flight:1 lifts arms forward, not up (directing.md face-the-camera confound)",
+  "Board/shots: lamp comes on at night:3.3 inside shot 2, whose track camera is locked to Leonardo and may not hold the lamp; Workbench preview cannot show light events (on-screen-minor-event, preview-gate)",
+  "Technical: picture does not answer the kick (BT.1359 'no visible response') \u2014 rings use the default birth size (retrieval: effect-onset-at-the-beat, high confidence)",
+  "directing.md cause-before-effect-two-shot (moderate): put agent and effect in one frame \u2014 applied to shots 3 and 6; reveal-pan-to-link-objects (not supported) \u2014 reason to drop the reveal in shot 1 rather than tune it",
+  "Observer quotes: opening 'empty wall and window' (0.21 s), 'figure barely visible'; 'how the structure gets off the floor is not shown' (18.42 s); final frame key object 'small and far away'"
+ ],
+ "diagnosis_needed": [
+  {
+   "step": "Render one Workbench frame per new camera (shots 1, 2, 3, 5, 6, 7 at their midpoints and last frame) to confirm the subject points and azimuths frame what the plan says (desk+figure in 1; bench+lamp+arriving figure in 2; figure+machine in 3 and 6; radio still in frame in 7)",
+   "why": "I do not know the workshop's coordinate convention for azimuth or where the desk, radio and lamp sit; the plan's framings are reasoned from node positions in the board only",
+   "skip": false,
+   "skip_reason": "Not safe to skip: a wrong azimuth could drop the lamp, the radio or the figure out of frame and lose propositions that currently partly transmit (OR4, OR11). It costs ~6 preview frames, no assets."
+  },
+  {
+   "step": "Low-sample Cycles thumbnail of shot 2 at 5.5 s and 6.1 s",
+   "why": "OR4 (lamp comes on) is carried by light; Workbench previews do not show it (on-screen-minor-event evidence)",
+   "skip": false,
+   "skip_reason": "Not safe to skip if the preview gate is used for OR4; the preview would report the lamp as invisible either way."
+  },
+  {
+   "step": "Check which way Leonardo faces after his walk (rot z 300) relative to the shot 6 camera",
+   "why": "face-the-camera-for-reaction suggests the arms-raised beat reads better facing the camera; I cannot compute the facing from the materials",
+   "skip": true,
+   "skip_reason": "Safe to skip for this revision: I am not rotating him (a wrong rotation could make it worse); the main loss of OR12 is that the crane follows the machine up and the figure leaves the frame, which K5 fixes regardless of facing."
+  },
+  {
+   "step": "Confirm whether the machine at pos z 0.55 with floating:true visibly sits on the floor or hovers during the build",
+   "why": "one observer was unsure whether the slat frame was on the floor or hovering (OR5 says 'on the floor')",
+   "skip": true,
+   "skip_reason": "OR5 is already fully transmitted (8/8); moving the asset risks floor clipping and changes the flight path for little gain."
+  },
+  {
+   "step": "Check the parameter name broadcastRings uses for ring birth size in lib/effects.mjs",
+   "why": "K6 sets birth size to 1.4x as in First Light C6",
+   "skip": false,
+   "skip_reason": "Must be resolved by the implementer to apply K6; it is a lookup, not an observation of the film."
+  }
+ ],
+ "changes": [
+  {
+   "id": "K1",
+   "shot": "1 night-reveal",
+   "what": "Replace the fast reveal pan (which starts on an empty wall and swings at 17 deg/s) with a slow dolly-in on Leonardo working at the candle-lit desk, so the figure and the desk are the subject from the first frame.",
+   "edit": "shots[0] camera becomes { move: 'dolly', subject: { node: 'writing-desk', offset: [0, 0, 1.0] }, from: 5.2, to: 3.2, az: -30, el: 16, lens: 30 }. Keep T0: 0, T1: A('night:3'), name 'night-reveal'. No board change.",
+   "fixes": "Opening is 'an empty wall and window' with the figure 'barely visible / at the frame edge' (OR2 partial in all runs); L0 fast pan 36 frames over the limit in shot 1; reveal-pan technique was not supported in First Light.",
+   "hypothesis": "A centred push-in on the subject reads as 'someone concentrating at a desk at night' in every still; removing the pan removes judder and the empty-frame stills.",
+   "predicts": {
+    "OR1": "same",
+    "OR2": "up",
+    "OR14": "same",
+    "OR15": "same"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "K2",
+   "shot": "2 to-the-bench",
+   "what": "Lock the camera on the workbench instead of tracking Leonardo, so he visibly walks into frame and arrives at the bench; retime so he arrives first and then the lamp comes on, in the same frame (cause then effect), with the lit bench held before the cut.",
+   "edit": "shots[1] camera becomes { move: 'hold', subject: { node: 'bench', offset: [0, 0, 1.0] }, dist: 4.6, az: -35, el: 14, lens: 26 } (T0 A('night:3'), T1 A('build:1') unchanged). Board: the leonardo MOVE row at 'night:3' changes beats 4 -> 3 (same pos [1.3,-0.55,0], rot [0,0,300]); the bench-lamp LIGHT row moves from 'night:3.3' to 'night:3.4' with beats 1 -> 0.5 (energy 260 unchanged). If the shot-1/2 framing check shows the desk side is off-frame at az -35, choose the az in [-55, -15] that keeps the bench centred and the path from the desk entering the frame.",
+   "fixes": "OR3 walk lost/partial (track camera has 0 deg/s pan: figure fixed in frame, background slides, stills read 'static standing figure'); OR4 lamp lost (lamp may be off-frame of a figure-locked camera, and it came on mid-walk with no agent).",
+   "hypothesis": "A fixed frame makes displacement visible across stills (figure at frame edge, then at the bench); the lamp switching on right as he arrives is the cause-before-effect two-shot pattern that raised causal readings in First Light, and puts a light event on screen in a medium shot.",
+   "predicts": {
+    "OR3": "up",
+    "OR4": "up",
+    "OR14": "same",
+    "OR6": "same"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "K3",
+   "shot": "3 first-parts (and the build board)",
+   "what": "Make Leonardo visibly work: one reach gesture per bar of the build, timed so his arm goes out as each bar's first part appears. Reframe shot 3 as a higher, slower two-shot of figure and machine instead of a dark low-angle orbit on the sticks alone.",
+   "edit": "Board: delete the row { at: 'build:1', op: 'SET', target: 'leonardo', args: { ch: { reach: 0.7 } } }. Add, for b = 1..6: { at: `build:${b}`, on: 'bar', op: 'SET', actor: 'leonardo', target: 'leonardo', beats: 0.5, args: { ch: { reach: 0.8 } } } and { at: `build:${b}.3`, op: 'SET', actor: 'leonardo', target: 'leonardo', beats: 1, args: { ch: { reach: 0.35 } } }. Leave the BUILD and per-part build/spin rows unchanged. Shot: shots[2] camera becomes { move: 'orbit', subject: { node: 'ornithopter', offset: [0.6, 0.4, 0.3] }, dist: 3.8, az0: -50, az1: -32, el: 34, lens: 30 } (18 deg over 4 s = 4.5 deg/s, under the 8.4 limit). T0 A('build:1'), T1 A('build:3') unchanged.",
+   "fixes": "Shot 3 'very dark low-angle frame, subjects muddy' (3 observers); 'parts seem to appear on their own', 'figure's arm points but no handling' (2); causal_clarity weakness (4 observers); L0 fast pan 56 frames over the limit.",
+   "hypothesis": "A raised camera looks down on the lit floor instead of up into the dark ceiling; a subject point between machine and figure keeps both in frame; a repeated reach synchronized with new parts gives stills a visible agent at each step (cause-before-effect two-shot).",
+   "predicts": {
+    "OR5": "same",
+    "OR6": "up",
+    "OR14": "same"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "K4",
+   "shot": "4 gears and 5 machine-whole",
+   "what": "Shorten the gear close-up to one bar-pair of 2 s and pull it back so it reads as the bench beside the build; give the freed 2 s to the machine-whole shot and slow its orbit.",
+   "edit": "shots[3]: T1 A('build:5') -> A('build:4'); camera { move: 'inspect', subject: { node: 'bench', offset: [-0.3, 0.15, 1.15] }, dist: 2.4, az: -25, el: 24, drift: 6, lens: 38 }. shots[4]: T0 A('build:5') -> A('build:4') (T1 A('flight:1') unchanged, now 6 s); camera { move: 'orbit', subject: { node: 'ornithopter', offset: [0.4, 0.2, 0.2] }, dist: 4.6, az0: 20, az1: 48, el: 26, lens: 28 } (28 deg over 6 s = 4.7 deg/s). Both cuts stay on downbeats (build:4, flight:1).",
+   "fixes": "Pacing (3 observers: shot 4 holds ~4 s nearly static; shots 5-6 crowded); shot 4 'disconnected from the main build' (2+2); shot 5 fast pan 53 frames over the limit; 'unclear whether the slat frame is a built object ... ' at 14.42 s.",
+   "hypothesis": "2 s is enough for the gear frame (it was the single strongest still); a wider, shorter gear shot reads as the same bench; 6 s of slow orbit shows the machine accumulating parts with the figure beside it, so the 'finished machine' beat lands with wings readable.",
+   "predicts": {
+    "OR7": "same",
+    "OR5": "up",
+    "OR8": "up",
+    "OR6": "same",
+    "OR14": "same"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "K5",
+   "shot": "6 lift-off (and the flap board)",
+   "what": "Make the wing beats visible to still frames and stage lift-off as a wide two-shot: Leonardo with arms raised below, machine rising with wings beating, never cropped by the beams.",
+   "edit": "Board: in the flap loop (k = 0..11) change args to { ch: { flap: 0.5 * (k + 1) }, ease: 'inOut' } (one half-stroke per beat: wings alternate between extremes on each beat and dwell there, instead of a full cycle per beat that aliases to one pose). Keep 12 rows at flight:1.1 .. flight:3.4 with beats 1. Shot: shots[5] camera becomes { move: 'crane', subject: [0.7, -0.8, 1.5], dist: 6.2, az: -20, el0: 4, el1: 14, lens: 28 } (fixed subject point between figure and machine path; the frame spans roughly floor to beams so the machine stays below the beam line through flight:3). T0 A('flight:1'), T1 A('flight:3') unchanged. Leave the reach 1 / reach 0 rows as they are.",
+   "fixes": "OR9 wings beat lost 8/8 (L0: flap aliased, phase spread 0.0 in samples); OR12 arms raised lost 8/8 (crane follows the machine upward and the figure leaves frame); shot 6 'cropped by ceiling beam, object and figure hard to read' (3 observers); 'how the structure gets off the floor is not shown'; L0 fast pan 15 frames over the limit (el1 28 -> 14 halves the tilt).",
+   "hypothesis": "Half-cycle strokes with ease give distinct up and down wing poses in consecutive stills (the L0 phase spread should rise from 0); a fixed wide two-shot keeps the cause (the maker, arms up) and the effect (the rising, beating machine) in one frame, as in First Light's two-shot result.",
+   "predicts": {
+    "OR9": "up",
+    "OR10": "same",
+    "OR12": "up",
+    "OR8": "up",
+    "OR11": "same",
+    "OR15": "up"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "K6",
+   "shot": "7 the-room-now (and the rings effect)",
+   "what": "Replace the static wide ending with a slow push towards the machine hanging at the beams, keeping figure and radio in frame; birth the broadcast rings large so the picture answers the kick.",
+   "edit": "shots[6] camera becomes { move: 'dolly', subject: [0.05, -0.1, 1.9], from: 7.6, to: 5.8, az: 18, el: 12, lens: 24 } (T0 A('flight:3'), T1 25 unchanged). Effect: in the broadcastRings({...}) call add the ring birth-size option set to 1.4 (the 1.4x birth used in First Light C6, instead of the default 0.4x; use the option name lib/effects.mjs defines). Overlays unchanged.",
+   "fixes": "Shot 7 'static for nearly 2.5 s with the key object small and far away' (2 observers, climax dissipates); technical fail: picture does not answer the kick (BT.1359 no visible response); OR11 rings partial/lost.",
+   "hypothesis": "A push-in raises the machine's frame size and gives the ending a direction, while az 18 and a still-wide lens keep the radio and figure; large-born rings are bright at the kick (high-confidence measured result in First Light) and are larger in stills, helping OR11.",
+   "predicts": {
+    "OR13": "same",
+    "OR11": "up",
+    "OR15": "up",
+    "OR8": "same"
+   },
+   "confidence": 0.5
+  }
+ ],
+ "not_changed": [
+  {
+   "problem": "The figure has no face or expression, so the emotional arc reads low-key",
+   "why": "Asset limitation (maquette without a face); cannot be fixed by direction without new assets. K5's arms-up two-shot is the most direction can do."
+  },
+  {
+   "problem": "OR8 'distorted' in the Sonnet draft run (machine read as a rotor)",
+   "why": "Partly an asset-silhouette issue; addressed only indirectly by more time on the machine (K4) and visible wing beats (K5). No new asset allowed."
+  },
+  {
+   "problem": "Generally dark frames / suggestion to raise fill or add rim light",
+   "why": "Kept the candle-lit night lighting because OR1 (setting) is transmitted and the darkness complaints are concentrated in the low-angle shot 3, which K3 fixes by camera elevation instead of relighting."
+  },
+  {
+   "problem": "Camera movement, wing motion and rings 'not seen'",
+   "why": "Partly an observer limitation: stills cannot show motion or sound. Only the aliasing part (flap) is a film problem and is fixed in K5; the rest is judged by the L0 checks."
+  },
+  {
+   "problem": "Machine possibly hovering rather than on the floor during the build",
+   "why": "OR5 already transmitted 8/8; moving the asset risks clipping and changes the flight path."
+  }
+ ],
+ "overall_prediction": "OR9 (wings beat) and OR12 (arms raised) move from lost to at least partial in most runs; OR3 (walk) and OR4 (lamp) improve to partial/transmitted in draft runs (OR4 still invisible in Workbench preview); OR11 rises slightly; OR2 rises to transmitted; OR5, OR6, OR7, OR10, OR13, OR14 stay transmitted (OR7 the most at risk from the shorter gear shot). The kick-response check passes; L0 fast-pan flags disappear for shots 1, 3, 5 and 6 and the flap aliasing flag clears. Observers should report fewer 'parts appear on their own' and 'cropped by the beam' confusions and better pacing; the mood arc stays gentle because the figure has no face.",
+ "implementation_notes": [
+  "implemented verbatim as studio/productions/the-ornithopter-tk",
+  "ease inOut is not a board ease; SET falls back to its default sine ease, which is in/out",
+  "diagnosis steps the director marked as needed (not skipped) were not run before rendering; the cascade below covers them (L0 + glimpse previews)"
+ ]
+}

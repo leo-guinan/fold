@@ -1,0 +1,150 @@
+{
+ "production": "the-ornithopter",
+ "observer_sample_s": 0.5,
+ "shots": [
+  {
+   "shot": 1,
+   "name": null,
+   "t": [
+    0.0,
+    4.25
+   ],
+   "hfov_deg": 65.5,
+   "kind": "pan/reveal",
+   "max_pan_deg_s": 17.1,
+   "limit_7s_deg_s": 9.4,
+   "frames_over_7s": 36,
+   "frames_judder": 0,
+   "dwell_s": 2.17,
+   "discontinuities": [],
+   "flags": [
+    "fast pan: 36 frames over the 7-second rule"
+   ]
+  },
+  {
+   "shot": 2,
+   "name": null,
+   "t": [
+    4.25,
+    6.25
+   ],
+   "hfov_deg": 61.9,
+   "kind": "look-at",
+   "max_pan_deg_s": 0.0,
+   "limit_7s_deg_s": 8.8,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.0,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 3,
+   "name": null,
+   "t": [
+    6.25,
+    10.25
+   ],
+   "hfov_deg": 58.7,
+   "kind": "look-at",
+   "max_pan_deg_s": 13.9,
+   "limit_7s_deg_s": 8.4,
+   "frames_over_7s": 56,
+   "frames_judder": 0,
+   "dwell_s": 4.0,
+   "discontinuities": [],
+   "flags": [
+    "fast pan: 56 frames over the 7-second rule"
+   ]
+  },
+  {
+   "shot": 4,
+   "name": null,
+   "t": [
+    10.25,
+    14.25
+   ],
+   "hfov_deg": 43.6,
+   "kind": "look-at",
+   "max_pan_deg_s": 2.8,
+   "limit_7s_deg_s": 6.2,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 4.0,
+   "discontinuities": [],
+   "flags": []
+  },
+  {
+   "shot": 5,
+   "name": null,
+   "t": [
+    14.25,
+    18.25
+   ],
+   "hfov_deg": 65.5,
+   "kind": "look-at",
+   "max_pan_deg_s": 14.6,
+   "limit_7s_deg_s": 9.4,
+   "frames_over_7s": 53,
+   "frames_judder": 0,
+   "dwell_s": 4.0,
+   "discontinuities": [],
+   "flags": [
+    "fast pan: 53 frames over the 7-second rule"
+   ]
+  },
+  {
+   "shot": 6,
+   "name": null,
+   "t": [
+    18.25,
+    22.25
+   ],
+   "hfov_deg": 69.4,
+   "kind": "look-at",
+   "max_pan_deg_s": 10.2,
+   "limit_7s_deg_s": 9.9,
+   "frames_over_7s": 15,
+   "frames_judder": 0,
+   "dwell_s": 4.0,
+   "discontinuities": [],
+   "flags": [
+    "fast pan: 15 frames over the 7-second rule"
+   ]
+  },
+  {
+   "shot": 7,
+   "name": null,
+   "t": [
+    22.25,
+    25.0
+   ],
+   "hfov_deg": 78.6,
+   "kind": "look-at",
+   "max_pan_deg_s": 5.5,
+   "limit_7s_deg_s": 11.2,
+   "frames_over_7s": 0,
+   "frames_judder": 0,
+   "dwell_s": 2.75,
+   "discontinuities": [],
+   "flags": []
+  }
+ ],
+ "aliasing": [
+  {
+   "node": "ornithopter",
+   "channel": "flap",
+   "samples": 12,
+   "phase_spread_sampled": 0.0,
+   "phase_spread_true": 0.993,
+   "flag": "aliased: still-frame observers see one pose"
+  }
+ ],
+ "flags": [
+  "shot 1: fast pan: 36 frames over the 7-second rule",
+  "shot 3: fast pan: 56 frames over the 7-second rule",
+  "shot 5: fast pan: 53 frames over the 7-second rule",
+  "shot 6: fast pan: 15 frames over the 7-second rule",
+  "ornithopter.flap: aliased: still-frame observers see one pose"
+ ]
+}

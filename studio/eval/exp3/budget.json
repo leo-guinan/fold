@@ -3,7 +3,7 @@
  "set": "2026-12-05, before any Experiment 3 work",
  "currency_note": "Model work is counted in agent tokens as reported by the runner (measured); where the runner reports nothing it is estimated and labelled. Render is CPU wall-seconds on this machine (measured); energy = CPU-s x 7.5 W (estimate).",
  "limits": {
-  "model_tokens": 1800000,
+  "model_tokens": 2100000,
   "render_wall_s": 10800,
   "human_minutes": 0,
   "money_usd": 0
@@ -13,9 +13,9 @@
   "direction": 150000,
   "evaluation.L0": 0,
   "evaluation.L1": 80000,
-  "evaluation.L2": 250000,
-  "evaluation.L3": 300000,
-  "evaluation.L4": 950000,
+  "evaluation.L2": 150000,
+  "evaluation.L3": 150000,
+  "evaluation.L4": 1250000,
   "knowledge.retrieval": 20000,
   "knowledge.validation": 50000
  },
@@ -24,5 +24,17 @@
   "L4 (comprehensive) runs only where the experiment needs ground truth (the causal-variant study) or the cascade leaves the decision unresolved.",
   "Diagnosis budget is 0: Experiment 2's and Evaluation v0.1's diagnoses are reused, not repeated.",
   "Stop when a decision is made with the stated confidence; do not spend remaining budget for its own sake."
+ ],
+ "changes": [
+  {
+   "at": "2026-12-05T04:45Z",
+   "change": "L4 950k\u21921.25M, L3 300k\u2192150k, L2 250k\u2192150k",
+   "reason": "measured ~90k per sequential observer (agent overhead dominates); keeping the registered 3 observers per film. Overall limits unchanged."
+  },
+  {
+   "at": "2026-12-05T04:49Z",
+   "change": "model_tokens limit 1.8M -> 2.1M; causal L3 dropped (L2 result escalates straight to the L4 run that is needed anyway); graders: one call per model over all 12 transcripts; Ornithopter: L1 + one L3 call",
+   "reason": "every agent invocation costs ~80-90k tokens whatever its task (fixed overhead, measured from the first calls); the budget was set before this was known. Keeping the registered 3 observers per film was judged more important than staying under the first estimate."
+  }
  ]
 }

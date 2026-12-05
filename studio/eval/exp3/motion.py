@@ -12,7 +12,7 @@ so they cost milliseconds and need no render.
   discontinuity frame-to-frame jumps inside a shot (view change > 2 deg and > 4x the shot's 90th percentile,
                 or camera moving > 0.25 m in one frame).
   aliasing      periodic channels (e.g. wings, driven by sin(2*pi*value)) sampled at the observers' rate:
-                if every observer still shows the same phase, the motion is invisible to still-frame observers
+                if the sampled poses vary less than a fifth as much as the true motion, the motion is invisible to still-frame observers
                 whatever the direction does. This is an observer limit, not a film defect.
 
     python3 motion.py <spec.json> [--sample 0.5] [--json out.json]
@@ -94,12 +94,10 @@ def analyse(spec, sample=0.5, names=None):
             fr = [int(round(t * fps)) for t in times if int(round(t * fps)) < n]
             fr = [f for f in fr if changing[max(f - 1, 0): f + 2].any()]
             if len(fr) < 2: continue
-            ph = 2 * np.pi * (v[fr] % period) / period
-            spread = 1 - abs(np.exp(1j * ph).mean())               # 0 = every sample the same phase
-            moving_spread = 1 - abs(np.exp(1j * 2 * np.pi * (v[changing] % period) / period).mean())
-            alias.append({'node': nid, 'channel': chn, 'samples': len(fr), 'phase_spread_sampled': round(float(spread), 3),
-                          'phase_spread_true': round(float(moving_spread), 3),
-                          'flag': 'aliased: still-frame observers see one pose' if spread < 0.1 and moving_spread > 0.3 else None})
+            pose = lambda x: np.sin(2 * np.pi * x / period)          # what the driver does with the value
+            sampled, true = float(np.std(pose(v[fr]))), float(np.std(pose(v[changing])))
+            alias.append({'node': nid, 'channel': chn, 'samples': len(fr), 'pose_spread_sampled': round(sampled, 3), 'pose_spread_true': round(true, 3),
+                          'flag': 'aliased: still-frame observers see one pose' if sampled < 0.2 * true and true > 0.1 else None})
     return {'production': spec.get('meta', {}).get('production'), 'observer_sample_s': sample, 'shots': shots, 'aliasing': alias,
             'flags': [f"shot {s['shot']}: {f}" for s in shots for f in s['flags']] + [f"{a['node']}.{a['channel']}: {a['flag']}" for a in alias if a['flag']]}
 

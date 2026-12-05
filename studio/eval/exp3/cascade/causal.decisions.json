@@ -1,0 +1,26 @@
+{
+ "level": "L2",
+ "question": "which variant best lets an observer hold both the morning and the figure as causes",
+ "verdicts": {
+  "A": {
+   "figure": 0.5,
+   "light": 0.15,
+   "note": "observer described the figure crossing to the radio and reaching it; in A he never leaves the desk (false: confabulated agent). Read the warm light as late-day sun, as a lighting effect."
+  },
+  "B": {
+   "figure": 0.6,
+   "light": 0,
+   "note": "light/time judged a backdrop; dawn read as dusk"
+  },
+  "C": {
+   "figure": 0.8,
+   "light": 0.15,
+   "note": "beam not read as a cause; light read as a backdrop; dawn read as dusk/late afternoon"
+  }
+ },
+ "tentative_choice": "C (weakly): the only variant where the figure is the strong cause and light appears at all among the radio's causes; no variant conveys the morning as a cause",
+ "uncertainty": "high: one observer per variant; differences of 0.15 in stated confidence; A observer confabulated",
+ "escalate": true,
+ "escalate_to": "L4 (the causal L3 was dropped for budget; L4 runs anyway for ground truth)",
+ "L1_signal": "L1 (sparse, intent-free) already reported that C differs from B only by a stronger radio glow: the beam does not read as sunlight. That predicted the L2 result at a third of the cost."
+}

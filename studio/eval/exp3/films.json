@@ -1,0 +1,98 @@
+{
+ "f0": {
+  "source": "first-light/lowpoly-draft",
+  "step_frames": 11,
+  "shots": [
+   {
+    "shot": 1,
+    "t0": 0.0,
+    "t1": 5.5,
+    "frames": 12
+   },
+   {
+    "shot": 2,
+    "t0": 5.5,
+    "t1": 10.5,
+    "frames": 11
+   },
+   {
+    "shot": 3,
+    "t0": 10.5,
+    "t1": 13.0,
+    "frames": 6
+   },
+   {
+    "shot": 4,
+    "t0": 13.0,
+    "t1": 15.5,
+    "frames": 6
+   },
+   {
+    "shot": 5,
+    "t0": 15.5,
+    "t1": 18.0,
+    "frames": 6
+   },
+   {
+    "shot": 6,
+    "t0": 18.0,
+    "t1": 21.0,
+    "frames": 7
+   }
+  ]
+ },
+ "fB": {
+  "source": "first-light-dc/lowpoly-draft",
+  "step_frames": 11,
+  "shots": [
+   {
+    "shot": 1,
+    "t0": 0.0,
+    "t1": 3.0,
+    "frames": 7
+   },
+   {
+    "shot": 2,
+    "t0": 3.0,
+    "t1": 5.5,
+    "frames": 6
+   },
+   {
+    "shot": 3,
+    "t0": 5.5,
+    "t1": 8.0,
+    "frames": 6
+   },
+   {
+    "shot": 4,
+    "t0": 8.0,
+    "t1": 10.5,
+    "frames": 6
+   },
+   {
+    "shot": 5,
+    "t0": 10.5,
+    "t1": 13.0,
+    "frames": 6
+   },
+   {
+    "shot": 6,
+    "t0": 13.0,
+    "t1": 15.5,
+    "frames": 6
+   },
+   {
+    "shot": 7,
+    "t0": 15.5,
+    "t1": 18.0,
+    "frames": 6
+   },
+   {
+    "shot": 8,
+    "t0": 18.0,
+    "t1": 21.0,
+    "frames": 7
+   }
+  ]
+ }
+}

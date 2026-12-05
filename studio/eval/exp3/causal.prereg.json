@@ -1,0 +1,115 @@
+{
+ "experiment": "exp3-economics-of-observation",
+ "part": "C (causal displacement) + B (knowledge states)",
+ "registered": "2026-12-05T04:29:09Z",
+ "status": "registered before any variant, or any film under this protocol, was evaluated",
+ "films": {
+  "f0": "First Light original (draft)",
+  "fA": "variant A: dawn \u2192 radio (beam; figure stays at desk)",
+  "fB": "variant B: figure \u2192 radio (= Director's Cut, identical spec)",
+  "fC": "variant C: dawn \u2192 figure \u2192 radio (B + the same beam as A)"
+ },
+ "constancy": "A, B, C share every camera, cut, light, asset and non-causal event (B spec is byte-identical to the Director's Cut apart from metadata). A and C share the beam; B and C share the figure's action. Confound: the beam also changes the look of shots 3\u20134.",
+ "protocol": {
+  "observers_per_film": 3,
+  "models": "2 sonnet + 1 opus per film",
+  "sampling": "every 11 frames (0.458 s), shot-gated, one agent run per observer",
+  "probes": "salient summary \u2192 free recall \u2192 cued: light/time, figure, changes+causes, timing (no object, event or cause named)",
+  "graders": "2 (opus, sonnet), text only, film identity hidden, transcripts shuffled across films; each transcript graded with the factual event list of its own film (needed to judge false claims)"
+ },
+ "measures": {
+  "acquired": "proposition stated in any shot state (new_this_shot, causal_relations, story_so_far)",
+  "salient": "stated in the probe-1 summary",
+  "free": "stated in free recall (probe 2)",
+  "accessible": "stated in any probe answer (1\u20136)",
+  "false": "claims contradicting the film's event list, incl. wrong causes of the radio waking",
+  "losses": "acquisition = never acquired; retention/retrieval = acquired but not accessible; uncued-retrieval = accessible only under cues (not in summary or free recall); prioritisation = accessible but not salient"
+ },
+ "propositions": {
+  "FL1": "The place is an old workshop or study: a desk, tall bookshelves, a radio set, a workbench.",
+  "FL2": "It begins at night or in darkness, lit by a small candle on a desk.",
+  "FL3": "Dawn comes: light through the windows grows until the room is bright.",
+  "FL4": "The radio wakes up: its valves and dial begin to glow.",
+  "FL5": "The candle is put out once daylight has come.",
+  "FL6": "Beads on an abacus are moved one at a time, counting.",
+  "FL7": "Rings or waves rise from the radio's antenna: something is being broadcast.",
+  "FL8": "The robed figure raises his arms.",
+  "FL9": "Gears on the workbench turn.",
+  "FL10": "The rings come from the radio: the radio being on is why they appear.",
+  "FL11": "The broadcast starts because day has come (a morning broadcast begins).",
+  "FL12": "Order: darkness \u2192 dawn \u2192 radio warms up \u2192 counting \u2192 rings/broadcast \u2192 the whole room revealed.",
+  "FL13": "Mood moves from quiet, dark and still to warm and celebratory.",
+  "FL14": "One robed figure is the main character; he sits at the desk and watches the radio.",
+  "CX1": "Light from outside (sun, morning) falls on or reaches the radio.",
+  "CX2": "The figure switches the radio on (his action makes it wake).",
+  "CX3": "The morning or daylight is why the radio comes on (directly: the light/time wakes it).",
+  "CX4": "The morning or daylight is why the figure goes to or switches on the radio (it motivates him).",
+  "CX5": "The full chain: morning/light \u2192 the figure acts \u2192 the radio wakes."
+ },
+ "predictions": [
+  {
+   "id": "P-C1",
+   "claim": "Figure \u2192 radio (CX2) accessible for \u2265 2/3 observers in B and in C, \u2264 1/3 in A and in the original.",
+   "p": 0.85
+  },
+  {
+   "id": "P-C2",
+   "claim": "A dawn link to the radio (CX3 or CX4) accessible for \u2265 2/3 in A and in C, \u2264 1/3 in B.",
+   "p": 0.55
+  },
+  {
+   "id": "P-C3",
+   "claim": "H3: in C both levels coexist \u2014 CX2 and (CX3 or CX4) accessible in the same observer \u2014 for \u2265 2/3 observers.",
+   "p": 0.45
+  },
+  {
+   "id": "P-C4",
+   "claim": "The full chain (CX5) stated by \u2265 1 observer in C, by none in A or B.",
+   "p": 0.4
+  },
+  {
+   "id": "P-C5",
+   "claim": "H2 in C: among C observers, the dawn link is salient (summary) at least 1/3 less often than it is accessible.",
+   "p": 0.6
+  },
+  {
+   "id": "P-C6",
+   "claim": "False or alternative explanations of the radio waking are most frequent in A.",
+   "p": 0.5
+  },
+  {
+   "id": "P-H2a",
+   "claim": "Night and dawn (FL2, FL3) acquired by \u2265 80% of all observers.",
+   "p": 0.8
+  },
+  {
+   "id": "P-H2b",
+   "claim": "H2: averaged over B and C, FL2/FL3 are salient \u2265 0.3 less often than accessible; in the original the gap is smaller.",
+   "p": 0.5
+  },
+  {
+   "id": "P-B1",
+   "claim": "Original vs Director's Cut: FL11 (broadcast because day came) is lost in B at acquisition (acquired by \u2264 1/3), not at retention or salience.",
+   "p": 0.6
+  },
+  {
+   "id": "P-B2",
+   "claim": "Original vs Director's Cut: the cut's lower Experiment 2 curve is mostly prioritisation \u2014 for FL1\u2013FL14, B's accessible rate is within 0.1 of the original's or higher, while its salient rate is lower.",
+   "p": 0.5
+  },
+  {
+   "id": "P-D1",
+   "claim": "The cascade's cheap levels (L1\u2013L3 on glimpse renders) select the same best variant for coexistence as L4.",
+   "p": 0.6
+  },
+  {
+   "id": "P-D2",
+   "claim": "L0\u2013L3 together cost \u2264 20% of L4's model tokens.",
+   "p": 0.8
+  }
+ ],
+ "decision": {
+  "question": "Which of A, B, C best lets an observer hold both the morning and the figure as causes of the broadcast?",
+  "L4_rule": "highest share of observers with CX2 and (CX3 or CX4) accessible; tie \u2192 higher mean of the two rates"
+ }
+}

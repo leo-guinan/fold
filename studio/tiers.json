@@ -29,5 +29,14 @@
   "h": 360,
   "samples": 16,
   "describe": "EEVEE at draft size (software GL here, so slower than Cycles on this machine)."
+ },
+ "glimpse": {
+  "engine": "CYCLES",
+  "w": 320,
+  "h": 180,
+  "samples": 4,
+  "denoise": true,
+  "bounces": 2,
+  "describe": "Lighting-aware preview: real light at a quarter of draft size. For events carried by light, which Workbench cannot show."
  }
 }

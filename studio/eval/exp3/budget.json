@@ -1,0 +1,28 @@
+{
+ "experiment": "exp3-economics-of-observation",
+ "set": "2026-12-05, before any Experiment 3 work",
+ "currency_note": "Model work is counted in agent tokens as reported by the runner (measured); where the runner reports nothing it is estimated and labelled. Render is CPU wall-seconds on this machine (measured); energy = CPU-s x 7.5 W (estimate).",
+ "limits": {
+  "model_tokens": 1800000,
+  "render_wall_s": 10800,
+  "human_minutes": 0,
+  "money_usd": 0
+ },
+ "allocations": {
+  "diagnosis": 0,
+  "direction": 150000,
+  "evaluation.L0": 0,
+  "evaluation.L1": 80000,
+  "evaluation.L2": 250000,
+  "evaluation.L3": 300000,
+  "evaluation.L4": 950000,
+  "knowledge.retrieval": 20000,
+  "knowledge.validation": 50000
+ },
+ "rules": [
+  "Each spend is recorded before the next is started; a spend that would exceed its allocation needs a written reason in the ledger (escalation), and nothing may exceed the overall limits.",
+  "L4 (comprehensive) runs only where the experiment needs ground truth (the causal-variant study) or the cascade leaves the decision unresolved.",
+  "Diagnosis budget is 0: Experiment 2's and Evaluation v0.1's diagnoses are reused, not repeated.",
+  "Stop when a decision is made with the stated confidence; do not spend remaining budget for its own sake."
+ ]
+}

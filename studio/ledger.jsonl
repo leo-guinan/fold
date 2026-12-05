@@ -523,3 +523,15 @@
 {"ts": "2026-12-05T19:12:13Z", "kind": "exp6-reuse", "phase": "render.A", "artifact": "window-A-from-exp5-cache", "saves_tokens": 0, "saves_render_s": 917.9, "validated": "yes", "note": "measured: 6 cache hits from the Exp5 final render"}
 {"ts": "2026-12-05T19:12:13Z", "kind": "exp6-reuse", "phase": "render.C", "artifact": "C-shots-8-9-from-B", "saves_tokens": 0, "saves_render_s": 396.6, "validated": "yes", "note": "measured: identical slices, cache hits"}
 {"ts": "2026-12-05T19:14:05Z", "kind": "exp6-cost", "phase": "observation", "tokens": 266264, "render_wall_s": 0.0, "basis": "measured", "reason": "12 single-sheet observer calls (sonnet), 21.7k-22.8k each"}
+{"ts":"2026-12-05T19:36:19.504Z","kind":"sample","production":"v7-radio-A","frames":288,"wall_s":0.042,"bytes":19432}
+{"ts":"2026-12-05T19:36:19.643Z","kind":"sample","production":"v7-radio-B","frames":288,"wall_s":0.054,"bytes":20841}
+{"ts":"2026-12-05T19:36:19.781Z","kind":"sample","production":"v7-radio-C","frames":288,"wall_s":0.069,"bytes":23557}
+{"ts":"2026-12-05T19:36:19.909Z","kind":"sample","production":"v7-radio-N","frames":288,"wall_s":0.038,"bytes":15558}
+{"ts":"2026-12-05T19:36:20.029Z","kind":"sample","production":"v7-demo-rel","frames":192,"wall_s":0.036,"bytes":11417}
+{"ts":"2026-12-05T19:36:20.131Z","kind":"sample","production":"v7-demo-unr","frames":192,"wall_s":0.026,"bytes":13449}
+{"ts":"2026-12-05T19:36:20.222Z","kind":"sample","production":"v7-transfer","frames":240,"wall_s":0.039,"bytes":18790}
+{"ts":"2026-12-05T19:36:38.496Z","kind":"sample","production":"v7-radio-C","frames":288,"wall_s":0.049,"bytes":23557}
+{"ts":"2026-12-05T19:36:38.638Z","kind":"sample","production":"v7-radio-C","frames":288,"wall_s":0.055,"bytes":23557}
+{"ts":"2026-12-05T19:42:59.852Z","kind":"render","production":"v7-radio-C","shot":1,"frames":288,"look":"pixel7","tier":"mv","engine":"CYCLES","size":[320,180],"key":"2e21a84d6ba23d84f253","cache":"miss","wall_s":380.35,"cpu_s":722.256,"build_s":0.108,"render_s":379.421,"avoided_s":0,"avoided_cpu_s":0,"energy_J":5416.9,"energy_basis":"estimated: CPU-seconds × 7.5 W per busy vCPU (cloud Xeon, no power counters); not measured","assets":["char/maquette-leonardo","prop/bookshelf","prop/invention-bench","prop/ledger-station","prop/ornithopter","prop/radio","prop/writing-desk","set/workshop-room","vfx/signal-line","vfx/signal-mark"],"asset_build_s":{"set/workshop-room":0.0228,"prop/writing-desk":0.0045,"prop/bookshelf":0.0307,"prop/ledger-station":0.006,"prop/radio":0.0044,"prop/invention-bench":0.0093,"char/maquette-leonardo":0.0019,"prop/ornithopter":0.0038,"vfx/signal-mark":0.0036,"vfx/signal-line":0.0006}}
+{"ts":"2026-12-05T19:43:08.058Z","kind":"post","step":"pixel","colours":102,"dir":"studio/out/v7-radio-C/pixel7-mv","wall_s":8.178}
+{"ts":"2026-12-05T19:43:32.630Z","kind":"sample","production":"v7-radio-C","frames":288,"wall_s":0.047,"bytes":24245}

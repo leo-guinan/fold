@@ -1,0 +1,5 @@
+Answer each question about the LAST sheet you described (the new scene). Choose exactly one option, copied verbatim, and give a confidence from 0 to 1.
+Q1. What makes the flying machine start to move? Options: the counting board (the panel of beads at the right) | the radio | the figure | the candle | nothing visible | cannot tell from these frames
+Q2. Is something passed from one object to another? Options: yes | no | cannot tell from these frames
+Q3. Does the figure cause it? Options: yes | no | cannot tell from these frames
+Q4. Does the bookshelf cause anything? Options: yes | no | cannot tell from these frames

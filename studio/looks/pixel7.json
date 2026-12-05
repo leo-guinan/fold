@@ -1,0 +1,247 @@
+{
+ "name": "pixel7",
+ "describe": "8-bit: rendered at a quarter size with more samples, quantised to colours derived from the semantic palette (each slot at four brightnesses), blown up with hard pixels. Experiment 7: adds the signal slot (a teal-cyan emissive no workshop object uses).",
+ "flat": true,
+ "palette": {
+  "default": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "floor": {
+   "color": [
+    0.42,
+    0.26,
+    0.14
+   ],
+   "rough": 0.85
+  },
+  "floor_dark": {
+   "color": [
+    0.12,
+    0.07,
+    0.04
+   ]
+  },
+  "plaster": {
+   "color": [
+    0.78,
+    0.68,
+    0.52
+   ],
+   "rough": 0.95
+  },
+  "wood": {
+   "color": [
+    0.55,
+    0.33,
+    0.16
+   ],
+   "rough": 0.7
+  },
+  "wood_dark": {
+   "color": [
+    0.22,
+    0.12,
+    0.06
+   ],
+   "rough": 0.75
+  },
+  "sky": {
+   "color": [
+    1,
+    0.85,
+    0.6
+   ],
+   "emit": 0,
+   "emit_color": [
+    1,
+    0.86,
+    0.62
+   ]
+  },
+  "cloth": {
+   "color": [
+    0.35,
+    0.12,
+    0.1
+   ],
+   "rough": 1
+  },
+  "cloth_red": {
+   "color": [
+    0.55,
+    0.08,
+    0.06
+   ],
+   "rough": 1
+  },
+  "paper": {
+   "color": [
+    0.92,
+    0.86,
+    0.7
+   ],
+   "rough": 0.9
+  },
+  "canvas": {
+   "color": [
+    0.85,
+    0.78,
+    0.6
+   ],
+   "rough": 0.95
+  },
+  "glass_dark": {
+   "color": [
+    0.05,
+    0.06,
+    0.08
+   ],
+   "rough": 0.2
+  },
+  "glass": {
+   "color": [
+    0.7,
+    0.8,
+    0.85
+   ],
+   "rough": 0.1,
+   "alpha": 0.5
+  },
+  "wax": {
+   "color": [
+    0.95,
+    0.9,
+    0.78
+   ]
+  },
+  "flame": {
+   "color": [
+    1,
+    0.6,
+    0.2
+   ],
+   "emit": 0,
+   "emit_color": [
+    1,
+    0.55,
+    0.15
+   ]
+  },
+  "book_a": {
+   "color": [
+    0.45,
+    0.08,
+    0.06
+   ]
+  },
+  "book_b": {
+   "color": [
+    0.1,
+    0.2,
+    0.32
+   ]
+  },
+  "book_c": {
+   "color": [
+    0.18,
+    0.3,
+    0.12
+   ]
+  },
+  "book_d": {
+   "color": [
+    0.6,
+    0.45,
+    0.18
+   ]
+  },
+  "brass": {
+   "color": [
+    0.75,
+    0.55,
+    0.22
+   ],
+   "rough": 0.35,
+   "metal": 1
+  },
+  "iron": {
+   "color": [
+    0.25,
+    0.25,
+    0.27
+   ],
+   "rough": 0.5,
+   "metal": 1
+  },
+  "glow": {
+   "color": [
+    1,
+    0.7,
+    0.3
+   ],
+   "emit": 0,
+   "emit_color": [
+    1,
+    0.62,
+    0.25
+   ]
+  },
+  "glow_red": {
+   "color": [
+    0.6,
+    0.05,
+    0.04
+   ],
+   "emit": 0,
+   "emit_color": [
+    1,
+    0.15,
+    0.08
+   ]
+  },
+  "shaft": {
+   "color": [
+    1,
+    0.9,
+    0.7
+   ],
+   "emit": 0,
+   "alpha": 0.18,
+   "emit_color": [
+    1,
+    0.85,
+    0.6
+   ]
+  },
+  "signal": {
+   "color": [
+    0.04,
+    0.75,
+    0.68
+   ],
+   "emit": 0,
+   "emit_color": [
+    0.1,
+    1.0,
+    0.85
+   ]
+  }
+ },
+ "view_transform": "Standard",
+ "exposure": 0.6,
+ "post": {
+  "downscale": 4,
+  "samples": 32,
+  "levels": [
+   0.25,
+   0.5,
+   0.8,
+   1.15
+  ],
+  "dither": "bayer:bayer_scale=3"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "vfx/signal-line",
+ "version": 1,
+ "builder": "signal_line",
+ "describe": "Experiment 7 vocabulary: a thin emissive teal line from the node origin along +x; len = metres drawn, glow = emission. A persistent source-to-receiver connection.",
+ "params": {
+  "t": 0.05
+ },
+ "size": [
+  1,
+  0.05,
+  0.05
+ ],
+ "channels": {
+  "len": "metres drawn from the origin",
+  "glow": "emission 0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "pixel7",
+  "lowpoly"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-05",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

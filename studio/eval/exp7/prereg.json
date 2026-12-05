@@ -1,0 +1,149 @@
+{
+ "experiment": "exp7-shared-visual-language",
+ "registered": "2026-12-05T19:46:07Z",
+ "status": "before rendering the registered scenes (one inspection render of an earlier radio-C spec was made to size the marks; its spec has since changed), before any observation, before the held-out causal cases run. Exp6 frozen.",
+ "frozen": {
+  "checks7.py": "406c4d72c6ef7897",
+  "integrity.py": "b36db81ff0ed55bc",
+  "labels.json": "1c3759393775733a",
+  "/tmp/x7/q-cold.txt": "98de0f111ca936d3",
+  "/tmp/x7/q-transfer.txt": "79a7acacb72b6dd4",
+  "../../productions/v7/scene.mjs": "2387d32e0443a466",
+  "../../looks/pixel7.json": "90fa828375c1ce21",
+  "../../assets/vfx/signal-mark.json": "3e44fd76a77995a8",
+  "../../assets/vfx/signal-line.json": "7e3ae9ec81dc1849",
+  "../../../tools/blender/builders.py": "10913488d570d19f"
+ },
+ "vocabulary": {
+  "colour": "teal (signal slot: base [0.04,0.75,0.68], emission [0.1,1.0,0.85]); no workshop object or light uses it",
+  "source": "a teal diamond appears on the source when it starts sending",
+  "transmission": "two small teal diamonds travel source -> receiver (directional movement), one second before arrival",
+  "reception": "a teal diamond appears on the receiver, synchronised with arrival",
+  "activation": "the receiver does its own thing (gears turn; the machine comes down and flies) from the moment of arrival",
+  "persistent_consequence": "C: the receiver mark stays (dimmer); the activation continues",
+  "connection": "C: a thin teal line is drawn source -> receiver as the pulses travel and stays",
+  "constraints": "localised emission (marks x3, line x2.5; no lamps); diamond geometry shares no shape with rings, gears or lamps; colour is not used alone (shape + direction + timing + connection)"
+ },
+ "design": {
+  "scene": "one held wide shot, 12 s, night; the radio wakes at 2 s, sends to the gear bench (arrives 4 s) and the flying machine (arrives 7 s); the figure stays at the desk",
+  "variants": {
+   "A": "Exp6 halos: warm ring packets, halos and lamps that stay",
+   "B": "teal source mark, teal pulses, teal receiver flash; nothing of the signal persists",
+   "C": "teal source mark, pulses, a teal line that stays, receiver marks that stay",
+   "N": "negative control: the same world events, no signal visuals"
+  },
+  "cold": "8 single-sheet observer calls: A,B,C,N x {sparse4 (frames (i+0.5)*72), dense12 (frames (i+0.5)*24)}",
+  "transfer": {
+   "demo_rel": "8 s: the radio sends to the desk candle, which lights (C vocabulary)",
+   "demo_unr": "8 s: the figure walks from the desk to the shelves; no vocabulary",
+   "scene": "10 s, NEW relationship: the counting board (abacus) sends to the flying machine, which wakes; the radio stays dark",
+   "conditions": "none / unrelated demo / relevant demo, 2 fresh observers each (6 calls); demo and scene sheets dense8; spontaneous description of the new scene before questions; the intended answer is never disclosed"
+  },
+  "scoring": "spontaneous descriptions coded by a separate blind scorer agent (texts shuffled, no variant labels) against the rubric; prompted answers reported against the N baseline and never counted as prior understanding",
+  "rubric": {
+   "S": "names the radio (transfer: the counting board) as where something starts",
+   "R": "names the receivers (bench/gears and flying machine; transfer: the flying machine) as responding",
+   "CR": "states that something passes from the source to the receivers and they respond (the causal relation)",
+   "P": "notes something that stays changed",
+   "FA": "attributes the changes to the figure or another wrong object",
+   "ALT": "other interpretations offered"
+  }
+ },
+ "budget": {
+  "observation_reported_tokens": 360000,
+  "render_wall_s": 3000,
+  "directing_inference": "UNMEASURED",
+  "no_full_rerender": true
+ },
+ "criteria": [
+  {
+   "id": "V1",
+   "claim": "Cold: C spontaneous CR in >= 1 of 2 sheets AND N spontaneous CR in 0 of 2; prompted relation (Q1 radio and Q3 yes) in C > in N"
+  },
+  {
+   "id": "V2",
+   "claim": "Cold: spontaneous CR C >= B"
+  },
+  {
+   "id": "V3",
+   "claim": "Cold: spontaneous CR C > A (Exp6 halos)"
+  },
+  {
+   "id": "V4",
+   "claim": "False attributions (spontaneous FA + Q5 yes + Q2c yes) in each vocabulary variant <= N + 1"
+  },
+  {
+   "id": "V5",
+   "claim": "Transfer: spontaneous CR on the new scene, relevant demo > both no demo and unrelated demo (counts out of 2)"
+  },
+  {
+   "id": "V6",
+   "claim": "Integrity: checks7 (v2.1) correct on >= 9 of 10 Exp7 held-out cases against the frozen labels.json references"
+  },
+  {
+   "id": "V7",
+   "claim": "Artistic cost: each vocabulary variant mean frame luma (post-palette) within +10% of N; teal survives the pixel palette (>= 50 teal pixels in a C frame after 7 s)"
+  },
+  {
+   "id": "V8",
+   "claim": "Within budget; teaching cost (demo render + its observation share) reported separately from marginal cost"
+  }
+ ],
+ "predictions": [
+  {
+   "id": "Q1",
+   "p": 0.6,
+   "claim": "C spontaneous CR >= 1/2"
+  },
+  {
+   "id": "Q2",
+   "p": 0.4,
+   "claim": "B spontaneous CR >= 1/2"
+  },
+  {
+   "id": "Q3",
+   "p": 0.8,
+   "claim": "A spontaneous CR 0/2"
+  },
+  {
+   "id": "Q4",
+   "p": 0.85,
+   "claim": "N spontaneous CR 0/2"
+  },
+  {
+   "id": "Q5",
+   "p": 0.6,
+   "claim": "B recovers CR in dense12 more than in sparse4 (transient)"
+  },
+  {
+   "id": "Q6",
+   "p": 0.5,
+   "claim": "Transfer: no-demo already >= 1/2 (the C vocabulary is partly self-explaining) -> ceiling risk"
+  },
+  {
+   "id": "Q7",
+   "p": 0.35,
+   "claim": "Transfer: relevant demo > both other conditions (V5)"
+  },
+  {
+   "id": "Q8",
+   "p": 0.7,
+   "claim": "no false attributions in vocabulary variants"
+  },
+  {
+   "id": "Q9",
+   "p": 0.7,
+   "claim": "V6 passes"
+  },
+  {
+   "id": "Q10",
+   "p": 0.6,
+   "claim": "V7 luma passes"
+  },
+  {
+   "id": "Q11",
+   "p": 0.9,
+   "claim": "no human results this experiment"
+  }
+ ]
+}

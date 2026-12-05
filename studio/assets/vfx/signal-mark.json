@@ -1,0 +1,31 @@
+{
+ "id": "vfx/signal-mark",
+ "version": 1,
+ "builder": "signal_mark",
+ "describe": "Experiment 7 vocabulary: a small emissive teal diamond. Source and receiver mark; also the travelling pulse.",
+ "params": {
+  "r": 0.15,
+  "h": 0.22
+ },
+ "size": [
+  0.3,
+  0.3,
+  0.44
+ ],
+ "channels": {
+  "glow": "emission 0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "pixel7",
+  "lowpoly"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-05",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

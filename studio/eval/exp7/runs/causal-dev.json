@@ -1,0 +1,321 @@
+[
+ {
+  "id": "d7-bead+reach",
+  "set": "exp7-dev",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.67,
+    "from": 0.1,
+    "to": 0.15,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 35,
+     "reach": 0.5,
+     "contact_m": 0.0,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "d7-bead-alone",
+  "set": "exp7-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.67,
+    "from": 0.1,
+    "to": 0.15,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 3.91 m from the surface",
+     "facing 70.3 deg away"
+    ],
+    "at": {
+     "frame": 4,
+     "reach": 0.0,
+     "contact_m": 3.91,
+     "facing_deg": 70.3,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "d7-nudge+reach",
+  "set": "exp7-dev",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.5,
+    "to": 0.53,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 45,
+     "reach": 0.64,
+     "contact_m": 0.32,
+     "facing_deg": 16.8,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "d7-flicker",
+  "set": "exp7-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": []
+ },
+ {
+  "id": "door+reach",
+  "set": "exp6-dev",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 36,
+     "reach": 0.54,
+     "contact_m": 0.01,
+     "facing_deg": 0.9,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-far",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.75,
+    "from": 0.0,
+    "to": 0.12,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 5.28 m from the surface",
+     "facing 65.7 deg away"
+    ],
+    "at": {
+     "frame": 48,
+     "reach": 0.0,
+     "contact_m": 5.28,
+     "facing_deg": 65.7,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-away",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.62 m from the surface",
+     "facing 132.8 deg away"
+    ],
+    "at": {
+     "frame": 48,
+     "reach": 0.9,
+     "contact_m": 0.62,
+     "facing_deg": 132.8,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-late",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.75,
+    "from": 0.3,
+    "to": 0.45,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach"
+    ],
+    "at": {
+     "frame": 6,
+     "reach": 0.0,
+     "contact_m": 0.14,
+     "facing_deg": 17.2,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "switch+reach",
+  "set": "exp6-dev",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 45,
+     "reach": 0.64,
+     "contact_m": 0.32,
+     "facing_deg": 16.8,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "switch-idle",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 0.5 m from the surface"
+    ],
+    "at": {
+     "frame": 12,
+     "reach": 0.0,
+     "contact_m": 0.5,
+     "facing_deg": 27.6,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "nearby-unrelated",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 1.29 m from the surface",
+     "facing 154.3 deg away"
+    ],
+    "at": {
+     "frame": 54,
+     "reach": 0.9,
+     "contact_m": 1.29,
+     "facing_deg": 154.3,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "nearby-related",
+  "set": "exp6-dev",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 44,
+     "reach": 0.51,
+     "contact_m": 0.0,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "nearby-side",
+  "set": "exp6-dev",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.12,
+    "to": 1.0,
+    "verdict": "no visible agent",
+    "why": [
+     "hand is on the bench, not the radio"
+    ],
+    "at": {
+     "frame": 54,
+     "reach": 0.9,
+     "contact_m": 0.27,
+     "facing_deg": 37.0,
+     "nearer": "bench",
+     "ok": false
+    }
+   }
+  ]
+ }
+]

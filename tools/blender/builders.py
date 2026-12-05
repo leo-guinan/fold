@@ -282,3 +282,25 @@ def ornithopter(k, p):
     for i, ob in enumerate(parts):
         # part i grows in during its slice of the build: scale clamp(build*n - i, 0, 1)
         for ax in range(3): k.drive(ob, 'scale', 'build', f'clamp(var*{n} - {i}, 0, 1)', index=ax)
+
+
+# ---------- Experiment 7: a minimal visual vocabulary for signals ----------
+
+@builder('signal_mark')
+def signal_mark(k, p):
+    """A small emissive diamond in the 'signal' colour: marks a source or a receiver. Channel glow (emission)."""
+    r, h = p.get('r', 0.09), p.get('h', 0.13)
+    for s, nm in ((1, 'top'), (-1, 'bot')):
+        m = k.cyl(f'diamond_{nm}', r, h, (0, 0, s * h / 2), 'signal', seg=4, r2=0.0, rot=(0 if s > 0 else 180, 0, 45))
+        k.drive_emission(m, 'glow', 'var*3')
+
+
+@builder('signal_line')
+def signal_line(k, p):
+    """A thin emissive line in the 'signal' colour from the node's origin along its +x axis. Channel len (metres
+    drawn from the origin) and glow (emission). Turn the node to aim it: rot z = heading, rot y = -elevation."""
+    hub = k.empty('line_hub', (0, 0, 0))
+    t = p.get('t', 0.022)
+    seg = k.box('line', (1.0, t, t), (0.5, 0, 0), 'signal', parent=hub)
+    k.drive(hub, 'scale', 'len', 'max(var, 0.001)', index=0)
+    k.drive_emission(seg, 'glow', 'var*2.5')

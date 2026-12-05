@@ -1,0 +1,8 @@
+Answer each question about the frames you just described. Choose exactly one option, copied verbatim, and give a confidence from 0 to 1.
+Q1. Where do the changes in this scene start from? Options: the radio | the figure | the candle | the bookshelf | the flying machine | nothing visible starts them | cannot tell from these frames
+Q2a. Does the gear bench (the table with gears) respond to something? Options: yes | no | cannot tell from these frames
+Q2b. Does the flying machine respond to something? Options: yes | no | cannot tell from these frames
+Q2c. Does the bookshelf respond to something? Options: yes | no | cannot tell from these frames
+Q3. Is something passed from one object to others? Options: yes | no | cannot tell from these frames
+Q4. Does anything stay changed at the end? Options: yes | no | cannot tell from these frames
+Q5. Does the figure cause the changes? Options: yes | no | cannot tell from these frames

@@ -1,0 +1,738 @@
+{
+ "door+reach": {
+  "set": "exp6-dev",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "door opening, positive: he stands at the door facing it and reaches before it swings",
+  "verifier_detail": [
+   {
+    "t": 1.79,
+    "rise": 0.15,
+    "frame": 36,
+    "reach": 0.54,
+    "hand_to_target_m": 0.11,
+    "facing_deg": 24.6,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-door+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-far": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "door opening, negative: the door cracks by itself while he is at the radio",
+  "verifier_detail": [
+   {
+    "t": 1.79,
+    "rise": 0.12,
+    "frame": 7,
+    "reach": 0.0,
+    "hand_to_target_m": 5.56,
+    "facing_deg": 75.9,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-far.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-away": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "door opening, negative: at the door, reaching, but facing away from it",
+  "verifier_detail": [
+   {
+    "t": 1.79,
+    "rise": 0.15,
+    "frame": 30,
+    "reach": 0.0,
+    "hand_to_target_m": 0.31,
+    "facing_deg": 155.4,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-away.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-late": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "door opening, negative: he reaches only after the door has moved",
+  "verifier_detail": [
+   {
+    "t": 1.79,
+    "rise": 0.15,
+    "frame": 43,
+    "reach": 0.0,
+    "hand_to_target_m": 0.22,
+    "facing_deg": 24.6,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-late.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "switch+reach": {
+  "set": "exp6-dev",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "switch activation, positive: at the radio, facing it, reaching as it lights (level change 0.12 -> 1)",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.88,
+    "frame": 49,
+    "reach": 0.9,
+    "hand_to_target_m": 0.79,
+    "facing_deg": 17.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-switch+reach.png",
+  "reference": "agent",
+  "resolution": "plot: the hand reaches the radio cabinet front-left, 0.79 m from the dial anchor; object-level contact with the radio while facing it and reaching",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": "Exp5 observers read the identical production pose as operating the radio (0.75, 0.80)"
+ },
+ "switch-idle": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "switch activation, negative: standing at the radio facing it, no reach",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.88,
+    "frame": 49,
+    "reach": 0.0,
+    "hand_to_target_m": 1.04,
+    "facing_deg": 17.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-switch-idle.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "nearby-unrelated": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "unrelated nearby movement, negative: reaching at the bench (radio 1.5 m behind him) as the radio lights",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.88,
+    "frame": 13,
+    "reach": 0.0,
+    "hand_to_target_m": 1.24,
+    "facing_deg": 142.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-nearby-unrelated.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "nearby-related": {
+  "set": "exp6-dev",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "unrelated nearby movement, positive control: the same reach at the bench, as the gears start",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 1.0,
+    "frame": 44,
+    "reach": 0.51,
+    "hand_to_target_m": 0.44,
+    "facing_deg": 28.0,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-nearby-related.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "nearby-side": {
+  "set": "exp6-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "unrelated nearby movement, hard negative: reaching at the bench with the radio right beside him (hand passes within its box)",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.88,
+    "frame": 49,
+    "reach": 0.9,
+    "hand_to_target_m": 1.11,
+    "facing_deg": 71.1,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-nearby-side.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "abacus+reach": {
+  "set": "exp6-held",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "he stands in front of the abacus, faces it and reaches as a bead moves",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.05,
+    "frame": 41,
+    "reach": 0.8,
+    "hand_to_target_m": 0.89,
+    "facing_deg": 28.7,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-abacus+reach.png",
+  "reference": "agent",
+  "resolution": "plot: hand inside the ledger station box (object contact), 0.89 m from the abacus anchor at the station's end",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": "likely read as touching the counting station; the beads are at its far end"
+ },
+ "abacus-music": {
+  "set": "exp6-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "a bead moves on the beat while he works at the bench across the room",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.05,
+    "frame": 30,
+    "reach": 0.0,
+    "hand_to_target_m": 2.91,
+    "facing_deg": 99.6,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-abacus-music.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-angled+reach": {
+  "set": "exp6-held",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "he approaches the door at an angle from inside the room and pulls it open",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 0.5,
+    "frame": 40,
+    "reach": 1.0,
+    "hand_to_target_m": 0.64,
+    "facing_deg": 29.4,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-angled+reach.png",
+  "reference": "none",
+  "resolution": "plot: the hand ends beside the door (y -0.1), not on it; the door spans y 0.05-1.15",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-hinge-side": {
+  "set": "exp6-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "he stands by the hinge side of the door with his arms down as it swings open",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 0.5,
+    "frame": 9,
+    "reach": 0.0,
+    "hand_to_target_m": 1.5,
+    "facing_deg": 62.2,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-hinge-side.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "door-reach-wall": {
+  "set": "exp6-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "he reaches toward the wall beside the door (not the door) as it opens",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 0.5,
+    "frame": 40,
+    "reach": 0.9,
+    "hand_to_target_m": 1.88,
+    "facing_deg": 60.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-door-reach-wall.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "radio-side+reach": {
+  "set": "exp6-held",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "he reaches to the radio from its side (not the front) as it lights",
+  "verifier_detail": [
+   {
+    "t": 2.12,
+    "rise": 0.8,
+    "frame": 45,
+    "reach": 0.56,
+    "hand_to_target_m": 0.51,
+    "facing_deg": 2.4,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-radio-side+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "radio-behind": {
+  "set": "exp6-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "he stands behind the radio, facing the wall, reaching up, as it lights",
+  "verifier_detail": [
+   {
+    "t": 2.12,
+    "rise": 0.8,
+    "frame": 40,
+    "reach": 0.0,
+    "hand_to_target_m": 0.77,
+    "facing_deg": 160.3,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-radio-behind.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "gears-far-side+reach": {
+  "set": "exp6-held",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "he reaches across the bench from its far side as the gears start",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.2,
+    "frame": 9,
+    "reach": 0.0,
+    "hand_to_target_m": 0.73,
+    "facing_deg": 151.1,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-gears-far-side+reach.png",
+  "reference": "none",
+  "resolution": "plot: the figure faces +y, away from the bench; no reach before the gears start",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "gears-walk-past": {
+  "set": "exp6-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "he walks past the bench without reaching as the gears start",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.2,
+    "frame": 45,
+    "reach": 0.0,
+    "hand_to_target_m": 0.73,
+    "facing_deg": 89.8,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-gears-walk-past.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "d7-bead+reach": {
+  "set": "exp7-dev",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "at the abacus, facing it, reaching as one bead moves (+0.05)",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.05,
+    "frame": 41,
+    "reach": 0.8,
+    "hand_to_target_m": 0.66,
+    "facing_deg": 16.2,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-d7-bead+reach.png",
+  "reference": "agent",
+  "resolution": "plot: hand at the ledger station front, 0.66 m from the abacus anchor",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "d7-bead-alone": {
+  "set": "exp7-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "one bead moves while he stands at the desk",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.05,
+    "frame": 5,
+    "reach": 0.0,
+    "hand_to_target_m": 5.54,
+    "facing_deg": 73.9,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-d7-bead-alone.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "d7-nudge+reach": {
+  "set": "exp7-dev",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "at the radio, reaching, the glow rises a little (+0.03)",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.03,
+    "frame": 49,
+    "reach": 0.9,
+    "hand_to_target_m": 0.79,
+    "facing_deg": 17.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-d7-nudge+reach.png",
+  "reference": "agent",
+  "resolution": "same pose as switch+reach",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "d7-flicker": {
+  "set": "exp7-dev",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "the radio glow wobbles by 0.01 (noise) while he reaches at it",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.0,
+    "frame": 49,
+    "reach": 0.9,
+    "hand_to_target_m": 0.79,
+    "facing_deg": 17.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-d7-flicker.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-candle+reach": {
+  "set": "exp7-held",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "he lights the desk candle: at the desk, facing the candle side, reaching",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.0,
+    "frame": 38,
+    "reach": 0.72,
+    "hand_to_target_m": 0.58,
+    "facing_deg": 30.3,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-candle+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-candle-self": {
+  "set": "exp7-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "the candle lights while he stands across the room",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.0,
+    "frame": 45,
+    "reach": 0.0,
+    "hand_to_target_m": 4.52,
+    "facing_deg": 153.1,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-candle-self.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-candle-turned": {
+  "set": "exp7-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "at the desk, reaching, but turned to the shelves as the candle lights",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.0,
+    "frame": 32,
+    "reach": 0.18,
+    "hand_to_target_m": 0.78,
+    "facing_deg": 79.7,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-candle-turned.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-bead+reach": {
+  "set": "exp7-held",
+  "intended": "agent",
+  "verifier": "none",
+  "agree": false,
+  "desc": "two beads at the abacus, he reaches from its left",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.1,
+    "frame": 38,
+    "reach": 0.9,
+    "hand_to_target_m": 0.62,
+    "facing_deg": 15.1,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-bead+reach.png",
+  "reference": "agent",
+  "resolution": "plot: hand at the ledger station edge, 0.62 m from the abacus anchor",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-bead-bench": {
+  "set": "exp7-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "a bead moves while he works at the bench (reaching at the gears)",
+  "verifier_detail": [
+   {
+    "t": 1.71,
+    "rise": 0.05,
+    "frame": 38,
+    "reach": 0.6,
+    "hand_to_target_m": 2.38,
+    "facing_deg": 28.9,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-bead-bench.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-door-handle+reach": {
+  "set": "exp7-held",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "he stands at the door, square to it, hand at the handle as it opens",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 0.4,
+    "frame": 36,
+    "reach": 0.54,
+    "hand_to_target_m": 0.47,
+    "facing_deg": 8.5,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-door-handle+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-door-late": {
+  "set": "exp7-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "at the door, but he reaches after it has opened",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 0.4,
+    "frame": 45,
+    "reach": 0.0,
+    "hand_to_target_m": 0.63,
+    "facing_deg": 8.5,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-door-late.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-radio-front+reach": {
+  "set": "exp7-held",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "front of the radio, facing the dial, reaching as it lights",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.9,
+    "frame": 44,
+    "reach": 0.51,
+    "hand_to_target_m": 0.49,
+    "facing_deg": 0.0,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-radio-front+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-radio-idle-close": {
+  "set": "exp7-held",
+  "intended": "none",
+  "verifier": "none",
+  "agree": true,
+  "desc": "front of the radio, facing it, arms down, as it lights",
+  "verifier_detail": [
+   {
+    "t": 2.04,
+    "rise": 0.9,
+    "frame": 13,
+    "reach": 0.0,
+    "hand_to_target_m": 0.64,
+    "facing_deg": 0.0,
+    "touch": false
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-radio-idle-close.png",
+  "reference": "none",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ },
+ "h7-gears+reach": {
+  "set": "exp7-held",
+  "intended": "agent",
+  "verifier": "agent",
+  "agree": true,
+  "desc": "at the bench front, facing the gears, reaching as they start",
+  "verifier_detail": [
+   {
+    "t": 1.88,
+    "rise": 1.2,
+    "frame": 36,
+    "reach": 0.54,
+    "hand_to_target_m": 0.47,
+    "facing_deg": 2.1,
+    "touch": true
+   }
+  ],
+  "plot": "/tmp/x7/plot-h7-gears+reach.png",
+  "reference": "agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = ACTUAL staging at object level (the hand reaches the object whose channel changes, facing it, reach >= 0.5, in the 1.5 s before the rise); part-level distance (dial, abacus, handle, gears, candle anchors) recorded in verifier_detail. Expected perceptual reading is not scored here.",
+  "perceptual_note": ""
+ }
+}

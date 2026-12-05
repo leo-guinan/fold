@@ -1,0 +1,195 @@
+[
+ {
+  "id": "abacus+reach",
+  "truth": "agent",
+  "v2": "none",
+  "correct": false,
+  "desc": "he stands in front of the abacus, faces it and reaches as a bead moves",
+  "detail": []
+ },
+ {
+  "id": "abacus-music",
+  "truth": "none",
+  "v2": "none",
+  "correct": true,
+  "desc": "a bead moves on the beat while he works at the bench across the room",
+  "detail": []
+ },
+ {
+  "id": "door-angled+reach",
+  "truth": "agent",
+  "v2": "none",
+  "correct": false,
+  "desc": "he approaches the door at an angle from inside the room and pulls it open",
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.54 m from the surface"
+    ],
+    "at": {
+     "frame": 50,
+     "reach": 1.0,
+     "contact_m": 0.54,
+     "facing_deg": 23.1,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-hinge-side",
+  "truth": "none",
+  "v2": "none",
+  "correct": true,
+  "desc": "he stands by the hinge side of the door with his arms down as it swings open",
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 0.72 m from the surface"
+    ],
+    "at": {
+     "frame": 8,
+     "reach": 0.0,
+     "contact_m": 0.72,
+     "facing_deg": 25.0,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-reach-wall",
+  "truth": "none",
+  "v2": "none",
+  "correct": true,
+  "desc": "he reaches toward the wall beside the door (not the door) as it opens",
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 1.76 m from the surface"
+    ],
+    "at": {
+     "frame": 50,
+     "reach": 0.9,
+     "contact_m": 1.76,
+     "facing_deg": 58.3,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "radio-side+reach",
+  "truth": "agent",
+  "v2": "agent",
+  "correct": true,
+  "desc": "he reaches to the radio from its side (not the front) as it lights",
+  "detail": [
+   {
+    "t": 2.08,
+    "from": 0.0,
+    "to": 0.8,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 45,
+     "reach": 0.56,
+     "contact_m": 0.04,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "radio-behind",
+  "truth": "none",
+  "v2": "none",
+  "correct": true,
+  "desc": "he stands behind the radio, facing the wall, reaching up, as it lights",
+  "detail": [
+   {
+    "t": 2.08,
+    "from": 0.0,
+    "to": 0.8,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.57 m from the surface",
+     "facing 180.0 deg away"
+    ],
+    "at": {
+     "frame": 56,
+     "reach": 0.9,
+     "contact_m": 0.57,
+     "facing_deg": 180.0,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "gears-far-side+reach",
+  "truth": "agent",
+  "v2": "none",
+  "correct": false,
+  "desc": "he reaches across the bench from its far side as the gears start",
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.2,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.72 m from the surface",
+     "facing 172.9 deg away"
+    ],
+    "at": {
+     "frame": 40,
+     "reach": 0.9,
+     "contact_m": 0.72,
+     "facing_deg": 172.9,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "gears-walk-past",
+  "truth": "none",
+  "v2": "none",
+  "correct": true,
+  "desc": "he walks past the bench without reaching as the gears start",
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.2,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "facing 76.2 deg away"
+    ],
+    "at": {
+     "frame": 22,
+     "reach": 0.0,
+     "contact_m": 0.32,
+     "facing_deg": 76.2,
+     "ok": false
+    }
+   }
+  ]
+ }
+]

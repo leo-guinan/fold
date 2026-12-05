@@ -1,0 +1,16 @@
+{
+ "production": "sc-persist-b",
+ "L0_flags": [],
+ "inroom": [
+  "camera placement: ok"
+ ],
+ "frame_continuity_flags": [],
+ "luma_by_shot": {
+  "8": 63.8,
+  "9": 73.1,
+  "10": 74.6,
+  "11": 64.9,
+  "12": 70.4,
+  "13": 66.5
+ }
+}

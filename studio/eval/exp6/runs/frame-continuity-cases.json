@@ -1,0 +1,26 @@
+{
+ "flash 9<-11": {
+  "flagged": [],
+  "truth": 6
+ },
+ "flash 10<-12": {
+  "flagged": [
+   6
+  ],
+  "truth": 6
+ },
+ "flash 12<-8": {
+  "flagged": [
+   6
+  ],
+  "truth": 6
+ },
+ "late-cut control": {
+  "flagged": [],
+  "truth": null
+ },
+ "clean cut control": {
+  "flagged": [],
+  "truth": null
+ }
+}

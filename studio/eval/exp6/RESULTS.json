@@ -1,0 +1,114 @@
+{
+ "experiment": "exp6",
+ "scored": "2026-12-05",
+ "table": {
+  "A": {
+   "source_targeted": 0,
+   "alive_targeted": 1,
+   "turnup_Q1": 1,
+   "radio_as_source_Q4": 1,
+   "source_spont_lenient": 1,
+   "alive_spont_lenient": 1,
+   "source_spont_strict": 0,
+   "alive_spont_strict": 0,
+   "false_attr": 0,
+   "cant": 12
+  },
+  "B": {
+   "source_targeted": 0,
+   "alive_targeted": 3,
+   "turnup_Q1": 1,
+   "radio_as_source_Q4": 1,
+   "source_spont_lenient": 1,
+   "alive_spont_lenient": 3,
+   "source_spont_strict": 0,
+   "alive_spont_strict": 1,
+   "false_attr": 0,
+   "cant": 13
+  },
+  "C": {
+   "source_targeted": 0,
+   "alive_targeted": 4,
+   "turnup_Q1": 1,
+   "radio_as_source_Q4": 1,
+   "source_spont_lenient": 1,
+   "alive_spont_lenient": 4,
+   "source_spont_strict": 0,
+   "alive_spont_strict": 1,
+   "false_attr": 0,
+   "cant": 11
+  }
+ },
+ "criteria": {
+  "C1": {
+   "result": "FAIL",
+   "evidence": "source_targeted 0/4 in every variant (Q2 \"a signal travels from the radio\" was never answered yes: 11 cannot tell, 1 no). alive_targeted C 4/4, B 3/4, A 1/4. Spontaneous (lenient) alive C 4/4; strict 0/4."
+  },
+  "C2": {
+   "result": "FAIL",
+   "evidence": "source in neither sparse sheet for any variant. On the alive proposition the predicted persistence effect appears: C 2/2 sparse sheets, B 1/2, A 0/2 (n is tiny)."
+  },
+  "C3": {
+   "result": "PASS",
+   "evidence": "0 false attributions in all 36 probe answers (Q4 the figure, Q5, Q6)"
+  },
+  "C4": {
+   "result": "PASS",
+   "evidence": "B, C windows: no L0 flags, cameras in room, 0 frame-continuity flags; no shot darker than A. C is much brighter (shots 10-13 mean luma 88-114 vs A 57-65): persistent lamps lift the night."
+  },
+  "C5": {
+   "result": "PASS",
+   "evidence": "new render 1,466 s (B 901 s, C 565 s with 2 shots reused from B); C/B per-frame on shots 10-13 = 1.12"
+  },
+  "C6": {
+   "result": "PASS",
+   "evidence": "ledger kind exp6-cost/exp6-reuse; directing inference unmeasured; A from 6 measured cache hits (918 s)"
+  },
+  "C7": {
+   "result": "FAIL",
+   "evidence": "held-out 6/9 (registered >= 8). Misses: abacus+reach (a one-bead tally step of exactly 0.05 is below the 0.05 transition threshold: a real blind spot, the film moves one bead per bar), door-angled+reach and gears-far-side+reach (on inspection the case geometry is wrong: the hand does not reach the door / the figure faces away from the bench; the cases were keyed by intent)."
+  }
+ },
+ "predictions": {
+  "H1": "HIT",
+  "H2": "MISS (B source 0/4)",
+  "H3": "MISS (source 0/4; alive 4/4)",
+  "H4": "HIT lenient (alive 4/4) / MISS strict (0/4)",
+  "H5": "HIT (0 vs 0)",
+  "H6": "MISS: A dense16 answered alive=yes with W4 availability 0 (the rings and radio glow read as \"active\"; W4 evidence did not declare them)",
+  "H7": "MISS: pooled 6/11 sheets (W3 0/5, W4 6/6)",
+  "H8": "HIT (1.12)",
+  "H9": "HIT",
+  "H10": "MISS (6/9)"
+ },
+ "dev": {
+  "causal_v2": "11/11"
+ },
+ "frame_continuity": {
+  "flash 9<-11": {
+   "flagged": [],
+   "truth": 6
+  },
+  "flash 10<-12": {
+   "flagged": [
+    6
+   ],
+   "truth": 6
+  },
+  "flash 12<-8": {
+   "flagged": [
+    6
+   ],
+   "truth": 6
+  },
+  "late-cut control": {
+   "flagged": [],
+   "truth": null
+  },
+  "clean cut control": {
+   "flagged": [],
+   "truth": null
+  }
+ },
+ "full_rerender": "not done: C1 and C2 failed (the registered condition was C1-C3 pass)"
+}

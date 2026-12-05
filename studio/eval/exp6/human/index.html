@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fold Studio viewing session</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1d1d1b; --muted: #6b6a66; --line: #dddad3; --bg: #faf9f6; --accent: #8a4b2a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 Georgia, 'Iowan Old Style', serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+  h1 { font-size: 26px; font-weight: normal; margin: 0 0 6px; }
+  .muted { color: var(--muted); font-size: 15px; }
+  section { display: none; margin-top: 28px; }
+  section.on { display: block; }
+  video { width: 100%; background: #000; border-radius: 4px; }
+  textarea, input[type=text] { width: 100%; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+  textarea { min-height: 120px; }
+  label { display: block; margin: 18px 0 6px; }
+  .scale { display: flex; gap: 6px; flex-wrap: wrap; }
+  .scale label { margin: 0; padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px; background: #fff; cursor: pointer; font-size: 15px; }
+  .scale input { margin-right: 6px; }
+  button { font: inherit; padding: 10px 22px; margin-top: 22px; border: 0; border-radius: 4px; background: var(--accent); color: #fff; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  .note { font-size: 14px; color: var(--muted); margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>A short viewing session</h1>
+  <p class="muted">About ten minutes. You'll watch two short silent-movie-style animations with music, each 20–25 seconds, and answer a few questions. There are no right answers; we want to know what you actually noticed. Your answers are saved on this computer as a file you can send back; no name is needed.</p>
+
+  <section id="s0" class="on">
+    <label>A participant code (any word or number you like, so sessions can be told apart)</label>
+    <input type="text" id="pid" placeholder="e.g. blue-17">
+    <button id="start" disabled>Start</button>
+  </section>
+
+  <section id="s1">
+    <p>Watch the film once, with sound, at normal speed. Please don't pause or rewind.</p>
+    <video id="v1" controls preload="auto"></video>
+    <p class="note">The next step unlocks when the film ends.</p>
+    <button id="after1" disabled>Done watching</button>
+  </section>
+
+  <section id="s2">
+    <label><b>In your own words, what happened?</b> Two or three sentences, before any other question.</label>
+    <textarea id="spont"></textarea>
+    <label>Now list anything else you remember, in order, one per line.</label>
+    <textarea id="recall"></textarea>
+    <button id="after2">Next</button>
+  </section>
+
+  <section id="s3">
+    <label>Where did the changes in the workshop come from?</label>
+    <div class="scale" data-name="source" data-opts="the radio|the figure|the door or outside light|nothing changed|not sure"></div>
+    <label>Did the workshop itself change over the film? If so, how?</label>
+    <textarea id="transform"></textarea>
+    <label>Did anything in the film cause something else to happen? For each thing that changed, what do you think made it change? Say how sure you are.</label>
+    <textarea id="causes"></textarea>
+    <label>Why do you think things happened when they did?</label>
+    <textarea id="timing"></textarea>
+    <label>Was there any moment that confused you, or looked jerky, too fast or gone too soon? Roughly when?</label>
+    <textarea id="confusing"></textarea>
+    <label>How well did the pictures go with the music?</label>
+    <div class="scale" data-name="music"></div>
+    <label>How much did you want to keep watching?</label>
+    <div class="scale" data-name="engagement"></div>
+    <label>What did you feel, if anything? (a word or two)</label>
+    <input type="text" id="feeling">
+    <label>Would you watch another film from this studio?</label>
+    <div class="scale" data-name="another" data-opts="yes|maybe|no"></div>
+    <button id="after3">Next</button>
+  </section>
+
+  <section id="s4">
+    <p>Here are two versions of the same 26-second part of the film. Watch the first, then the second, once each.</p>
+    <video id="v2" controls preload="auto"></video>
+    <video id="v3" controls preload="auto"></video>
+    <button id="after4" disabled>Done watching</button>
+  </section>
+
+  <section id="s5">
+    <label>Which of the two did you understand better?</label>
+    <div class="scale" data-name="understood" data-opts="the first|the second|about the same"></div>
+    <label>Which would you rather watch again?</label>
+    <div class="scale" data-name="rewatch" data-opts="the first|the second|no preference"></div>
+    <label>What made the difference, if anything?</label>
+    <textarea id="why2"></textarea>
+    <button id="finish">Finish and save my answers</button>
+  </section>
+
+  <section id="s6">
+    <p><b>Thank you.</b> A file named <code id="fname"></code> was downloaded. Please send it back to whoever invited you.</p>
+  </section>
+</main>
+<script>
+// Films: variants of First Light differ only in what wakes the radio. Each participant sees ONE variant first
+// (assigned from their code, so carry-over between causal variants is avoided), then a second film for the pairwise step.
+const BASE = '../../../out/';
+const FIRST = [
+  { id: 'fl-original', src: BASE + 'first-light/first-light-lowpoly-draft.mp4' },
+  { id: 'fl-A',        src: BASE + 'first-light-ca/first-light-ca-lowpoly-draft.mp4' },
+  { id: 'fl-B',        src: BASE + 'first-light-dc/first-light-dc-lowpoly-draft.mp4' },
+  { id: 'fl-C',        src: BASE + 'first-light-cc/first-light-cc-lowpoly-draft.mp4' },
+];
+// Experiment 5: ?mv runs a single-film session on the music video (no pairwise step): spontaneous understanding,
+// musical feel, emotion, confusing moments, engagement and willingness to watch another.
+const MV = new URLSearchParams(location.search).has('mv');
+const MV_FILM = { id: 'sc-workshop', src: 'films/systematic-cinematic.mp4' };
+// Experiment 6: after the full film, the radio sequence in two versions (A original, C persistent consequences),
+// order counterbalanced by participant code. Protocol fold-human-0.3.
+const WIN = [{ id: 'window-A', src: 'films/window-A.mp4' }, { id: 'window-C', src: 'films/window-C.mp4' }];
+const PAIRS = { 'fl-original': 'fl-B', 'fl-B': 'fl-original', 'fl-A': 'fl-C', 'fl-C': 'fl-A' };
+const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const $ = id => document.getElementById(id);
+const R = { protocol: 'fold-human-0.3', started: null, steps: {}, assignment: null, answers: {} };
+let t0 = 0; const mark = k => { R.steps[k] = Math.round((performance.now() - t0) / 1000); };
+const show = n => { document.querySelectorAll('section').forEach(s => s.classList.remove('on')); $('s' + n).classList.add('on'); window.scrollTo(0, 0); };
+for (const d of document.querySelectorAll('.scale')) {
+  const opts = d.dataset.opts ? d.dataset.opts.split('|') : ['1 not at all', '2', '3', '4', '5 very'];
+  d.innerHTML = opts.map(o => `<label><input type="radio" name="${d.dataset.name}" value="${o}">${o}</label>`).join('');
+}
+const val = n => (document.querySelector(`input[name=${n}]:checked`) || {}).value || null;
+$('pid').oninput = () => { $('start').disabled = !$('pid').value.trim(); };
+$('start').onclick = () => {
+  const pid = $('pid').value.trim(); const first = MV ? MV_FILM : FIRST[hash(pid) % FIRST.length]; const second = MV ? MV_FILM : FIRST.find(f => f.id === PAIRS[first.id]);
+  R.assignment = { participant: pid, first: first.id, second: second.id }; R.started = new Date().toISOString(); t0 = performance.now();
+  $('v1').src = first.src; $('v2').src = second.src; show(1);
+};
+let seeks = 0; $('v1').addEventListener('seeking', () => seeks++);
+$('v1').onended = () => { $('after1').disabled = false; mark('watched_first'); };
+$('after1').onclick = () => { R.answers.rewinds_first = seeks; show(2); };
+$('after2').onclick = () => { R.answers.spontaneous = $('spont').value; R.answers.free_recall = $('recall').value; mark('spontaneous'); show(3); };
+$('after3').onclick = () => {
+  Object.assign(R.answers, { causes: $('causes').value, timing: $('timing').value, confusing: $('confusing').value,
+    music_fit: val('music'), engagement: val('engagement'), feeling: $('feeling').value, watch_another: val('another') }); mark('probes');
+  Object.assign(R.answers, { source: val('source'), transform: $('transform').value });
+  if (MV) { const o = hash(R.assignment.participant) % 2 ? [WIN[1], WIN[0]] : WIN; R.assignment.windows = o.map(w => w.id); $('v2').src = o[0].src; $('v3').src = o[1].src; $('v3').style.display = 'none';
+    $('v2').onended = () => { $('v3').style.display = ''; }; $('v3').onended = () => { $('after4').disabled = false; mark('watched_windows'); }; show(4); return; }
+  show(4);
+};
+$('v2').onended = () => { $('after4').disabled = false; mark('watched_second'); };
+$('after4').onclick = () => show(5);
+$('finish').onclick = () => {
+  if (!MV) Object.assign(R.answers, { understood_better: val('understood'), rather_rewatch: val('rewatch'), difference: $('why2').value });
+  mark('finished'); R.minutes = +(R.steps.finished / 60).toFixed(1);
+  const name = `fold-session-${R.assignment.participant.replace(/[^\w-]/g, '')}.json`;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(R, null, 1)], { type: 'application/json' })); a.download = name; a.click();
+  $('fname').textContent = name; show(6);
+};
+</script>
+</body>
+</html>

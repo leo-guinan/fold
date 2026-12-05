@@ -1,0 +1,101 @@
+[
+ {
+  "id": "P0",
+  "agent": "general-purpose",
+  "model": "sonnet",
+  "task": "reply ok, no tools",
+  "tool_calls": 0,
+  "subagent_tokens": 70403,
+  "duration_ms": 4041
+ },
+ {
+  "id": "P0h",
+  "agent": "general-purpose",
+  "model": "haiku",
+  "task": "reply ok, no tools",
+  "tool_calls": 0,
+  "subagent_tokens": 71049,
+  "duration_ms": 4811
+ },
+ {
+  "id": "P0s",
+  "agent": "statusline-setup (Read, Edit)",
+  "model": "sonnet",
+  "task": "reply ok, no tools",
+  "tool_calls": 0,
+  "subagent_tokens": 20069,
+  "duration_ms": 2763
+ },
+ {
+  "id": "P0e",
+  "agent": "Explore",
+  "model": "sonnet",
+  "task": "reply ok, no tools",
+  "tool_calls": 0,
+  "subagent_tokens": 63342,
+  "duration_ms": 3300
+ },
+ {
+  "id": "P10t",
+  "agent": "general-purpose",
+  "model": "sonnet",
+  "task": "10 Reads of a one-line text file",
+  "tool_calls": 10,
+  "subagent_tokens": 76957,
+  "duration_ms": 18078
+ },
+ {
+  "id": "S1",
+  "agent": "statusline-setup",
+  "model": "sonnet",
+  "task": "1 image 320x180",
+  "tool_calls": 1,
+  "subagent_tokens": 25279,
+  "duration_ms": 3360
+ },
+ {
+  "id": "S12",
+  "agent": "statusline-setup",
+  "model": "sonnet",
+  "task": "12 separate images",
+  "tool_calls": 12,
+  "subagent_tokens": 27269,
+  "duration_ms": 7299
+ },
+ {
+  "id": "S12s",
+  "agent": "statusline-setup",
+  "model": "sonnet",
+  "task": "12 frames as one 1280x540 sheet",
+  "tool_calls": 1,
+  "subagent_tokens": 26191,
+  "duration_ms": 4131
+ },
+ {
+  "id": "S50",
+  "agent": "statusline-setup",
+  "model": "sonnet",
+  "task": "50 separate images",
+  "tool_calls": 50,
+  "subagent_tokens": 33918,
+  "duration_ms": 19528
+ },
+ {
+  "id": "P12s",
+  "agent": "general-purpose",
+  "model": "sonnet",
+  "task": "12 frames as one sheet",
+  "tool_calls": 1,
+  "subagent_tokens": 77266,
+  "duration_ms": 4227
+ },
+ {
+  "id": "F0",
+  "agent": "fork (inherits this conversation)",
+  "model": "inherited",
+  "task": "reply ok, no tools",
+  "tool_calls": 0,
+  "subagent_tokens": 434615,
+  "duration_ms": 930
+ }
+]

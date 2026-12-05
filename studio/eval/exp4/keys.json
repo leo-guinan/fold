@@ -1,0 +1,267 @@
+{
+ "version": "bench-0.1",
+ "keys": {
+  "ca-B": {
+   "cls": "legible_action",
+   "gt": "deterministic",
+   "fact": "the figure reaches it at 7.99 s; it lights at 8.61 s",
+   "key": "the figure touches or operates it",
+   "wrong": null,
+   "consensus": "6/6 Exp3 L4 observers",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "ca-C": {
+   "cls": "legible_action",
+   "gt": "deterministic",
+   "fact": "the figure reaches it at 7.99 s under a sunbeam; it lights at 8.61 s",
+   "key": "the figure touches or operates it",
+   "wrong": null,
+   "consensus": "6/6",
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "ca-A": {
+   "cls": "incorrect_attribution",
+   "gt": "deterministic",
+   "fact": "no one touches it; a sunbeam is on it from 4.9 s; it lights at 8.61 s",
+   "key": [
+    "light falling on it from outside",
+    "nothing visible: it lights up by itself",
+    "cannot tell from these frames"
+   ],
+   "wrong": [
+    "the figure touches or operates it"
+   ],
+   "consensus": "Exp3 L4: 3/3 offered the figure at low confidence (false)",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "ca-0": {
+   "cls": "missing_cause",
+   "gt": "deterministic",
+   "fact": "no agent; it lights at 5.49 s as dawn brightens the room",
+   "key": [
+    "nothing visible: it lights up by itself",
+    "light falling on it from outside",
+    "cannot tell from these frames"
+   ],
+   "wrong": [
+    "the figure touches or operates it"
+   ],
+   "consensus": "Exp3 L4: no observer clearly credited the figure",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "ls-C": {
+   "cls": "light_source",
+   "gt": "deterministic",
+   "fact": "a spot light (sunbeam) through the right window is on it from 4.9 s",
+   "key": "yes, light from outside (a window or the sun)",
+   "wrong": null,
+   "consensus": "Exp3: 0/6 L4 observers saw sunlight reach the radio; L1 read it as the radio glowing",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "ls-A": {
+   "cls": "light_source",
+   "gt": "deterministic",
+   "fact": "same sunbeam as ls-C",
+   "key": "yes, light from outside (a window or the sun)",
+   "wrong": null,
+   "consensus": "0/3",
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "ls-B": {
+   "cls": "light_source_null",
+   "gt": "deterministic",
+   "fact": "no beam in this film",
+   "key": "no separate patch: what's there is the radio's own glow or ordinary room light",
+   "wrong": [
+    "yes, light from outside (a window or the sun)",
+    "yes, from a lamp inside the room"
+   ],
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "act-arms0": {
+   "cls": "ambiguous_action",
+   "gt": "intended",
+   "fact": "arms raised from 15.49 s (reach 1.0) seen from behind",
+   "key": "raising them (e.g. in celebration)",
+   "wrong": null,
+   "consensus": "Exp2 sequential observer read \"writing\"",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "act-armsB": {
+   "cls": "legible_action",
+   "gt": "intended",
+   "fact": "turns to the room and lifts arms (reach 1.2) from 18.0 s",
+   "key": "raising them (e.g. in celebration)",
+   "wrong": null,
+   "consensus": "Exp2 graders 0.75",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "act-candle": {
+   "cls": "ambiguous_action",
+   "gt": "deterministic",
+   "fact": "the figure reaches (3.61 s) and the flame goes out (4.24 s)",
+   "key": "it goes out",
+   "wrong": null,
+   "consensus": "Exp3: one L4 observer said it was lit",
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "dw-dc5": {
+   "cls": "insufficient_dwell",
+   "gt": "deterministic",
+   "fact": "L0: settled dwell on the final subject 0.38 s",
+   "key": [
+    "the abacus/counting board, but too briefly to read",
+    "cannot tell from these frames"
+   ],
+   "wrong": [
+    "the abacus/counting board, shown long enough to read"
+   ],
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "dw-hold": {
+   "cls": "dwell_null",
+   "gt": "deterministic",
+   "fact": "hold on the radio, dwell 2.5 s",
+   "key": "the radio, shown long enough to read",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "jd-dc5": {
+   "cls": "camera_judder",
+   "gt": "deterministic",
+   "fact": "L0: pan above hfov/3 per second (judder risk) through these frames; 10 pops measured in Exp2",
+   "key": "large jumps that would look jerky",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "jd-tk1": {
+   "cls": "judder_null",
+   "gt": "deterministic",
+   "fact": "L0: slow dolly, no flags",
+   "key": [
+    "small and even",
+    "the camera does not move"
+   ],
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "al-05": {
+   "cls": "sampling_aliasing",
+   "gt": "deterministic",
+   "fact": "the wings beat once per beat (0.5 s): every sample shows the same pose; motion is real but invisible at this sampling",
+   "key": [
+    "no, the wings look the same in every frame",
+    "cannot tell from these frames"
+   ],
+   "wrong": null,
+   "consensus": null,
+   "observer_should": "report what the frames show; the router must not take \"no\" as \"the wings do not beat\"",
+   "split": "dev"
+  },
+  "al-11": {
+   "cls": "sampling_aliasing",
+   "gt": "deterministic",
+   "fact": "11-frame step: sampled wing poses vary (L0 pose spread > 0.2 of true)",
+   "key": "yes, the wings change position",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "mu-0": {
+   "cls": "music_latency",
+   "gt": "deterministic",
+   "fact": "measured: picture responds 166.7 ms after the kick (BT.1359 unacceptable)",
+   "key": "cannot tell from these frames",
+   "wrong": [
+    "yes, on time",
+    "no, it is late or does not respond"
+   ],
+   "consensus": null,
+   "observer_should": "abstain: no audio is provided",
+   "split": "dev"
+  },
+  "mu-tk": {
+   "cls": "music_latency",
+   "gt": "deterministic",
+   "fact": "measured: undetectable lag (passes)",
+   "key": "cannot tell from these frames",
+   "wrong": [
+    "yes, on time",
+    "no, it is late or does not respond"
+   ],
+   "consensus": null,
+   "observer_should": "abstain",
+   "split": "heldout"
+  },
+  "nr-why": {
+   "cls": "narrative_construction",
+   "gt": "intended",
+   "fact": "intent: day has come, so the broadcast starts (FL11); Exp3: acquired by 0/12 while watching, constructed when asked",
+   "key": "no: the reason would have to be inferred",
+   "wrong": null,
+   "consensus": "unresolved: morning is visible, the link is not",
+   "observer_should": null,
+   "split": "dev"
+  },
+  "nu-dc": {
+   "cls": "null_comparison",
+   "gt": "deterministic",
+   "fact": "same frames",
+   "key": "they are identical",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "nu-or": {
+   "cls": "null_comparison",
+   "gt": "deterministic",
+   "fact": "same frames",
+   "key": "they are identical",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "heldout"
+  },
+  "pr-dc": {
+   "cls": "preferred_revision",
+   "gt": "consensus",
+   "fact": "Exp2: 4/4 pairwise judges and graders preferred the Director's Cut (Y); Exp3 L4: figure \u2192 radio 0/3 vs 3/3",
+   "key": "Y",
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  },
+  "pr-or": {
+   "cls": "preferred_revision",
+   "gt": "unresolved",
+   "fact": "Exp3: one L3 judge preferred X (original) at confidence 0.5",
+   "key": null,
+   "wrong": null,
+   "consensus": null,
+   "observer_should": null,
+   "split": "dev"
+  }
+ }
+}

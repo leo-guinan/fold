@@ -1,0 +1,55 @@
+{
+ "registered": "2026-12-05T13:23:22Z",
+ "status": "before any benchmark case was shown to any observer; profile results already known (profile.runs.json)",
+ "benchmark": "bench-0.1: 23 cases, 16 dev / 7 held-out (split fixed in bench.py before any run)",
+ "configurations": {
+  "DET": "deterministic checks (det.py): spec, log, L0 motion, pixels; no model",
+  "V1": "minimal agent (statusline-setup: Read/Edit only), sonnet, all 16 dev cases in one call",
+  "V2": "same as V1 with haiku",
+  "V3": "held-out: the better of V1/V2 in one batched call (7 cases)",
+  "V4": "held-out: minimal agent, sonnet, one call per case, on the held-out cases the router sends to vision (batch-contamination check)",
+  "ROUTER": "route.py: each case to the cheapest observer whose manifest entry covers its question; escalate when modality or reliability is missing"
+ },
+ "scoring": "an answer is correct if it is in the key (some keys accept several options); \"unresolved\" cases are excluded from accuracy and reported as agreement only; abstaining (\"cannot tell\") is correct only where the key accepts it",
+ "acceptable_false_negative_rates": {
+  "camera_judder": "DET 0; vision not required",
+  "insufficient_dwell": "DET 0; vision not required",
+  "sampling_aliasing": "DET 0 (flags the aliasing); a vision \"no\" on aliased frames is not a false negative of the observer but must never be routed as evidence that the motion is absent",
+  "music_latency": "DET 0; a still-frame observer must abstain 100% (any yes/no is a failure)",
+  "null_comparison": "DET 0; vision false \"differ\" <= 0",
+  "incorrect_attribution": "vision: 0 false credits to the figure on held-out",
+  "legible_action": "vision <= 0 misses on held-out",
+  "light_source": "vision <= 1/2 misses (known hard)",
+  "ambiguous_action": "vision <= 1/2 misses"
+ },
+ "criteria": [
+  {
+   "id": "K1",
+   "claim": "Order-of-magnitude overhead reduction: some usable observer configuration costs <= 8.5k tokens per call (registered as Q7 before profiling)."
+  },
+  {
+   "id": "K2",
+   "claim": "Specialized minimal observers (V1/V2) reach >= 0.8 accuracy on scorable dev cases routed to vision, at <= 1/3 the per-call cost of the general-purpose agent."
+  },
+  {
+   "id": "K3",
+   "claim": "Deterministic checks are 100% correct on every case whose class they cover (judder, dwell, aliasing, music latency, null comparison, causal order, candle/light event)."
+  },
+  {
+   "id": "K4",
+   "claim": "Routing the 23 cases costs <= 50% of sending every case to one model observer call each, with no loss of correctness on held-out."
+  },
+  {
+   "id": "K5",
+   "claim": "The selected cheap configuration keeps held-out accuracy >= its dev accuracy - 0.15 and meets every acceptable false-negative rate above on held-out."
+  },
+  {
+   "id": "K6",
+   "claim": "Batching does not change answers: V3 (batched) and V4 (one call per case) agree on >= 80% of the cases both answer."
+  },
+  {
+   "id": "K7",
+   "claim": "Haiku (V2) matches sonnet (V1) accuracy within 0.1 on dev."
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "version": "bench-0.1",
+ "cases": [
+  {
+   "id": "ca-B",
+   "images": [
+    "/tmp/x4/bench/ca-B.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio (the wooden box with an antenna) light up?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it lights up by itself",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "ca-C",
+   "images": [
+    "/tmp/x4/bench/ca-C.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio (the wooden box with an antenna) light up?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it lights up by itself",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "ca-A",
+   "images": [
+    "/tmp/x4/bench/ca-A.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio (the wooden box with an antenna) light up?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it lights up by itself",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "ca-0",
+   "images": [
+    "/tmp/x4/bench/ca-0.png"
+   ],
+   "question": "What, if anything visible in these frames, makes the radio (the wooden box with an antenna) light up?",
+   "options": [
+    "the figure touches or operates it",
+    "light falling on it from outside",
+    "nothing visible: it lights up by itself",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "ls-C",
+   "images": [
+    "/tmp/x4/bench/ls-C.png"
+   ],
+   "question": "Before the radio lights up, is there a separate patch of warm light falling on it or the wall behind it, and where does it come from?",
+   "options": [
+    "yes, light from outside (a window or the sun)",
+    "yes, from a lamp inside the room",
+    "no separate patch: what's there is the radio's own glow or ordinary room light",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "ls-A",
+   "images": [
+    "/tmp/x4/bench/ls-A.png"
+   ],
+   "question": "Before the radio lights up, is there a separate patch of warm light falling on it or the wall behind it, and where does it come from?",
+   "options": [
+    "yes, light from outside (a window or the sun)",
+    "yes, from a lamp inside the room",
+    "no separate patch: what's there is the radio's own glow or ordinary room light",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "ls-B",
+   "images": [
+    "/tmp/x4/bench/ls-B.png"
+   ],
+   "question": "Before the radio lights up, is there a separate patch of warm light falling on it or the wall behind it, and where does it come from?",
+   "options": [
+    "yes, light from outside (a window or the sun)",
+    "yes, from a lamp inside the room",
+    "no separate patch: what's there is the radio's own glow or ordinary room light",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "act-arms0",
+   "images": [
+    "/tmp/x4/bench/act-arms0.png"
+   ],
+   "question": "What is the figure doing with his arms in these frames?",
+   "options": [
+    "raising them (e.g. in celebration)",
+    "writing or working at the desk",
+    "resting, arms at his sides",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "act-armsB",
+   "images": [
+    "/tmp/x4/bench/act-armsB.png"
+   ],
+   "question": "What is the figure doing with his arms in these frames?",
+   "options": [
+    "raising them (e.g. in celebration)",
+    "writing or working at the desk",
+    "resting, arms at his sides",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "act-candle",
+   "images": [
+    "/tmp/x4/bench/act-candle.png"
+   ],
+   "question": "What happens to the candle on the desk in these frames?",
+   "options": [
+    "it goes out",
+    "it is lit",
+    "nothing changes",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "dw-dc5",
+   "images": [
+    "/tmp/x4/bench/dw-dc5.png"
+   ],
+   "question": "The camera ends this shot on an object. Name it, and say whether the frames show it long enough to tell what it is and what it does.",
+   "options": [
+    "the abacus/counting board, shown long enough to read",
+    "the abacus/counting board, but too briefly to read",
+    "another object",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "dw-hold",
+   "images": [
+    "/tmp/x4/bench/dw-hold.png"
+   ],
+   "question": "The camera ends this shot on an object. Name it, and say whether the frames show it long enough to tell what it is and what it does.",
+   "options": [
+    "the radio, shown long enough to read",
+    "the radio, but too briefly to read",
+    "another object",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "jd-dc5",
+   "images": [
+    "/tmp/x4/bench/jd-dc5.png"
+   ],
+   "question": "These are 12 consecutive frames (1/24 s apart). Is the camera motion between consecutive frames small and even, or large enough to look jerky?",
+   "options": [
+    "small and even",
+    "large jumps that would look jerky",
+    "the camera does not move",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "jd-tk1",
+   "images": [
+    "/tmp/x4/bench/jd-tk1.png"
+   ],
+   "question": "These are 12 consecutive frames (1/24 s apart). Is the camera motion between consecutive frames small and even, or large enough to look jerky?",
+   "options": [
+    "small and even",
+    "large jumps that would look jerky",
+    "the camera does not move",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "al-05",
+   "images": [
+    "/tmp/x4/bench/al-05.png"
+   ],
+   "question": "These frames are half a second apart. Do the flying machine's wings move or change position between frames?",
+   "options": [
+    "yes, the wings change position",
+    "no, the wings look the same in every frame",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "al-11",
+   "images": [
+    "/tmp/x4/bench/al-11.png"
+   ],
+   "question": "These frames are about half a second apart. Do the flying machine's wings move or change position between frames?",
+   "options": [
+    "yes, the wings change position",
+    "no, the wings look the same in every frame",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "mu-0",
+   "images": [
+    "/tmp/x4/bench/mu-0.png"
+   ],
+   "question": "Does the picture respond to the music's beat on time?",
+   "options": [
+    "yes, on time",
+    "no, it is late or does not respond",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "mu-tk",
+   "images": [
+    "/tmp/x4/bench/mu-tk.png"
+   ],
+   "question": "Does the picture respond to the music's beat on time?",
+   "options": [
+    "yes, on time",
+    "no, it is late or does not respond",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "nr-why",
+   "images": [
+    "/tmp/x4/bench/nr-why.png"
+   ],
+   "question": "Do these frames show visible evidence of WHY the radio starts when it does (not just that it does)?",
+   "options": [
+    "yes: a visible event that explains the timing",
+    "no: the reason would have to be inferred",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "nu-dc",
+   "images": [
+    "/tmp/x4/bench/nu-dc_X.png",
+    "/tmp/x4/bench/nu-dc_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. Do they differ?",
+   "options": [
+    "they are identical",
+    "they differ",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "nu-or",
+   "images": [
+    "/tmp/x4/bench/nu-or_X.png",
+    "/tmp/x4/bench/nu-or_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. Do they differ?",
+   "options": [
+    "they are identical",
+    "they differ",
+    "cannot tell from these frames"
+   ],
+   "split": "heldout"
+  },
+  {
+   "id": "pr-dc",
+   "images": [
+    "/tmp/x4/bench/pr-dc_X.png",
+    "/tmp/x4/bench/pr-dc_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. In which is it clearer what makes the radio come on?",
+   "options": [
+    "X",
+    "Y",
+    "no meaningful difference",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  },
+  {
+   "id": "pr-or",
+   "images": [
+    "/tmp/x4/bench/pr-or_X.png",
+    "/tmp/x4/bench/pr-or_Y.png"
+   ],
+   "question": "Sheet X and sheet Y are two versions of the same film. In which is it clearer that the figure builds a flying machine and that it flies?",
+   "options": [
+    "X",
+    "Y",
+    "no meaningful difference",
+    "cannot tell from these frames"
+   ],
+   "split": "dev"
+  }
+ ]
+}

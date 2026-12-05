@@ -1,0 +1,4 @@
+{"experiment":"exp4-minimum-viable-observer","set":"2026-12-05T13:25Z, before any Experiment 4 model call",
+ "limits":{"model_tokens":1200000,"render_wall_s":0,"human_minutes":0,"money_usd":0},
+ "allocations":{"profiling":450000,"benchmark.construction":0,"benchmark.evaluation":600000,"router.validation":100000,"reserve":50000},
+ "rules":["Profiling first; benchmark evaluation only with configurations chosen from the profile.","No new renders: every case comes from existing artefacts.","Stop when remaining budget cannot resolve a registered question; report the rest as open."]}

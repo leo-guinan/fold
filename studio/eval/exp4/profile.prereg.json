@@ -1,0 +1,55 @@
+{
+ "registered": "2026-12-05T13:19:24Z",
+ "instrument": "Agent tool usage field subagent_tokens (the only per-call measure available; direct model invocation via the CLI fails: not signed in inside the container)",
+ "conditions": {
+  "P0": "general-purpose, no tools used, reply \"ok\" (sonnet)",
+  "P0h": "same, haiku",
+  "P0s": "statusline-setup agent type (tools: Read, Edit only), reply \"ok\" (sonnet)",
+  "P0e": "Explore agent type, reply \"ok\" (sonnet)",
+  "P10t": "general-purpose, Read the same one-line text file 10 times (turn-count effect)",
+  "P1": "general-purpose, 1 image (320x180)",
+  "P12": "general-purpose, 12 separate images",
+  "P12s": "general-purpose, the same 12 frames as one sheet",
+  "P50": "general-purpose, 50 separate images",
+  "S1": "statusline-setup, 1 image",
+  "S12s": "statusline-setup, the 12-frame sheet",
+  "F0": "fork (inherits this whole conversation), reply \"ok\""
+ },
+ "predictions": [
+  {
+   "id": "Q1",
+   "claim": "P0 costs >= 60k: most of the ~85k is fixed per call (system prompt, tool definitions, skill/agent listings), not the task.",
+   "p": 0.8
+  },
+  {
+   "id": "Q2",
+   "claim": "P0s (two tools) costs at least 30% less than P0 (all tools): tool definitions are a large share.",
+   "p": 0.55
+  },
+  {
+   "id": "Q3",
+   "claim": "Image cost is small: P50 - P0 < 15k tokens for 50 images of 320x180.",
+   "p": 0.6
+  },
+  {
+   "id": "Q4",
+   "claim": "subagent_tokens is not cumulative per turn: P10t - P0 < 10k (ten turns do not multiply the fixed context).",
+   "p": 0.6
+  },
+  {
+   "id": "Q5",
+   "claim": "F0 (inherited context) costs more than P0 by at least 50k.",
+   "p": 0.85
+  },
+  {
+   "id": "Q6",
+   "claim": "Haiku (P0h) reports within 10% of sonnet (P0): the overhead is harness context, not model size.",
+   "p": 0.7
+  },
+  {
+   "id": "Q7",
+   "criterion": "Order-of-magnitude reduction: some configuration that still returns a usable observation costs <= 8.5k tokens per call.",
+   "p": 0.15
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "images": [
+  "r5",
+  "m3",
+  "u1",
+  "v2",
+  "v3"
+ ],
+ "tokens": 26830,
+ "q1": "radio -> glider",
+ "conf_q1": 0.7,
+ "q3": "radio emits beam that reaches glider; why glider moves not shown",
+ "conf_q3": 0.55,
+ "score": {
+  "recognition": "radio + glider/ornithopter",
+  "direction": "radio->machine",
+  "basis": "beam anchored at radio and growing outward between t1 and t2 (staging of the draw), NOT the shape; observer notes the diamond tip could be read as a receiving end or a returning pulse",
+  "causal": "beam reaches machine, then machine changes",
+  "errors": "pedestal above cabinet; radio panel graphic changed"
+ },
+ "condition": "G-sym",
+ "raw": "full hand-back text preserved in REPORT appendix"
+}

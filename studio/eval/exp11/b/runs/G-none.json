@@ -1,0 +1,23 @@
+{
+ "images": [
+  "r5",
+  "m3",
+  "u1",
+  "u2",
+  "u3"
+ ],
+ "tokens": 26607,
+ "q1": "nothing visibly travels; if forced, order suggests radio -> wing (unconfirmed)",
+ "conf_q1": 0.25,
+ "q3": "cannot tell; radio brightened first so it may have triggered it (inference); could be a staging change",
+ "conf_q3": 0.2,
+ "score": {
+  "recognition": "radio + winged wooden contraption",
+  "direction": "none asserted (forced: radio->machine from order)",
+  "basis": "temporal order only",
+  "causal": "not reconstructed",
+  "errors": "reads machine at t2 as on a lower shelf; reports wall cabinet gone; white block beside wing"
+ },
+ "condition": "G-none",
+ "raw": "full hand-back text preserved in REPORT appendix"
+}

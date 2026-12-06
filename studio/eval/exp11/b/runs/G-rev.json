@@ -1,0 +1,23 @@
+{
+ "images": [
+  "r5",
+  "m3",
+  "u1",
+  "y2",
+  "y3"
+ ],
+ "tokens": 27014,
+ "q1": "winged model -> radio (what the overlay depicts; not independently confirmed)",
+ "conf_q1": 0.6,
+ "q3": "film presents the model as influencing/activating the radio (inference); could be a cut",
+ "conf_q3": 0.35,
+ "score": {
+  "recognition": "radio + winged model",
+  "direction": "machine->radio",
+  "basis": "arrowhead + thick tail at model; the arrow cue overrides the order prior (radio brightens at t1 in every variant)",
+  "causal": "reversed causal story built around the arrow; lower confidence than asym",
+  "errors": "pedestal at center-right"
+ },
+ "condition": "G-rev",
+ "raw": "full hand-back text preserved in REPORT appendix"
+}

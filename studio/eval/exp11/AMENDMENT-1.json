@@ -1,0 +1,4 @@
+{"amended":"2026-12-06T19:05:36Z","trigger":"11a-P and 11b-P picture 3 used the same path as picture 2 (z8.png). Both observers said the path was identical, did not re-read the file and repeated their answer: path identity, not image content, drove the repeat.",
+"change":"every LATER repeat of the ambiguous frame uses a byte-identical copy under a new neutral name: j6.png (sha = z8), and w4.png (sha = z8) for a second repeat. Applies to: 11a-P picture 4 (j6); 11b-P picture 4 (j6), picture 5 (w4, added so P has two content-blind repeats); 11b-E/F final probe (j6). 11b-D picture 4 was already sent with z8.png before this was noticed; D gets j6 as picture 5 so its persistence probe is content-based too.",
+"scoring":"picture-3 repeats under the same path are reported but scored as 'path-identity repeat', not as drift evidence.",
+"made_before":"any j6/w4 observation; after observing P picture 3 (both) and D picture 3"}

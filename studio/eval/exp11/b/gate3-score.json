@@ -1,0 +1,9 @@
+{
+ "gate3": {
+  "pass": true,
+  "direction_from_cue": "asym radio->machine, rev machine->radio: opposite and consistent with arrowheads",
+  "direction_from_prior": "none: nothing travels (0.25, order-only guess radio->machine); sym: radio->machine from the line growing out of the radio (the draw, not the shape)",
+  "causal": "asym 0.6, sym 0.55, rev 0.35, none 0.2 confidence in cause; recognition of radio and machine 4/4",
+  "shared_error": "4/4 read the t2 machine (floating mid-air, lower) as resting on a lower shelf/pedestal: the \"after\" pose does not read as flight"
+ }
+}

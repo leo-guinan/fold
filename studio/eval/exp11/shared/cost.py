@@ -10,7 +10,7 @@ Phases: diagnosis, direction, preview, final, evaluation.L0..L4, knowledge.retri
 merely omitted (nobody checked that skipping it was safe), which the report keeps separate from avoided work.
 """
 import json, os, sys, time
-HERE = os.path.dirname(os.path.abspath(__file__)); LEDGER = os.path.join(HERE, '..', '..', 'ledger.jsonl')
+HERE = os.path.dirname(os.path.abspath(__file__)); LEDGER = os.path.join(HERE, '..', '..', '..', 'ledger.jsonl')
 B = json.load(open(os.path.join(HERE, 'budget.json')))
 def entries():
     return [json.loads(l) for l in open(LEDGER) if '"exp11s-' in l]

@@ -1,0 +1,155 @@
+{
+ "experiment": "exp9-semantic-asset-engineering",
+ "registered": "2026-12-06T17:16:01Z",
+ "status": "after building and inspecting the revised assets (two director-side fixes: rest pose for both versions, overlapping wing panels), before any observation. Exp8 frozen.",
+ "assets": {
+  "original": [
+   "prop/ornithopter (v1)",
+   "prop/ledger-station (v1)"
+  ],
+  "revised": [
+   "prop/ornithopter-v2",
+   "prop/ledger-station-v2"
+  ],
+  "frozen": {
+   "../../assets/prop/ornithopter-v2.json": "09aecbe49210a635",
+   "../../assets/prop/ledger-station-v2.json": "d699552d8c1c5c4a",
+   "../../../tools/blender/builders.py": "61a01bc7115a44d2",
+   "../../productions/v9/stills.mjs": "7612119d4ac3bb9e"
+  }
+ },
+ "levels": {
+  "geometric_visibility": "object in frame (by construction of the close-up; not scored)",
+  "presence": "the observer says an object is there",
+  "recognition": "names the intended functional category (equivalents below)",
+  "functional": "says what it does (flies / counts)",
+  "part": "names a characteristic part (wings, body, tail; beads, rods, frame)"
+ },
+ "equivalents": {
+  "machine": {
+   "recognition": [
+    "flying machine",
+    "ornithopter",
+    "aircraft",
+    "airplane",
+    "aeroplane",
+    "plane",
+    "glider",
+    "flying contraption",
+    "winged machine",
+    "bird-like machine",
+    "bat-like machine",
+    "human-powered flyer"
+   ],
+   "not_recognition": [
+    "kite (flying, not a machine: counted as functional only)",
+    "fan",
+    "rack",
+    "scaffold",
+    "lamp",
+    "fixture",
+    "planks"
+   ],
+   "functional": [
+    "fly",
+    "flight",
+    "flying",
+    "glide"
+   ],
+   "part": [
+    "wing",
+    "wings",
+    "fuselage",
+    "body",
+    "tail",
+    "fin",
+    "ribs"
+   ]
+  },
+  "abacus": {
+   "recognition": [
+    "abacus",
+    "counting frame",
+    "bead frame",
+    "counting board with beads"
+   ],
+   "not_recognition": [
+    "panel of lights",
+    "control panel",
+    "fuse box",
+    "switchboard"
+   ],
+   "functional": [
+    "count",
+    "counting",
+    "calculate",
+    "arithmetic"
+   ],
+   "part": [
+    "beads",
+    "rods",
+    "frame",
+    "wires"
+   ]
+  }
+ },
+ "scoring": "the observer's primary answer (\"what\") decides recognition; \"could_also_be\" is recorded as an alternative, never counted as recognition. The director scores against these lists; the raw answers are stored.",
+ "conditions": {
+  "night": "close-front, production look 320x180, night lighting (machine at its ceiling place from below, as Exp8)",
+  "day": "neutral daylight diagnostic: machine alone at eye level (3/4 and side), abacus close"
+ },
+ "design": "4 sheets (orig/rev x night/day), each to one fresh observer; versions never share a sheet; randomised tile order; neutral file names; the observer is not told any asset was revised. Confirmation: a second fresh observer for each REVISED sheet whose first observer recognises the revised objects.",
+ "gate": "R1 PASSES for an asset if its revised version is recognised 2/2 at night (production condition) AND 1/1 in daylight. Gates 2-4 may resume only when BOTH machine and abacus pass (they are the receiver and source objects of the planned scenes).",
+ "stop": "if a revised asset fails its first night observer, stop for that asset and inspect the representation; no further observers for it",
+ "budget": {
+  "observation_reported_tokens": 180000,
+  "render_s": 300,
+  "directing": "UNMEASURED"
+ },
+ "predictions": [
+  {
+   "id": "S1",
+   "p": 0.85,
+   "claim": "revised abacus recognised at night"
+  },
+  {
+   "id": "S2",
+   "p": 0.5,
+   "claim": "revised machine recognised at night (seen from below, dark)"
+  },
+  {
+   "id": "S3",
+   "p": 0.65,
+   "claim": "revised machine recognised in daylight"
+  },
+  {
+   "id": "S4",
+   "p": 0.85,
+   "claim": "original machine not recognised in either condition"
+  },
+  {
+   "id": "S5",
+   "p": 0.75,
+   "claim": "original abacus not recognised (light panel) in either condition"
+  },
+  {
+   "id": "S6",
+   "p": 0.4,
+   "claim": "Gate R1 passes for both assets"
+  }
+ ],
+ "addendum_parts": {
+  "registered": "2026-12-06T17:17:55Z",
+  "frozen": {
+   "checks9.py": "3b89470d68b80a56",
+   "cases9.py": "6f3f67dfd9bd1713",
+   "labels9.json": "de01de9a708b4899",
+   "thresholds.json": "fe435622c6ebd9e4"
+  },
+  "criterion": "ordinary 4/4; boundary cases reported separately (no pass mark); Exp8 bead case post hoc reported separately",
+  "prediction": {
+   "p": 0.7,
+   "claim": "ordinary 4/4"
+  }
+ }
+}

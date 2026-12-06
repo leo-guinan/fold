@@ -1,0 +1,283 @@
+{
+ "id": "prop/ledger-station-v2",
+ "version": 2,
+ "builder": "ledger_station_v2",
+ "describe": "Ledger station with an abacus revised for recognition at 320x180 (Exp 9): open frame on feet, thick rods, 4x6 large beads in two colours with room to slide. Same channel tally (bead (r*6+b) slides at tally/24).",
+ "params": {},
+ "size": [
+  1.4,
+  1.3,
+  1.3
+ ],
+ "channels": {
+  "tally": "0..1: beads slide across one by one (20 beads)"
+ },
+ "anchors": {
+  "ledger": [
+   0,
+   0,
+   1.12
+  ],
+  "abacus": [
+   0.95,
+   0.05,
+   1.39
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ },
+ "parts": {
+  "bead0_0": {
+   "pos": [
+    0.58,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 0
+  },
+  "bead0_1": {
+   "pos": [
+    0.655,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 1
+  },
+  "bead0_2": {
+   "pos": [
+    0.73,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 2
+  },
+  "bead0_3": {
+   "pos": [
+    0.805,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 3
+  },
+  "bead0_4": {
+   "pos": [
+    0.88,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 4
+  },
+  "bead0_5": {
+   "pos": [
+    0.955,
+    0.05,
+    1.2
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 5
+  },
+  "bead1_0": {
+   "pos": [
+    0.58,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 6
+  },
+  "bead1_1": {
+   "pos": [
+    0.655,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 7
+  },
+  "bead1_2": {
+   "pos": [
+    0.73,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 8
+  },
+  "bead1_3": {
+   "pos": [
+    0.805,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 9
+  },
+  "bead1_4": {
+   "pos": [
+    0.88,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 10
+  },
+  "bead1_5": {
+   "pos": [
+    0.955,
+    0.05,
+    1.33
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 11
+  },
+  "bead2_0": {
+   "pos": [
+    0.58,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 12
+  },
+  "bead2_1": {
+   "pos": [
+    0.655,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 13
+  },
+  "bead2_2": {
+   "pos": [
+    0.73,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 14
+  },
+  "bead2_3": {
+   "pos": [
+    0.805,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 15
+  },
+  "bead2_4": {
+   "pos": [
+    0.88,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 16
+  },
+  "bead2_5": {
+   "pos": [
+    0.955,
+    0.05,
+    1.46
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 17
+  },
+  "bead3_0": {
+   "pos": [
+    0.58,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 18
+  },
+  "bead3_1": {
+   "pos": [
+    0.655,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 19
+  },
+  "bead3_2": {
+   "pos": [
+    0.73,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 20
+  },
+  "bead3_3": {
+   "pos": [
+    0.805,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 21
+  },
+  "bead3_4": {
+   "pos": [
+    0.88,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 22
+  },
+  "bead3_5": {
+   "pos": [
+    0.955,
+    0.05,
+    1.59
+   ],
+   "r": 0.045,
+   "channel": "tally",
+   "index": 23
+  }
+ },
+ "supersedes": "prop/ledger-station (v1, kept)"
+}

@@ -304,3 +304,67 @@ def signal_line(k, p):
     seg = k.box('line', (1.0, t, t), (0.5, 0, 0), 'signal', parent=hub)
     k.drive(hub, 'scale', 'len', 'max(var, 0.001)', index=0)
     k.drive_emission(seg, 'glow', 'var*2.5')
+
+
+# ---------- Experiment 9: assets engineered to keep their identity at 320x180 ----------
+
+@builder('ornithopter_v2')
+def ornithopter_v2(k, p):
+    """Flying machine, revised for recognition at low resolution (Exp 9). Same channels as v1: 'build', 'flap'.
+    A solid boat-shaped body with a nose and a tail fin (front and rear readable), two large bat-wings: thick dark
+    leading-edge spars, five dark ribs fanning back, pale canvas panels between them with a scalloped trailing edge,
+    held at a raised resting angle (a V from the front) and beating through a wide arc."""
+    import math
+    parts = []
+    parts.append(k.cyl('body', 0.13, 1.5, (0, 0, 0), 'wood_dark', seg=10, rot=(90, 0, 0)))          # along y
+    parts.append(k.cyl('nose', 0.13, 0.35, (0, 0.92, 0), 'brass', seg=10, rot=(-90, 0, 0), r2=0.0))  # points +y (front)
+    parts.append(k.cyl('tailcone', 0.13, 0.3, (0, -0.9, 0), 'wood_dark', seg=10, rot=(90, 0, 0), r2=0.04))
+    parts.append(k.box('fin', (0.02, 0.38, 0.42), (0, -0.95, 0.24), 'canvas'))                     # vertical tail fin
+    parts.append(k.box('tailplane', (0.7, 0.26, 0.02), (0, -1.0, 0.02), 'canvas'))
+    parts.append(k.box('seat', (0.22, 0.25, 0.08), (0, 0.15, 0.14), 'cloth_red'))                  # a place for a pilot
+    rest, amp = p.get('rest_deg', 16), p.get('amp', 0.65)
+    for s in (-1, 1):
+        hinge = k.empty(f'hinge{s}', (0.12 * s, 0.25, 0.05))
+        k.drive(hinge, 'rotation_euler', 'flap', f'{s}*(-{math.radians(rest):.4f} - sin(var*6.2832)*{amp})', index=1)
+        span = 1.5
+        parts.append(k.box(f'spar{s}', (span, 0.06, 0.06), (s * span / 2, 0.0, 0), 'wood_dark', parent=hinge))
+        for j in range(5):            # ribs fan backwards from the root: the bat-wing outline
+            ang = 8 + j * 16; L = span * (1.0 - 0.13 * j)
+            x, y = s * math.cos(math.radians(ang)) * L / 2, -math.sin(math.radians(ang)) * L / 2
+            parts.append(k.box(f'rib{s}{j}', (L, 0.035, 0.035), (x, y, 0.005), 'wood_dark', rot=(0, 0, -s * ang), parent=hinge))
+        for j in range(4):            # pale membrane panels between ribs, shorter towards the back (scalloped)
+            ang = 16 + j * 16; L = span * (0.92 - 0.14 * j)
+            x, y = s * math.cos(math.radians(ang)) * L / 2.15, -math.sin(math.radians(ang)) * L / 2.15
+            parts.append(k.box(f'membrane{s}{j}', (L * 0.95, 0.5, 0.008), (x, y, -0.004 * j), 'canvas', rot=(0, 0, -s * ang), parent=hinge))   # wide enough to overlap: one continuous wing
+    n = len(parts)
+    for i, ob in enumerate(parts):
+        for ax in range(3): k.drive(ob, 'scale', 'build', f'clamp(var*{n} - {i}, 0, 1)', index=ax)
+
+
+@builder('ledger_station_v2')
+def ledger_station_v2(k, p):
+    """Ledger station with an abacus revised for recognition at low resolution (Exp 9). Same channel: 'tally'.
+    The abacus stands upright on its own feet at the station's end: an OPEN frame (four thick bars, no backing board),
+    four thick brass rods, six large flattened beads per row in two contrasting colours, and a wide empty run on the
+    right so displacement shows. Bead b of row r slides right as the tally passes (r*6 + b)/24."""
+    k.box('stand', (0.9, 0.6, 1.0), (0, 0, 0.5), 'wood_dark')
+    k.box('slope', (1.0, 0.7, 0.05), (0, 0, 1.08), 'wood', rot=(-18, 0, 0))
+    for sx in (-0.24, 0.24):
+        k.box(f'page{sx}', (0.46, 0.6, 0.012), (sx, -0.01, 1.115), 'paper', rot=(-18, 0, sx * 12))
+    k.box('spine', (0.04, 0.6, 0.03), (0, -0.01, 1.11), 'book_b', rot=(-18, 0, 0))
+    X0, W, Z0, Hh = 0.95, 0.9, 1.08, 0.62           # frame: centre x, width, bottom z, height
+    k.box('ab_top', (W, 0.07, 0.06), (X0, 0.05, Z0 + Hh), 'wood')
+    k.box('ab_bot', (W, 0.07, 0.06), (X0, 0.05, Z0), 'wood')
+    for sx in (-1, 1):
+        k.box(f'ab_side{sx}', (0.06, 0.07, Hh + 0.06), (X0 + sx * W / 2, 0.05, Z0 + Hh / 2), 'wood')
+        k.box(f'ab_foot{sx}', (0.08, 0.3, 0.04), (X0 + sx * W / 2, 0.05, Z0 - 0.04), 'wood')
+    k.box('ab_post', (0.1, 0.1, 0.1), (X0, 0.05, 1.03), 'wood_dark')
+    for r in range(4):
+        z = Z0 + 0.12 + r * 0.13
+        k.cyl(f'rod{r}', 0.012, W - 0.04, (X0, 0.05, z), 'brass', seg=8, rot=(0, 90, 0))
+        for b in range(6):
+            x0 = X0 - W / 2 + 0.08 + b * 0.075
+            bead = k.ball(f'bead{r}_{b}', 0.045, (x0, 0.05, z), 'cloth_red' if r % 2 else 'wax', sub=1)
+            bead.scale = (0.55, 1.0, 1.0)
+            k.drive(bead, 'location', 'tally', f'{x0:.4f} + clamp(var*24 - {r * 6 + b}, 0, 1)*0.34', index=0)
+    k.cyl('stool', 0.2, 0.62, (0, -0.7, 0.31), 'wood', seg=8)

@@ -1,0 +1,56 @@
+{
+ "claims": {
+  "exp8-diag:machine": {
+   "private": false,
+   "coded": null,
+   "evidence": {
+    "organic_replication": [],
+    "experimental_corroboration": [
+     {
+      "what": "Exp8 Gate 1: 0/6 conditions recognised v1 as a flying machine (ceiling fan, hanging lamp, planks)",
+      "ref": "experiments/exp8.frozen.json",
+      "recorded": "2026-12-06T17:18:21Z"
+     },
+     {
+      "what": "Exp9 matched daylight sheet k987: v1 read as \"loom, drying rack or kite / glider-like frame\" (primary not recognition)",
+      "ref": "exp9/runs/sheets-key.json k987",
+      "recorded": "2026-12-06T17:18:21Z"
+     }
+    ],
+    "intervention_validation": [
+     {
+      "what": "partial: ornithopter-v2 recognised in daylight (1/1) where v1 was not; night still fails",
+      "ref": "iv-ornithopter-v2",
+      "recorded": "2026-12-06T17:18:21Z"
+     }
+    ]
+   },
+   "observer": "model",
+   "incentivized": false,
+   "receipt": "exp8 diagnostic observer",
+   "at": "2026-12-06T17:00:00Z",
+   "image": "/tmp/x8/M.png",
+   "asset": "machine",
+   "version": "prop/ornithopter v1",
+   "light": "day",
+   "text": "a big wooden drying rack or clothes-drying frame (ornithopter only as an alternative)",
+   "confidence": 0.35
+  }
+ },
+ "interventions": [
+  {
+   "id": "iv-ornithopter-v2",
+   "because_of": [
+    "exp8-diag:machine"
+   ],
+   "change": "prop/ornithopter-v2: body with nose and tail fin, bat-wings with dark ribs over pale canvas, raised resting V",
+   "validated_by": "Exp9 registered blind comparison",
+   "result": {
+    "day": "v2 recognised 1/1 (\"flying machine or glider\", \"large flying machine\"); v1 0/1",
+    "night (production)": "v2 NOT recognised 0/1 (\"open book\"); v1 0/1"
+   },
+   "status": "partially validated: improvement in daylight only; fails the registered gate"
+  }
+ ],
+ "note": "evidence record; not a payment record"
+}

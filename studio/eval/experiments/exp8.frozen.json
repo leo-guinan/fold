@@ -1,0 +1,48 @@
+{
+ "frozen": "2026-12-06T17:12:31Z",
+ "note": "Experiment 8 as reported. Gate 1 FAIL; Gates 2-4 cancelled. Part-level held-out 5/8 (registered >= 7/8 fails) stands. Do not edit.",
+ "measured": {
+  "observation_reported_tokens": 157989,
+  "calls": 7,
+  "render_s": 250
+ },
+ "cancelled_registered_work": {
+  "calls": 10,
+  "list": [
+   "G4",
+   "G5",
+   "G7",
+   "Gate2 x3",
+   "Gate3 x4"
+  ],
+  "estimated_reported_tokens": 225000,
+  "basis": "measured mean 22.5k per call; ESTIMATE, not measured"
+ },
+ "raw_observer_outputs": "recorded in exp8 REPORT / RESULTS and the conversation transcript; per-condition answers summarised in knowledge/perception/*.json",
+ "files": {
+  "eval/exp8/REPORT.md": "6223eb11a9bf8a7c",
+  "eval/exp8/RESULTS.json": "34082f49b1869565",
+  "eval/exp8/__pycache__/checks8.cpython-313.pyc": "9b50b1004081422b",
+  "eval/exp8/budget.json": "d9beeda1aa455eef",
+  "eval/exp8/checks8.py": "74fc06a1d77edec6",
+  "eval/exp8/cost.py": "9465bd83cea1d75f",
+  "eval/exp8/human/index.html": "a7d45cd2e4321a62",
+  "eval/exp8/parts-labels.json": "5195c176e885dbe6",
+  "eval/exp8/parts_cases.py": "b7e7fe0a9d1319ba",
+  "eval/exp8/prereg.json": "9894358cbe16ac38",
+  "eval/exp8/rewards/config.json": "b1a4f7fcba7353e3",
+  "eval/exp8/rewards/ledger.py": "28483c73bdfb81cb",
+  "eval/exp8/runs/gate1-evidence.png": "6f2975bfe4d1604f",
+  "eval/exp8/runs/parts-dev.json": "97c25bea7e231a26",
+  "eval/exp8/runs/parts-heldout.json": "af0b77bc93e876e3",
+  "eval/exp8/runs/sheets-key.json": "f864b88635fd25c6",
+  "eval/exp8/sheets8.py": "4231bef94283dcbf",
+  "knowledge/perception/prop--invention-bench.json": "41151c50c92a9f85",
+  "knowledge/perception/prop--ledger-station.json": "27c4336fff5f525d",
+  "knowledge/perception/prop--ornithopter.json": "1162febeb96f8fc2",
+  "knowledge/perception/prop--radio.json": "ecebd473e82e17e5",
+  "knowledge/perception/prop--writing-desk.json": "4991f9d200a42282",
+  "productions/v8-objects/production.mjs": "8ec09622a81f6141",
+  "productions/v8-machine/production.mjs": "3bb49c50da01a1a1"
+ }
+}

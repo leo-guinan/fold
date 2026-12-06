@@ -1,0 +1,1 @@
+{"experiment":"exp9","limits":{"model_tokens":180000,"render_wall_s":300,"human_minutes":0,"money_usd":0},"allocations":{"observation":180000},"note":"small; directing unmeasured"}

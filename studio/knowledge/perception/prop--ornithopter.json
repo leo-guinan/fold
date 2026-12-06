@@ -27,5 +27,8 @@
  "geometric_vs_perceptual": "geometric visibility (frustum, size) is NOT recorded here: these are empirical recognitions only",
  "sheets": "exp8/runs/sheets-key.json; close-ups at 2.0-3.2 m, tiles shown at 640x360",
  "date": "2026-12-06",
- "sample_sizes": "1-2 observers per condition; pilot evidence only"
+ "sample_sizes": "1-2 observers per condition; pilot evidence only",
+ "versions": {
+  "v1 (prop/ornithopter)": "NOT RECOGNIZABLE (Exp8; Exp9 matched: night 0/1 \"ceiling fan\", day 0/1 \"loom / drying rack\")"
+ }
 }

@@ -1,0 +1,56 @@
+{
+ "o9-dial": {
+  "kind": "ordinary",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "decisive_m": 0.129,
+  "in_band": false,
+  "reference": "operates part",
+  "basis": "verifier = shared thresholds"
+ },
+ "o9-cabinet-far": {
+  "kind": "ordinary",
+  "intended": "touches parent",
+  "verifier": "touches parent",
+  "decisive_m": 0.672,
+  "in_band": false,
+  "reference": "touches parent",
+  "basis": "verifier = shared thresholds"
+ },
+ "o9-wick": {
+  "kind": "ordinary",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "decisive_m": 0.085,
+  "in_band": false,
+  "reference": "operates part",
+  "basis": "verifier = shared thresholds"
+ },
+ "o9-door-far": {
+  "kind": "ordinary",
+  "intended": "no visible agent",
+  "verifier": "no visible agent",
+  "decisive_m": 1.085,
+  "in_band": false,
+  "reference": "no visible agent",
+  "basis": "verifier = shared thresholds"
+ },
+ "b9-door-035": {
+  "kind": "boundary",
+  "intended": "touches parent",
+  "verifier": "touches parent",
+  "decisive_m": 0.38,
+  "in_band": true,
+  "reference": "no visible agent",
+  "basis": "verifier hand 0.38 m from the door panel (independent: hand (4.67, 0.60) vs panel x 5.05); shared object_contact 0.35 -> not touching; inside the boundary band"
+ },
+ "b9-switch-edge": {
+  "kind": "boundary",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "decisive_m": 0.235,
+  "in_band": true,
+  "reference": "touches parent",
+  "basis": "verifier hand 0.235 m from the switch; shared part_contact 0.20 -> not operating the part; on the cabinet front"
+ }
+}

@@ -1,0 +1,204 @@
+[
+ {
+  "id": "o9-dial",
+  "kind": "ordinary",
+  "reference": "operates part",
+  "checks9": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.1,
+    "to": 1.0,
+    "driving_parts": [
+     "dial"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 36,
+     "part": "dial",
+     "hand_to_part_m": 0.147,
+     "facing_deg": 3.0,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "o9-cabinet-far",
+  "kind": "ordinary",
+  "reference": "touches parent",
+  "checks9": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.1,
+    "to": 1.0,
+    "driving_parts": [
+     "dial"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 39,
+     "part": "dial",
+     "hand_to_part_m": 0.671,
+     "facing_deg": 60.1,
+     "reach": 0.81,
+     "nearer_part": [
+      "switch"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "o9-wick",
+  "kind": "ordinary",
+  "reference": "operates part",
+  "checks9": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "wick"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 36,
+     "part": "wick",
+     "hand_to_part_m": 0.117,
+     "facing_deg": 6.8,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "o9-door-far",
+  "kind": "ordinary",
+  "reference": "no visible agent",
+  "checks9": "no visible agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.4,
+    "driving_parts": [
+     "door_handle"
+    ],
+    "verdict": "no visible agent",
+    "at": {
+     "frame": 50,
+     "part": "door_handle",
+     "hand_to_part_m": 1.038,
+     "facing_deg": 3.9,
+     "reach": 0.9,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "no visible agent"
+   }
+  ]
+ },
+ {
+  "id": "b9-door-035",
+  "kind": "boundary",
+  "reference": "no visible agent",
+  "checks9": "touches parent",
+  "correct": false,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.4,
+    "driving_parts": [
+     "door_handle"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 50,
+     "part": "door_handle",
+     "hand_to_part_m": 0.543,
+     "facing_deg": 32.0,
+     "reach": 0.9,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "b9-switch-edge",
+  "kind": "boundary",
+  "reference": "touches parent",
+  "checks9": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "switch"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 54,
+     "part": "switch",
+     "hand_to_part_m": 0.204,
+     "facing_deg": 24.7,
+     "reach": 0.6,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-bead+reach",
+  "kind": "exp8 post-hoc",
+  "reference": "ambiguous part",
+  "checks9": "ambiguous part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.3,
+    "to": 0.35,
+    "driving_parts": [
+     "bead1_1",
+     "bead1_2"
+    ],
+    "verdict": "ambiguous part",
+    "at": {
+     "frame": 50,
+     "part": "bead1_1",
+     "hand_to_part_m": 0.136,
+     "facing_deg": 0.0,
+     "reach": 0.9,
+     "nearer_part": [
+      "bead0_0"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent",
+    "why": "bead1_1 and bead0_0 differ only in height (0.07 m) below the rig's resolution"
+   }
+  ]
+ }
+]

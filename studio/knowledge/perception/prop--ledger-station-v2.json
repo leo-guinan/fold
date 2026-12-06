@@ -1,0 +1,21 @@
+{
+ "intended": "abacus on the ledger station, revised (Exp9)",
+ "asset": "prop/ledger-station-v2",
+ "distinctive": [
+  "open wooden frame on feet",
+  "four thick brass rods",
+  "large flattened beads in two colours with empty run"
+ ],
+ "tested": {
+  "night close-front pixel 320": "2/2 (\"abacus, or a similar wooden frame with beads on rods\" 0.5; \"abacus in a wooden frame\" 0.75)",
+  "daylight close pixel 320": "1/1 (\"wall-mounted abacus (counting frame)\" 0.9)"
+ },
+ "confusables": [
+  "bead rack / toy",
+  "(read as wall-hung though it stands on the desk)"
+ ],
+ "functional": "3/3 said counting / arithmetic",
+ "parts": "3/3 named beads and rods",
+ "status": "RELIABLE at the production resolution, night and day (pilot n: 2 night, 1 day)",
+ "sample_sizes": "2 night, 1 day"
+}

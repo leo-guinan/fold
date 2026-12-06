@@ -1,0 +1,62 @@
+{
+ "experiment": "exp9",
+ "scored": "2026-12-06",
+ "recognition": {
+  "abacus": {
+   "v1": {
+    "night": "0/1 (dark box)",
+    "day": "0/1 (notice board)"
+   },
+   "v2": {
+    "night": "2/2 (abacus 0.5, 0.75)",
+    "day": "1/1 (abacus 0.9)"
+   },
+   "gate": "PASS",
+   "functional": "3/3 counting",
+   "parts": "3/3 beads/rods"
+  },
+  "machine": {
+   "v1": {
+    "night": "0/1 (ceiling fan / fixture, 0.1)",
+    "day": "0/1 (loom / drying rack / kite-glider frame)"
+   },
+   "v2": {
+    "night": "0/1 (open book, 0.3)",
+    "day": "1/1 (flying machine or glider 0.35; large flying machine 0.45)"
+   },
+   "gate": "FAIL (night, production condition)"
+  },
+  "controls": {
+   "radio": "recognised on every night sheet (3/3)",
+   "desk": "3/3"
+  }
+ },
+ "gate_R1": "FAIL (machine). Gates 2-4 NOT ready to resume.",
+ "predictions": {
+  "S1": "HIT",
+  "S2": "MISS (predicted p .5)",
+  "S3": "HIT",
+  "S4": "HIT",
+  "S5": "HIT",
+  "S6": "MISS"
+ },
+ "parts": {
+  "ordinary": "4/4 PASS",
+  "boundary": "1/2 (reported separately)",
+  "exp8_bead_post_hoc": "ambiguous part (correct under the rig-resolution rule); Exp8 5/8 stands",
+  "classification_of_exp8_misses": {
+   "h8-door-handle": "policy disagreement (0.30 reference vs 0.35 check)",
+   "h8-door-hinge-reach": "policy disagreement",
+   "h8-bead+reach": "representation limit (rig has no hand height), not an implementation error"
+  }
+ },
+ "human": "no participants yet; task bundle ready (fold-recognition-0.1); hosting, collection and rewards await Leo",
+ "cost": {
+  "observation_measured": 110829,
+  "calls": 5,
+  "render_s": 120,
+  "directing": "unmeasured",
+  "cancelled_registered_estimated": 45000,
+  "reused": "Exp8 stills for the shared radio/bench/desk pictures in the human task"
+ }
+}

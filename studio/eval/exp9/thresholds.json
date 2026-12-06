@@ -1,0 +1,4 @@
+{"version": "staging-thresholds-0.1 (Exp9): ONE source for both reference labels and checks",
+ "object_contact_m": 0.35, "part_contact_m": 0.20, "boundary_band_m": [0.30, 0.40],
+ "rig_height_uncertainty_m": 0.15,
+ "note": "Cases whose decisive distance falls inside the boundary band are BOUNDARY cases: scored and reported separately, never mixed with ordinary cases. The maquette has no arm-elevation channel, so parts that differ only in height by less than the rig uncertainty cannot be told apart by any hand model: the check reports 'ambiguous part' and attributes at object level."}

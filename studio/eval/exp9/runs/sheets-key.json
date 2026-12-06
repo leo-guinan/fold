@@ -1,0 +1,50 @@
+{
+ "k373": {
+  "version": "orig",
+  "light": "night",
+  "items": {
+   "1": "machine",
+   "2": "abacus",
+   "3": "radio",
+   "4": "desk"
+  }
+ },
+ "k987": {
+  "version": "orig",
+  "light": "day",
+  "items": {
+   "1": "machine",
+   "2": "abacus",
+   "3": "machine"
+  }
+ },
+ "k719": {
+  "version": "rev",
+  "light": "night",
+  "items": {
+   "1": "desk",
+   "2": "radio",
+   "3": "abacus",
+   "4": "machine"
+  }
+ },
+ "k667": {
+  "version": "rev",
+  "light": "day",
+  "items": {
+   "1": "abacus",
+   "2": "machine",
+   "3": "machine"
+  }
+ },
+ "k252": {
+  "version": "rev",
+  "light": "night",
+  "items": {
+   "1": "radio",
+   "2": "abacus",
+   "3": "desk"
+  },
+  "note": "confirmation sheet for the abacus only (machine excluded by the stop rule)"
+ }
+}

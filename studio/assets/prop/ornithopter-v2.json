@@ -1,0 +1,51 @@
+{
+ "id": "prop/ornithopter-v2",
+ "version": 2,
+ "builder": "ornithopter_v2",
+ "describe": "Leonardo's flying machine, revised for recognition at 320x180 (Exp 9): boat body with nose and tail fin, bat-wings with dark spars and ribs over pale canvas, raised resting V, wide wingbeat. Same channels as prop/ornithopter (v1 kept for old productions).",
+ "params": {
+  "rest_deg": 16,
+  "amp": 0.65
+ },
+ "size": [
+  3.2,
+  2.4,
+  0.9
+ ],
+ "channels": {
+  "build": "0..1, parts grow in one after another",
+  "flap": "wing beats (1.0 = one full beat)"
+ },
+ "anchors": {
+  "centre": [
+   0,
+   0,
+   0
+  ],
+  "wingtip": [
+   1.5,
+   0,
+   0
+  ],
+  "nose": [
+   0,
+   1.1,
+   0
+  ]
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py#ornithopter",
+  "purchased": false,
+  "first_used_in": "the-ornithopter"
+ },
+ "supersedes": "prop/ornithopter (v1, kept)"
+}

@@ -18,6 +18,68 @@
  ],
  "diagnosis": "From below against a dark ceiling only the scalloped wing undersides show (the body is hidden above them): spiky pale-and-dark slabs read as book pages. In daylight from the side or above, body + fanned ribbed wings read as a flying machine, with low confidence (\"fan\" as a strong alternative).",
  "next": "make the body visible from below (longer nose and tail beyond the wings, pale underside), a continuous wing outline (fewer, wider ribs; a solid leading edge), and stage it lower or side-on at night; then re-run the night gate only",
- "status": "PARTIAL: recognisable in daylight (n=1); fails the production night condition (n=1); gate not passed",
- "sample_sizes": "1 observer per condition (stop rule)"
+ "status": "Recognised at night from below ONLY after an establishing view of it (model observers, n=2); standalone night: not recognised. Not generally recognizable.",
+ "sample_sizes": "1 observer per condition (stop rule)",
+ "conditional_recognition": [
+  {
+   "measured": true,
+   "version": "v2",
+   "res": "320x180 pixel7",
+   "angle": "below, el -38, ceiling place",
+   "light": "night",
+   "pose": "rest",
+   "prior": "none",
+   "modality": "model (sonnet observer)",
+   "result": "0/3 (Exp9 1, Exp10 2): open book"
+  },
+  {
+   "measured": true,
+   "version": "v2",
+   "res": "320x180",
+   "angle": "below, el -38",
+   "light": "night",
+   "pose": "rest",
+   "prior": "unrelated picture (radio)",
+   "modality": "model",
+   "result": "0/2"
+  },
+  {
+   "measured": true,
+   "version": "v2",
+   "res": "320x180",
+   "angle": "below, el -38",
+   "light": "night",
+   "pose": "rest",
+   "prior": "the same machine, daylight 3/4",
+   "modality": "model",
+   "result": "2/2 recognised, 2/2 judged the same object"
+  },
+  {
+   "measured": true,
+   "version": "v2",
+   "res": "320x180",
+   "angle": "side from below (az 235, el -22), ceiling place",
+   "light": "night",
+   "pose": "rest",
+   "prior": "none",
+   "modality": "model",
+   "result": "0/1 (roof rafter)"
+  },
+  {
+   "measured": true,
+   "version": "v2",
+   "res": "320x180",
+   "angle": "3/4 and side, mid-room",
+   "light": "day",
+   "pose": "rest",
+   "prior": "none",
+   "modality": "model",
+   "result": "1/1"
+  },
+  {
+   "measured": false,
+   "note": "human observers: untested; lowpoly / higher resolution: untested; flapping pose: untested"
+  }
+ ],
+ "caution": "Prior exposure also makes a DIFFERENT object with the same underside silhouette (prop/fan-decoy) read as this machine (2/2). The establishing sequence is valid only when no look-alike shares the scene."
 }

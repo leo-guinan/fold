@@ -1,0 +1,65 @@
+{
+ "experiment": "exp10",
+ "scored": "2026-12-06",
+ "conditions": {
+  "A": {
+   "category": "0/2",
+   "what": [
+    "open book",
+    "open book"
+   ]
+  },
+  "B": {
+   "category": "2/2",
+   "same_yes": "2/2 (0.6, 0.6)",
+   "what": [
+    "winged flying machine (0.5)",
+    "winged ribbed flying-machine contraption (0.5)"
+   ]
+  },
+  "C": {
+   "category": "0/2",
+   "same": "no (0.6), cannot tell (0.3)",
+   "what": [
+    "open book",
+    "open book"
+   ]
+  },
+  "D": "CANCELLED: glider failed its gate (\"long wooden table with a log\"; model airplane only as an alternative)",
+  "NB": {
+   "false_category": "2/2 (decoy named a flying machine, 0.5 / 0.4)",
+   "false_same": "2/2 yes (0.55, 0.55)"
+  },
+  "NA": {
+   "category": "0/1 (\"fan-shaped crest or emblem\")"
+  },
+  "S": {
+   "category": "0/1 (\"roof rafter / beam\")"
+  }
+ },
+ "answers": {
+  "Q1_prior_observation_improves": "YES for these model observers: identical bytes, 0/2 alone and 0/2 after an unrelated picture -> 2/2 after a recognisable view of the object",
+  "Q2_specific_or_priming": "UNTESTED as registered (D cancelled). But NB shows the transfer is NOT specific: after the same establishing view, a different object with a similar silhouette is named the same machine 2/2 with the same confidence as the real one",
+  "Q3_false_recognition": "YES: 2/2 false category and 2/2 false \"same object\" on the decoy, vs 0/1 alone",
+  "Q4_camera_vs_asset": "Camera change at the current hanging place failed (0/1; beams and darkness). Establishing view (existing v2, ~0 asset cost, ~2 s screen time) worked. v3 not built.",
+  "Q6_gates": "Gate 2 (establishing) effectively passes under a condition: no look-alike in the scene. Gate 3+ not resumed (registered: out of this budget).",
+  "Q7_human": "mechanism ready to deploy (server receipts, separate payout store, duplicates, verify script, checklist); NOT deployed; no human data"
+ },
+ "predictions": {
+  "P1": "HIT",
+  "P2": "HIT",
+  "P3": "HIT",
+  "P4": "not tested",
+  "P5": "not tested",
+  "P6": "HIT",
+  "P7": "MISS"
+ },
+ "cost": {
+  "observation_measured": 236685,
+  "calls": 11,
+  "render_s": 40,
+  "reused": "TARGET, E_same, E_unrel from Exp9 renders",
+  "cancelled_estimated": 43000,
+  "directing": "unmeasured"
+ }
+}

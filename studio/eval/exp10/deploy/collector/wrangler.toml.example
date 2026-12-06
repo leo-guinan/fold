@@ -1,0 +1,13 @@
+name = "fold-recognition-collector"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+# two KV namespaces: observations and payout handles are stored apart
+kv_namespaces = [
+  { binding = "OBS", id = "<create: wrangler kv namespace create OBS>" },
+  { binding = "PAY", id = "<create: wrangler kv namespace create PAY>" },
+]
+[vars]
+OPEN = "false"            # set "true" only when you launch
+REWARDS_ACTIVE = "false"
+ALLOWED_ORIGIN = "https://<where the task page is hosted>"
+# secrets (wrangler secret put ...): RECEIPT_KEY, PID_SALT, ADMIN_TOKEN

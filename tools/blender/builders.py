@@ -368,3 +368,35 @@ def ledger_station_v2(k, p):
             bead.scale = (0.55, 1.0, 1.0)
             k.drive(bead, 'location', 'tally', f'{x0:.4f} + clamp(var*24 - {r * 6 + b}, 0, 1)*0.34', index=0)
     k.cyl('stool', 0.2, 0.62, (0, -0.7, 0.31), 'wood', seg=8)
+
+
+# ---------- Experiment 10: controls for the observer-history test ----------
+
+@builder('glider')
+def glider(k, p):
+    """A DIFFERENT flying machine (Exp10 control D): a fixed-wing glider. Long straight canvas wings on a slim body,
+    tailplane and fin, a small propeller. Same 'build'/'flap' channels as the ornithopter (flap does nothing)."""
+    k.cyl('g_body', 0.09, 1.7, (0, 0, 0), 'wood', seg=8, rot=(90, 0, 0))
+    k.cyl('g_nose', 0.09, 0.25, (0, 0.97, 0), 'brass', seg=8, rot=(-90, 0, 0), r2=0.02)
+    for s in (-1, 1):
+        k.box(f'g_wing{s}', (1.4, 0.42, 0.03), (s * 0.75, 0.15, 0.05), 'paper')
+        k.box(f'g_edge{s}', (1.4, 0.05, 0.05), (s * 0.75, 0.36, 0.06), 'wood_dark')
+    k.box('g_tailplane', (0.8, 0.22, 0.02), (0, -0.85, 0.04), 'paper')
+    k.box('g_fin', (0.02, 0.28, 0.35), (0, -0.88, 0.2), 'paper')
+    k.box('g_prop', (0.5, 0.03, 0.06), (0, 1.1, 0), 'wood_dark', rot=(0, 25, 0))
+
+
+@builder('fan_decoy')
+def fan_decoy(k, p):
+    """NOT a flying machine (Exp10 negative target): a hanging pair of decorative paper fans on a ceiling hook, built to
+    share the ornithopter-v2 underside silhouette (two fanned, ribbed, scalloped panels) with no body, nose or fin."""
+    import math
+    k.cyl('hook', 0.015, 0.35, (0, 0, 0.2), 'iron', seg=6)
+    k.ball('hub', 0.06, (0, 0, 0), 'brass', sub=1)
+    for s in (-1, 1):
+        for j in range(5):
+            ang = 8 + j * 16; L = 1.5 * (1.0 - 0.13 * j)
+            k.box(f'f_rib{s}{j}', (L, 0.035, 0.035), (s * math.cos(math.radians(ang)) * L / 2, -math.sin(math.radians(ang)) * L / 2, 0), 'wood_dark', rot=(0, 0, -s * ang))
+        for j in range(4):
+            ang = 16 + j * 16; L = 1.5 * (0.92 - 0.14 * j)
+            k.box(f'f_panel{s}{j}', (L * 0.95, 0.5, 0.008), (s * math.cos(math.radians(ang)) * L / 2.15, -math.sin(math.radians(ang)) * L / 2.15, -0.004 * j), 'paper', rot=(0, 0, -s * ang))

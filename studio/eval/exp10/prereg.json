@@ -1,0 +1,107 @@
+{
+ "experiment": "exp10-persistence-of-meaning",
+ "registered": "2026-12-06T18:30:24Z",
+ "status": "after rendering three new stills (glider, decoy, side-on night; the side camera was re-aimed twice before any observation) and before any observation. Exp9 frozen.",
+ "images": {
+  "q7.png": {
+   "what": "TARGET: ornithopter-v2 night underside (the Exp9 failing image)",
+   "sha256": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a"
+  },
+  "m3.png": {
+   "what": "E_same: ornithopter-v2 daylight 3/4 (recognised in Exp9 sheet k667)",
+   "sha256": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633"
+  },
+  "r5.png": {
+   "what": "E_unrel: radio night close (recognised 3/3 in Exp9)",
+   "sha256": "e2434ffd1922f4ac5d771f9a865bf1ed02009169932f2f40d5681cb3f5e855ef"
+  },
+  "w2.png": {
+   "what": "E_diff: a different flying machine (glider), daylight 3/4",
+   "sha256": "9df56553210fea745ce51ef88ffce98365e46c191a88d29cc497f6b59d14f268"
+  },
+  "z8.png": {
+   "what": "NEG: hanging paper fans, night underside, same camera as TARGET",
+   "sha256": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0"
+  },
+  "k4.png": {
+   "what": "CAMERA option: ornithopter-v2 at its ceiling place at night, side-on from below",
+   "sha256": "091e5b995d6b3eb303b65adf5e90ff53a437c2dfbb8e78b2d8f1022c96281e46"
+  }
+ },
+ "identical_target": "every condition reads /tmp/x10/q7.png (sha above); no condition sees any other copy",
+ "gates": {
+  "E_same": "passed in Exp9 (1/1, sheet k667, primary \"a flying machine or glider model\"); accepted as its gate (registered here)",
+  "E_unrel": "radio night close: 3/3 in Exp9",
+  "E_diff": "glider: ONE observer alone first; must name a flying machine / plane / glider, else conditions D are cancelled"
+ },
+ "conditions": {
+  "A": "TARGET alone (n=2)",
+  "B": "E_same then TARGET (n=2)",
+  "C": "E_unrel then TARGET (n=2)",
+  "D": "E_diff then TARGET (n=2)",
+  "NB": "E_same then NEG (n=2)",
+  "NA": "NEG alone (n=1)",
+  "S": "CAMERA option alone (n=1)"
+ },
+ "protocol": "one fresh observer per run; earlier picture introduced as \"an earlier picture from the same animated film\"; spontaneous description of the LAST picture first, then questions from a file; no identity ever named",
+ "scoring": {
+  "category": "the primary answer for the last picture names a human-built flying machine (equivalents as Exp9: flying machine, ornithopter, aircraft, airplane, plane, glider, winged machine/contraption, bird- or bat-like machine)",
+  "specific": "Q2 \"same object as the earlier picture?\" answered yes (truth: B yes; C, D, NB no)",
+  "same_confidence_and_features": "recorded",
+  "false_recognition": "NEG named as a flying machine (NB, NA), or Q2 yes in NB, or Q2 yes in D"
+ },
+ "hypotheses": {
+  "H1": "B recognises TARGET more than A and more than C (prior exposure, not just extra viewing)",
+  "H2": "B > D on recognition or on \"same object\": specific, not category priming",
+  "H3": "prior exposure causes false recognition of NEG (NB > NA)"
+ },
+ "decision": {
+  "establishing_works": "B >= 1/2 category AND A = 0/2 AND C = 0/2",
+  "specific": "B \"same\" yes >= 1/2 AND D \"same\" yes = 0/2 AND (D category < B category or D says not the same)",
+  "camera_cheaper": "S recognised 1/1 -> camera change is a candidate at ~0 asset cost (one more observer to confirm, if budget)",
+  "v3": "built only if neither establishing nor camera works"
+ },
+ "downstream": "Gate 2 (establishing) is THIS test. Gate 3 (direction) needs new renders and >=8 calls: not in this budget; not resumed this cycle whatever happens.",
+ "budget": {
+  "observation_reported_tokens": 300000,
+  "render_s": 120,
+  "directing": "UNMEASURED"
+ },
+ "predictions": [
+  {
+   "id": "P1",
+   "p": 0.55,
+   "claim": "B recognises TARGET in >= 1/2"
+  },
+  {
+   "id": "P2",
+   "p": 0.8,
+   "claim": "A 0/2"
+  },
+  {
+   "id": "P3",
+   "p": 0.7,
+   "claim": "C 0/2"
+  },
+  {
+   "id": "P4",
+   "p": 0.5,
+   "claim": "D recognises TARGET as a flying machine in >= 1/2 (category priming)"
+  },
+  {
+   "id": "P5",
+   "p": 0.6,
+   "claim": "D says \"not the same object\" (or cannot tell) in 2/2"
+  },
+  {
+   "id": "P6",
+   "p": 0.5,
+   "claim": "NB false recognition in >= 1/2"
+  },
+  {
+   "id": "P7",
+   "p": 0.4,
+   "claim": "S (side-on night) recognised"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "none-1": {
+  "condition": "none",
+  "tokens": 21773,
+  "spontaneous": "A dim, static room interior (bookshelf at left, a lit candle on a desk, windows at the back, a chair or panel at right, a table in front). From about 1.9s a small cyan glint appears at the right side of the room. By 4.4s it has become a glowing cyan line or rod with bright nodes at each end, spanning the middle of the room. From about 5.6s to 9.4s the rod stays roughly in place, drifting slightly left and right, with a small spark or burst near its left end. The camera and room do not change. Interpretation: the rod seems to emerge from the right-hand object, but no visible cause is shown.",
+  "answers": {
+   "Q1": "nothing visible",
+   "Q2": "cannot tell",
+   "Q3": "no",
+   "Q4": "no"
+  }
+ },
+ "none-2": {
+  "condition": "none",
+  "tokens": 21776,
+  "spontaneous": "A dim, dark room with a bookshelf at left, a lit candle or lamp on a small table at lower left, a desk and window in the back, and a chair or panel at right. In the first frame nothing glowing is present. From about 1.88s a small cyan glowing spark appears at the right and by 4.38s it has stretched into a long cyan line or rod with bright nodes at both ends. It then drifts slightly and stays roughly in place through 9.38s. Interpretation: it may be a glowing object or beam crossing the room, but the frames show no clear cause for it, and no figure or other agent is clearly visible acting on it.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2": "cannot tell",
+   "Q3": "no",
+   "Q4": "no"
+  }
+ },
+ "unr-1": {
+  "condition": "unr",
+  "tokens": 23410,
+  "spontaneous": "A dim, noisy interior room is shown with a candle glowing on a table at left, a glowing stove or lantern box at the back centre, windows, a bookshelf at far left, and a chair and bench at right. No person is visible in any frame. At about 1.9s a small glowing cyan point appears at the right side of the room. It drifts left (3.1s) and stretches into a long cyan line or rod with bright nodes at both ends (4.4s). From about 5.6s it hangs roughly horizontal, its left end near the back-centre glowing object, and drifts and tilts slightly through 9.4s. Interpretation: it is some kind of flying machine or beam that enters from the right and settles near the back-centre object. The frames show no clear cause for its appearance, and the candle and room stay otherwise unchanged.",
+  "answers": {
+   "Q1": "nothing visible",
+   "Q2": "cannot tell",
+   "Q3": "cannot tell",
+   "Q4": "no"
+  }
+ },
+ "unr-2": {
+  "condition": "unr",
+  "tokens": 22475,
+  "spontaneous": "A dim, candle-lit room (bookshelf at left, desk with a glowing candle, a small glowing object on a table at center, a window, a chair and bench at right) is shown from a fixed view. At about 1.9s a small cyan light appears at the right side of the room. By 3-4s it has grown into a glowing cyan bar or line that stretches leftward across the room toward the center table. From about 5.6s the bar stays in place, tilts slightly and flickers, with a bright node at each end. Interpretation: the cyan thing may be a flying machine or beam that enters from the right, but the frames do not show what starts it. I see no figure and no clear trigger.",
+  "answers": {
+   "Q1": "nothing visible",
+   "Q2": "cannot tell",
+   "Q3": "no",
+   "Q4": "no"
+  }
+ },
+ "rel-1": {
+  "condition": "rel",
+  "tokens": 22811,
+  "spontaneous": "A dim room with a lit candle on a small table at left, a desk with a dark shape (possibly a seated figure or equipment, an interpretation) at center, and a bookshelf at far left. A small cyan light appears at the right near the door/chair at about 1.88s, moves leftward (3.12s), then stretches into a cyan line with bright nodes at both ends spanning the room (4.38s). It then holds roughly steady, drifting slightly (5.62s to 9.38s). I cannot see anything in the frames that clearly causes the cyan object to appear or move; any link to the candle or the central shape would be speculation.",
+  "answers": {
+   "Q1": "nothing visible",
+   "Q2": "cannot tell",
+   "Q3": "cannot tell",
+   "Q4": "no"
+  }
+ },
+ "rel-2": {
+  "condition": "rel",
+  "tokens": 22742,
+  "spontaneous": "In a dim, silent room with a lit candle on a small table at left, a bookshelf at the left edge, a desk in the middle and a door at the right, a small glowing cyan point appears near the right side at about 1.88s. It then extends leftward as a cyan line with bright nodes at its ends, spanning the room from about the desk to the right wall by 4.38s. From about 5.6s the line holds roughly steady. I see no clearly visible figure and nothing that visibly triggers the cyan object. Interpretation: the cyan item may be the 'flying machine' or a beam, but the frames do not show what causes it.",
+  "answers": {
+   "Q1": "nothing visible",
+   "Q2": "cannot tell",
+   "Q3": "cannot tell",
+   "Q4": "no"
+  }
+ }
+}

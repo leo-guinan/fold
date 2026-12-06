@@ -1,0 +1,58 @@
+{
+ "d1": [
+  "s940",
+  "cold"
+ ],
+ "d2": [
+  "s766",
+  "cold"
+ ],
+ "d3": [
+  "none-1",
+  "transfer"
+ ],
+ "d4": [
+  "none-2",
+  "transfer"
+ ],
+ "d5": [
+  "rel-1",
+  "transfer"
+ ],
+ "d6": [
+  "rel-2",
+  "transfer"
+ ],
+ "d7": [
+  "s431",
+  "cold"
+ ],
+ "d8": [
+  "s174",
+  "cold"
+ ],
+ "d9": [
+  "s504",
+  "cold"
+ ],
+ "d10": [
+  "unr-1",
+  "transfer"
+ ],
+ "d11": [
+  "s648",
+  "cold"
+ ],
+ "d12": [
+  "unr-2",
+  "transfer"
+ ],
+ "d13": [
+  "s149",
+  "cold"
+ ],
+ "d14": [
+  "s254",
+  "cold"
+ ]
+}

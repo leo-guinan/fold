@@ -1,0 +1,25 @@
+{
+ "A": {
+  "mean_luma": 68.9,
+  "luma_after_7s": 81.1,
+  "teal_px_after_7s_mean": 0,
+  "luma_vs_N": 0.211
+ },
+ "B": {
+  "mean_luma": 57.3,
+  "luma_after_7s": 58.1,
+  "teal_px_after_7s_mean": 36,
+  "luma_vs_N": 0.007
+ },
+ "C": {
+  "mean_luma": 60.1,
+  "luma_after_7s": 63.2,
+  "teal_px_after_7s_mean": 2929,
+  "luma_vs_N": 0.056
+ },
+ "N": {
+  "mean_luma": 56.9,
+  "luma_after_7s": 58.0,
+  "teal_px_after_7s_mean": 0
+ }
+}

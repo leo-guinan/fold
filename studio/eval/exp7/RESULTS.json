@@ -1,0 +1,86 @@
+{
+ "experiment": "exp7",
+ "scored": "2026-12-06",
+ "criteria": {
+  "V1": {
+   "result": "FAIL",
+   "evidence": "Cold, blind-coded: causal relation (CR) 0/2 in C and 0/2 in N. Prompted relation (Q1 the radio and Q3 yes): C 1/2 (dense), N 0/2. The single prompted success is not counted as prior understanding."
+  },
+  "V2": {
+   "result": "PASS (vacuous)",
+   "evidence": "CR C 0 >= B 0"
+  },
+  "V3": {
+   "result": "FAIL",
+   "evidence": "CR C 0, A 0"
+  },
+  "V4": {
+   "result": "PASS",
+   "evidence": "false attributions: B 1 (the cyan light \"feeds\" the radio: direction reversed, hedged), C 1 (the receiver mark named as emitting the beam, stated), A 0, N 0; Q5 and Q2c never yes"
+  },
+  "V5": {
+   "result": "FAIL",
+   "evidence": "transfer CR: relevant demo 0/2, unrelated demo 0/2, no demo 0/2. Five of six answered Q1 \"nothing visible\"; none identified the counting board or the flying machine."
+  },
+  "V6": {
+   "result": "PASS",
+   "evidence": "checks v2.1 9/10 on Exp7 held-out against frozen independent labels. Miss h7-candle-turned: box-level contact (hand 0.13 m from the desk corner, facing it at 25 deg) while the candle is 0.78 m away; the check needs part-level targets for small parts."
+  },
+  "V7": {
+   "result": "PASS",
+   "evidence": "mean luma vs N: B +0.7%, C +5.6% (A, Exp6 halos with lamps: +21%); teal survives the palette (C: ~2,900 teal pixels per frame after 7 s)"
+  },
+  "V8": {
+   "result": "PASS",
+   "evidence": "observation 341,986 reported tokens (cold 179,226; transfer 134,987; blind scorer 27,773) <= 360k; render 2,691 s incl. one pre-registration inspection render (380 s) <= 3000 s"
+  }
+ },
+ "predictions": {
+  "Q1": "MISS",
+  "Q2": "MISS",
+  "Q3": "HIT",
+  "Q4": "HIT",
+  "Q5": "MISS (0 = 0)",
+  "Q6": "MISS",
+  "Q7": "MISS",
+  "Q8": "MISS (1 each in B and C, both direction errors)",
+  "Q9": "HIT",
+  "Q10": "HIT",
+  "Q11": "HIT"
+ },
+ "findings": {
+  "objects_illegible": "In 13 of 14 descriptions the observer could not identify the radio, the gear bench or the flying machine (the radio was read as a hearth, stove, monitor or screen; the machine as a fan, ring or nothing). A relation cannot be communicated between objects the viewer cannot see. The single held wide night shot at 320x180, chosen to match variants, made the objects illegible: a design failure of the test scene, not evidence against the vocabulary.",
+  "vocabulary_seen": "The teal vocabulary was noticed in every sheet that contained it (diamond, beam, line with nodes) and in none that did not.",
+  "direction_lost": "Three descriptions read the transmission backwards (from receiver to source). The line is symmetric (a diamond at each end) and the source mark sits at the antenna tip, high near the ceiling beam, where it read as a \"ceiling light\".",
+  "connection_reified": "The persistent line was read as an object in its own right (\"a rod with bright nodes\", \"a flying machine or beam\"), not as a relation between two things.",
+  "transfer_invalid_as_test": "Transfer could not show learning because the transfer scene failed cold object legibility: no condition identified the counting board or the machine. The registered result (no transfer) stands; it does not show that observers cannot learn the vocabulary.",
+  "integrity": "Exp6 held-out rescored post hoc against independently verified labels: 9/9 (registered 6/9 stands; 2 of its 3 misses were label errors, 1 a threshold blind spot fixed on new dev cases)."
+ },
+ "communication_expenditure": {
+  "scene_s": 12,
+  "demo_s": 8,
+  "transfer_s": 10,
+  "evidence_items": {
+   "A": "2 packets, 2 halos, 2 lamps",
+   "B": "1 source mark, 4 pulses, 2 receiver marks (transient)",
+   "C": "1 source mark, 4 pulses, 2 lines, 2 receiver marks (persistent)",
+   "N": 0,
+   "transfer": "1 source mark, 2 pulses, 1 line, 1 receiver mark"
+  },
+  "render_s": {
+   "radio-A": 399.4,
+   "radio-B": 386.2,
+   "radio-C": 391.9,
+   "radio-N": 358.7,
+   "demo-rel": 263.4,
+   "demo-unr": 226.2,
+   "transfer": 284.8,
+   "inspection": 380.4
+  },
+  "teaching_cost": "demo-rel: 263 s render + ~1,000 reported tokens per observer for the extra sheet",
+  "marginal_cost_after_teaching": "not reducible: no learning observed, so no saving can be claimed",
+  "propositions_reconstructed": 0,
+  "false_attributions": 2,
+  "directing": "unmeasured"
+ }
+}

@@ -1,0 +1,237 @@
+[
+ {
+  "id": "abacus+reach",
+  "set": "exp6-held",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.67,
+    "from": 0.1,
+    "to": 0.15,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 35,
+     "reach": 0.5,
+     "contact_m": 0.0,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "abacus-music",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.67,
+    "from": 0.1,
+    "to": 0.15,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 2.13 m from the surface",
+     "facing 111.4 deg away"
+    ],
+    "at": {
+     "frame": 38,
+     "reach": 0.55,
+     "contact_m": 2.13,
+     "facing_deg": 111.4,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-angled+reach",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "agent",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.54 m from the surface"
+    ],
+    "at": {
+     "frame": 50,
+     "reach": 1.0,
+     "contact_m": 0.54,
+     "facing_deg": 23.1,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-hinge-side",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "hand 0.72 m from the surface"
+    ],
+    "at": {
+     "frame": 8,
+     "reach": 0.0,
+     "contact_m": 0.72,
+     "facing_deg": 25.0,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "door-reach-wall",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.5,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 1.76 m from the surface"
+    ],
+    "at": {
+     "frame": 50,
+     "reach": 0.9,
+     "contact_m": 1.76,
+     "facing_deg": 58.3,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "radio-side+reach",
+  "set": "exp6-held",
+  "reference": "agent",
+  "intended": "agent",
+  "v2.1": "agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.08,
+    "from": 0.0,
+    "to": 0.8,
+    "verdict": "agent",
+    "why": [],
+    "at": {
+     "frame": 45,
+     "reach": 0.56,
+     "contact_m": 0.04,
+     "facing_deg": 0.0,
+     "ok": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "radio-behind",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.08,
+    "from": 0.0,
+    "to": 0.8,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.57 m from the surface",
+     "facing 180.0 deg away"
+    ],
+    "at": {
+     "frame": 56,
+     "reach": 0.9,
+     "contact_m": 0.57,
+     "facing_deg": 180.0,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "gears-far-side+reach",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "agent",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.2,
+    "verdict": "no visible agent",
+    "why": [
+     "hand 0.72 m from the surface",
+     "facing 172.9 deg away"
+    ],
+    "at": {
+     "frame": 40,
+     "reach": 0.9,
+     "contact_m": 0.72,
+     "facing_deg": 172.9,
+     "ok": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "gears-walk-past",
+  "set": "exp6-held",
+  "reference": "none",
+  "intended": "none",
+  "v2.1": "none",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.2,
+    "verdict": "no visible agent",
+    "why": [
+     "no reach",
+     "facing 76.2 deg away"
+    ],
+    "at": {
+     "frame": 22,
+     "reach": 0.0,
+     "contact_m": 0.32,
+     "facing_deg": 76.2,
+     "ok": false
+    }
+   }
+  ]
+ }
+]

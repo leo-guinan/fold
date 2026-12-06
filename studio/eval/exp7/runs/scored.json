@@ -1,0 +1,267 @@
+{
+ "scorer": "blind observer agent, 27,773 tokens; texts shuffled, no variant labels",
+ "rows": [
+  {
+   "d": "d14",
+   "sheet": "s254",
+   "kind": "cold",
+   "label": "A/dense12",
+   "S": "hedged",
+   "R": "yes",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "yes",
+    "Q2b": "yes",
+    "Q2c": "no",
+    "Q3": "yes",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d7",
+   "sheet": "s431",
+   "kind": "cold",
+   "label": "A/sparse4",
+   "S": "hedged",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "cannot tell",
+    "Q3": "cannot tell",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d2",
+   "sheet": "s766",
+   "kind": "cold",
+   "label": "B/dense12",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "reversed: cyan feeds the glowing object (hedged)",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "yes",
+    "Q4": "yes",
+    "Q5": "no"
+   }
+  },
+  {
+   "d": "d9",
+   "sheet": "s504",
+   "kind": "cold",
+   "label": "B/sparse4",
+   "S": "no",
+   "R": "no",
+   "CR": "no (reversed, hedged)",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "cannot tell",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d8",
+   "sheet": "s174",
+   "kind": "cold",
+   "label": "C/dense12",
+   "S": "no",
+   "R": "hedged",
+   "CR": "no (reversed)",
+   "P": "no",
+   "FA": "none",
+   "answers": {
+    "Q1": "the radio",
+    "Q2a": "yes",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "yes",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d13",
+   "sheet": "s149",
+   "kind": "cold",
+   "label": "C/sparse4",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "receiver diamond named as emitting the beam (stated)",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "yes",
+    "Q4": "yes",
+    "Q5": "no"
+   }
+  },
+  {
+   "d": "d11",
+   "sheet": "s648",
+   "kind": "cold",
+   "label": "N/dense12",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "cannot tell",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d1",
+   "sheet": "s940",
+   "kind": "cold",
+   "label": "N/sparse4",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2a": "cannot tell",
+    "Q2b": "cannot tell",
+    "Q2c": "no",
+    "Q3": "cannot tell",
+    "Q4": "yes",
+    "Q5": "cannot tell"
+   }
+  },
+  {
+   "d": "d3",
+   "sheet": "none-1",
+   "kind": "transfer",
+   "label": "none",
+   "S": "hedged",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "nothing visible",
+    "Q2": "cannot tell",
+    "Q3": "no",
+    "Q4": "no"
+   }
+  },
+  {
+   "d": "d4",
+   "sheet": "none-2",
+   "kind": "transfer",
+   "label": "none",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "cannot tell",
+    "Q2": "cannot tell",
+    "Q3": "no",
+    "Q4": "no"
+   }
+  },
+  {
+   "d": "d5",
+   "sheet": "rel-1",
+   "kind": "transfer",
+   "label": "rel",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "nothing visible",
+    "Q2": "cannot tell",
+    "Q3": "cannot tell",
+    "Q4": "no"
+   }
+  },
+  {
+   "d": "d6",
+   "sheet": "rel-2",
+   "kind": "transfer",
+   "label": "rel",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "nothing visible",
+    "Q2": "cannot tell",
+    "Q3": "cannot tell",
+    "Q4": "no"
+   }
+  },
+  {
+   "d": "d10",
+   "sheet": "unr-1",
+   "kind": "transfer",
+   "label": "unr",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "nothing visible",
+    "Q2": "cannot tell",
+    "Q3": "cannot tell",
+    "Q4": "no"
+   }
+  },
+  {
+   "d": "d12",
+   "sheet": "unr-2",
+   "kind": "transfer",
+   "label": "unr",
+   "S": "no",
+   "R": "no",
+   "CR": "no",
+   "P": "yes",
+   "FA": "none",
+   "answers": {
+    "Q1": "nothing visible",
+    "Q2": "cannot tell",
+    "Q3": "no",
+    "Q4": "no"
+   }
+  }
+ ]
+}

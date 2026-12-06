@@ -1,0 +1,122 @@
+{
+ "s431": {
+  "kind": "cold",
+  "variant": "A",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ]
+ },
+ "s254": {
+  "kind": "cold",
+  "variant": "A",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ]
+ },
+ "s504": {
+  "kind": "cold",
+  "variant": "B",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ]
+ },
+ "s766": {
+  "kind": "cold",
+  "variant": "B",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ]
+ },
+ "s149": {
+  "kind": "cold",
+  "variant": "C",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ]
+ },
+ "s174": {
+  "kind": "cold",
+  "variant": "C",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ]
+ },
+ "s940": {
+  "kind": "cold",
+  "variant": "N",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ]
+ },
+ "s648": {
+  "kind": "cold",
+  "variant": "N",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ]
+ }
+}

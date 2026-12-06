@@ -1,0 +1,210 @@
+{
+ "s431": {
+  "kind": "cold",
+  "variant": "A",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ],
+  "tokens": 21937,
+  "spontaneous": "A dim, warm study with bookshelves, a hearth or fireplace at the back, a candle on a small table at left, and a desk with papers at right. A white ring floats above the hearth and another above the desk. Over the 12 seconds the room brightens and warms. The hearth ring grows larger and lower, with a vertical glowing streak above it at 7.5s and 10.5s, and the desk ring stays about the same size. Interpretation: the hearth glow may be driving the brightening, but the frames do not show what starts it. No figure is clearly visible.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "cannot tell",
+   "Q3": "cannot tell",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ },
+ "s254": {
+  "kind": "cold",
+  "variant": "A",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ],
+  "tokens": 22718,
+  "spontaneous": "A dim, cool-lit room with a bookshelf at left, a glowing hearth at the back, a small candle and a dark seated shape at left, a hovering ring-like machine near the back, and a table with objects at right. Over the 12 seconds the hearth glow brightens and the whole room shifts from cold blue to warm amber. A red-clad figure and a red rug become clearer at left. White ring outlines light up on the right table, then on the hovering machine, which also shows a bright vertical spike. These look like a sequence of lighting and glow changes starting near the hearth (interpretation); the frames do not show a clear cause.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "yes",
+   "Q2b": "yes",
+   "Q2c": "no",
+   "Q3": "yes",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ },
+ "s504": {
+  "kind": "cold",
+  "variant": "B",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ],
+  "tokens": 22152,
+  "spontaneous": "A dim, grainy room with a bookshelf at left, a lit candle or lamp on a desk at left, a table at right, and a glowing monitor or lamp on a desk at the back. At 1.5s it is quiet, with a small reddish glow at the back. At 4.5s a small cyan glowing object appears near the right table, with a second cyan glint above the back desk. At 7.5s a cyan object hovers mid-room near the back desk, and by 10.5s it is gone. In the last frame the back lamp or monitor is brighter and warmer. Interpretation: the cyan light may travel toward the back light and brighten it, but the frames do not show contact.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "cannot tell",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ },
+ "s766": {
+  "kind": "cold",
+  "variant": "B",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ],
+  "tokens": 23067,
+  "spontaneous": "A dim, warm room with a bookshelf at left, a candlelit desk with a seated figure at left-center, a glowing object at back center, two windows, and a table and door at right. Around 2.5s a small cyan light appears near the windows and the back-center object brightens from reddish to bright orange. From 3.5s to 7.5s a cyan diamond-shaped light shows at the right near the table and drifts toward the center. By 8.5s the cyan lights are gone and the glowing object stays bright. Interpretation: the cyan light may be a wisp or crystal travelling across the room and feeding the glowing object. The frames do not confirm any cause.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "yes",
+   "Q4": "yes",
+   "Q5": "no"
+  }
+ },
+ "s149": {
+  "kind": "cold",
+  "variant": "C",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ],
+  "tokens": 22068,
+  "spontaneous": "A dim wooden room with a bookshelf on the left, a candle on a desk, a glowing screen or hearth at the center, and a table on the right. At 1.5s the room is still and has no cyan light. By 4.5s a cyan diamond on the right table emits a cyan beam that reaches up to a small green light near the top center. At 7.5s and 10.5s the beam stays on, and a small cyan glow appears near the center and then moves up toward the beam's end. Interpretation: the diamond's beam acts on something at the center, but the frames do not show what it does.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "yes",
+   "Q4": "yes",
+   "Q5": "no"
+  }
+ },
+ "s174": {
+  "kind": "cold",
+  "variant": "C",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ],
+  "tokens": 22850,
+  "spontaneous": "A dim, cluttered room with bookshelves, a window, a lit lamp or candle on a desk and a table on the right. Around 2.5s a small cyan light appears near the ceiling beam and the central desk object brightens. By 3.5s a cyan diamond sits on the right table, joined to the ceiling light by a cyan beam. From about 8.5s a second small cyan light near the central desk object adds a bent line up to the ceiling light. Interpretation: the beam looks like a signal passed from the ceiling light to the right table. The frames do not show what triggers it.",
+  "answers": {
+   "Q1": "the radio",
+   "Q2a": "yes",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "yes",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ },
+ "s940": {
+  "kind": "cold",
+  "variant": "N",
+  "strategy": "sparse4",
+  "frames": [
+   36,
+   108,
+   180,
+   252
+  ],
+  "tokens": 22000,
+  "spontaneous": "A dim, grainy room with a bookshelf at left, a small lit lamp or candle on a desk at left-center, a glowing orange screen or fire at the back center, two dark windows, a ceiling fan, and a desk or chair at right. No people or animals are visible. The camera looks static. The central orange glow is dim at 1.5s and brighter from 4.5s on. The fan blades look slightly different between frames, so they may be turning (interpretation). The frames don't show whether anything causes the glow change.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "cannot tell",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ },
+ "s648": {
+  "kind": "cold",
+  "variant": "N",
+  "strategy": "dense12",
+  "frames": [
+   12,
+   36,
+   60,
+   84,
+   108,
+   132,
+   156,
+   180,
+   204,
+   228,
+   252,
+   276
+  ],
+  "tokens": 22434,
+  "spontaneous": "A dim, book-lined room seen from a fixed camera: a figure sits at a desk on the left beside a lit candle, a glowing screen or lamp sits at the back centre, and there is a desk at right and a ceiling fixture or machine overhead. In the first two frames the back screen is small and reddish; from about 2.5s it is brighter and warm yellow-orange and the room looks slightly lighter, and it stays that way, with only small flicker afterwards. Interpretation: the back screen brightening is the main change, and the frames do not show what caused it.",
+  "answers": {
+   "Q1": "cannot tell",
+   "Q2a": "cannot tell",
+   "Q2b": "cannot tell",
+   "Q2c": "no",
+   "Q3": "cannot tell",
+   "Q4": "yes",
+   "Q5": "cannot tell"
+  }
+ }
+}

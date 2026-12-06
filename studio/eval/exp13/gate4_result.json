@@ -1,0 +1,24 @@
+{
+ "prereq_1": {
+  "prereq": "gate4 physical (hand contact)",
+  "observer": "x13-g5pre",
+  "who": "most likely the red-robed figure (inference): apparent contact in stills 2-3",
+  "how": "cannot tell; still 4 (placing) shows arms out, NOT touching",
+  "confidence": 0.55,
+  "tokens": 30318,
+  "registered_rule": "PASS = the figure handled/lowered/carried it",
+  "judgement": "NOT PASSED: agent identified, action not identified (\"how: cannot tell\")",
+  "action": "one disclosed repair of the placing frame (hands must touch the machine as it reaches the floor), tested by ONE fresh observer; if that fails, the causal arm STOPS"
+ },
+ "prereq_2": {
+  "observer": "x13-g5pre2 (fresh)",
+  "frames": "f0,f1,f2,f3-repaired,f4",
+  "who": "most likely the red-robed figure (contact stills 2-4)",
+  "how": "\"pushing or leaning on it and dragging or knocking it forward and down\" (inference)",
+  "suspension": "read as \"on a raised stand\" (suspension not legible)",
+  "confidence": 0.5,
+  "tokens": null
+ },
+ "verdict": "STOP: the figure is identified as the agent (2/2) but the staged action (supporting it down and placing it) is not identified in either attempt; suspension reads as a stand. Per the registered rule and the spec, symbolic conditions K, X, N were NOT rendered for observation and NOT observed.",
+ "what_would_fix_it": "a visible suspension (rope or hook: a new asset, out of scope this cycle) and a carrying pose with the arms under the machine (the maquette has only a forward reach)"
+}

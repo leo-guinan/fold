@@ -1,0 +1,11 @@
+{
+ "prereq": "gate4 physical (hand contact)",
+ "observer": "x13-g5pre",
+ "who": "most likely the red-robed figure (inference): apparent contact in stills 2-3",
+ "how": "cannot tell; still 4 (placing) shows arms out, NOT touching",
+ "confidence": 0.55,
+ "tokens": 30318,
+ "registered_rule": "PASS = the figure handled/lowered/carried it",
+ "judgement": "NOT PASSED: agent identified, action not identified (\"how: cannot tell\")",
+ "action": "one disclosed repair of the placing frame (hands must touch the machine as it reaches the floor), tested by ONE fresh observer; if that fails, the causal arm STOPS"
+}

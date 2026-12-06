@@ -8,7 +8,7 @@ import { workshopWorld, workshopLens } from '../../worlds/workshop/world.mjs';
 import { STUDIO } from '../../lib/store.mjs';
 const D = 2 / 24, DIAL = [0.64, 2.70, 1.12];
 const aim = (s, t) => { const d = t.map((v, i) => v - s[i]), h = Math.hypot(d[0], d[1]); return { rot: [0, -Math.atan2(d[2], h) * 180 / Math.PI, Math.atan2(d[1], d[0]) * 180 / Math.PI], len: Math.hypot(...d) }; };
-export const MZ = [1.2, 0.75, 0.25]; // machine centre height per frame (f0,f1 hanging; f2 mid; f3,f4 floor)
+export const MZ = [1.2, 0.75, 0.25, 0.45]; // machine centre height per frame (f0,f1 hanging; f2 mid; f3,f4 floor)
 export async function make({ store }, v) {
   const song = JSON.parse(fs.readFileSync(path.join(STUDIO, 'music', 'systematic-cinematic', 'song.map.json'), 'utf8'));
   const tempo = new TempoMap(song), signals = new Signals(song);
@@ -21,10 +21,10 @@ export async function make({ store }, v) {
   W(0, 'SET', 'radio', { ch: { glow: k >= 1 ? 1 : 0.1 } });
   for (const [id, a] of [['candle', { energy: 14 }], ['fill', { energy: 110, color: [0.45, 0.55, 1.0] }], ['sun', { energy: 0 }], ['radio-glow', { energy: k >= 1 ? 30 : 2 }]]) W(0, 'LIGHT', undefined, { id, ...a });
   W(0, 'LIGHT', undefined, { id: 'work', kind: 'point', pos: [1.6, -1.2, 2.2], color: [1, 0.9, 0.75], energy: 60 });
-  const X = 0.1, Y = -1.7, z = k <= 1 ? MZ[0] : k === 2 ? MZ[1] : MZ[2];
+  const X = 0.1, Y = -1.7, z = k <= 1 ? MZ[0] : k === 2 ? MZ[1] : k === 3 ? MZ[3] : MZ[2];
   W(0, 'SET', 'ornithopter', { ch: { build: 1, flap: 0 } }); W(0, 'MOVE', 'ornithopter', { pos: [X, Y, z], rot: [0, 0, 90] });
-  const leoAt = c === 'N' ? null : [[X - 2.1, Y, 0], [X - 1.0, Y, 0], [X - 1.0, Y, 0], [X - 1.0, Y, 0], [X - 1.8, Y, 0]][k];
-  const tilt = [0, 0, 18, 34, 0][k], reach = [0, 1, 1, 1, 0][k];
+  const leoAt = c === 'N' ? null : [[X - 2.1, Y, 0], [X - 1.0, Y, 0], [X - 1.0, Y, 0], [X - 0.85, Y, 0], [X - 1.8, Y, 0]][k];
+  const tilt = [0, 0, 18, 48, 0][k], reach = [0, 1, 1, 1, 0][k];
   if (leoAt) { W(0, 'MOVE', 'leonardo', { pos: leoAt, rot: [-tilt, 0, 90] }); W(0, 'SET', 'leonardo', { ch: { reach } }); }
   else W(0, 'MOVE', 'leonardo', { pos: [-1.8, 1.4, 0], rot: [0, 0, -60] });
   const tgt = [X - 0.35, Y, z + 0.15];

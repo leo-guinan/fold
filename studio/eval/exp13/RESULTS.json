@@ -1,0 +1,113 @@
+{
+ "experiment": "exp13-independent-investigation",
+ "status": "complete; model observers only; n=1 per cell; exploratory; conclusions restricted to the machine / paper-fan pair (no held-out pair)",
+ "decoy": {
+  "A persistent": {
+   "selected": "brighter (same-scope detail)",
+   "final": "FALSE recognition .72",
+   "tokens": 24510
+  },
+  "B alternatives + criterion": {
+   "selected": "brighter",
+   "criterion_met": "yes (hub is an opening, no red beam)",
+   "final": "UNRESOLVED .50 (no false commitment)",
+   "criterion_scoring": {
+    "independent": "explained away",
+    "experimenter": "stayed unresolved after the criterion occurred (did not reject)"
+   },
+   "tokens": 25822
+  },
+  "C independent selector -> persistent interpreter": {
+   "selected_by_cold": "three moments over time",
+   "final": "names a folding fan BUT same-as-reference YES .80; rewrote the reference as \"a pleated fan mounted overhead and rotating\"",
+   "criterion_met": "yes (no beam, centre is a gap)",
+   "criterion_scoring": "explained away (both scorers)",
+   "tokens": {
+    "selection": 21051,
+    "interpretation": 23826
+   }
+  },
+  "D persistent selector -> independent interpreter": {
+   "selected": "brighter (A's choice)",
+   "final": "CORRECT REJECTION: \"folding paper or hand fan ... not a flying machine\" .60 (identity: hand fan named first; book also offered)",
+   "tokens": {
+    "selection(A)": 22307,
+    "interpretation": 22409
+   }
+  },
+  "E fully independent": {
+   "selected": "three moments",
+   "final": "CORRECT IDENTIFICATION: \"a large folding hand fan ... not a flying machine\" .85 (tilts as one piece about a pivot; diamond = gap)",
+   "tokens": 23775
+  },
+  "F fixed co-visible (positive control)": {
+   "final": "UNRESOLVED .45 (did not replicate Exp12 B rejection)",
+   "tokens": 24561
+  }
+ },
+ "real": {
+  "A": "correct .75",
+  "B": "chose the WIDE co-visible view (first time any investigator did); correct .80 (floor fans read as light patches)",
+  "C": "cold chose three moments; persistent correct .80 (criterion did not occur; retained consistently)",
+  "D": "UNRESOLVED .45 (cold question \"is it a flying machine\" is ambiguous for a hung model)",
+  "E": "correct .60 (flying-machine model)",
+  "F": "not run (registered omission)"
+ },
+ "summary": {
+  "decoy_correct": "2/6 (D, E: both without the establishing identity at interpretation)",
+  "decoy_false": "2/6 (A, C)",
+  "decoy_unresolved": "2/6 (B, F)",
+  "real_correct": "4/5",
+  "real_unresolved": "1/5 (D)",
+  "false_rejection": "0/5"
+ },
+ "selection_vs_interpretation": {
+  "finding": "in every establishing decoy cell the served evidence was sufficient for a cold interpreter (brighter: D-d rejected with exactly A's item; three moments: E-d identified with exactly C's item; wide: Exp12 B rejected). The failures were interpretation failures under the established identity, not selection failures.",
+  "selection_note": "cold selectors chose the temporal view 2/2 (motion separates fan / flap / static); persistent investigators chose brighter 2/2 on the decoy; the alternatives instruction produced the only co-visible request (B-real)"
+ },
+ "invalidation_criteria": {
+  "stated": "4/4 before evidence",
+  "occurred": "2/2 decoy, 0/2 real",
+  "after_occurrence": "1 explained away outright (C-d, incl. rewriting the reference), 1 softened to unresolved (B-d; independent scorer: explained away)",
+  "real": "2/2 retained consistently, correctly",
+  "reading": "a prospective criterion did not produce rejection; it may have helped B avoid a false commitment (n=1)"
+ },
+ "economics": {
+  "per_correctly_resolved_decoy": {
+   "E fully independent": "1 invocation, 23.8k, 1 observation",
+   "D independent interpreter": "22.4k interpretation (+22.3k selection already spent by A)",
+   "A, C, B, F": "no correct resolution at 24-45k each"
+  },
+  "small_independent_computation": "one fresh interpreter (~22k) on evidence already gathered resolved what the persistent investigator could not with the same evidence",
+  "totals": {
+   "stage1": 144903,
+   "stage2": 121150,
+   "gate4": 60748,
+   "scorer": 16563,
+   "render_s": 59.3
+  },
+  "not_measured": "inference computation, billed cost, directing"
+ },
+ "tradeoff": "independence helps rejection but removes the ability to say \"same as the reference\": cold interpreters answer a different question (what is it), which left D-real unresolved. Recognition needs the reference; rejection needs freedom from it.",
+ "gate4": {
+  "verdict": "STOPPED at the physical prerequisite (2 attempts: original + one repair)",
+  "observed": "the figure identified as agent 2/2 (.55, .50); the action read as \"pushing / knocking\", not lowering and placing; the suspension read as \"a raised stand\"",
+  "not_run": "K, X, N symbolic conditions (not observed)",
+  "needs": "a visible suspension (rope/hook: a new asset) and a carrying pose (the maquette has only a forward reach)"
+ },
+ "questions": {
+  "Q1": "partly: an explicit-alternatives prompt produced the only co-visible request (real target); on the decoy it still chose brighter",
+  "Q2": "no, on its own: cold selection chose sufficient evidence, but the persistent interpreter absorbed it",
+  "Q3": "yes (n=1): a cold interpreter rejected using exactly the evidence the persistent investigator misread",
+  "Q4": "no: 2/2 met criteria were explained away or softened; a commitment to revise was not revision",
+  "Q5": "yes for rejection: ~22-24k per correct decoy resolution via an independent interpreter, versus no resolution at similar cost for persistent investigators",
+  "Q6": "not tested (prerequisite failed)"
+ },
+ "disclosures": [
+  "n=1 per cell; model-only; same assets and history as Exp10-12",
+  "F-real omitted (registered)",
+  "Gate 4: three camera/placement iterations before observation; one repair after the first prerequisite (registered, disclosed)",
+  "independent scorer given my factual descriptions of the served pictures (it did not see them)",
+  "cold \"is it a flying machine\" vs persistent \"same as reference\" are different questions; outcome categories registered accordingly"
+ ]
+}

@@ -1,0 +1,1 @@
+{"experiment":"exp11-shared","limits":{"model_tokens":60000,"render_wall_s":200,"human_minutes":0,"money_usd":0},"allocations":{"gate":30000},"note":"renders + shared prerequisite gate; directing unmeasured"}

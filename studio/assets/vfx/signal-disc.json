@@ -1,0 +1,28 @@
+{
+ "id": "vfx/signal-disc",
+ "version": 1,
+ "builder": "signal_disc",
+ "describe": "Exp11b source mark: a flat teal disc.",
+ "params": {},
+ "size": [
+  0.28,
+  0.03,
+  0.28
+ ],
+ "channels": {
+  "glow": "0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "pixel7",
+  "lowpoly"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-05",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

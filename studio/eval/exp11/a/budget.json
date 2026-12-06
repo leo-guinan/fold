@@ -1,0 +1,1 @@
+{"experiment":"exp11a","limits":{"model_tokens":240000,"render_wall_s":0,"human_minutes":0,"money_usd":0},"allocations":{"observation":240000},"note":"semantic invalidation; directing unmeasured"}

@@ -1,0 +1,1 @@
+{"experiment":"exp11b","limits":{"model_tokens":260000,"render_wall_s":0,"human_minutes":0,"money_usd":0},"allocations":{"gate3":110000,"secondary":150000},"note":"gate 3 first; secondary only if gate 3 has a usable result; directing unmeasured"}

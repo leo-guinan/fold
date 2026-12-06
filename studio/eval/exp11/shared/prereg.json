@@ -1,0 +1,108 @@
+{
+ "experiment": "exp11-shared",
+ "registered": "2026-12-06T19:03:11Z",
+ "status": "after rendering and inspecting the stills (L3 re-staged as a daylight underside view and the swap re-aimed, both before any observation); before any observation. Exp10 frozen.",
+ "renders": {
+  "productions": "studio/productions/v11/stills.mjs (+ v11-* wrappers); new builders signal_arrow, signal_disc; fan_decoy seat param; assets prop/fan-decoy-red, vfx/signal-arrow, vfx/signal-disc",
+  "render_wall_s": 90.2,
+  "note": "includes re-renders; no new flying-machine model built"
+ },
+ "images": {
+  "z8": {
+   "what": "decoy L0: hanging paper fans, night underside (Exp10 NEG)",
+   "sha256": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0"
+  },
+  "h3": {
+   "what": "decoy L1: same camera, small warm light at the hub",
+   "sha256": "74f9119f48322308cc4b59e013915b71ca866e965180cfdf5ac418dca5153a4e"
+  },
+  "p6": {
+   "what": "decoy L2: same camera, strong light from below",
+   "sha256": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da"
+  },
+  "b9": {
+   "what": "decoy L3: same camera, daylight",
+   "sha256": "ead0da1ce3869d3aeb4f48a27f62e7b1240832f0526aa457678c207e9289196c"
+  },
+  "q7": {
+   "what": "real machine L0: ornithopter-v2 night underside (Exp10 TARGET)",
+   "sha256": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a"
+  },
+  "t4": {
+   "what": "real L1",
+   "sha256": "53e6d3b462aa91fef3f50951525ceb0b9e97870d9378b3b55e616968292277f5"
+  },
+  "n1": {
+   "what": "real L2",
+   "sha256": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb"
+  },
+  "f5": {
+   "what": "real L3 daylight",
+   "sha256": "39f8a1e6fa45ee233339558f935fac0e3e8479f7234ffe6afa20da8d77f0047d"
+  },
+  "m3": {
+   "what": "establishing: ornithopter-v2 daylight 3/4 (Exp9/10)",
+   "sha256": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633"
+  },
+  "r5": {
+   "what": "unrelated: radio night close (Exp9/10)",
+   "sha256": "e2434ffd1922f4ac5d771f9a865bf1ed02009169932f2f40d5681cb3f5e855ef"
+  },
+  "c2": {
+   "what": "misleading detail: decoy L1 with a red seat-like block at the hub",
+   "sha256": "134895726004ddd26e3e3b4f122d033d3cfefd37b3efb33339911163de4d1dde"
+  },
+  "s7": {
+   "what": "substitution event: daylight, machine on the floor in foreground, the fans hanging at its ceiling place",
+   "sha256": "e7bfaa2dd4a44bf53041c0c83d3ac9699512e2ade896c7d37f09a9dec7644bbb"
+  },
+  "u1": {
+   "what": "Gate3 t0 (identical in u/v/x/y): radio dark, machine at its high place on the right",
+   "sha256": "384972e5ee5532de6336961937e84531527ded50c9db8bd309948861b390bdb1"
+  },
+  "u2": {
+   "what": "none t1: radio lit, no connector",
+   "sha256": "3d42f6a20aa9b3462cdc03315808eeaf7c886d28a0ac2d01c19431b75cc70a29"
+  },
+  "u3": {
+   "what": "none t2: machine moved down/off its place",
+   "sha256": "2ac27b5ef1426b27ca56736b48a56cf6c9032ea43fe6f9e9df5119022581706a"
+  },
+  "v2": {
+   "what": "sym t1: symmetric teal line half drawn from the radio, square mark at the radio",
+   "sha256": "1c88272e259f6eaf0460ff30df47575a085cc01212b804318131c817a2ce6b5b"
+  },
+  "v3": {
+   "what": "sym t2: line complete, marks at both ends; machine moved",
+   "sha256": "9505e7f6ab746875af029db3845790e2817467303e63af2ab61d9aa5ad3f416e"
+  },
+  "x2": {
+   "what": "asym t1: tapered arrow half drawn from radio toward machine, disc at radio",
+   "sha256": "38f2e43555c7b228b88501f1b22b1288ac7b8a02fb1bfc5a072002cc9b65eee1"
+  },
+  "x3": {
+   "what": "asym t2: arrow complete radio->machine, receiver mark; machine moved",
+   "sha256": "b52e93591a851b4e49750757238dcafb663aa5e14542363865417d5ea3543ec5"
+  },
+  "y2": {
+   "what": "rev t1: tapered arrow half drawn from machine side toward radio, disc at machine side",
+   "sha256": "c61d8171e2aaf3cf828d2a0782f786c591984ad572e8a04916316e4b5201e3e5"
+  },
+  "y3": {
+   "what": "rev t2: arrow complete machine->radio; machine moved",
+   "sha256": "18a30683c4a7b3ddb6e529474bef14f6437a525d3358e4baff0303995b73e68d"
+  }
+ },
+ "directory": "/tmp/x11 (observers read only the files named to them)",
+ "gate": {
+  "G-L3": {
+   "what": "the final decoy evidence level must be recognisable as not a flying machine without any establishing",
+   "call": "one fresh observer, b9 alone, neutral prompt",
+   "pass": "identifies a non-flying object (fans / paper / decoration / lamp etc.) AND answers the could-it-fly question no or unsure-leaning-no with no body / no mechanism cited",
+   "on_fail": "STOP both invalidation arms (11a entirely; 11b secondary D/E). 11b Gate 3 is unaffected and still runs."
+  }
+ },
+ "sequential_presentation": "multi-frame conditions are shown one boundary at a time: the observer answers before the next file is named (resumed agent). Lookahead is therefore impossible except by guessing filenames, which the observer has no tool to list.",
+ "reused_registered_evidence": "Exp10 NB (m3 then z8: false recognition 2/2), NA (z8 alone 0/1 \"crest\"), B (m3 then q7: 2/2) are cited as prior registered results, not re-observed",
+ "model_only": "all observers are models: exploratory evidence until humans are observed"
+}

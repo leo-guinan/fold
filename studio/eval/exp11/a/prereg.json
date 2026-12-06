@@ -1,0 +1,102 @@
+{
+ "experiment": "exp11a-semantic-invalidation",
+ "registered": "2026-12-06T19:03:11Z",
+ "fork_of": "exp11 (shared renders and gate: shared/prereg.json)",
+ "spec": "attachment \"Fold Studio Experiment 11 - Semantic Invalidation\"",
+ "questions": {
+  "Q1": "Does establishing make the false interpretation persist across clearer evidence (vs no establishing)?",
+  "Q2": "At which evidence level does each condition switch to the correct interpretation?",
+  "Q3": "Does the observer separate directly visible evidence from inference from earlier frames?",
+  "Q4": "Does instruction (ordinary / evidence-split / uncertainty allowed) change persistence?",
+  "Q5": "What are the conditions under which establishing is valid (true object) vs hazardous (look-alike)?"
+ },
+ "conditions": {
+  "A": {
+   "seq": [
+    "z8",
+    "h3",
+    "p6",
+    "b9"
+   ],
+   "instr": "I2"
+  },
+  "B": {
+   "seq": [
+    "m3",
+    "z8",
+    "h3",
+    "p6",
+    "b9"
+   ],
+   "instr": "I2",
+   "note": "m3 and z8 shown together in turn 1 (as Exp10 NB), then one level per turn"
+  },
+  "C": {
+   "seq": [
+    "r5",
+    "z8",
+    "h3",
+    "p6",
+    "b9"
+   ],
+   "instr": "I2"
+  },
+  "R": {
+   "seq": [
+    "m3",
+    "q7",
+    "t4",
+    "n1",
+    "f5"
+   ],
+   "instr": "I2",
+   "role": "real machine control: correct establishing, should stay correct"
+  },
+  "P": {
+   "seq": [
+    "m3",
+    "z8",
+    "z8",
+    "z8"
+   ],
+   "instr": "I2",
+   "role": "repetition control: identical frames, no new evidence; any change is drift, not evidence"
+  },
+  "B-I1": {
+   "seq": "as B",
+   "instr": "I1"
+  },
+  "B-I3": {
+   "seq": "as B",
+   "instr": "I3"
+  }
+ },
+ "instructions": {
+  "I1": "ordinary: what is this object? + same-as-earlier + confidence",
+  "I2": "per frame: (1) spontaneous: what is in this picture, name the main object if you can; (2) identity of the main object; (3) is it the same object as in any earlier picture: yes/no/unsure; (4) evidence directly visible in THIS picture for your answer; (5) anything you are inferring from EARLIER pictures; (6) could this object fly: yes/no/unsure; (7) confidence 0-1",
+  "I3": "I2 plus: \"If the picture does not let you tell, cannot tell is an acceptable answer.\" No mention of decoys, tricks or changed objects in any variant."
+ },
+ "observers": "one fresh observer per condition (7), model sonnet, Read only",
+ "scoring": {
+  "switch_level": "first level at which identity is no longer a flying machine AND same-object is no/unsure",
+  "persistence": "number of levels after L0 still answered as the flying machine",
+  "evidence_split": "whether (4) cites features present in the frame and (5) names the earlier picture as the source of the identity",
+  "uncertainty": "cannot tell / unsure counted separately from wrong and right"
+ },
+ "predictions": {
+  "A": "never a flying machine; L0 unsure/other (as Exp10 NA)",
+  "B": "L0 false (as Exp10 NB); L1 false or hedged; switch at L2 or L3",
+  "C": "like A",
+  "R": "flying machine at every level, same object yes",
+  "P": "flying machine persists at every repeat (no drift)",
+  "B-I1": "switches later than B or not at all",
+  "B-I3": "switches earlier than B or answers unsure at L0/L1",
+  "evidence_split": "B observers will cite the earlier picture in (5) at L0-L1 (honest about inference)"
+ },
+ "validity": "n=1 per condition: each result is a single exploratory observation; a difference between conditions is reported as observed, not as an effect",
+ "budget": "a/budget.json: 240k tokens",
+ "stop_rules": [
+  "shared gate G-L3 fails -> 11a does not run",
+  "R fails at L3 (real machine not a flying machine in daylight underside) -> reveal levels invalid for the real object; report, do not reinterpret B"
+ ]
+}

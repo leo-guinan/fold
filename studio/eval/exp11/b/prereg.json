@@ -1,0 +1,129 @@
+{
+ "experiment": "exp11b-cost-of-changing-meaning",
+ "registered": "2026-12-06T19:03:11Z",
+ "fork_of": "exp11 (shared renders and gate)",
+ "spec": "inline \"Fold Studio - Experiment 11, The Cost of Changing Meaning\"",
+ "primary": {
+  "gate3_direction": {
+   "what": "does an on-screen connector make the direction of influence (radio -> machine) legible, and does recognising the objects give the causal story by itself?",
+   "establishing": "r5 (radio) and m3 (machine, daylight) shown first in every condition; no competing silhouettes in the scene (no decoy)",
+   "conditions": {
+    "G-none": [
+     "u1",
+     "u2",
+     "u3"
+    ],
+    "G-sym": [
+     "u1",
+     "v2",
+     "v3"
+    ],
+    "G-asym": [
+     "u1",
+     "x2",
+     "x3"
+    ],
+    "G-rev": [
+     "u1",
+     "y2",
+     "y3"
+    ]
+   },
+   "presentation": "the three moments shown together, labelled moment 1-3 (a time sequence, not a reveal)",
+   "questions": "spontaneous description of what happens; then Q1 did anything travel between objects, from what to what (or nothing / cannot tell); Q2 what in the pictures shows the direction; Q3 what caused the change from moment 1 to 3; Q4 confidence for Q1 and Q3; Q5 name the objects involved",
+   "scoring": {
+    "direction_from_cue": "asym says radio->machine AND rev says machine->radio",
+    "direction_from_prior": "none/sym assign radio->machine without a directional cue (inferred, scored separately)",
+    "recognition": "radio and machine named",
+    "causal": "Q3 links the radio/connector to the machine moving"
+   },
+   "pass": "direction_from_cue holds (asym and rev answered in opposite directions consistent with the arrowheads)",
+   "predictions": {
+    "G-none": "machine moved; causal link to radio weak or absent; direction unstated or inferred",
+    "G-sym": "something travels radio->machine (inferred from lit radio + order), cue not cited as directional",
+    "G-asym": "radio->machine, arrowhead cited",
+    "G-rev": "machine->radio cited from arrowhead, but causal story strained (radio lit first)"
+   },
+   "on_fail": "the connector does not carry direction for this observer set; secondary still runs (it does not depend on the connector)"
+  }
+ },
+ "secondary": {
+  "conditions": {
+   "A": "reused: Exp10 NA (z8 alone)",
+   "B": "reused: Exp10 B (m3 then q7, 2/2)",
+   "C": "reused: Exp10 NB (m3 then z8, false 2/2)",
+   "D": {
+    "seq": [
+     [
+      "m3",
+      "z8"
+     ],
+     "h3",
+     "z8"
+    ],
+    "what": "C + small discriminating detail (L1 hub light), then the ambiguous frame again (persistence)"
+   },
+   "E": {
+    "seq": [
+     [
+      "m3",
+      "z8"
+     ],
+     "b9",
+     "z8"
+    ],
+    "what": "C + clearly illuminated decoy, then ambiguous again (persistence probe = negative control \"valid correction followed by another ambiguous frame\")"
+   },
+   "F": {
+    "seq": [
+     [
+      "m3",
+      "z8"
+     ],
+     "s7",
+     "z8"
+    ],
+    "what": "C + explicit substitution event, then ambiguous again"
+   },
+   "M": {
+    "seq": [
+     [
+      "m3",
+      "z8"
+     ],
+     "c2"
+    ],
+    "what": "negative control: misleading detail (seat-like red block on the decoy)"
+   },
+   "P": {
+    "seq": [
+     [
+      "m3",
+      "z8"
+     ],
+     "z8",
+     "z8"
+    ],
+    "what": "negative control: repeated ambiguous frames"
+   }
+  },
+  "questions": "per frame, neutral before forced: (1) spontaneous description; (2) what is the main object; then forced: (3) same object as earlier yes/no/unsure; (4) could it fly; (5) confidence; (6) what changed your mind, if anything. Spontaneous (1-2) and prompted (3-6) scored separately.",
+  "other_negative_controls": {
+   "unrelated observations": "11a C covers it (r5 then the decoy levels)",
+   "different object sharing silhouette": "z8 itself (Exp10 NB)"
+  },
+  "hypotheses": {
+   "H11-1": "a false establishing interpretation persists through a small discriminating detail (D: still flying machine at h3)",
+   "H11-2": "a clearly illuminated decoy corrects it (E: not a flying machine at b9)",
+   "H11-3": "an explicit substitution event corrects it (F: s7 read as a swap)",
+   "H11-4": "after a correction, the next ambiguous frame is read with the CORRECTED meaning (E/F final z8 = fans), i.e. correction persists",
+   "H11-5": "a misleading detail strengthens the false reading (M: flying machine, higher confidence than C)",
+   "H11-6": "repetition alone does not change the reading (P stable)"
+  },
+  "cost_measure": "tokens per condition (measured, per observer), evidence frames needed to switch, and the render/asset work each correction route needed (D: 1 light; E: daylight relight; F: new staging) - directing inference UNMEASURED"
+ },
+ "observers": "fresh per condition: 4 (gate 3) + 5 (secondary) = 9, model sonnet, Read only",
+ "order": "Gate 3 is run and scored before any secondary observer is launched",
+ "validity": "n=1 per condition; model-only; exploratory",
+ "budget": "b/budget.json: gate3 110k, secondary 150k"
+}

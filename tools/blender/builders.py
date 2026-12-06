@@ -393,6 +393,8 @@ def fan_decoy(k, p):
     import math
     k.cyl('hook', 0.015, 0.35, (0, 0, 0.2), 'iron', seg=6)
     k.ball('hub', 0.06, (0, 0, 0), 'brass', sub=1)
+    if p.get('seat'):   # Exp11 misleading detail: a red block like the flying machine's seat
+        k.box('f_seat', (0.22, 0.25, 0.08), (0, 0.05, -0.06), 'cloth_red')
     for s in (-1, 1):
         for j in range(5):
             ang = 8 + j * 16; L = 1.5 * (1.0 - 0.13 * j)
@@ -400,3 +402,24 @@ def fan_decoy(k, p):
         for j in range(4):
             ang = 16 + j * 16; L = 1.5 * (0.92 - 0.14 * j)
             k.box(f'f_panel{s}{j}', (L * 0.95, 0.5, 0.008), (s * math.cos(math.radians(ang)) * L / 2.15, -math.sin(math.radians(ang)) * L / 2.15, -0.004 * j), 'paper', rot=(0, 0, -s * ang))
+
+
+# ---------- Experiment 11b: a directional connector for Gate 3 ----------
+
+@builder('signal_arrow')
+def signal_arrow(k, p):
+    """A tapered teal connector from the node origin along +x, thick at the source and thin at the far end, with an
+    arrowhead at the far end. Channels len (metres) and glow. Paired with a source DISC (signal_disc), unlike the
+    receiver's diamond, so source and receiver look different."""
+    hub = k.empty('arrow_hub', (0, 0, 0))
+    body = k.cyl('arrow_body', 0.05, 0.86, (0.43, 0, 0), 'signal', seg=8, rot=(0, 90, 0), r2=0.015, parent=hub)
+    head = k.cyl('arrow_head', 0.09, 0.14, (0.93, 0, 0), 'signal', seg=8, rot=(0, 90, 0), r2=0.0, parent=hub)
+    k.drive(hub, 'scale', 'len', 'max(var, 0.001)', index=0)
+    for m in (body, head): k.drive_emission(m, 'glow', 'var*3')
+
+
+@builder('signal_disc')
+def signal_disc(k, p):
+    """A flat teal disc: the source mark of the directional connector. Channel glow."""
+    m = k.cyl('disc', 0.14, 0.03, (0, 0, 0), 'signal', seg=16, rot=(90, 0, 0))
+    k.drive_emission(m, 'glow', 'var*3')

@@ -1,0 +1,29 @@
+{
+ "id": "vfx/signal-arrow",
+ "version": 1,
+ "builder": "signal_arrow",
+ "describe": "Exp11b directional connector: tapered teal line with an arrowhead at the far end.",
+ "params": {},
+ "size": [
+  1,
+  0.18,
+  0.18
+ ],
+ "channels": {
+  "len": "metres",
+  "glow": "0..1"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "pixel7",
+  "lowpoly"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-05",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

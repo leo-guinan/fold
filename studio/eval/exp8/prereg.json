@@ -1,0 +1,106 @@
+{
+ "experiment": "exp8-establishing-meaning",
+ "registered": "2026-12-06T16:53:05Z",
+ "status": "after rendering Gate 1 stills (materials), before any observation. Exp7 frozen.",
+ "hierarchy": [
+  "detection",
+  "differentiation",
+  "identification",
+  "relationship",
+  "direction",
+  "causation",
+  "transfer"
+ ],
+ "policy": "gated: a gate runs only if every upstream gate passed. When a gate fails, downstream observers are not launched; the cancelled calls are recorded as avoided work at the per-call cost measured so far (genuinely avoided = calls that were planned and registered here and not run).",
+ "gate1": {
+  "conditions": {
+   "G1": "night, close-front, pixel7 320x180 (5 objects)",
+   "G2": "night, close-side (az 60), pixel7 (radio, bench, machine)",
+   "G3": "day, close-front, pixel7",
+   "G4": "night, wide, pixel7, numbered boxes",
+   "G5": "day, wide, pixel7, numbered boxes",
+   "G6": "night, close-front, lowpoly 640x360",
+   "G7": "night, wide, lowpoly 640x360, numbered boxes"
+  },
+  "observer": "one fresh observer agent per condition sheet; names never supplied; asked what each numbered object is, how sure, what else it could be",
+  "confirmation": "a second fresh observer on the same sheet for conditions where the first identified radio, bench and machine; a condition is RELIABLE for an object only at 2/2",
+  "scoring": {
+   "radio": "correct: radio | receiver | wireless | transistor | broadcast set; wrong: tv, monitor, screen, hearth, stove, fireplace, lamp, oven",
+   "bench": "correct: gear(s) | cog | clockwork | gearwork | mechanism with wheels | gearbox; detected only: table/bench without gears",
+   "ornithopter": "correct: flying machine | ornithopter | glider | aircraft | airplane | plane | wings | winged; wrong: fan, ring, chandelier, lamp",
+   "ledger": "correct: abacus | counting frame | beads | ledger | tally; wrong: panel of lights, control panel, keyboard",
+   "desk": "correct: desk | writing table | table, with or without candle"
+  },
+  "pass": "radio, bench and machine each RELIABLE (2/2) in at least one close-up pixel7 condition. Fail -> stop; report the asset-level problem; Gates 2-4 cancelled."
+ },
+ "gate2": {
+  "design": "identical final frame = G4 wide night pixel7 with numbered boxes. Wide-alone = the two G4 observers. Establishing = 2 fresh observers shown close radio, then close machine (G1 tiles, unlabelled), then the identical wide frame; identification scored only on the wide frame.",
+  "pass": "establishing: radio and machine identified in the wide frame 2/2. Effect of history: counted where wide-alone < establishing.",
+  "runs_if": "gate1 pass"
+ },
+ "gate3": {
+  "design": "only if gates 1-2 pass and <= 240k tokens used: 4 connector conditions (none, symmetric teal, asymmetric tapered teal from the dial, reversed asymmetric) in the gate-2 wide after establishing close-ups, 1 observer each; absent-link = none",
+  "runs_if": "gate2 pass and budget"
+ },
+ "gate4": "deferred unless gate 3 passes and budget remains (registered: will not fit this budget; reported as deferred if reached)",
+ "budget": {
+  "observation_reported_tokens": 330000,
+  "render_s": 1200,
+  "directing": "UNMEASURED"
+ },
+ "predictions": [
+  {
+   "id": "E1",
+   "p": 0.7,
+   "claim": "G1: radio identified (it read as hearth/monitor in wide night; close-front at 2.4 m should read)"
+  },
+  {
+   "id": "E2",
+   "p": 0.5,
+   "claim": "G1: machine identified as a flying machine"
+  },
+  {
+   "id": "E3",
+   "p": 0.6,
+   "claim": "G1: bench identified by its gears"
+  },
+  {
+   "id": "E4",
+   "p": 0.7,
+   "claim": "G4 (wide night pixel): radio NOT identified"
+  },
+  {
+   "id": "E5",
+   "p": 0.6,
+   "claim": "G6 (lowpoly 640) identifies at least as many objects as G1"
+  },
+  {
+   "id": "E6",
+   "p": 0.55,
+   "claim": "Gate 1 passes"
+  },
+  {
+   "id": "E7",
+   "p": 0.4,
+   "claim": "Gate 2 passes"
+  },
+  {
+   "id": "E8",
+   "p": 0.25,
+   "claim": "Gate 3 is reached within budget"
+  }
+ ],
+ "addendum_parts": {
+  "registered": "2026-12-06T16:58:11Z",
+  "frozen": {
+   "checks8.py": "74fc06a1d77edec6",
+   "parts_cases.py": "b7e7fe0a9d1319ba",
+   "parts-labels.json": "5195c176e885dbe6"
+  },
+  "criterion": "P9: checks8 correct on >= 7 of the 8 valid held-out part cases (h8-bead-wrong-row excluded as invalid before any run)",
+  "prediction": {
+   "p": 0.6,
+   "claim": "P9 passes"
+  }
+ }
+}

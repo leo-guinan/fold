@@ -1,0 +1,18 @@
+{
+ "version": "fold-rewards-0.1 (prepared for the Quai-funded observation pilot; NOT ACTIVE)",
+ "active": false,
+ "currency": "QUAI",
+ "completion_reward": null,
+ "retroactive_replication": {"reward_per_corroboration": null, "cap_per_observation": null, "cap_per_participant": null, "cap_total": null},
+ "intervention_validation": {"reward": null, "requires": "a change made because of this feedback that passes a criterion registered BEFORE the change is evaluated"},
+ "eligibility": {
+  "complete": "every required step finished (films watched to the end, spontaneous description written, required questions answered)",
+  "spontaneous_min_words": 12,
+  "min_minutes_factor": 1.0,
+  "one_reward_per_participant_per_protocol": true,
+  "never_depends_on": ["ratings", "sentiment", "agreement with the studio", "whether the answer is 'correct'", "preferences"]
+ },
+ "privacy": {"feedback_private_until": "independently replicated by another observation", "payout_address_stored_apart_from_answers": true},
+ "separation": "incentivized (?incentive=1) and organic sessions are scored and reported separately, never pooled without saying so",
+ "constraints": ["no tradable instruments", "no smart contracts", "no purchase required to take part", "no funds distributed without Leo's authorization per batch"]
+}

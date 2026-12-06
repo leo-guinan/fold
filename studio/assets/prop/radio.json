@@ -42,5 +42,27 @@
   "license": "CC0-1.0",
   "source": "procedural: tools/blender/builders.py",
   "purchased": false
+ },
+ "parts": {
+  "dial": {
+   "pos": [
+    0.24,
+    -0.22,
+    1.12
+   ],
+   "r": 0.085,
+   "channel": "glow",
+   "describe": "tuning dial (glows with the radio)"
+  },
+  "switch": {
+   "pos": [
+    0.16,
+    -0.23,
+    0.9
+   ],
+   "r": 0.03,
+   "channel": "on_air",
+   "describe": "left knob: the on/off switch"
+  }
  }
 }

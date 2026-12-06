@@ -1,0 +1,31 @@
+{
+ "intended": "Leonardo's flying machine (ornithopter)",
+ "distinctive": [
+  "(intended) flapping wings"
+ ],
+ "tested": {
+  "night close-front (from below, el -38) pixel 320": "0/2 (\"dark ... bench or table with a winged or flat shape\", \"dark wooden table\")",
+  "day close-front pixel 320": "0/1 (\"wooden frame with a hanging panel / ceiling fixture\")",
+  "night close-front lowpoly 640": "0/2 (\"hanging lamp or ceiling fixture\", \"ceiling fan or overhead rig\")",
+  "night close-side pixel 320": "0/1 (\"ceiling or wall boards\")",
+  "DIAGNOSTIC daylight, eye level, mid-room, side / 3-4 / front, pixel and lowpoly": "0/1 (\"wooden drying rack or collapsed scaffold\"; ornithopter offered only as an alternative)"
+ },
+ "successful_angles": [],
+ "failed_angles": [
+  "every angle tested"
+ ],
+ "confusables": [
+  "ceiling fan",
+  "hanging lamp / fixture",
+  "drying rack",
+  "scaffold",
+  "planks"
+ ],
+ "asset_problem": "Not recognizable as an asset, independent of its ceiling staging: flat pale boards and crossed sticks with a mast; the wings read as slats or panels, there is no body or recognizable wing outline, and at rest they droop. Needs an asset revision (a readable silhouette: a body, a spread bat- or bird-like wing outline with ribs, a contrasting membrane) before any scene can use it to carry meaning.",
+ "status": "NOT RECOGNIZABLE (asset-level)",
+ "observer": "observer agent (Read only, sonnet), names never supplied; primary answer scored with the registered synonym lists (exp8/prereg.json)",
+ "geometric_vs_perceptual": "geometric visibility (frustum, size) is NOT recorded here: these are empirical recognitions only",
+ "sheets": "exp8/runs/sheets-key.json; close-ups at 2.0-3.2 m, tiles shown at 640x360",
+ "date": "2026-12-06",
+ "sample_sizes": "1-2 observers per condition; pilot evidence only"
+}

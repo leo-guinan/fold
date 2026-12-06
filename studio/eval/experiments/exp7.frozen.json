@@ -1,0 +1,48 @@
+{
+ "frozen": "2026-12-06T16:49:08Z",
+ "note": "Experiment 7 as reported in exp7/REPORT.md, RESULTS.json, runs/cold-raw.json, runs/transfer-raw.json, runs/scored.json (blind codes). Causal reconstruction 0/14 stands. Registered: V2 (vacuous), V4, V6 (9/10), V7, V8 pass; V1, V3, V5 fail; predictions 5/11. Do not edit.",
+ "interpretation_limits": [
+  "the vocabulary is NOT shown to be unlearnable: the transfer test could not separate learning from failed object identification",
+  "prompted C success (1/2) not counted as understanding"
+ ],
+ "interruptions": [
+  "first launch of 8 cold observers hit the weekly usage limit before any answer; rerun next day",
+  "render job killed when the environment stopped after 5/7 scenes; remaining 2 rerun"
+ ],
+ "post_hoc": [
+  "objects illegible in the single wide night shot (13/14)",
+  "direction read backwards x3; connector reified as an object",
+  "human page 0.3 dropped window preferences in ?mv mode (fixed in 0.4)"
+ ],
+ "files": {
+  "eval/exp7/REPORT.md": "9fdc3d06bb572d72",
+  "eval/exp7/RESULTS.json": "fb6da08670b90b5e",
+  "eval/exp7/__pycache__/checks7.cpython-313.pyc": "6c784b2c20f9ff64",
+  "eval/exp7/__pycache__/sheets7.cpython-313.pyc": "889421b7eac46228",
+  "eval/exp7/budget.json": "b1d526f62e0bf2d7",
+  "eval/exp7/checks7.py": "406c4d72c6ef7897",
+  "eval/exp7/cost.py": "f0a9e8d6c37fe7ee",
+  "eval/exp7/human/index.html": "fb4fdbe00a3ade8e",
+  "eval/exp7/integrity.py": "b36db81ff0ed55bc",
+  "eval/exp7/labels.json": "1c3759393775733a",
+  "eval/exp7/prereg.json": "6c150ea0500df274",
+  "eval/exp7/q-cold.txt": "98de0f111ca936d3",
+  "eval/exp7/q-transfer.txt": "79a7acacb72b6dd4",
+  "eval/exp7/runs/artistic-cost.json": "e216edfb936b43b9",
+  "eval/exp7/runs/causal-dev.json": "3fdf7ee536a69712",
+  "eval/exp7/runs/causal-heldout.json": "018853baa10a417e",
+  "eval/exp7/runs/causal-rescore-exp6.json": "6b31e61dc1494831",
+  "eval/exp7/runs/cold-dense-ABCN.png": "3710421cc2ba277d",
+  "eval/exp7/runs/cold-raw.json": "5138ba559f00bc14",
+  "eval/exp7/runs/scored.json": "a7f0c15fdd5b6c30",
+  "eval/exp7/runs/scorer-key.json": "c514b1cc134e7a3b",
+  "eval/exp7/runs/sheets-key-cold.json": "c977179a2282cc22",
+  "eval/exp7/runs/sheets-key-transfer.json": "898d555ec5f2ffe7",
+  "eval/exp7/runs/transfer-raw.json": "6cc19ce59a6a4155",
+  "eval/exp7/sheets7.py": "c8b02ad0341162c7",
+  "productions/v7/scene.mjs": "2387d32e0443a466",
+  "looks/pixel7.json": "90fa828375c1ce21",
+  "assets/vfx/signal-mark.json": "3e44fd76a77995a8",
+  "assets/vfx/signal-line.json": "7e3ae9ec81dc1849"
+ }
+}

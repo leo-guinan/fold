@@ -1,0 +1,23 @@
+{
+ "intended": "a ledger desk with an abacus",
+ "distinctive": [
+  "abacus beads in rows"
+ ],
+ "tested": {
+  "day close-front pixel 320": "0/1 (\"wall panel with rows of small red and green lights\")",
+  "night close-front lowpoly 640": "0/2 (\"wall-mounted panel with lights\", \"wall panel with rows of red and green lights\")",
+  "night close-front pixel 320": "framing failed (the close-up missed the abacus): excluded"
+ },
+ "confusables": [
+  "control panel",
+  "fuse box",
+  "switchboard"
+ ],
+ "asset_problem": "beads read as lights: the coloured beads on a dark frame have no visible rods or frame silhouette at this size",
+ "status": "NOT RECOGNIZABLE as an abacus (read consistently as a light panel)",
+ "observer": "observer agent (Read only, sonnet), names never supplied; primary answer scored with the registered synonym lists (exp8/prereg.json)",
+ "geometric_vs_perceptual": "geometric visibility (frustum, size) is NOT recorded here: these are empirical recognitions only",
+ "sheets": "exp8/runs/sheets-key.json; close-ups at 2.0-3.2 m, tiles shown at 640x360",
+ "date": "2026-12-06",
+ "sample_sizes": "1-2 observers per condition; pilot evidence only"
+}

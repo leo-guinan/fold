@@ -1,0 +1,84 @@
+{
+ "G1": {
+  "look": "pixel",
+  "light": "night",
+  "kind": "close-front",
+  "items": {
+   "1": "ledger",
+   "2": "radio",
+   "3": "desk",
+   "4": "ornithopter",
+   "5": "bench"
+  }
+ },
+ "G2": {
+  "look": "pixel",
+  "light": "night",
+  "kind": "close-side",
+  "items": {
+   "1": "bench",
+   "2": "ornithopter",
+   "3": "radio"
+  }
+ },
+ "G3": {
+  "look": "pixel",
+  "light": "day",
+  "kind": "close-front",
+  "items": {
+   "1": "ledger",
+   "2": "ornithopter",
+   "3": "desk",
+   "4": "bench",
+   "5": "radio"
+  }
+ },
+ "G4": {
+  "look": "pixel",
+  "light": "night",
+  "kind": "wide",
+  "items": {
+   "1": "desk",
+   "2": "ornithopter",
+   "3": "bench",
+   "4": "radio",
+   "5": "ledger"
+  }
+ },
+ "G5": {
+  "look": "pixel",
+  "light": "day",
+  "kind": "wide",
+  "items": {
+   "1": "ornithopter",
+   "2": "radio",
+   "3": "bench",
+   "4": "desk",
+   "5": "ledger"
+  }
+ },
+ "G6": {
+  "look": "lowpoly",
+  "light": "night",
+  "kind": "close-front",
+  "items": {
+   "1": "ornithopter",
+   "2": "desk",
+   "3": "bench",
+   "4": "radio",
+   "5": "ledger"
+  }
+ },
+ "G7": {
+  "look": "lowpoly",
+  "light": "night",
+  "kind": "wide",
+  "items": {
+   "1": "desk",
+   "2": "bench",
+   "3": "ledger",
+   "4": "ornithopter",
+   "5": "radio"
+  }
+ }
+}

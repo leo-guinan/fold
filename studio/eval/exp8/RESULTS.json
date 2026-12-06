@@ -1,0 +1,42 @@
+{
+ "experiment": "exp8",
+ "scored": "2026-12-06",
+ "gates": {
+  "gate1": {
+   "result": "FAIL",
+   "evidence": "radio RELIABLE (night close-front, 2/2 pixel and 2/2 lowpoly); desk RELIABLE everywhere; bench only at 640x360 (2/2), never at the production 320x180; flying machine 0/6 across conditions and 0/1 in the out-of-context daylight diagnostic; abacus read as a light panel 3/3"
+  },
+  "gate2": "CANCELLED (upstream failed)",
+  "gate3": "CANCELLED",
+  "gate4": "CANCELLED",
+  "transfer": "UNRESOLVED (not attempted)"
+ },
+ "parts": {
+  "dev": "4/4 (one dev case re-staged)",
+  "heldout": "5/8 valid cases (1 excluded as invalid before the run); registered P9 (>= 7/8) FAILS",
+  "misses": [
+   "h8-bead+reach: a bead in the row below is nearer the hand, because the hand model has no height (same cause as the invalid case)",
+   "h8-door-handle, h8-door-hinge-reach: hands at 0.30-0.36 m from the panel, between the reference policy (0.30 m) and the check (0.35 m): the cases sat on a threshold"
+  ]
+ },
+ "predictions": {
+  "E1": "HIT",
+  "E2": "MISS",
+  "E3": "MISS",
+  "E4": "not tested (cancelled)",
+  "E5": "HIT (lowpoly 3 of 4 framed objects vs pixel 2)",
+  "E6": "MISS",
+  "E7": "not tested",
+  "E8": "MISS (not reached)",
+  "P9": "MISS"
+ },
+ "cost": {
+  "observation_reported_tokens": 157989,
+  "calls": 7,
+  "render_s": 250,
+  "directing": "unmeasured",
+  "avoided_genuine": "10 registered calls (~225k reported tokens at the measured 22.5k/call)",
+  "avoided_hypothetical": "Gate 3 connector renders and Gate 4, never specified to the call; not counted"
+ },
+ "human": "page fold-human-0.5 with receipts and an inactive reward path; rewards/config.json active=false; rewards/ledger.py tested on synthetic sessions (eligibility ignores ratings); no human results"
+}

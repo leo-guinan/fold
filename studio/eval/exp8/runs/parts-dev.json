@@ -1,0 +1,112 @@
+[
+ {
+  "id": "p-dial+reach",
+  "reference": "operates part",
+  "checks8": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.1,
+    "to": 1.0,
+    "driving_parts": [
+     "dial"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 36,
+     "part": "dial",
+     "hand_to_part_m": 0.145,
+     "facing_deg": 0.0,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "p-switch+reach",
+  "reference": "operates part",
+  "checks8": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "switch"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 39,
+     "part": "switch",
+     "hand_to_part_m": 0.123,
+     "facing_deg": 0.0,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "p-cabinet-top",
+  "reference": "touches parent",
+  "checks8": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.1,
+    "to": 1.0,
+    "driving_parts": [
+     "dial"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 38,
+     "part": "dial",
+     "hand_to_part_m": 0.602,
+     "facing_deg": 57.2,
+     "reach": 0.72,
+     "nearer_part": [
+      "switch"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "p-wick+reach",
+  "reference": "operates part",
+  "checks8": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "wick"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 36,
+     "part": "wick",
+     "hand_to_part_m": 0.117,
+     "facing_deg": 6.8,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ }
+]

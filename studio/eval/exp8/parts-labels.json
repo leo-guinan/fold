@@ -1,0 +1,145 @@
+{
+ "p-dial+reach": {
+  "set": "dev",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.127,
+  "agree": true,
+  "desc": "reaches to the dial as the glow rises",
+  "reference": "operates part",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "p-switch+reach": {
+  "set": "dev",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.162,
+  "agree": true,
+  "desc": "reaches to the left knob as the radio goes on air",
+  "reference": "operates part",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "p-cabinet-top": {
+  "set": "dev",
+  "intended": "touches parent",
+  "verifier": "touches parent",
+  "hand_to_part_m": 0.604,
+  "agree": true,
+  "desc": "reaches to the top-left of the cabinet, away from the dial, as it glows",
+  "reference": "touches parent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "p-wick+reach": {
+  "set": "dev",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.085,
+  "agree": true,
+  "desc": "at the desk, reaches to the candle as it lights",
+  "reference": "operates part",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-dial-far-side": {
+  "set": "held",
+  "intended": "touches parent",
+  "verifier": "touches parent",
+  "hand_to_part_m": 0.526,
+  "agree": true,
+  "desc": "reaches to the right edge of the cabinet as the glow rises",
+  "reference": "touches parent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-switch-wrong-knob": {
+  "set": "held",
+  "intended": "touches parent",
+  "verifier": "touches parent",
+  "hand_to_part_m": 0.29,
+  "agree": true,
+  "desc": "reaches to the RIGHT knob (not the switch) as the radio goes on air",
+  "reference": "touches parent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-switch+reach": {
+  "set": "held",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.167,
+  "agree": true,
+  "desc": "reaches to the left knob as it goes on air (figure slightly left)",
+  "reference": "operates part",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-wick-idle": {
+  "set": "held",
+  "intended": "no visible agent",
+  "verifier": "no visible agent",
+  "hand_to_part_m": 9,
+  "agree": true,
+  "desc": "at the desk, arms down, as the candle lights",
+  "reference": "no visible agent",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-desk-edge": {
+  "set": "held",
+  "intended": "touches parent",
+  "verifier": "no visible agent",
+  "hand_to_part_m": 1.321,
+  "agree": false,
+  "desc": "reaches to the right end of the desk, away from the candle, as it lights",
+  "reference": "touches parent",
+  "resolution": "hand (-0.90, 0.94) lies inside the desk footprint (x -2.3..-0.7, y 0.8..1.6), 1.32 m from the wick; the verifier's parent rule (distance to the part < 0.9 m) was too crude",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-bead+reach": {
+  "set": "held",
+  "intended": "operates part",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.186,
+  "agree": true,
+  "desc": "reaches to the bead that slides (row 1, second bead)",
+  "reference": "operates part",
+  "resolution": "intended and verifier agree",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-bead-wrong-row": {
+  "set": "held",
+  "intended": "touches parent",
+  "verifier": "operates part",
+  "hand_to_part_m": 0.19,
+  "agree": false,
+  "desc": "reaches to the top row of the abacus while a bead in row 1 slides",
+  "reference": "INVALID",
+  "resolution": "rows are 0.07 m apart in height and the hand model has no height (z fixed at 1.0): no hand model here can separate the rows. Excluded from scoring.",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-door-handle": {
+  "set": "held",
+  "intended": "operates part",
+  "verifier": "touches parent",
+  "hand_to_part_m": 0.345,
+  "agree": false,
+  "desc": "at the door, reaching to the handle side as it opens",
+  "reference": "no visible agent",
+  "resolution": "hand ends 0.36-0.37 m short of the door panel and handle (author mis-staged the stand-off); object-contact threshold for references 0.30 m",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ },
+ "h8-door-hinge-reach": {
+  "set": "held",
+  "intended": "touches parent",
+  "verifier": "no visible agent",
+  "hand_to_part_m": 0.958,
+  "agree": false,
+  "desc": "reaches to the hinge side of the door as it opens",
+  "reference": "no visible agent",
+  "resolution": "hand ends 0.36 m short of the panel near the hinge",
+  "policy": "reference = actual staging: operates part if the hand reaches the driving part (<= 0.25 m), touches parent if it reaches the object (<= 0.30 m of its footprint/panel) but not the part, else no visible agent. Never derived from checks8."
+ }
+}

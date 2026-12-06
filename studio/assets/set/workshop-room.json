@@ -46,5 +46,13 @@
   "license": "CC0-1.0",
   "source": "procedural: tools/blender/builders.py",
   "purchased": false
+ },
+ "parts": {
+  "door_handle": {
+   "computed": "hinge (5.05, 1.15) + free edge 1.0 m along the door at its current angle, z 1.0",
+   "r": 0.05,
+   "channel": "door",
+   "describe": "the door handle side (free edge)"
+  }
  }
 }

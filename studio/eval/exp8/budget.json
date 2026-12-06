@@ -1,0 +1,1 @@
+{"experiment":"exp8","limits":{"model_tokens":330000,"render_wall_s":1200,"human_minutes":0,"money_usd":0},"allocations":{"observation":330000},"note":"gated; directing unmeasured"}

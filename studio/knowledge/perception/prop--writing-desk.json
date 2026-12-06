@@ -1,0 +1,20 @@
+{
+ "intended": "a writing desk with a candle",
+ "distinctive": [
+  "lit candle",
+  "papers",
+  "quill and inkpot"
+ ],
+ "tested": {
+  "night close-front pixel 320": "2/2",
+  "day close-front pixel 320": "1/1",
+  "night close-front lowpoly 640": "2/2"
+ },
+ "confusables": [],
+ "status": "RELIABLE in every close-up tested",
+ "observer": "observer agent (Read only, sonnet), names never supplied; primary answer scored with the registered synonym lists (exp8/prereg.json)",
+ "geometric_vs_perceptual": "geometric visibility (frustum, size) is NOT recorded here: these are empirical recognitions only",
+ "sheets": "exp8/runs/sheets-key.json; close-ups at 2.0-3.2 m, tiles shown at 640x360",
+ "date": "2026-12-06",
+ "sample_sizes": "1-2 observers per condition; pilot evidence only"
+}

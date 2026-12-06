@@ -1,0 +1,30 @@
+{
+ "intended": "an inventor's bench with gears",
+ "distinctive": [
+  "three toothed gear wheels standing on the table"
+ ],
+ "tested": {
+  "night close-front pixel 320": "0/2 (\"table with clutter\", \"wooden table with a lumpy pile\")",
+  "day close-front pixel 320": "0/1 (\"three spiky round objects ... like virus models\")",
+  "night close-front lowpoly 640": "2/2 (gears)",
+  "night close-side pixel 320": "0/1"
+ },
+ "successful_angles": [
+  "front at 640x360"
+ ],
+ "failed_angles": [
+  "any view at 320x180"
+ ],
+ "confusables": [
+  "spiky balls / burrs / virus models",
+  "clutter"
+ ],
+ "resolution": "gears need >= 640x360 at 2.4 m (teeth collapse to bumps at 320x180)",
+ "lighting": "not separated: failed at both day and night at 320",
+ "status": "RELIABLE only at 640x360 close-front; NOT in the production look",
+ "observer": "observer agent (Read only, sonnet), names never supplied; primary answer scored with the registered synonym lists (exp8/prereg.json)",
+ "geometric_vs_perceptual": "geometric visibility (frustum, size) is NOT recorded here: these are empirical recognitions only",
+ "sheets": "exp8/runs/sheets-key.json; close-ups at 2.0-3.2 m, tiles shown at 640x360",
+ "date": "2026-12-06",
+ "sample_sizes": "1-2 observers per condition; pilot evidence only"
+}

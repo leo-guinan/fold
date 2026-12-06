@@ -1,0 +1,253 @@
+[
+ {
+  "id": "h8-dial-far-side",
+  "reference": "touches parent",
+  "checks8": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.1,
+    "to": 1.0,
+    "driving_parts": [
+     "dial"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 39,
+     "part": "dial",
+     "hand_to_part_m": 0.524,
+     "facing_deg": 53.3,
+     "reach": 0.81,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-switch-wrong-knob",
+  "reference": "touches parent",
+  "checks8": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "switch"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 40,
+     "part": "switch",
+     "hand_to_part_m": 0.265,
+     "facing_deg": 33.0,
+     "reach": 0.6,
+     "nearer_part": [
+      "dial"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-switch+reach",
+  "reference": "operates part",
+  "checks8": "operates part",
+  "correct": true,
+  "detail": [
+   {
+    "t": 2.0,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "switch"
+    ],
+    "verdict": "operates part",
+    "at": {
+     "frame": 39,
+     "part": "switch",
+     "hand_to_part_m": 0.129,
+     "facing_deg": 6.2,
+     "reach": 0.54,
+     "nearer_part": [],
+     "ok": true
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-wick-idle",
+  "reference": "no visible agent",
+  "checks8": "no visible agent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "wick"
+    ],
+    "verdict": "no visible agent",
+    "at": {
+     "frame": 50,
+     "part": "wick",
+     "hand_to_part_m": 0.568,
+     "facing_deg": 8.6,
+     "reach": 0.0,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "no visible agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-desk-edge",
+  "reference": "touches parent",
+  "checks8": "touches parent",
+  "correct": true,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 1.0,
+    "driving_parts": [
+     "wick"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 40,
+     "part": "wick",
+     "hand_to_part_m": 1.296,
+     "facing_deg": 57.8,
+     "reach": 0.9,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-bead+reach",
+  "reference": "operates part",
+  "checks8": "touches parent",
+  "correct": false,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.3,
+    "to": 0.35,
+    "driving_parts": [
+     "bead1_1",
+     "bead1_2"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 50,
+     "part": "bead1_1",
+     "hand_to_part_m": 0.136,
+     "facing_deg": 0.0,
+     "reach": 0.9,
+     "nearer_part": [
+      "bead0_0"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-bead-wrong-row",
+  "reference": "INVALID",
+  "checks8": "touches parent",
+  "correct": false,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.3,
+    "to": 0.35,
+    "driving_parts": [
+     "bead1_1",
+     "bead1_2"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 50,
+     "part": "bead1_2",
+     "hand_to_part_m": 0.136,
+     "facing_deg": 0.0,
+     "reach": 0.9,
+     "nearer_part": [
+      "bead0_1"
+     ],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-door-handle",
+  "reference": "no visible agent",
+  "checks8": "touches parent",
+  "correct": false,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.4,
+    "driving_parts": [
+     "door_handle"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 40,
+     "part": "door_handle",
+     "hand_to_part_m": 0.3,
+     "facing_deg": 8.1,
+     "reach": 0.9,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ },
+ {
+  "id": "h8-door-hinge-reach",
+  "reference": "no visible agent",
+  "checks8": "touches parent",
+  "correct": false,
+  "detail": [
+   {
+    "t": 1.83,
+    "from": 0.0,
+    "to": 0.4,
+    "driving_parts": [
+     "door_handle"
+    ],
+    "verdict": "touches parent",
+    "at": {
+     "frame": 40,
+     "part": "door_handle",
+     "hand_to_part_m": 0.943,
+     "facing_deg": 52.1,
+     "reach": 0.9,
+     "nearer_part": [],
+     "ok": false
+    },
+    "parent_v21": "agent"
+   }
+  ]
+ }
+]

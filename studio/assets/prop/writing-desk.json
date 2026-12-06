@@ -36,5 +36,17 @@
   "license": "CC0-1.0",
   "source": "procedural: tools/blender/builders.py",
   "purchased": false
+ },
+ "parts": {
+  "wick": {
+   "pos": [
+    -0.62,
+    0.25,
+    0.97
+   ],
+   "r": 0.02,
+   "channel": "flame",
+   "describe": "candle wick (lights the flame)"
+  }
  }
 }

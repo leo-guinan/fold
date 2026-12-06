@@ -1,0 +1,42 @@
+{
+ "x12-o1": {
+  "cond": "A",
+  "target": "decoy"
+ },
+ "x12-o2": {
+  "cond": "B",
+  "target": "decoy"
+ },
+ "x12-o3": {
+  "cond": "B",
+  "target": "real"
+ },
+ "x12-o4": {
+  "cond": "D",
+  "target": "real"
+ },
+ "x12-o5": {
+  "cond": "E",
+  "target": "decoy"
+ },
+ "x12-o6": {
+  "cond": "C",
+  "target": "real"
+ },
+ "x12-o7": {
+  "cond": "A",
+  "target": "real"
+ },
+ "x12-o8": {
+  "cond": "D",
+  "target": "decoy"
+ },
+ "x12-o9": {
+  "cond": "E",
+  "target": "real"
+ },
+ "x12-o10": {
+  "cond": "C",
+  "target": "decoy"
+ }
+}

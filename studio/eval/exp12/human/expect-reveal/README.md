@@ -1,0 +1,1 @@
+Expectation-and-reveal task (Exp12 §9). Static, no private audio, neutral filenames; spontaneous text before every forced choice; debrief explains the misdirection after participation. Not deployed; can be pointed at the Exp10 collector (set an ENDPOINT as in exp10/deploy/recognition-task) when the human pilot runs. Does not delay the existing recognition pilot.

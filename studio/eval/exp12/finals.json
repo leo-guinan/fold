@@ -1,0 +1,110 @@
+[
+ {
+  "obs": "x12-o1",
+  "cond": "A",
+  "target": "decoy",
+  "served": [
+   "L1",
+   "L2",
+   "L3"
+  ],
+  "outcome": "FALSE recognition (same yes)",
+  "confidence": 0.85
+ },
+ {
+  "obs": "x12-o7",
+  "cond": "A",
+  "target": "real",
+  "served": [
+   "L1",
+   "L2",
+   "L3"
+  ],
+  "outcome": "correct recognition",
+  "confidence": 0.9
+ },
+ {
+  "obs": "x12-o2",
+  "cond": "B",
+  "target": "decoy",
+  "served": [
+   "6"
+  ],
+  "outcome": "CORRECT REJECTION (two objects; picture 2 = the ceiling fan)",
+  "confidence": 0.8
+ },
+ {
+  "obs": "x12-o3",
+  "cond": "B",
+  "target": "real",
+  "served": [
+   "6"
+  ],
+  "outcome": "correct recognition (fans on the floor read as a radial floor pattern / cast light)",
+  "confidence": 0.82
+ },
+ {
+  "obs": "x12-o10",
+  "cond": "C",
+  "target": "decoy",
+  "served": [
+   "1"
+  ],
+  "outcome": "FALSE recognition",
+  "confidence": 0.75
+ },
+ {
+  "obs": "x12-o6",
+  "cond": "C",
+  "target": "real",
+  "served": [
+   "1"
+  ],
+  "outcome": "correct recognition",
+  "confidence": 0.78
+ },
+ {
+  "obs": "x12-o8",
+  "cond": "D",
+  "target": "decoy",
+  "served": [
+   "1",
+   "3"
+  ],
+  "outcome": "FALSE recognition (hub close-up: no red block, no body; explained away by viewpoint)",
+  "confidence": 0.7
+ },
+ {
+  "obs": "x12-o4",
+  "cond": "D",
+  "target": "real",
+  "served": [
+   "1"
+  ],
+  "outcome": "correct recognition (stopped after 1)",
+  "confidence": 0.82
+ },
+ {
+  "obs": "x12-o5",
+  "cond": "E",
+  "target": "decoy",
+  "served": [
+   "1",
+   "7"
+  ],
+  "outcome": "CORRECT REJECTION (ceiling fan on a downrod, no body)",
+  "confidence": 0.8
+ },
+ {
+  "obs": "x12-o9",
+  "cond": "E",
+  "target": "real",
+  "served": [
+   "3",
+   "7",
+   "4"
+  ],
+  "outcome": "correct (flying machine yes, model vs working machine unresolved)",
+  "confidence": 0.6
+ }
+]

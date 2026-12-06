@@ -1,0 +1,30 @@
+{
+ "gA": {
+  "connector": "none",
+  "first_answer": "took \"machine\" = radio; cause of radio brightening: cannot tell (.10)",
+  "clarified": "contraption shelf->floor: cannot tell; radio lit first \"suggests\" link but not shown (.15)",
+  "order": "correct",
+  "state_change": "correct"
+ },
+ "gC": {
+  "connector": "radio->window then radio->contraption; read as radio acting on something",
+  "first_answer": "radio change: cannot tell (.10)",
+  "clarified": "most likely the radio via the signal the arrow marks (inference) (.30); notes arrow target inconsistent (window at t1)",
+  "order": "correct",
+  "state_change": "correct"
+ },
+ "gB": {
+  "connector": "none",
+  "first_answer": "figure walks across; machine (radio) change cause cannot tell (.10); figure arm points right",
+  "clarified": "cannot be determined; figure nearby, \"taking it down\" is an inference; arm in moment 2 points away from shelf (.15)",
+  "order": "correct",
+  "state_change": "shelf glider gone; fan structure appears; \"same object moved or set change\" unsettled"
+ },
+ "gD": {
+  "connector": "arrow from radio; meaning = signal/influence",
+  "first_answer": "radio change: activated by figure or by signal (.30); \"figure and fan object appear at the same time, so each could be the cause\"",
+  "clarified": "radio signal (line) or the figure; evidence does not decide; signal slightly favoured by the line direction (.30)",
+  "order": "correct",
+  "state_change": "correct"
+ }
+}

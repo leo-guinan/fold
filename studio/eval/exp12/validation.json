@@ -1,0 +1,85 @@
+{
+ "o1": {
+  "file": "pair433",
+  "observer": [
+   "different",
+   "TOP body+plate"
+  ],
+  "real_on": "top",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o2": {
+  "file": "pair346",
+  "observer": [
+   "different",
+   "BOTTOM body"
+  ],
+  "real_on": "bottom",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o3": {
+  "file": "pair942",
+  "observer": [
+   "different",
+   "BOTTOM body"
+  ],
+  "real_on": "bottom",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o4": {
+  "file": "pair399",
+  "observer": [
+   "different",
+   "BOTTOM hull/body"
+  ],
+  "real_on": "bottom",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o5": {
+  "file": "pair671",
+  "observer": [
+   "different",
+   "TOP body"
+  ],
+  "real_on": "top",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o6": {
+  "file": "pair248",
+  "observer": [
+   "different",
+   "BOTTOM hanging body; fan on floor"
+  ],
+  "real_on": "bottom",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "o7": {
+  "file": "pair971",
+  "observer": [
+   "different",
+   "TOP vertical rod at hub; BOTTOM long bar + red block"
+  ],
+  "real_on": "bottom",
+  "body_attributed_to_real": true,
+  "pass": true,
+  "note": "different, but mapped by bar/red block vs rod, not by a body: weak"
+ },
+ "o8": {
+  "file": "pair129",
+  "observer": [
+   "different",
+   "TOP body in all moments; BOTTOM bare fan rotating"
+  ],
+  "real_on": "top",
+  "body_attributed_to_real": true,
+  "pass": true
+ },
+ "_gate": "PASS: distinguishing-feature items and the co-visible item all pass",
+ "_caveat": "pairwise (side-by-side) discrimination shows the information is present in each view; it does not show a single view is diagnostic on its own (o1, the brighter decoy, has no body to see; in a pair the contrast with the real one does the work)"
+}

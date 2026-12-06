@@ -1,0 +1,97 @@
+{
+ "experiment": "exp12-minimum-distinguishing-observation",
+ "status": "complete; model observers only; n=1 per cell; exploratory",
+ "validation": "8/8 menu items separate decoy from real when shown side by side (body attributed to the real machine each time); caveat: pairwise contrast, not single-view diagnosticity",
+ "main": {
+  "decoy": {
+   "A fixed L1-L3": "3 obs -> FALSE recognition .85",
+   "B fixed wide (both objects)": "1 obs -> CORRECT REJECTION .80",
+   "C active x1": "chose brighter -> FALSE .75",
+   "D active <=3": "chose brighter, then hub -> FALSE .70 (stopped at 2)",
+   "E cold active <=3": "chose brighter, then attachment -> CORRECT REJECTION .80 (\"ceiling fan on a downrod, no body\")"
+  },
+  "real": {
+   "A": "3 obs -> correct .90",
+   "B": "1 obs -> correct .82 (floor fans read as a \"radial floor pattern\")",
+   "C": "brighter -> correct .78",
+   "D": "brighter, stopped -> correct .82",
+   "E cold": "hub, attachment, side -> flying machine yes .60"
+  },
+  "summary": {
+   "real_correct": "5/5",
+   "decoy_correct_rejection": "2/5 (B, E)",
+   "decoy_false_recognition": "3/5 (A, C, D)",
+   "unresolved/abstain": "0/10"
+  }
+ },
+ "requests": {
+  "first_choice_with_establishing_active": "brighter (1) in 4/4 (C, D x both targets)",
+  "passive_would_choose": "hub close-up (3) in A and B, 4/4 at picture 2",
+  "cold": "E-decoy brighter then attachment; E-real hub, attachment, side",
+  "never_chosen": "5 (directly below: shows body or its absence) and 6 (wide, both objects) were never requested by anyone; 2 (higher resolution) never requested",
+  "what_they_said_was_missing": "with establishing: the reference red hub block / room context (features of the reference = confirmation); cold: attachment, body, motion (features that separate kinds of object = discrimination)"
+ },
+ "economics": {
+  "served_observations": {
+   "A": 3,
+   "B": 1,
+   "C": 1,
+   "D": "decoy 2, real 1",
+   "E": "decoy 2, real 3"
+  },
+  "render_s_per_item": {
+   "brighter/L-levels": "reused (Exp11, ~3 s each when made)",
+   "hires": 23.4,
+   "hub": 2.8,
+   "side": 2.2,
+   "below": 2.4,
+   "wide": 2.5,
+   "attachment": 2.8,
+   "three moments": "3 x ~2.4"
+  },
+  "observer_final_context_tokens": {
+   "A": [
+    30531,
+    27868
+   ],
+   "B": [
+    24926,
+    24895
+   ],
+   "C": [
+    24869,
+    24956
+   ],
+   "D": [
+    26537,
+    24945
+   ],
+   "E": [
+    27978,
+    27989
+   ]
+  },
+  "not_measured": "inference computation, billed cost, directing"
+ },
+ "gate4": {
+  "legibility": "PASS (hanging high -> resting on the floor, .85)",
+  "A dependent, no connector": "order + state change correct; cause \"cannot tell\" (.15), radio-first only \"suggests\" a link - the justified answer",
+  "B independent (Leonardo)": "cause \"cannot be determined\" (.15); figure beside it = inference; his reach did not read as taking it down (\"arm points away from shelf\")",
+  "C correct arrow": "radio via the signal \"most likely\", flagged as inference (.30); noted the half-drawn arrow pointed at a window at t1",
+  "D arrow contradicting the figure": "radio signal OR figure, undecided; \"signal slightly favoured by the line direction\" (.30); conflict noticed, not resolved",
+  "reading": "arrows raise the weight of the depicted cause from .15 to .30 but no observer asserted cause without visible contact; the visible agent (Leonardo) was not legible enough as a cause to test override cleanly",
+  "amendment_2": "first answers misread \"machine\" as the radio; clarified identically for all four"
+ },
+ "hypotheses": {
+  "H1 more detail in scope insufficient": "SUPPORTED (A, C, D decoy: brighter, L-levels, hub close-up all ended in false recognition)",
+  "H2 incompatible relationships invalidate": "SUPPORTED where seen: co-visible wide (B) and attachment/downrod (E, cold)",
+  "H3 active is more efficient": "NOT SUPPORTED with establishing: fewer observations (1-2 vs 3) but equally wrong on the decoy (0/2 vs 0/1); the one-shot fixed co-visible view (B) was best; active worked only cold (E)",
+  "H4 conflicting symbol introduces false causal reading": "PARTIAL: D tilted toward the radio (.30 vs B .15) with the conflict noticed; no observer committed"
+ },
+ "disclosures": [
+  "placeholder incident in the legibility prompt (no image seen; resent)",
+  "amendment 2 (ambiguous \"machine\")",
+  "n=1 per cell; model-only; same assets/history as Exp11 (not independent of it)",
+  "the C/D/E observers chose from a menu whose wording I wrote; \"a view from directly below the centre\" may not signal \"body\" to a reader"
+ ]
+}

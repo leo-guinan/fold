@@ -1,0 +1,8 @@
+{
+ "prereq": "gate4 legibility",
+ "t0": "hanging or mounted high up",
+ "t2": "resting on the floor (high mount now empty)",
+ "confidence": 0.85,
+ "pass": true,
+ "tokens": 23620
+}

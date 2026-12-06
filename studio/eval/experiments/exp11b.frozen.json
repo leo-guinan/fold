@@ -1,0 +1,65 @@
+{
+ "shared_with_other_fork": "renders (productions/v11), builders (signal_arrow, signal_disc, fan_decoy seat), the G-L3 gate, amendment 1, the m3/z8/q7/r5 images reused from Exp9/10, observer type (sonnet, Read only), same session and author",
+ "not_independent_replications": "11a and 11b must not be pooled as independent replications: shared assets, decoy mechanism, establishing image, history and author",
+ "token_accounting": "\"final context\" = subagent_tokens at the last turn of each observer (what the ledger books); \"processed\" = sum over turns (re-reads, mostly cache); neither is billed cost; directing inference UNMEASURED",
+ "identical_path_disclosure": "first repeats used the same path as the earlier frame; observers did not re-read and repeated their answer. Amendment 1 (committed before later repeats) switched to renamed byte-identical copies j6/w4. 11b-D had one same-path repeat before the amendment.",
+ "human_observations": "none",
+ "images_sha256": {
+  "z8": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "h3": "74f9119f48322308cc4b59e013915b71ca866e965180cfdf5ac418dca5153a4e",
+  "p6": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "b9": "ead0da1ce3869d3aeb4f48a27f62e7b1240832f0526aa457678c207e9289196c",
+  "q7": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a",
+  "t4": "53e6d3b462aa91fef3f50951525ceb0b9e97870d9378b3b55e616968292277f5",
+  "n1": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "f5": "39f8a1e6fa45ee233339558f935fac0e3e8479f7234ffe6afa20da8d77f0047d",
+  "m3": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633",
+  "r5": "e2434ffd1922f4ac5d771f9a865bf1ed02009169932f2f40d5681cb3f5e855ef",
+  "c2": "134895726004ddd26e3e3b4f122d033d3cfefd37b3efb33339911163de4d1dde",
+  "s7": "e7bfaa2dd4a44bf53041c0c83d3ac9699512e2ade896c7d37f09a9dec7644bbb",
+  "j6": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "w4": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "u1": "384972e5ee5532de6336961937e84531527ded50c9db8bd309948861b390bdb1",
+  "u2": "3d42f6a20aa9b3462cdc03315808eeaf7c886d28a0ac2d01c19431b75cc70a29",
+  "u3": "2ac27b5ef1426b27ca56736b48a56cf6c9032ea43fe6f9e9df5119022581706a",
+  "v2": "1c88272e259f6eaf0460ff30df47575a085cc01212b804318131c817a2ce6b5b",
+  "v3": "9505e7f6ab746875af029db3845790e2817467303e63af2ab61d9aa5ad3f416e",
+  "x2": "38f2e43555c7b228b88501f1b22b1288ac7b8a02fb1bfc5a072002cc9b65eee1",
+  "x3": "b52e93591a851b4e49750757238dcafb663aa5e14542363865417d5ea3543ec5",
+  "y2": "c61d8171e2aaf3cf828d2a0782f786c591984ad572e8a04916316e4b5201e3e5",
+  "y3": "18a30683c4a7b3ddb6e529474bef14f6437a525d3358e4baff0303995b73e68d"
+ },
+ "frozen": "2026-12-06T19:31:15Z",
+ "fork": "exp11b",
+ "prompt_format": {
+  "gate3": "all three moments at once; spontaneous description then q1-q5",
+  "secondary": "per frame: spontaneous, main_object, same_as_earlier/which, could_it_fly, confidence, what_changed_your_mind"
+ },
+ "observers": "4 gate-3 + 5 secondary, fresh per condition",
+ "tokens": {
+  "final_context": 229909,
+  "processed": 479302,
+  "gate3": 106082
+ },
+ "gate3": "EXPLORATORY PASS: 4 observers, n=1 per connector; direction followed the arrowhead (incl. reversed); flight outcome NOT legible (4/4 read \"resting on a shelf\")",
+ "substitution": "PARTIAL correction only: identity re-anchored to \"the ceiling fan, maybe a different object\"; could-fly stayed unsure; \"one object or two\" left open",
+ "failed_predictions": [
+  "H11-2: a clearly illuminated decoy did not correct (it deepened the false reading)",
+  "gate3 G-rev predicted a strained causal story; observed one built around the arrow"
+ ],
+ "files": {
+  "eval/exp11/AMENDMENT-1.json": "503c35d9a321aab9",
+  "eval/exp11/b/REPORT.md": "2dba907f1c08636d",
+  "eval/exp11/b/RESULTS.json": "cb7ec0b1b7bdd052",
+  "eval/exp11/b/budget.json": "4eb7e70292a7fa5f",
+  "eval/exp11/b/cost.py": "d43d9036f19df43e",
+  "eval/exp11/b/gate3-score.json": "6a9adfc46556bd59",
+  "eval/exp11/b/prereg.json": "e4855ed57388abd9",
+  "eval/exp11/b/runs/G-asym.json": "e82f5476aca7b4cd",
+  "eval/exp11/b/runs/G-none.json": "e258ef5cf7e62f17",
+  "eval/exp11/b/runs/G-rev.json": "06296405c5fef58a",
+  "eval/exp11/b/runs/G-sym.json": "4a2951a619458340",
+  "eval/exp11/shared/prereg.json": "dbe978ab4bbac8a6",
+  "eval/exp11/turns.jsonl": "1e61b95a05f58f3a"
+ }
+}

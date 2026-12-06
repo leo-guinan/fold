@@ -1,0 +1,1 @@
+{"experiment":"exp12","limits":{"model_tokens":480000,"render_wall_s":400,"human_minutes":0,"money_usd":0},"allocations":{"validation":60000,"main":300000,"gate4":120000},"note":"final-context tokens booked; processed-across-turns recorded in notes; directing UNMEASURED"}

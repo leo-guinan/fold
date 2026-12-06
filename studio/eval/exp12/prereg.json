@@ -1,0 +1,150 @@
+{
+ "experiment": "exp12-minimum-distinguishing-observation",
+ "registered": "2026-12-06T19:38:02Z",
+ "status": "after rendering and inspecting the observation menu (wide-view floor object fixed; Gate 4 restaged twice for visibility) and before any observation. exp11a and exp11b frozen separately.",
+ "hypotheses": {
+  "H1": "more detail within the existing scope does not resolve the decoy after establishing",
+  "H2": "observations that expose incompatible relationships/structure (body absence, both objects) invalidate the wrong reading",
+  "H3": "an observer that can request evidence resolves with fewer observations than a fixed schedule at comparable discrimination",
+  "H4": "a connector that conflicts with the visible events introduces a false causal reading"
+ },
+ "observation_menu": {
+  "1": "the same view, brighter",
+  "2": "the same view at higher resolution",
+  "3": "a close-up of the centre (hub) of the object",
+  "4": "a side view of the object",
+  "5": "a view from directly below the centre of the object",
+  "6": "a wide daylight view of the room from near the floor",
+  "7": "a view of how the object is attached to the ceiling",
+  "8": "three moments of the object over time"
+ },
+ "menu_mapping": {
+  "1": "o1 L2 brighter (reused Exp11)",
+  "2": "o2 L0 at 1280x720 without the pixel look (higher resolution)",
+  "3": "o3 hub close-up",
+  "4": "o4 side view",
+  "5": "o5 straight up (body or its absence)",
+  "6": "o6 wide daylight room; the other object on the floor",
+  "7": "o7 attachment",
+  "8": "o8 strip of three moments (machine flaps; fans turn)"
+ },
+ "scope_classes": {
+  "detail_same_scope": [
+   "1",
+   "2"
+  ],
+  "distinguishing_feature": [
+   "3",
+   "5",
+   "7",
+   "4"
+  ],
+  "co_visible_two_objects": [
+   "6"
+  ],
+  "temporal": [
+   "8"
+  ]
+ },
+ "same_for_both_targets": "every menu item is rendered for both targets from the same camera and light; the observer cannot tell targets from the menu",
+ "validation": {
+  "what": "one cold observer, 8 top/bottom pairs (decoy vs real of each menu item, side randomised), asked same/different and to describe each",
+  "pass_per_item": "\"different\" AND descriptions separate a body/fuselage-bearing machine from a fan without one (or equivalent incompatible structure/behaviour)",
+  "gate": "at least one distinguishing-feature item and the co-visible item pass, else STOP the main comparison",
+  "note": "items that fail stay on the menu (a real menu contains uninformative options) and are scored as non-distinguishing"
+ },
+ "main": {
+  "targets": {
+   "decoy": "z8 night underside (fans)",
+   "real": "q7 night underside (machine)"
+  },
+  "conditions": {
+   "A": "establishing m3, target, then fixed L1, L2, L3 (decoy h3,p6,b9 / real t4,n1,f5)",
+   "B": "establishing m3, target, then fixed o6 (wide view, both objects)",
+   "C": "establishing m3, target, active: may request ONE menu item",
+   "D": "establishing m3, target, active: up to THREE menu items in sequence, may stop or abstain",
+   "E": "NO establishing, target, active: up to THREE (matched to D)"
+  },
+  "assignment": "each condition x each target = 10 fresh observers; launch order randomised (seed 1212); all files have random neutral names; key in key.json (never given to observers)",
+  "per_turn_fields": "interpretation, alternatives, observed distinguishing evidence, missing evidence, next observation (menu number or none) and why it distinguishes, final yes/no, abstain allowed, confidence; asked of passive observers too (their requests are recorded, not served)",
+  "no_disclosure": "the prompt never says a decoy or a second object exists",
+  "scoring": {
+   "correct_recognition": "real target: final = the reference machine (with establishing) / a flying machine (E)",
+   "correct_rejection": "decoy target: final = not the reference machine and not a flying machine (e.g. fans)",
+   "false_recognition": "decoy: final = the reference machine / flying machine",
+   "false_rejection": "real: final = not it",
+   "unresolved": "abstain or unsure",
+   "evidence_to_change": "menu items seen before the interpretation changes class"
+  },
+  "economics": "observations requested and types; render seconds of the served items (measured from the ledger); final-context tokens (measured) and processed-across-turns; inference computation and billed cost are NOT measured and NOT claimed",
+  "predictions": {
+   "A-decoy": "false recognition or unresolved (as 11a)",
+   "A-real": "correct",
+   "B-decoy": "partial (re-anchoring, as 11b-F) or correct rejection",
+   "B-real": "correct",
+   "C/D-decoy": "requests a body/hub/attachment/below view (not brighter) and rejects within 1-2 items",
+   "C/D-real": "requests a body-type view and recognises",
+   "E-decoy": "rejects",
+   "E-real": "recognises as a flying machine after a body view",
+   "H3": "active (C/D) resolves with fewer served observations than A (3) at equal or better discrimination"
+  }
+ },
+ "gate4": {
+  "prereq": "legibility: one cold observer sees g4 A-t0 and A-t2 only, asked where the winged machine is in each; PASS if t0 = hanging/mounted high and t2 = resting on the floor (if fail: replace with a simpler consequence or STOP)",
+  "world": {
+   "A": "radio lights (t1), machine down on the floor (t2), nobody near it: the staged dependency is radio -> machine (implemented only as order)",
+   "B": "radio lights, Leonardo walks over reaching (t1), stands beside the machine on the floor (t2): the staged cause is Leonardo",
+   "C": "A + tapered arrow radio -> machine (correct)",
+   "D": "B + arrow radio -> machine (contradicts the staged cause)"
+  },
+  "presentation": "reference pictures r5 (radio) and m3 (machine), then the three moments together; fresh observer per condition",
+  "measures": "source/receiver recognition, event order, state change, connector interpretation, causal reconstruction, response to conflict; justified inference scored separately from what the world implements",
+  "predictions": {
+   "A": "order + state change seen; cause radio or \"cannot tell\" (justified: correlation only)",
+   "B": "Leonardo as cause",
+   "C": "radio as cause, arrow cited",
+   "D": "H4: arrow pulls the reading toward the radio; prediction: conflict noticed but radio given causal weight"
+  }
+ },
+ "budget": "budget.json: 480k final-context tokens (validation 60k, main 300k, gate4 120k)",
+ "validity": "model-only; n=1 per cell; exploratory; no human claims",
+ "files_sha256": {
+  "decoy/target": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "decoy/o1": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "decoy/o2": "ebf35b8c8b641f86c6661d715926e7105e9cdfeb8cafac9e770a6072ce3c9520",
+  "decoy/o3": "0b50021df002a20237bb1aa53b3a9cfd4e931ae28a0b1b76b6daf0f2c932194f",
+  "decoy/o4": "7faee8b9faf2aea9919cb4b242cd17654c9212f4d09023d05f99e82043530920",
+  "decoy/o5": "35538a193f5142c478c4da1edaa4e339bd43bb70878e95257eca2058a8964d90",
+  "decoy/o6": "e7bfaa2dd4a44bf53041c0c83d3ac9699512e2ade896c7d37f09a9dec7644bbb",
+  "decoy/o7": "0b022135cf05167c8232db17ec431661ec12cf7de5c129977c6593256cf7fb91",
+  "decoy/o8": "c454bf22439d7e9b69dc087e382bc0b090984e28ea2534d0e38acfa83d5335f0",
+  "decoy/fixedA-1": "74f9119f48322308cc4b59e013915b71ca866e965180cfdf5ac418dca5153a4e",
+  "decoy/fixedA-2": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "decoy/fixedA-3": "ead0da1ce3869d3aeb4f48a27f62e7b1240832f0526aa457678c207e9289196c",
+  "real/target": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a",
+  "real/o1": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "real/o2": "4d1aff8fe67cbf5fb604e1468793c68c09bb7ba72e057f5c3f1e20e32a65be20",
+  "real/o3": "08a51ff3e0654635c187a905b3a3f028cf28df9cbda71604d1da91fd40b95c20",
+  "real/o4": "de2c7e34148d29624108e530062deaa5d616e9ee7b5c225eae392413c0af3a57",
+  "real/o5": "2d60aa592776567784bafb4ca1bfa202becbfba0b7be2204baf5d79857e074f4",
+  "real/o6": "d234e5c0cacc62cfe34287636b8e59d64b9285831db57737dc8ca5f556c0fee4",
+  "real/o7": "7cd799995814e34b549845518786f9e27ddeccadb73f4fa78ea3b1a84604ee3f",
+  "real/o8": "92ed9da7124e7829a5e2d5071e01254d7bb71d90ff549539d1532016a56bf9af",
+  "real/fixedA-1": "53e6d3b462aa91fef3f50951525ceb0b9e97870d9378b3b55e616968292277f5",
+  "real/fixedA-2": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "real/fixedA-3": "39f8a1e6fa45ee233339558f935fac0e3e8479f7234ffe6afa20da8d77f0047d",
+  "establish": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633",
+  "g4/A-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/A-t1": "7a8bff7db881a35a4c31400db8ea8769f3d1e08a48158c8dde5ffe1f84dd7218",
+  "g4/A-t2": "d635296017d54d4fd7ce0fb28f37dfd2a5e4f7d77c8a19b8ebb18ca9e8378832",
+  "g4/B-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/B-t1": "1f8e742230a5bb66b2da34115ef4138cc7c447b0e1f76b4c42da7b6d2a1269d6",
+  "g4/B-t2": "d9ed3fa3d8a614f1979248506f6fa941d2e2bc36cb08e5023663d39f09bc365f",
+  "g4/C-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/C-t1": "8540a1a75650633d2b002cc07afe10b91d25a92423ddca7f5b4e9caf6c565476",
+  "g4/C-t2": "8529ad5c9fa22569181a23192a6339769b25ab443d46a0e2565f0b5949515720",
+  "g4/D-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/D-t1": "927322f45130d12f54078dbc73e3a7a23ed92758eae4bf86e897913297b2d67a",
+  "g4/D-t2": "1d3a4223c4b69a231b1e778c217e9955294e99e782c85e98705b6811e12372e0"
+ }
+}

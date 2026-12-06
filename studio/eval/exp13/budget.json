@@ -1,0 +1,1 @@
+{"experiment":"exp13","limits":{"model_tokens":480000,"render_wall_s":200,"human_minutes":0,"money_usd":0},"allocations":{"stage1_decoy":180000,"stage2_real":140000,"gate4":140000,"scoring":20000},"note":"final-context tokens booked per observer; processed-across-turns noted; directing UNMEASURED"}

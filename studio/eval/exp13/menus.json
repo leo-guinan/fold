@@ -1,0 +1,104 @@
+{
+ "descriptions": {
+  "o1": "the same view with more light",
+  "o2": "the same view rendered at higher resolution",
+  "o3": "a close-up of the object's centre",
+  "o4": "a side view of the object",
+  "o5": "a view looking straight up at the object's centre",
+  "o6": "a wide daylight view of the whole room, taken from near the floor",
+  "o7": "a close view of where the object meets the ceiling",
+  "o8": "three moments of the object, a few seconds apart"
+ },
+ "menus": {
+  "A-d": {
+   "P": "o4",
+   "Q": "o7",
+   "R": "o8",
+   "S": "o5",
+   "T": "o6",
+   "U": "o1",
+   "V": "o2",
+   "W": "o3"
+  },
+  "A-r": {
+   "P": "o4",
+   "Q": "o1",
+   "R": "o8",
+   "S": "o2",
+   "T": "o7",
+   "U": "o5",
+   "V": "o3",
+   "W": "o6"
+  },
+  "B-d": {
+   "P": "o1",
+   "Q": "o7",
+   "R": "o3",
+   "S": "o6",
+   "T": "o4",
+   "U": "o8",
+   "V": "o5",
+   "W": "o2"
+  },
+  "B-r": {
+   "P": "o2",
+   "Q": "o7",
+   "R": "o6",
+   "S": "o8",
+   "T": "o5",
+   "U": "o1",
+   "V": "o4",
+   "W": "o3"
+  },
+  "Csel-d": {
+   "P": "o7",
+   "Q": "o3",
+   "R": "o8",
+   "S": "o4",
+   "T": "o6",
+   "U": "o5",
+   "V": "o2",
+   "W": "o1"
+  },
+  "Csel-r": {
+   "P": "o3",
+   "Q": "o1",
+   "R": "o8",
+   "S": "o5",
+   "T": "o6",
+   "U": "o7",
+   "V": "o4",
+   "W": "o2"
+  },
+  "Cper-d": {
+   "P": "o4",
+   "Q": "o5",
+   "R": "o7",
+   "S": "o2",
+   "T": "o1",
+   "U": "o6",
+   "V": "o3",
+   "W": "o8"
+  },
+  "Cper-r": {
+   "P": "o8",
+   "Q": "o1",
+   "R": "o5",
+   "S": "o4",
+   "T": "o6",
+   "U": "o7",
+   "V": "o2",
+   "W": "o3"
+  },
+  "F-d": {
+   "P": "o7",
+   "Q": "o6",
+   "R": "o2",
+   "S": "o1",
+   "T": "o8",
+   "U": "o4",
+   "V": "o3",
+   "W": "o5"
+  }
+ }
+}

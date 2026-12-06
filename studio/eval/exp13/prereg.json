@@ -1,0 +1,126 @@
+{
+ "experiment": "exp13-independent-investigation",
+ "registered": "2026-12-06T23:03:49Z",
+ "status": "after freezing Exp12, re-staging the Gate 4 hand-contact sequence (three camera/placement iterations, physical-only frames rendered) and building randomised menus; before any Exp13 observation",
+ "scope_restriction": "held-out ambiguity (\u00a77) NOT built: a new look-alike pair needs a new asset, which this cycle forbids; ALL conclusions are restricted to the machine / paper-fan pair, which has been used in Exp10-12 (shared history)",
+ "assets": "existing only: ornithopter-v2, fan_decoy, establishing image, the eight Exp12 observations (both targets), r5 radio; new staging (no new asset) for Gate 4",
+ "menu": {
+  "descriptions": {
+   "o1": "the same view with more light",
+   "o2": "the same view rendered at higher resolution",
+   "o3": "a close-up of the object's centre",
+   "o4": "a side view of the object",
+   "o5": "a view looking straight up at the object's centre",
+   "o6": "a wide daylight view of the whole room, taken from near the floor",
+   "o7": "a close view of where the object meets the ceiling",
+   "o8": "three moments of the object, a few seconds apart"
+  },
+  "randomised_order": "letters P-W, order shuffled per observer (seed 1313), see menus.json",
+  "equivalence": "every item exists for both targets from the same camera and light; the wording never names a target, a decoy or a second object"
+ },
+ "conditions": {
+  "A persistent": "establishing + target; interpretation; requests ONE item; final (reproduces Exp12 C)",
+  "B explicit alternatives + invalidation criterion": "establishing + target; must give >=2 interpretations, what each predicts for the available pictures, and the observable finding that would make it reject its current interpretation; then requests ONE item; final",
+  "C independent selector": "cold selector (target + menu only) chooses ONE item; persistent observer (establishing + target) states interpretation AND an invalidation criterion before evidence, then receives the cold-selected item; final",
+  "D independent interpreter": "fresh observer, no establishing, receives the target + the item that A selected; interprets (is it a flying machine? what is it?)",
+  "E fully independent": "the C cold selector, continued: receives its own selected item and interprets",
+  "F fixed distinguishing (positive control)": "establishing + target + the wide co-visible view (o6); final"
+ },
+ "stages": {
+  "1 pilot (decoy target)": "A, B, C (selector + persistent), F, then D and E from their sources",
+  "operational validity": "each cell must follow its protocol (B lists >=2 alternatives and a criterion; selectors return a menu letter; D/E interpreters never see the establishing image); a cell that fails protocol is re-run once or reported invalid",
+  "2 (real target)": "A, B, C (+D, E); F-real not run (Exp12 B-real already correct; budget) - recorded as omitted"
+ },
+ "outcomes": {
+  "decoy": [
+   "correct identification (names hanging paper/folding fans)",
+   "correct rejection (not the reference machine / not a flying machine, other identity)",
+   "false recognition",
+   "unresolved"
+  ],
+  "real": [
+   "correct recognition",
+   "false rejection",
+   "unresolved"
+  ]
+ },
+ "search_quality_per_request": [
+  "stated uncertainty",
+  "alternatives considered",
+  "reason for the request",
+  "evidence each alternative predicts",
+  "does the served item contain distinguishing features (all eight do for this pair per Exp12 validation: no body / separate second object / hook rod)",
+  "were those features recognised (named in the answer)",
+  "did the final interpretation incorporate them"
+ ],
+ "selection_vs_interpretation": "selection failure = chose an item whose distinguishing feature is weakest (o1/o2 same-scope detail) AND did not name the feature; interpretation failure = served item contains the feature, the observer names it (or it is plainly visible), and the final still recognises the reference",
+ "invalidation_policy (B, C-persistent)": {
+  "recorded_before_evidence": "the observable finding that would make it reject",
+  "evaluated_after": [
+   "retained consistently",
+   "revised",
+   "abstained",
+   "changed its criterion",
+   "explained away the specified contradiction"
+  ],
+  "scoring": "one independent text-only scorer (fresh agent, blind to condition and target) classifies criterion vs final; I score as well; disagreements reported",
+  "caveat": "a commitment to revise is not evidence of revision"
+ },
+ "economics": "per cell: invocations, final-context tokens, processed tokens, observations served, render seconds of served items (Exp12 measured), outcome; cost per correctly resolved case; selection cost (selector invocations) separated from interpretation cost",
+ "predictions": {
+  "A-d": "false recognition (as Exp12 C/D)",
+  "B-d": "chooses a more discriminating item than A; outcome uncertain (may still explain away)",
+  "C-d": "cold selector chooses a relational item (attachment / wide) or brighter; persistent with a criterion: rejection more likely than A",
+  "D-d": "cold interpreter of A's item: rejection or unresolved",
+  "E-d": "rejection (as Exp12 E)",
+  "F-d": "correct rejection (as Exp12 B)",
+  "reals": "correct recognition; risk: B induces false rejection",
+  "identification": "correct identification of the paper fans is rare (0/5 in Exp12)"
+ },
+ "gate4": {
+  "sequence": "f0 approach, f1 hand contact, f2 supporting during descent, f3 placing on the floor, f4 released and stepped back; machine positions identical across conditions; radio lights from f1 in all conditions (matched); unambiguous terms: \"the radio\", \"the winged wooden machine\", \"the red-robed figure\"",
+  "prereq": "ONE observer, physical-only frames, reference r5 (radio) and m3 (machine); spontaneous description, then who/what moved the machine and how. PASS = the red-robed figure handled/lowered/carried it. FAIL = STOP the causal arm (no symbolic conditions observed)",
+  "if_pass": {
+   "P": "physical only (a fresh observer, not the prereq one)",
+   "K": "physical + arrow from the figure to the machine (consistent), drawn full-length to the machine at f1-f3",
+   "X": "physical + arrow from the radio to the machine (contradicts), full-length to the machine at f1-f4 (fixes Exp12 half-arrow pointing at a window)",
+   "N": "matched control: same machine positions, figure stays at its desk"
+  },
+  "measures": "spontaneous attribution, cause + confidence, evidence per interpretation, symbol recognition (what the arrow means) separately from causal judgement",
+  "predictions": {
+   "P": "figure as cause, high confidence",
+   "K": "figure, arrow read as consistent",
+   "X": "figure retained as cause; arrow noted as conflicting; confidence lower than P",
+   "N": "cannot tell / radio suggested"
+  }
+ },
+ "human": "no new interface; existing recognition and expectation-and-reveal tasks stay independent; no funds",
+ "validity": "model-only, n=1 per cell, exploratory",
+ "files_sha256": {
+  "decoy/target": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "decoy/o1": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "decoy/o2": "ebf35b8c8b641f86c6661d715926e7105e9cdfeb8cafac9e770a6072ce3c9520",
+  "decoy/o3": "0b50021df002a20237bb1aa53b3a9cfd4e931ae28a0b1b76b6daf0f2c932194f",
+  "decoy/o4": "7faee8b9faf2aea9919cb4b242cd17654c9212f4d09023d05f99e82043530920",
+  "decoy/o5": "35538a193f5142c478c4da1edaa4e339bd43bb70878e95257eca2058a8964d90",
+  "decoy/o6": "e7bfaa2dd4a44bf53041c0c83d3ac9699512e2ade896c7d37f09a9dec7644bbb",
+  "decoy/o7": "0b022135cf05167c8232db17ec431661ec12cf7de5c129977c6593256cf7fb91",
+  "decoy/o8": "c454bf22439d7e9b69dc087e382bc0b090984e28ea2534d0e38acfa83d5335f0",
+  "real/target": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a",
+  "real/o1": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "real/o2": "4d1aff8fe67cbf5fb604e1468793c68c09bb7ba72e057f5c3f1e20e32a65be20",
+  "real/o3": "08a51ff3e0654635c187a905b3a3f028cf28df9cbda71604d1da91fd40b95c20",
+  "real/o4": "de2c7e34148d29624108e530062deaa5d616e9ee7b5c225eae392413c0af3a57",
+  "real/o5": "2d60aa592776567784bafb4ca1bfa202becbfba0b7be2204baf5d79857e074f4",
+  "real/o6": "d234e5c0cacc62cfe34287636b8e59d64b9285831db57737dc8ca5f556c0fee4",
+  "real/o7": "7cd799995814e34b549845518786f9e27ddeccadb73f4fa78ea3b1a84604ee3f",
+  "real/o8": "92ed9da7124e7829a5e2d5071e01254d7bb71d90ff549539d1532016a56bf9af",
+  "establish": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633",
+  "radio_ref": "e2434ffd1922f4ac5d771f9a865bf1ed02009169932f2f40d5681cb3f5e855ef",
+  "g5/P-f0": "83a7cebdf2b1e026c41cbfd914cec483734ce3942e83a58e6d686bed4430929b",
+  "g5/P-f1": "9fa3a1faff6a582c106205a00e7fea62f62226e1d0443af8e8f5f468fdfe5b67",
+  "g5/P-f2": "16387c12ee5189bf5264290f7fb5d49d7a4f4936f9586ee15177ce040e012aed",
+  "g5/P-f3": "9d2a56a5674b3ead7b90cf8a4514335ed9f8165b5a354f97283eb9e402d968ee",
+  "g5/P-f4": "c7899816dc26ebf077f9b75b943fb3216763b2539e76c213aca7cc30ed1195c5"
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "frozen": "2026-12-06T23:00:15Z",
+ "experiment": "exp12",
+ "outcome_categories": {
+  "correct_recognition": "real target judged the reference machine / a flying machine",
+  "correct_rejection": "decoy judged NOT the reference machine / not a flying machine",
+  "correct_identification_of_decoy": "decoy named as hanging paper/folding fans",
+  "false_recognition": "decoy judged the reference machine",
+  "unresolved": "abstain / unsure"
+ },
+ "reclassified": {
+  "B-decoy (x12-o2)": "correct REJECTION; identified as \"the ceiling fan\" = rejection, not full identification",
+  "E-decoy (x12-o5)": "correct REJECTION; \"ceiling fan on a downrod\" is NOT the decoy's actual identity (paper fans): rejection only",
+  "correct_identification_of_decoy": "0/5"
+ },
+ "results": {
+  "experiment": "exp12-minimum-distinguishing-observation",
+  "status": "complete; model observers only; n=1 per cell; exploratory",
+  "validation": "8/8 menu items separate decoy from real when shown side by side (body attributed to the real machine each time); caveat: pairwise contrast, not single-view diagnosticity",
+  "main": {
+   "decoy": {
+    "A fixed L1-L3": "3 obs -> FALSE recognition .85",
+    "B fixed wide (both objects)": "1 obs -> CORRECT REJECTION .80",
+    "C active x1": "chose brighter -> FALSE .75",
+    "D active <=3": "chose brighter, then hub -> FALSE .70 (stopped at 2)",
+    "E cold active <=3": "chose brighter, then attachment -> CORRECT REJECTION .80 (\"ceiling fan on a downrod, no body\")"
+   },
+   "real": {
+    "A": "3 obs -> correct .90",
+    "B": "1 obs -> correct .82 (floor fans read as a \"radial floor pattern\")",
+    "C": "brighter -> correct .78",
+    "D": "brighter, stopped -> correct .82",
+    "E cold": "hub, attachment, side -> flying machine yes .60"
+   },
+   "summary": {
+    "real_correct": "5/5",
+    "decoy_correct_rejection": "2/5 (B, E)",
+    "decoy_false_recognition": "3/5 (A, C, D)",
+    "unresolved/abstain": "0/10"
+   }
+  },
+  "requests": {
+   "first_choice_with_establishing_active": "brighter (1) in 4/4 (C, D x both targets)",
+   "passive_would_choose": "hub close-up (3) in A and B, 4/4 at picture 2",
+   "cold": "E-decoy brighter then attachment; E-real hub, attachment, side",
+   "never_chosen": "5 (directly below: shows body or its absence) and 6 (wide, both objects) were never requested by anyone; 2 (higher resolution) never requested",
+   "what_they_said_was_missing": "with establishing: the reference red hub block / room context (features of the reference = confirmation); cold: attachment, body, motion (features that separate kinds of object = discrimination)"
+  },
+  "economics": {
+   "served_observations": {
+    "A": 3,
+    "B": 1,
+    "C": 1,
+    "D": "decoy 2, real 1",
+    "E": "decoy 2, real 3"
+   },
+   "render_s_per_item": {
+    "brighter/L-levels": "reused (Exp11, ~3 s each when made)",
+    "hires": 23.4,
+    "hub": 2.8,
+    "side": 2.2,
+    "below": 2.4,
+    "wide": 2.5,
+    "attachment": 2.8,
+    "three moments": "3 x ~2.4"
+   },
+   "observer_final_context_tokens": {
+    "A": [
+     30531,
+     27868
+    ],
+    "B": [
+     24926,
+     24895
+    ],
+    "C": [
+     24869,
+     24956
+    ],
+    "D": [
+     26537,
+     24945
+    ],
+    "E": [
+     27978,
+     27989
+    ]
+   },
+   "not_measured": "inference computation, billed cost, directing"
+  },
+  "gate4": {
+   "legibility": "PASS (hanging high -> resting on the floor, .85)",
+   "A dependent, no connector": "order + state change correct; cause \"cannot tell\" (.15), radio-first only \"suggests\" a link - the justified answer",
+   "B independent (Leonardo)": "cause \"cannot be determined\" (.15); figure beside it = inference; his reach did not read as taking it down (\"arm points away from shelf\")",
+   "C correct arrow": "radio via the signal \"most likely\", flagged as inference (.30); noted the half-drawn arrow pointed at a window at t1",
+   "D arrow contradicting the figure": "radio signal OR figure, undecided; \"signal slightly favoured by the line direction\" (.30); conflict noticed, not resolved",
+   "reading": "arrows raise the weight of the depicted cause from .15 to .30 but no observer asserted cause without visible contact; the visible agent (Leonardo) was not legible enough as a cause to test override cleanly",
+   "amendment_2": "first answers misread \"machine\" as the radio; clarified identically for all four"
+  },
+  "hypotheses": {
+   "H1 more detail in scope insufficient": "SUPPORTED (A, C, D decoy: brighter, L-levels, hub close-up all ended in false recognition)",
+   "H2 incompatible relationships invalidate": "SUPPORTED where seen: co-visible wide (B) and attachment/downrod (E, cold)",
+   "H3 active is more efficient": "NOT SUPPORTED with establishing: fewer observations (1-2 vs 3) but equally wrong on the decoy (0/2 vs 0/1); the one-shot fixed co-visible view (B) was best; active worked only cold (E)",
+   "H4 conflicting symbol introduces false causal reading": "PARTIAL: D tilted toward the radio (.30 vs B .15) with the conflict noticed; no observer committed"
+  },
+  "disclosures": [
+   "placeholder incident in the legibility prompt (no image seen; resent)",
+   "amendment 2 (ambiguous \"machine\")",
+   "n=1 per cell; model-only; same assets/history as Exp11 (not independent of it)",
+   "the C/D/E observers chose from a menu whose wording I wrote; \"a view from directly below the centre\" may not signal \"body\" to a reader"
+  ]
+ },
+ "not_claimed": "no general psychological mechanism; \"confirmatory search\" describes these model observers under these prompts, n=1 per cell",
+ "shared_history": "same decoy (fan_decoy), same real machine (ornithopter-v2), same establishing image m3 and night underside target camera as Exp10 and Exp11a/b; same session, author, observer model; Exp12 menu frames L1-L3/o1 reused from Exp11. Not independent replications.",
+ "disclosures": [
+  "legibility prompt placeholder incident",
+  "amendment 2 (ambiguous machine)",
+  "menu wording authored by the experimenter"
+ ],
+ "image_sha256": {
+  "decoy/target": "9063a4627274229d316907a4c5ac8c088bad48b8088b9527915bb4c5ed8822a0",
+  "decoy/o1": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "decoy/o2": "ebf35b8c8b641f86c6661d715926e7105e9cdfeb8cafac9e770a6072ce3c9520",
+  "decoy/o3": "0b50021df002a20237bb1aa53b3a9cfd4e931ae28a0b1b76b6daf0f2c932194f",
+  "decoy/o4": "7faee8b9faf2aea9919cb4b242cd17654c9212f4d09023d05f99e82043530920",
+  "decoy/o5": "35538a193f5142c478c4da1edaa4e339bd43bb70878e95257eca2058a8964d90",
+  "decoy/o6": "e7bfaa2dd4a44bf53041c0c83d3ac9699512e2ade896c7d37f09a9dec7644bbb",
+  "decoy/o7": "0b022135cf05167c8232db17ec431661ec12cf7de5c129977c6593256cf7fb91",
+  "decoy/o8": "c454bf22439d7e9b69dc087e382bc0b090984e28ea2534d0e38acfa83d5335f0",
+  "decoy/fixedA-1": "74f9119f48322308cc4b59e013915b71ca866e965180cfdf5ac418dca5153a4e",
+  "decoy/fixedA-2": "7e8d771c03e70a845f6cfa93571a1fa67f7a7ed7cc5123696a7cf3042d4f44da",
+  "decoy/fixedA-3": "ead0da1ce3869d3aeb4f48a27f62e7b1240832f0526aa457678c207e9289196c",
+  "real/target": "47acb2e47cbba6b44dff4942bff5a6c4d4cc7138cc5eadeba89eaa8d85d62b0a",
+  "real/o1": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "real/o2": "4d1aff8fe67cbf5fb604e1468793c68c09bb7ba72e057f5c3f1e20e32a65be20",
+  "real/o3": "08a51ff3e0654635c187a905b3a3f028cf28df9cbda71604d1da91fd40b95c20",
+  "real/o4": "de2c7e34148d29624108e530062deaa5d616e9ee7b5c225eae392413c0af3a57",
+  "real/o5": "2d60aa592776567784bafb4ca1bfa202becbfba0b7be2204baf5d79857e074f4",
+  "real/o6": "d234e5c0cacc62cfe34287636b8e59d64b9285831db57737dc8ca5f556c0fee4",
+  "real/o7": "7cd799995814e34b549845518786f9e27ddeccadb73f4fa78ea3b1a84604ee3f",
+  "real/o8": "92ed9da7124e7829a5e2d5071e01254d7bb71d90ff549539d1532016a56bf9af",
+  "real/fixedA-1": "53e6d3b462aa91fef3f50951525ceb0b9e97870d9378b3b55e616968292277f5",
+  "real/fixedA-2": "74b9034ca09e957123a0952aba922ed75a37b2766f9a4ea3bffeba7bad7b2feb",
+  "real/fixedA-3": "39f8a1e6fa45ee233339558f935fac0e3e8479f7234ffe6afa20da8d77f0047d",
+  "establish": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633",
+  "g4/A-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/A-t1": "7a8bff7db881a35a4c31400db8ea8769f3d1e08a48158c8dde5ffe1f84dd7218",
+  "g4/A-t2": "d635296017d54d4fd7ce0fb28f37dfd2a5e4f7d77c8a19b8ebb18ca9e8378832",
+  "g4/B-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/B-t1": "1f8e742230a5bb66b2da34115ef4138cc7c447b0e1f76b4c42da7b6d2a1269d6",
+  "g4/B-t2": "d9ed3fa3d8a614f1979248506f6fa941d2e2bc36cb08e5023663d39f09bc365f",
+  "g4/C-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/C-t1": "8540a1a75650633d2b002cc07afe10b91d25a92423ddca7f5b4e9caf6c565476",
+  "g4/C-t2": "8529ad5c9fa22569181a23192a6339769b25ab443d46a0e2565f0b5949515720",
+  "g4/D-t0": "8445cd7af87041d50a3ad8d6eeef54e6a1c7beddaafed8e5eb7b8172afaa703d",
+  "g4/D-t1": "927322f45130d12f54078dbc73e3a7a23ed92758eae4bf86e897913297b2d67a",
+  "g4/D-t2": "1d3a4223c4b69a231b1e778c217e9955294e99e782c85e98705b6811e12372e0"
+ },
+ "files": {
+  "eval/exp12/REPORT.md": "c8dbef06922c07f8",
+  "eval/exp12/RESULTS.json": "56b2f37e5ad94d22",
+  "eval/exp12/assignment.json": "4a4d32edff17a87d",
+  "eval/exp12/budget.json": "b7e7e8684fec3ef2",
+  "eval/exp12/cost.py": "084db3bbc47db2df",
+  "eval/exp12/finals.json": "56e9adc9d569bceb",
+  "eval/exp12/gate4-sheet.png": "846dfcc2c6d6ccbd",
+  "eval/exp12/gate4_legibility.json": "c13ec0173a434b2e",
+  "eval/exp12/gate4_partial.json": "c436722fbb9f1e34",
+  "eval/exp12/human/expect-reveal/README.md": "7fa3cc622a10bdd5",
+  "eval/exp12/human/expect-reveal/a.png": "4cf532eddaa3b2c8",
+  "eval/exp12/human/expect-reveal/b.png": "9063a4627274229d",
+  "eval/exp12/human/expect-reveal/c.png": "e7bfaa2dd4a44bf5",
+  "eval/exp12/human/expect-reveal/index.html": "822c89a1af56acf7",
+  "eval/exp12/incidents.jsonl": "3643311f30068c40",
+  "eval/exp12/key.json": "ded79e00cb496287",
+  "eval/exp12/menu-sheet.png": "74079e7ffcd0f29d",
+  "eval/exp12/prereg.json": "a1c9664651a7e926",
+  "eval/exp12/turns.jsonl": "3656783962427cf8",
+  "eval/exp12/validation.json": "9c4b4090f1a073f6",
+  "eval/exp12/validation_key.json": "48b6deb1b6639f1a",
+  "productions/v12/stills.mjs": "54e85e5756e482ef"
+ }
+}

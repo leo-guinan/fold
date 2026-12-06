@@ -1,0 +1,9 @@
+{
+ "asset": "prop/fan-decoy",
+ "exp11": {
+  "underside_L3_daylight_no_context": "folding fan, cannot fly: 3/3 (the shared gate, 11a-A, 11a-C)",
+  "underside_L1-L3_after_ornithopter_establishing": "never read as a fan that cannot fly: 0/3; false same-object at L1 in 2/3; in 11b-E, after night L0, the L3 image was read as \"the machine seen from the end\"",
+  "with_red_seat_block": "false same-object .75 (1/1)",
+  "note": "model-only, n=1 per condition"
+ }
+}

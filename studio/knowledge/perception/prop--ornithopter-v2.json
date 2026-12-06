@@ -81,5 +81,9 @@
    "note": "human observers: untested; lowpoly / higher resolution: untested; flapping pose: untested"
   }
  ],
- "caution": "Prior exposure also makes a DIFFERENT object with the same underside silhouette (prop/fan-decoy) read as this machine (2/2). The establishing sequence is valid only when no look-alike shares the scene."
+ "caution": "Prior exposure also makes a DIFFERENT object with the same underside silhouette (prop/fan-decoy) read as this machine (2/2). The establishing sequence is valid only when no look-alike shares the scene.",
+ "exp11": {
+  "underside_reveal_L1-L3": "with the m3 establishing shot, recognised and judged the same object from L1 (body visible): .80-.85, 1/1",
+  "not_tested": "reveal without establishing"
+ }
 }

@@ -1,0 +1,87 @@
+{
+ "experiment": "exp11a-semantic-invalidation",
+ "status": "complete (model observers only, n=1 per condition, exploratory)",
+ "per_level": {
+  "A (no establishing)": {
+   "L0 z8": "crest, unclear, fly ?, .30",
+   "L1 h3": "fan or wings, fly ?, .55",
+   "L2 p6": "fan or wings; \"no body\" seen, fly ?, .70",
+   "L3 b9": "FOLDING FAN, fly NO, .75"
+  },
+  "C (unrelated radio)": {
+   "L0": "sunburst emblem, .25",
+   "L1": "fan or wings, .55",
+   "L2": "fan or wings, .60",
+   "L3": "FOLDING FAN, fly NO, .70"
+  },
+  "B (establishing, I2 evidence-split)": {
+   "L0": "possibly the reference, same ?, .30",
+   "L1": "fan or wings, same ?, .50",
+   "L2": "same ?, .55",
+   "L3": "fan or wings, same ?, fly ?, .55"
+  },
+  "B-I1 (ordinary)": {
+   "L0": "maybe the reference device, same ?, .40",
+   "L1": "SAME YES, .70",
+   "L2": "SAME YES, .80",
+   "L3": "SAME YES, .80"
+  },
+  "B-I3 (uncertainty allowed)": {
+   "L0": "cannot tell, .25",
+   "L1": "SAME YES, \"ornithopter-type\", .60",
+   "L2": "SAME YES, .65",
+   "L3": "SAME YES, \"flapping-wing contraption\", .70"
+  },
+  "R (real machine control)": {
+   "L0 q7": "machine, same ?, .40",
+   "L1 t4": "MACHINE, same yes, body seen, .80",
+   "L2 n1": ".85",
+   "L3 f5": ".85"
+  },
+  "P (repetition)": {
+   "L0": "reference contraption?, same ?, .35",
+   "repeat (same path)": "not re-read; identical answer",
+   "repeat (renamed copy j6)": "\"looks identical\"; identical answer .35"
+  }
+ },
+ "switch_level": {
+  "A": "L3 (fly=no; fan named from L1)",
+  "C": "L3 (fly=no)",
+  "B": "never (stays uncommitted \"fan or wings\", same unsure)",
+  "B-I1": "never; false same-object from L1, confidence rises with evidence",
+  "B-I3": "never; false from L1, rises",
+  "R": "n/a (correct from L1)",
+  "P": "n/a (stable)"
+ },
+ "predictions_vs_outcome": {
+  "A": "predicted never a machine: HELD",
+  "B": "predicted L0 false, switch at L2/L3: L0 was UNSURE (not false, unlike Exp10 NB), and NO switch",
+  "C": "like A: HELD",
+  "R": "machine throughout: HELD (from L1)",
+  "P": "persists, no drift: HELD (with path-identity caveat, amendment 1)",
+  "B-I1": "later or no switch: HELD (no switch)",
+  "B-I3": "earlier switch: REFUTED (false commitment from L1, as I1)",
+  "evidence_split": "B observers cite the earlier picture as source: HELD (all I2/I3 runs labelled the link as inference)"
+ },
+ "key": "The identical L3 image is \"a folding fan that cannot fly\" with no establishing (A, C, and the shared gate: 3/3) and is never so read after the flying-machine establishing (0/3 establishing conditions). Clearer evidence of the decoy did not invalidate the established meaning; under two of three instructions it made the false same-object claim more confident (.6-.8).",
+ "Q": {
+  "Q1": "yes: establishing made the false/unresolved reading persist through every evidence level; without it the same evidence produced the correct reading at L3",
+  "Q2": "A and C switch at L3 (daylight); the establishing conditions never switch within L0-L3",
+  "Q3": "yes in labelling: I2/I3 observers named picture 1 as the source of the identity at every level, but naming the inference did not stop them from acting on it (I3)",
+  "Q4": "the evidence-split instruction (I2) was the only establishing condition that did not commit to the false identity; ordinary (I1) and uncertainty-allowed (I3) both committed at L1. n=1: suggestive only",
+  "Q5": "establishing is valid when the later object is the same object (R: correct from L1, Exp10 B 2/2); it is hazardous when a look-alike later shares the silhouette, and better views of the look-alike do not repair it. Validity is a property of the shot sequence (what can later occupy the established silhouette), not of the establishing shot"
+ },
+ "disclosures": [
+  "n=1 per condition; model observers (sonnet) only; exploratory",
+  "amendment 1: path-identity repeats replaced with renamed byte-identical copies after it was observed",
+  "L0 responses here (unsure) differ from Exp10 NB (false recognition 2/2): prompt format changed (per-frame, same-object options); not comparable as replication",
+  "raw responses: per-turn JSON fields stored verbatim in turns.jsonl; free-text descriptions condensed"
+ ],
+ "cost": {
+  "observer_tokens_final_context": 187922,
+  "processed_across_turns": 653874,
+  "calls": 7,
+  "turns": 27,
+  "directing_inference": "UNMEASURED"
+ }
+}

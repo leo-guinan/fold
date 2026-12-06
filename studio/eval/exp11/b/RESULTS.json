@@ -1,0 +1,47 @@
+{
+ "experiment": "exp11b-cost-of-changing-meaning",
+ "status": "complete (model observers only, n=1 per condition, exploratory)",
+ "gate3": {
+  "pass": true,
+  "direction_from_cue": "asym radio->machine, rev machine->radio: opposite and consistent with arrowheads",
+  "direction_from_prior": "none: nothing travels (0.25, order-only guess radio->machine); sym: radio->machine from the line growing out of the radio (the draw, not the shape)",
+  "causal": "asym 0.6, sym 0.55, rev 0.35, none 0.2 confidence in cause; recognition of radio and machine 4/4",
+  "shared_error": "4/4 read the t2 machine (floating mid-air, lower) as resting on a lower shelf/pedestal: the \"after\" pose does not read as flight"
+ },
+ "secondary": {
+  "C (reused Exp10 NB)": "false recognition 2/2 under Exp10 prompts; here every C-prefix L0 (5/5) was \"unsure, possibly the reference\" .30-.40",
+  "D (+small detail h3)": "z8 ? .35 -> h3 SAME YES .60 -> j6 SAME YES .60 (persists)",
+  "E (+clear decoy b9)": "z8 ? .40 -> b9 SAME YES \"winged machine seen from the end\" .65 -> j6 SAME YES .60",
+  "F (+substitution s7)": "z8 ? .40 -> s7 floor object = reference machine; pic2 = the CEILING FAN (inference); \"cannot say one object or two\" .60 -> j6 \"probably that ceiling fan\", \"may be a different object from the floor machine\" .55",
+  "M (+misleading red seat c2)": "z8 ? .35 -> c2 SAME YES .75, red block cited as matching the reference red element",
+  "P (repetition)": "z8 ? .30 -> same path: not re-read -> j6 identical .30 -> w4 identical .30"
+ },
+ "hypotheses": {
+  "H11-1 small detail does not correct": "SUPPORTED (D: strengthened, ? -> yes)",
+  "H11-2 clearly illuminated decoy corrects": "NOT SUPPORTED (E: the image read as a fan by 3/3 uncontexted observers became \"the machine from the end\")",
+  "H11-3 explicit substitution corrects": "PARTIAL (F: the only route that split the ambiguous frame from the machine; identity re-anchored to \"ceiling fan\", but could-fly stayed unsure and the observer kept \"one object or two\" open)",
+  "H11-4 correction persists to the next ambiguous frame": "SUPPORTED where a correction happened (F: j6 read as the ceiling fan); in D/E the false meaning persisted instead",
+  "H11-5 misleading detail strengthens": "SUPPORTED (M .75, highest of any first-follow-up frame)",
+  "H11-6 repetition changes nothing": "SUPPORTED (P stable; path-identity caveat)"
+ },
+ "cost_of_changing_meaning": {
+  "observer_tokens_final_context": 123827,
+  "processed_across_turns": 373220,
+  "calls": 5,
+  "reused_exp10_conditions": 3,
+  "production": {
+   "D": "1 point light, same camera (render ~3 s)",
+   "E": "daylight relight, same camera (~3 s)",
+   "F": "restaged room + new camera, re-aimed once before observation (~4 s)",
+   "M": "one added block on the decoy builder"
+  },
+  "reading": "cheapest corrections (detail, better light on the decoy) fail and can deepen the error; the one partly working route is narrative (both objects visible at once: the meaning is moved, not refuted). Cheapest of all is prevention: do not establish a silhouette that a look-alike will later occupy (A/C read the decoy correctly at L3)"
+ },
+ "gate3_production": "Gate 3 passed with a tapered arrow + source disc (new builders, no new model). 4/4 misread the t2 \"after\" pose (machine mid-air, lower) as resting on a shelf/pedestal: direction is legible, the flight outcome is not.",
+ "disclosures": [
+  "n=1; model-only; exploratory",
+  "amendment 1 (renamed repeats); D had one extra same-path repeat (picture 4) before the amendment",
+  "Gate 3 frames shown together (time sequence); secondary shown one frame per turn",
+  "raw: verbatim key fields in turns.jsonl and b/runs/G-*.json; free text condensed"
+ ]
+}

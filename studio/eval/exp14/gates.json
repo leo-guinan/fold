@@ -1,0 +1,58 @@
+{
+ "G1": {
+  "book": {
+   "answer": "closed book",
+   "conf": 0.95,
+   "pass": true
+  },
+  "box": {
+   "answer": "closed lidded box (flat storage/document box); clasp read as a label",
+   "conf": 0.8,
+   "pass": true
+  }
+ },
+ "G2_v1": {
+  "top_pair": {
+   "verdict": "same kind",
+   "pass": true,
+   "note": "restricted view ambiguous as intended"
+  },
+  "side_pair": {
+   "verdict": "same kind",
+   "telling_difference": "uniform light band like page edges vs dark face with a small tan inset (maybe a latch)",
+   "pass": false,
+   "action": "registered repair (re-lit, re-angled) + fresh re-check"
+  }
+ },
+ "action_check": {
+  "f0": "hanging on a rope (attached): PASS",
+  "f1": "figure supports it from below, rope attached: PASS",
+  "f2": "held up by the figure, rope hanging free: PASS",
+  "f3": "held/steadied low by the figure: PASS",
+  "f4": "\"tilted or falling with the machine\": FAIL -> repaired (upright, arms down)",
+  "f5": "on the floor, figure apart: PASS",
+  "tokens": 28974
+ },
+ "G2_v2_side": {
+  "verdict": "same kind",
+  "descriptions": "TOP \"more like a box or ledger with a label\"; BOTTOM \"more like a book with visible pages\"",
+  "telling_difference": "correct (label/clasp vs page edges)",
+  "pass_by_registered_rule": false,
+  "tokens": 21930
+ },
+ "research_arm": {
+  "status": "STOPPED at the evidence-discrimination prerequisite (registered rule: side views must be judged different kinds)",
+  "diagnosis": "the observers DID discriminate in their descriptions (2/2 named page edges vs a clasp/label; one labelled the box \"more like a box\", the book \"a book with visible pages\") but answered the categorical question at a coarser level (\"closed flat rectangular objects\" = same kind). The gate question, not the evidence, is the likely failure: my registered question asked \"same kind?\" without fixing the level of abstraction.",
+  "not_done": "no architecture comparison (A/B/C/D, enforced invalidation) observed on the new pair; Q1-Q5 unanswered for this pair",
+  "next_cycle_fix": "register the discrimination gate at the identity level (\"what is each object?\" -> must name book vs box) BEFORE running; the pair, files and protocol are ready"
+ },
+ "gate4_prereq": {
+  "pass": true,
+  "obs1": "suspended, supported, rope gone/stub, lowered by hand, figure stepped away; setting-down \"not shown\" (unsure, not contradicted); cause: the figure (.70)",
+  "obs2": "all five: suspended, supported, rope off, lowered in stages / \"easing it down\", stepped away; cause: the figure by hand (.70)",
+  "tokens": [
+   32079,
+   32180
+  ]
+ }
+}

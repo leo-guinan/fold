@@ -22,14 +22,14 @@ export async function make({ store }, v) {
     W(0, 'SKY', undefined, day ? { color: [0.85, 0.82, 0.75], strength: 1.6 } : { color: [0.02, 0.025, 0.06], strength: 0.2 });
     W(0, 'SET', 'room', { ch: { daylight: day ? 1 : 0, door: 0 } }); W(0, 'SET', 'writing-desk', { ch: { flame: 1 } });
     for (const [id, a] of day ? [['sun', { energy: 4 }], ['fill', { energy: 160, color: [1, 0.95, 0.88] }]] : [['sun', { energy: 0 }], ['fill', { energy: 60, color: [0.45, 0.55, 1.0] }]]) W(0, 'LIGHT', undefined, { id, ...a });
-    if (!day) W(0, 'LIGHT', undefined, { id: 'lamp', kind: 'point', pos: [O[0] + 0.8, O[1] - 0.6, 1.2], color: [1, 0.85, 0.6], energy: view === 'top' ? 6 : 10 });
+    if (!day) W(0, 'LIGHT', undefined, { id: 'lamp', kind: 'point', pos: [O[0] + 0.8, O[1] - 0.6, 1.2], color: [1, 0.85, 0.6], energy: view === 'top' ? 6 : 22 });
     W(0, 'MOVE', 'leonardo', { pos: [-4.0, -2.6, 0], rot: [0, 0, 135] });
     W(0, 'SET', 'ornithopter', { ch: { build: 1, flap: 0 } }); W(0, 'MOVE', 'ornithopter', { pos: [3.0, 0.6, 2.55], rot: [0, 0, 90] });
     W(0, 'PLACE', undefined, { id: 'target', asset: obj === 'book' ? 'prop/closed-book' : 'prop/wood-box', pos: O, rot: [0, 0, 0] });
     if (view === 'wide') W(0, 'PLACE', undefined, { id: 'ctx', asset: obj === 'book' ? 'prop/ink-quill' : 'prop/iron-key', pos: [O[0] + 0.05, O[1] - 0.32, 0], rot: [0, 0, 30] });
     const S = [O[0], O[1], 0.04];
     cam = { clear: { subject: S, dist: 0.95, az: 55, el: 28, lens: 30 }, top: { subject: S, dist: 1.05, az: 0, el: 88, lens: 30 },
-            side: { subject: S, dist: 1.0, az: 90, el: 16, lens: 30 }, wide: { subject: [O[0], O[1], 0.3], dist: 2.6, az: 40, el: 32, lens: 28 } }[view];
+            side: { subject: S, dist: 0.9, az: 120, el: 14, lens: 30 }, wide: { subject: [O[0], O[1], 0.3], dist: 2.6, az: 40, el: 32, lens: 28 } }[view];
   } else {
     const c = v.split('-')[1], k = +v.split('-f')[1];
     W(0, 'SKY', undefined, { color: [0.02, 0.025, 0.06], strength: 0.2 });
@@ -40,12 +40,12 @@ export async function make({ store }, v) {
     // Machine body along y, Leonardo stands at its +x side facing -x (heading -90 => his forward is world -x).
     const MX = 0.2, MY = -1.5, HOOK = [MX, MY, 3.5];
     // f0 away, f1 support overhead (hooked), f2 unhooked and held, f3 lowered and carried, f4 setting it down, f5 released
-    const arms = [0, 0.83, 0.83, 0.44, 0.44, 0][k], tilt = [0, 0, 0, 0, 45, 0][k];
+    const arms = [0, 0.83, 0.83, 0.44, 0.15, 0][k], tilt = [0, 0, 0, 0, 0, 0][k];
     const reachX = 0.56 * Math.sin(arms * Math.PI), handZ0 = 1.0 - 0.56 * Math.cos(arms * Math.PI);
     // leaning forward by tilt about the feet moves the hands forward and down
     const t = tilt * Math.PI / 180, hx = 1.0 * Math.sin(t) + reachX * Math.cos(t), hz = handZ0 * Math.cos(t) - reachX * Math.sin(t) * 0;
     const LX = MX + hx;                                            // hands exactly under / at the body
-    const mz = [1.61, 1.61, 1.61, handZ0 + 0.13, Math.max(0.3, hz + 0.02), 0.2][k];
+    const mz = [1.61, 1.61, 1.61, handZ0 + 0.13, handZ0 + 0.1, 0.2][k];
     W(0, 'SET', 'ornithopter', { ch: { build: 1, flap: 0 } }); W(0, 'MOVE', 'ornithopter', { pos: [MX, MY, mz], rot: [0, 0, 0] });
     W(0, 'PLACE', undefined, { id: 'hook', asset: 'prop/hook', pos: HOOK, floating: true });
     const hooked = k <= 1; const ropeLen = hooked ? HOOK[2] - (mz + 0.14) - 0.15 : 0.55;

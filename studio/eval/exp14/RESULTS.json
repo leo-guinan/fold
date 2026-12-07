@@ -1,0 +1,66 @@
+{
+ "experiment": "exp14-independent-adjudication",
+ "status": "research arm STOPPED at a registered prerequisite; production arm and Gate 4 COMPLETED; model observers only; n=1-2 per cell; exploratory",
+ "research_arm": {
+  "new_pair": "closed book / wooden box (procedural)",
+  "G1_clear_identity": "PASS 2/2 (book .95; box .80)",
+  "G2_restricted_ambiguity": "PASS (top views \"same kind\")",
+  "G2_side_discrimination": "FAIL x2 by the registered rule (\"same kind\"), although both observers described the telling difference correctly (page edges vs a clasp/label; one: \"more like a box\" vs \"a book with visible pages\")",
+  "verdict": "STOPPED: architectures A/B/C/D and enforced invalidation were not observed on the new pair",
+  "diagnosis": "gate design: \"same kind?\" without a fixed level of abstraction (\"closed flat rectangular object\" vs book/box). The evidence carries the difference; the gate question did not ask for it.",
+  "answers": {
+   "Q1 generalisation": "NOT TESTED",
+   "Q2 adjudication": "NOT TESTED",
+   "Q3 enforced invalidation": "NOT TESTED",
+   "Q4 total cost": "gates only: ~88k tokens + renders; the comparison itself not run",
+   "Q5 when to commission an independent observer": "NOT TESTED (escalation policy not evaluated: no data)"
+  }
+ },
+ "production_arm": {
+  "capabilities_built": [
+   "prop/rope",
+   "prop/hook",
+   "char/maquette-leonardo-v2 (arms channel: down / carry / support overhead; hands; v1 preserved)",
+   "hand-locked placement computed from the arm geometry",
+   "attach/detach (taut rope vs dangling stub)"
+  ],
+  "action_validation": "5/6 actions named in isolation; placing (f4) read as \"falling\" -> one repair (upright, arms down)",
+  "gate4_prereq": "PASS: 2/2 independent observers establish suspended, supported, rope released, lowered by hand, set down / released; cause = the figure (.70, .70); one left the final setting-down \"not shown\" (allowed unsure)"
+ },
+ "gate4_symbolic": {
+  "baseline_no_connector": "figure as cause, .70 / .70",
+  "K consistent (arrow from the figure)": {
+   "cause": "most likely the figure (.40)",
+   "symbol": "misread: the source disc beside the figure's head read as the arrow's blob/head \"pointing toward the radio\"; meaning \"cannot tell\"",
+   "agrees": "partly",
+   "staging_flaw": "source disc reads as an arrowhead (recorded after observation; not re-staged)"
+  },
+  "X contradictory (arrow from the radio)": {
+   "cause": "the rope releasing, with the figure's arm against the machine (.35); radio \"possible only by way of the drawn cyan line\"",
+   "symbol": "recognised: radio signal acting on the machine (from the arrowhead)",
+   "agrees": "partly - \"an overlay or a claim rather than something I observed\""
+  },
+  "reading": "with a legible physical cause, neither connector overrode it (0/2): the contradictory symbol was recognised AND discounted as unobserved; but both connectors lowered causal confidence (.70 -> .40, .35) and the contradictory one demoted the figure from mover to \"arm against the machine as it comes down\". Symbol recognition and causal judgement separated cleanly in X.",
+  "Q6": "yes, the studio can now communicate physical intervention (2/2); a misleading symbol did not override it (1/1) but degraded confidence"
+ },
+ "economics": {
+  "tokens": {
+   "pair_gates": 88419,
+   "production_validation": 28974,
+   "gate4": 127679,
+   "total": 245072
+  },
+  "render_s": {
+   "pair": 41.6,
+   "gate4": 63.7
+  },
+  "not_measured": "billed inference, physical computation, directing"
+ },
+ "disclosures": [
+  "two registered repairs (side view; placing frame), each used once",
+  "X observer tokens: booked 31600 as an estimate, corrected to the reported 31856",
+  "K connector staging flaw found after observation",
+  "n=1 per symbolic condition, 2 for the prerequisite",
+  "no human observations in 14 experiments: the major limitation"
+ ]
+}

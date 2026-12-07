@@ -1,0 +1,27 @@
+{
+ "id": "prop/iron-key",
+ "version": 1,
+ "builder": "iron_key",
+ "describe": "Exp14 context prop: a large iron key.",
+ "params": {},
+ "size": [
+  0.2,
+  0.08,
+  0.012
+ ],
+ "channels": {},
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

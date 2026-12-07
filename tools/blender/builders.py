@@ -423,3 +423,75 @@ def signal_disc(k, p):
     """A flat teal disc: the source mark of the directional connector. Channel glow."""
     m = k.cyl('disc', 0.14, 0.03, (0, 0, 0), 'signal', seg=16, rot=(90, 0, 0))
     k.drive_emission(m, 'glow', 'var*3')
+
+
+# ---------- Experiment 14: minimal physical-interaction kit (v1 maquette, ropes and props untouched) ----------
+
+@builder('maquette2')
+def maquette2(k, p):
+    """Maquette v2: the v1 figure with one arm channel covering the full swing. 'arms' 0 = hanging, 0.44 = forward
+    (carrying), 0.83 = raised overhead (supporting). Hands sit 0.55 m from the shoulders at (0, 0, 1.0)."""
+    body = k.cyl('robe', 0.26, 1.1, (0, 0, 0.55), p.get('robe', 'cloth_red'), seg=10, r2=0.14)
+    k.ball('head', 0.13, (0, 0, 1.27), 'wood', sub=2)
+    k.cyl('cap', 0.12, 0.08, (0, 0, 1.38), p.get('cap', 'cloth_red'), seg=10, r2=0.1)
+    for s in (-1, 1):
+        arm = k.empty(f'shoulder{s}', (0.18 * s, 0, 1.0))
+        k.cyl(f'arm{s}', 0.05, 0.55, (0, 0, -0.27), p.get('robe', 'cloth_red'), seg=6, parent=arm)
+        k.ball(f'hand{s}', 0.06, (0, 0, -0.56), 'wood', sub=1, parent=arm)
+        k.drive(arm, 'rotation_euler', 'arms', '-var*3.14159', index=0)
+
+
+@builder('rope')
+def rope(k, p):
+    """A hanging rope: from the node origin straight down. Channel 'len' (metres)."""
+    hub = k.empty('rope_hub', (0, 0, 0))
+    k.cyl('rope', 0.014, 1.0, (0, 0, -0.5), 'wood_dark', seg=6, parent=hub)
+    k.drive(hub, 'scale', 'len', 'max(var, 0.001)', index=2)
+
+
+@builder('hook')
+def hook(k, p):
+    """An iron ceiling hook: a plate and a short eye."""
+    k.box('plate', (0.16, 0.16, 0.03), (0, 0, 0), 'iron')
+    k.cyl('stem', 0.02, 0.12, (0, 0, -0.07), 'iron', seg=6)
+    k.cyl('eye', 0.05, 0.03, (0, 0, -0.15), 'iron', seg=10, rot=(90, 0, 0))
+
+
+# ---------- Experiment 14: a new look-alike pair (closed book / wooden box) and two context props ----------
+
+@builder('closed_book')
+def closed_book(k, p):
+    """A closed book, 0.34 x 0.25 x 0.075: dark covers overhanging a cream page block on three sides, a rounded spine
+    along the -x edge. From directly above it is a plain dark rectangle."""
+    W, D, H, c = 0.34, 0.25, 0.075, 0.012
+    k.box('cover_bottom', (W, D, c), (0, 0, c / 2), 'wood_dark')
+    k.box('pages', (W - 0.02, D - 0.02, H - 2 * c), (0.01, 0, H / 2), 'paper')
+    k.box('cover_top', (W, D, c), (0, 0, H - c / 2), 'wood_dark')
+    k.cyl('spine', H / 2, D, (-W / 2, 0, H / 2), 'wood_dark', seg=12, rot=(90, 0, 0))
+
+
+@builder('wood_box')
+def wood_box(k, p):
+    """A small wooden box with the same footprint and dark top as the closed book: solid dark sides, a lid seam,
+    a brass clasp on the front (+x) face and two brass hinges at the back (-x)."""
+    W, D, H = 0.34, 0.25, 0.075
+    k.box('body', (W, D, H - 0.022), (0, 0, (H - 0.022) / 2), 'wood_dark')
+    k.box('seam', (W - 0.006, D - 0.006, 0.004), (0, 0, H - 0.020), 'iron')
+    k.box('lid', (W, D, 0.018), (0, 0, H - 0.009), 'wood_dark')
+    k.box('clasp', (0.008, 0.05, 0.045), (W / 2 + 0.004, 0, H - 0.03), 'brass')
+    for y in (-0.07, 0.07): k.box(f'hinge{y}', (0.008, 0.035, 0.03), (-W / 2 - 0.004, y, H - 0.022), 'brass')
+
+
+@builder('ink_quill')
+def ink_quill(k, p):
+    """Context prop: an inkpot with a quill standing in it."""
+    k.cyl('pot', 0.04, 0.06, (0, 0, 0.03), 'glass_dark', seg=10)
+    k.cyl('quill', 0.007, 0.32, (0.04, 0, 0.17), 'paper', seg=5, rot=(0, 20, 0), r2=0.025)
+
+
+@builder('iron_key')
+def iron_key(k, p):
+    """Context prop: a large iron key lying flat."""
+    k.cyl('bow', 0.035, 0.012, (0, 0, 0.006), 'iron', seg=10)
+    k.box('shank', (0.14, 0.016, 0.012), (0.1, 0, 0.006), 'iron')
+    k.box('bit', (0.025, 0.035, 0.012), (0.16, 0.022, 0.006), 'iron')

@@ -1,0 +1,27 @@
+{
+ "id": "prop/wood-box",
+ "version": 1,
+ "builder": "wood_box",
+ "describe": "Exp14 look-alike pair: a small wooden box, same footprint and dark top as the closed book; lid seam, brass clasp, hinges.",
+ "params": {},
+ "size": [
+  0.36,
+  0.25,
+  0.075
+ ],
+ "channels": {},
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

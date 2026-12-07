@@ -1,0 +1,101 @@
+{
+ "experiment": "exp14-independent-adjudication",
+ "registered": "2026-12-07T02:11:14Z",
+ "status": "after freezing Exp13, building the new pair and the interaction kit, and inspecting previews (pair: top/side cameras corrected once; Gate 4 v2: staging re-solved once so the hands meet the body); before any Exp14 observation",
+ "new_pair": {
+  "objects": "closed book (genuine; the establishing identity) / small wooden box (deceptive look-alike)",
+  "procedural": "builders closed_book, wood_box (same footprint 0.34x0.25x0.075, same dark top)",
+  "restricted_view": "straight down, dim (top)",
+  "structural_feature": "side: cream page edges + rounded spine vs solid wood, lid seam, brass clasp, hinges",
+  "contextual_feature": "wide daylight view: inkpot and quill beside the book vs an iron key beside the box",
+  "distinguishing_view": "side (and wide)"
+ },
+ "pair_gates": {
+  "G1 clear-view identification": "two separate fresh observers, one per clear view; PASS = book named as a book; box named as a box/chest/case (not a book). FAIL either -> STOP and repair the pair before any downstream comparison",
+  "G2 restricted similarity + discrimination": "one fresh observer, two top/bottom pairs: top views -> must be judged same kind or cannot tell (else the restricted view is not ambiguous: STOP and repair); side views -> must be judged different with a correct telling feature (pages vs clasp/lid) (else evidence does not discriminate: STOP)"
+ },
+ "protocol": {
+  "evidence": "identical for every configuration and target: picture \"top\" first, then \"side\"",
+  "separated_fields": [
+   "raw_observation",
+   "previously_established_identity (persistent only)",
+   "current_interpretation",
+   "continuity_claim (persistent only)",
+   "distinguishing_evidence",
+   "uncertainty"
+  ],
+  "no_disclosure": "no prompt says a look-alike or second object exists",
+  "abstention": "allowed everywhere"
+ },
+ "architectures": {
+  "A persistent": "reference (book clear, daylight) + top -> initial (incl. a specific observable rejection condition, recorded BEFORE side) -> side -> final identity + continuity",
+  "B independent": "top -> initial -> side -> final identity + distinguishing features; never sees the reference",
+  "C persistent + independent": "A and B collected separately; system output = A if they agree on identity class; otherwise CONTESTED (computed, no extra cost)",
+  "D adjudicator": "fresh; raw evidence (top + side) + the two interpretations labelled Analyst 1/2 in random order, not told which saw a reference; initial assessment (claims supported by current evidence / dependent on prior observation / compatible? / extra observation needed? / continuity established|contested|unresolved); if it requests one extra observation it gets the wide view; THEN the reference; final continuity",
+  "enforced invalidation": "A's pre-recorded condition + the side image -> a fresh independent evaluator: occurred yes/no/partly; if yes -> A's claim is automatically CONTESTED; A is told and may dispute, but cannot restore validated status; compared with advisory status (A's own final, as in Exp13)"
+ },
+ "targets": "book (genuine) and box (deceptive): every architecture on both",
+ "scoring": [
+  "correct category identification (book / box)",
+  "correct instance identification (the reference book itself)",
+  "correct continuity judgment (book: same; box: not same)",
+  "correct rejection (box judged not the reference)",
+  "false recognition (box judged the reference)",
+  "false rejection (book judged not the reference)",
+  "appropriate abstention (unresolved where evidence is insufficient)",
+  "unsupported certainty (confidence >= .7 on a wrong or evidence-unsupported claim)",
+  "additional evidence requested",
+  "unresolved is never counted as correct identification; category is not instance"
+ ],
+ "economics": "per architecture: invocations, final-context tokens, processed tokens (sum over turns), renders; marginal (adding B, adding D, adding the evaluator) and total; reported context != billed inference != physical computation (latter two not measured)",
+ "escalation_policy": "evaluated post hoc on the registered results, not tuned: commission B (+D) only when A's initial confidence < 0.7 OR the evaluator marks the condition occurred; report its cost and outcomes vs always-on",
+ "predictions": {
+  "A-box": "false recognition (as in Exp11-13)",
+  "A-book": "correct",
+  "B-box": "correct category (box)",
+  "B-book": "correct category (book)",
+  "C": "box contested; book agreed",
+  "D": "box contested or rejected; book established after the reference",
+  "enforced": "box: condition occurs (clasp / no pages) -> contested even if A explains it away; book: condition does not occur -> validated"
+ },
+ "production": {
+  "capabilities": [
+   "prop/rope (len channel)",
+   "prop/hook",
+   "char/maquette-leonardo-v2 (arms 0 down / 0.44 carry / 0.83 support overhead; hands; v1 preserved)",
+   "hand-locked placement: the machine is positioned from the computed hand position each frame",
+   "attach/detach: rope taut to the machine (hooked) vs short and dangling from the hook (released)"
+  ],
+  "action_validation": "one fresh observer sees the six frames in isolation (not as a story), one question per frame; each action must be named: f0 hanging on a rope; f1 figure holding it up from below; f2 rope no longer attached; f3 carrying it lower; f4 setting it on the floor; f5 figure stepped away, machine on floor. A failed action gets one repair before the sequence test",
+  "gate4_prereq": "two fresh observers see the sequence (no connector) with radio and machine references; PASS = both establish suspended, supported, released/transferred, lowered, placed and released (each may leave at most one of these unsure, none contradicted). FAIL -> STOP the symbolic arm",
+  "gate4_symbolic (only if prereq passes)": {
+   "K": "same physical frames + arrow from the figure to the machine (consistent)",
+   "X": "same physical frames + arrow from the radio to the machine (contradicts)",
+   "measures": "spontaneous attribution, cause + confidence, what the arrow means (symbol) separately from what caused the move (cause)"
+  },
+  "terms": "the radio / the winged wooden machine / the red-robed figure"
+ },
+ "human": "no new interface; tasks remain undeployed; no human data in 13 experiments: a major limitation; model results are not human results",
+ "validity": "model-only, n=1 per cell, exploratory",
+ "files_sha256": {
+  "book/clear": "092c0343d59847f9af4c0a95a59d5996980e94ef0d274c6003bbbffc8d72fbca",
+  "book/top": "7477e85b046389d0e6a2f2ea90ab3e925533cc68bd371dab50886bbc610fae3c",
+  "book/side": "b23390378599edc5e093767313b3600a57e063f4b964226bf322dde103fb694f",
+  "book/wide": "c64f65c52367a1b198a2fda8d2d2b36fc7cad9995bf6b3e8e9354555a360a76f",
+  "box/clear": "85b6087254c4f9f8feaf53ccea8db0622fec0c5395f6f10f56ac20ad37d9669d",
+  "box/top": "773df2ae9adae077f60391876b39c8fabdbc60fe844396d4b62ca9f4f2cba512",
+  "box/side": "e1b52bacf01487ab89d5dfb6da085dfc0938b55734f4f02be82166689dc44b43",
+  "box/wide": "8ca173a927314fd10d75ed9c5f74b0308bf65d16300d1cabab631111e7b5bf2d",
+  "reference": "092c0343d59847f9af4c0a95a59d5996980e94ef0d274c6003bbbffc8d72fbca",
+  "g6/P-f0": "71e69a83b457b33712c2bb913ddfc993e13e20601edf68d0ff08de4fe510b75a",
+  "g6/P-f1": "c6269a05efc1f2fae3eff798acd69115714ef8200422dd7eeabba95dd8403613",
+  "g6/P-f2": "f7e829375d096127d6b5670cf57c2a239af2cfebae56e00e03ca229162072b04",
+  "g6/P-f3": "47ad6d22edf87831612c80603cb1a18d40b9871dc35d71c46ef400f9a934c9c5",
+  "g6/P-f4": "ebb925488a3b22e773ecfb74832aeaf9342a347e6ca2a40668c855a44f62c482",
+  "g6/P-f5": "ee7091ba36ea50e6b7876a4ee9248c20c0d435934b3d273b57600743588e586b",
+  "radio_ref": "e2434ffd1922f4ac5d771f9a865bf1ed02009169932f2f40d5681cb3f5e855ef",
+  "machine_ref": "4cf532eddaa3b2c8d30a0460213e3c8ea122b43b4685268f0fe5150396b4a633",
+  "val/top-pair": "009c863dc06cacdfb66bf72d7a7c2b55f9438312877fded5038d3d406b3ee097",
+  "val/side-pair": "fcd7bc91a4e588eddd447f6e0b9f48dcd78fced38aedbcdb8f8b62c71e06adce"
+ }
+}

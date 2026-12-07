@@ -1,0 +1,27 @@
+{
+ "id": "prop/closed-book",
+ "version": 1,
+ "builder": "closed_book",
+ "describe": "Exp14 look-alike pair: a closed book (cream page edges on three sides, rounded spine).",
+ "params": {},
+ "size": [
+  0.36,
+  0.25,
+  0.075
+ ],
+ "channels": {},
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

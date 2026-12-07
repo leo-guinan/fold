@@ -1,0 +1,45 @@
+{
+ "id": "char/maquette-leonardo-v2",
+ "version": 2,
+ "builder": "maquette2",
+ "describe": "Leonardo maquette v2 (Exp14): v1 figure with hands and one full-swing arm channel (arms 0 down, 0.44 forward/carry, 0.83 raised/support). v1 preserved.",
+ "params": {
+  "robe": "cloth_red",
+  "cap": "cloth_red"
+ },
+ "size": [
+  0.5,
+  0.5,
+  1.45
+ ],
+ "channels": {
+  "arms": "0..1, 0 hanging, 0.44 forward, 0.83 overhead",
+  "reach": "v1 compatibility only: accepted, not driven (use arms)"
+ },
+ "anchors": {
+  "head": [
+   0,
+   0,
+   1.27
+  ],
+  "shoulders": [
+   0,
+   0,
+   1.0
+  ],
+  "arm_len": 0.56
+ },
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

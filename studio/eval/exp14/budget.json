@@ -1,0 +1,1 @@
+{"experiment":"exp14","limits":{"model_tokens":460000,"render_wall_s":400,"human_minutes":0,"money_usd":0},"allocations":{"pair_gates":80000,"architectures":200000,"production_validation":60000,"gate4":120000},"note":"production capability (rope, hook, maquette v2 carry/support, hand-locked placement) accounted separately; final-context tokens booked; directing UNMEASURED"}

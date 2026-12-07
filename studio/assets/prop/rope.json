@@ -1,0 +1,29 @@
+{
+ "id": "prop/rope",
+ "version": 1,
+ "builder": "rope",
+ "describe": "Exp14 hanging rope, straight down from its node; channel len (m).",
+ "params": {},
+ "size": [
+  0.03,
+  0.03,
+  1
+ ],
+ "channels": {
+  "len": "metres"
+ },
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

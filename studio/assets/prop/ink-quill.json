@@ -1,0 +1,27 @@
+{
+ "id": "prop/ink-quill",
+ "version": 1,
+ "builder": "ink_quill",
+ "describe": "Exp14 context prop: inkpot with a quill.",
+ "params": {},
+ "size": [
+  0.1,
+  0.1,
+  0.33
+ ],
+ "channels": {},
+ "anchors": {},
+ "deps": [],
+ "looks": [
+  "lowpoly",
+  "clay",
+  "pixel"
+ ],
+ "provenance": {
+  "made_by": "Claude (Anthropic) for Future Radio studio",
+  "made": "2026-12-04",
+  "license": "CC0-1.0",
+  "source": "procedural: tools/blender/builders.py",
+  "purchased": false
+ }
+}

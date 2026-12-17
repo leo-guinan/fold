@@ -1,0 +1,9 @@
+{
+ "id": "lead",
+ "name": "Lead",
+ "role": "lead",
+ "instrument": "choir-high",
+ "gain": 0,
+ "pan": 0,
+ "mute": false
+}

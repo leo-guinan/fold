@@ -1,0 +1,110 @@
+{
+ "leave-1": {
+  "vel": 0.76,
+  "push": -8
+ },
+ "leave-2": {
+  "vel": 0.64,
+  "push": -8
+ },
+ "leave-3": {
+  "vel": 0.72,
+  "push": -8
+ },
+ "leave-4": {
+  "vel": 0.72,
+  "push": -8
+ },
+ "leave-5": {
+  "vel": 0.76,
+  "push": -8
+ },
+ "leave-6": {
+  "vel": 0.64,
+  "push": -8
+ },
+ "leave-7": {
+  "vel": 0.76,
+  "push": -8
+ },
+ "song-1": {
+  "vel": 0.82,
+  "push": -8
+ },
+ "song-2": {
+  "vel": 0.7,
+  "push": -8
+ },
+ "song-3": {
+  "vel": 0.78,
+  "push": -8
+ },
+ "song-4": {
+  "vel": 0.78,
+  "push": -8
+ },
+ "song-5": {
+  "vel": 0.82,
+  "push": -8
+ },
+ "song-6": {
+  "vel": 0.7,
+  "push": -8
+ },
+ "song-7": {
+  "vel": 0.82,
+  "push": -8
+ },
+ "have-1": {
+  "vel": 0.9,
+  "push": -8
+ },
+ "have-2": {
+  "vel": 0.78,
+  "push": -8
+ },
+ "have-3": {
+  "vel": 0.86,
+  "push": -8
+ },
+ "have-4": {
+  "vel": 0.86,
+  "push": -8
+ },
+ "have-5": {
+  "vel": 0.9,
+  "push": -8
+ },
+ "have-6": {
+  "vel": 0.78,
+  "push": -8
+ },
+ "have-7": {
+  "vel": 0.9,
+  "push": -8
+ },
+ "enough-1": {
+  "vel": 0.8,
+  "push": -8
+ },
+ "enough-2": {
+  "vel": 0.8,
+  "push": -8
+ },
+ "enough-3": {
+  "vel": 0.8,
+  "push": -8
+ },
+ "enough-4": {
+  "vel": 0.72,
+  "push": -8
+ },
+ "enough-5": {
+  "vel": 0.72,
+  "push": -8
+ },
+ "enough-6": {
+  "vel": 0.84,
+  "push": -8
+ }
+}

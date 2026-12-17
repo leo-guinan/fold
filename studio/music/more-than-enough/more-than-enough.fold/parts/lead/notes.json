@@ -1,0 +1,283 @@
+{
+ "notes": {
+  "leave": [
+   {
+    "id": "leave-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 71,
+    "lyric": "Leave",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 69,
+    "lyric": "a",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-3",
+    "at": 2,
+    "dur": 1,
+    "pitch": 67,
+    "lyric": "light",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-4",
+    "at": 3,
+    "dur": 1,
+    "pitch": 71,
+    "lyric": "on,",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 72,
+    "lyric": "leave",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 71,
+    "lyric": "a",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-7",
+    "at": 6,
+    "dur": 2,
+    "pitch": 69,
+    "lyric": "chair,",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "song": [
+   {
+    "id": "song-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 71,
+    "lyric": "There's",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 72,
+    "lyric": "a",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-3",
+    "at": 2,
+    "dur": 1,
+    "pitch": 76,
+    "lyric": "song",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-4",
+    "at": 3,
+    "dur": 1,
+    "pitch": 72,
+    "lyric": "for",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 74,
+    "lyric": "all",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 71,
+    "lyric": "to",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-7",
+    "at": 6,
+    "dur": 2,
+    "pitch": 69,
+    "lyric": "share;",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "have": [
+   {
+    "id": "have-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 76,
+    "lyric": "What",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 74,
+    "lyric": "we",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-3",
+    "at": 2,
+    "dur": 1,
+    "pitch": 74,
+    "lyric": "have",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-4",
+    "at": 3,
+    "dur": 1,
+    "pitch": 69,
+    "lyric": "is",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 71,
+    "lyric": "what",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 74,
+    "lyric": "we",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-7",
+    "at": 6,
+    "dur": 2,
+    "pitch": 76,
+    "lyric": "love,",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "enough": [
+   {
+    "id": "enough-1",
+    "at": 0,
+    "dur": 1,
+    "pitch": 76,
+    "lyric": "and",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-2",
+    "at": 1,
+    "dur": 1,
+    "pitch": 72,
+    "lyric": "it's",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-3",
+    "at": 2,
+    "dur": 1,
+    "pitch": 74,
+    "lyric": "more",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-4",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 72,
+    "lyric": "than",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-5",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 69,
+    "lyric": "e-",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-6",
+    "at": 4,
+    "dur": 3.5,
+    "pitch": 67,
+    "lyric": "nough.",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ]
+ },
+ "gaps": {}
+}

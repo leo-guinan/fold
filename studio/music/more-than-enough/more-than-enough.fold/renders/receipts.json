@@ -1,0 +1,482 @@
+{
+ "sampleRate": 48000,
+ "renderers": [
+  {
+   "id": "fold-synth",
+   "version": "1",
+   "deterministic": true,
+   "describe": "Built-in synthesiser. Follows vowels, never sings words."
+  }
+ ],
+ "sounds": {
+  "renders/reference.wav": {
+   "sha256": "c8c564b5e29e564e8cf8de85be03ee1b6b3f9a3453865a6964fa63962cf57aaa",
+   "bytes": 4371804,
+   "included": false
+  },
+  "renders/mix.wav": {
+   "sha256": "c8c564b5e29e564e8cf8de85be03ee1b6b3f9a3453865a6964fa63962cf57aaa",
+   "bytes": 4371804,
+   "included": false
+  },
+  "parts/lead/stem.wav": {
+   "sha256": "f11418a332c4f2ece646247082cd42e7224fe02982a0dae9862171ecc61ec041",
+   "bytes": 2185924,
+   "included": false
+  },
+  "parts/alto/stem.wav": {
+   "sha256": "444661b9e53fb07c8107e00556ac57c9d82b701a4898f11f88a604d1f4019d6c",
+   "bytes": 2185924,
+   "included": false
+  },
+  "parts/tenor/stem.wav": {
+   "sha256": "1434098fd34eae9561549df0cec3252eb83fcff33b83117788ef54f63fc6da34",
+   "bytes": 2185924,
+   "included": false
+  },
+  "parts/bass/stem.wav": {
+   "sha256": "0e2a5a397194015f43bb2d5d6ac2bba91470f762c4fa20b2cb5ae4a6e3672176",
+   "bytes": 2185924,
+   "included": false
+  },
+  "parts/kit/stem.wav": {
+   "sha256": "88b997d659b86ffa3ec96be3aba29e807d0e8a4fceb730afcaf9ac9f0f849118",
+   "bytes": 2185924,
+   "included": false
+  },
+  "renders/phrases/efe2048c87611ad6d164.wav": {
+   "sha256": "61aa46c31ac68990f8620d56652c35113ac15ef446e31f46b5ab82d87a80969d",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/3ef88be33240bbd1f064.wav": {
+   "sha256": "22a3b9ec0a96b7a33962e6496de047b597e8e31c65eb10ee29bf839ba1778c2d",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/21fb125c107db97fcf89.wav": {
+   "sha256": "4f5a4f66defd63227c49d68b64469f3a28c5c39595ca94ab5ab5cc610ce6f85b",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/c0c7a374f7c1fc0023cd.wav": {
+   "sha256": "7a47d14e0074a407171d061d237fa858d5b016525e17ba503bb11b57d9af0c72",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/07ce1e229d40f831210a.wav": {
+   "sha256": "e8e1040e8e0b09628ca352006d45f30550cda9bb90b268ad64df9326da0cb460",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/49e7224abeee46dfa8f3.wav": {
+   "sha256": "33173b7a9e80d38dcc3127fe96020e54898052e22d40a9f6f19469a8733e9047",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/9bfb44ddaf98f62a1c1f.wav": {
+   "sha256": "9dae00cf1a710972064d248b51a0e4bad96242d88b1f0acb77dbd2c795412942",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/23cdda291fbee0f3ac91.wav": {
+   "sha256": "a52b381ac13a4d1ca8cb1f3fe305fc5d449f68986290eae967afaaf73fa08b13",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/29618d6bf7bc20a76193.wav": {
+   "sha256": "e4dd7d6f608c1a79ff5b440b5f9b231008f321397479c12ba4d38ab1a6b1715b",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/ac036bed49f3c17444cd.wav": {
+   "sha256": "ec92eb2a5306f227594bcb44645082e51c8f471c319ce308f3c133b59b9f19f4",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/0cb361745f9b935e625e.wav": {
+   "sha256": "ff1b317e01ae02afd24a1dc7f05f3e860aff2b7e3748a832144b92ffb75b2353",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/c912c76aaf49dc1c7419.wav": {
+   "sha256": "8611b3e59aa3b1a6c5fd17e88d8a9e49a59782c1c3066aa7dc48bf0fa11a172a",
+   "bytes": 636514,
+   "included": false
+  },
+  "renders/phrases/01209dcb664511ce1577.wav": {
+   "sha256": "b1d42b076e29cf00f112d4519adba4604ece8470f9d07ab8ac6dc7c466743415",
+   "bytes": 626914,
+   "included": false
+  },
+  "renders/phrases/d5403986ca12e6a24481.wav": {
+   "sha256": "02b07f5618ff486e97e200c9feedec350ee690adb3b4a4179679c5ccc2c98e30",
+   "bytes": 626914,
+   "included": false
+  },
+  "renders/phrases/2e94b13c301eb3d3c097.wav": {
+   "sha256": "2b92af083531c24ffd5830d7fed33e8a0e161d1e0048d5c87aec88aec0eab5ef",
+   "bytes": 626914,
+   "included": false
+  },
+  "renders/phrases/2207f91f524538a935b2.wav": {
+   "sha256": "d299ec7a87ef3998adaf0983e2c93023b321f8d3b98bc8ad8ddb8be50ddd0ee3",
+   "bytes": 626914,
+   "included": false
+  },
+  "renders/phrases/deeb75d63869be77cddd.wav": {
+   "sha256": "8073355144fee2dc3ba3cb7208bc28236309699f2440497c738a7d171796ec56",
+   "bytes": 641314,
+   "included": false
+  },
+  "renders/phrases/51a7878797fac8822869.wav": {
+   "sha256": "c75e8e863938fffa1f1ab4666d72688cbb90056de816609ede5c02d72e700e97",
+   "bytes": 641314,
+   "included": false
+  }
+ },
+ "note": "The audio is not in this folder. The renderers above remake it exactly from the pack; check the result against these hashes.",
+ "plan": {
+  "renders": [
+   {
+    "id": "lead:leave",
+    "key": "efe2048c87611ad6d164",
+    "phrase": "leave",
+    "inputs": {
+     "score": "e6a2acfb6d1b4a09c7b9",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "c845ae3e820f0050e133",
+     "instrument": "08a24d0d5d7a1b6ee9b6",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "lead:song",
+    "key": "3ef88be33240bbd1f064",
+    "phrase": "song",
+    "inputs": {
+     "score": "4c9c06b5b7a9c8d28569",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "a51ffb70e218f0027695",
+     "instrument": "08a24d0d5d7a1b6ee9b6",
+     "before": "4683bca9efa021453633",
+     "renderer": "fold-synth@1"
+    },
+    "context": "slides in from A4 at the end of the phrase before"
+   },
+   {
+    "id": "lead:have",
+    "key": "21fb125c107db97fcf89",
+    "phrase": "have",
+    "inputs": {
+     "score": "31c65e7d6675d4a63c6c",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "c5a318513d32f8c4c1bf",
+     "instrument": "08a24d0d5d7a1b6ee9b6",
+     "before": "4683bca9efa021453633",
+     "renderer": "fold-synth@1"
+    },
+    "context": "slides in from A4 at the end of the phrase before"
+   },
+   {
+    "id": "lead:enough",
+    "key": "c0c7a374f7c1fc0023cd",
+    "phrase": "enough",
+    "inputs": {
+     "score": "a2d6355895175f3735f4",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "484a7e8ffc147490144d",
+     "instrument": "08a24d0d5d7a1b6ee9b6",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "alto:leave",
+    "key": "07ce1e229d40f831210a",
+    "phrase": "leave",
+    "inputs": {
+     "score": "d77e5098bf4b3df5f6d1",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "6da08c547e982984599b",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "alto:song",
+    "key": "49e7224abeee46dfa8f3",
+    "phrase": "song",
+    "inputs": {
+     "score": "75932e4bef0ce6d4506d",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "da585020a8fc29ca9183",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "alto:have",
+    "key": "9bfb44ddaf98f62a1c1f",
+    "phrase": "have",
+    "inputs": {
+     "score": "c387188ee9abd4a60b1c",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "f7da4139a084299a477b",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "alto:enough",
+    "key": "23cdda291fbee0f3ac91",
+    "phrase": "enough",
+    "inputs": {
+     "score": "2574327fc6a267db41b8",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "a470b8956518ae534be0",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "tenor:leave",
+    "key": "29618d6bf7bc20a76193",
+    "phrase": "leave",
+    "inputs": {
+     "score": "7feec074f334447372f1",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "4883bc55d664f164f75a",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "tenor:song",
+    "key": "ac036bed49f3c17444cd",
+    "phrase": "song",
+    "inputs": {
+     "score": "91a2bed787ffecb486b5",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "00683bae3d53538e226c",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "tenor:have",
+    "key": "0cb361745f9b935e625e",
+    "phrase": "have",
+    "inputs": {
+     "score": "ef2546ab1fa63069b26b",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "679dda3ae3d260b31d06",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "tenor:enough",
+    "key": "c912c76aaf49dc1c7419",
+    "phrase": "enough",
+    "inputs": {
+     "score": "165a13c21111c9ce9205",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "85365aae7abb823db9ef",
+     "instrument": "1aaad8926ba85030f863",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "bass:leave",
+    "key": "01209dcb664511ce1577",
+    "phrase": "leave",
+    "inputs": {
+     "score": "5c5d17731c115b215c32",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "e47912a9fe6ecd7b6774",
+     "instrument": "cc3a0c0ef8b1008b1876",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "bass:song",
+    "key": "d5403986ca12e6a24481",
+    "phrase": "song",
+    "inputs": {
+     "score": "2274c796c9f614581686",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "e47912a9fe6ecd7b6774",
+     "instrument": "cc3a0c0ef8b1008b1876",
+     "before": "e52a4d0a386c183d1508",
+     "renderer": "fold-synth@1"
+    },
+    "context": "slides in from F♯2 at the end of the phrase before"
+   },
+   {
+    "id": "bass:have",
+    "key": "2e94b13c301eb3d3c097",
+    "phrase": "have",
+    "inputs": {
+     "score": "3c23bb5a530efaa9af92",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "e47912a9fe6ecd7b6774",
+     "instrument": "cc3a0c0ef8b1008b1876",
+     "before": "be12f0f49f647b48b207",
+     "renderer": "fold-synth@1"
+    },
+    "context": "slides in from B2 at the end of the phrase before"
+   },
+   {
+    "id": "bass:enough",
+    "key": "2207f91f524538a935b2",
+    "phrase": "enough",
+    "inputs": {
+     "score": "0482e87480d0fa07aae5",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "5f664d4385ded7a8e77a",
+     "instrument": "cc3a0c0ef8b1008b1876",
+     "before": "166fe2682aa1c1f3dbfa",
+     "renderer": "fold-synth@1"
+    },
+    "context": "slides in from G2 at the end of the phrase before"
+   },
+   {
+    "id": "kit:leave",
+    "key": "deeb75d63869be77cddd",
+    "phrase": "leave",
+    "inputs": {
+     "score": "3bc6841746cea9f3fffb",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "fc625aae57e00e07c51e",
+     "instrument": "52354511e3757269fd03",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "kit:song",
+    "key": "deeb75d63869be77cddd",
+    "phrase": "song",
+    "inputs": {
+     "score": "3bc6841746cea9f3fffb",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "fc625aae57e00e07c51e",
+     "instrument": "52354511e3757269fd03",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "kit:have",
+    "key": "deeb75d63869be77cddd",
+    "phrase": "have",
+    "inputs": {
+     "score": "3bc6841746cea9f3fffb",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "fc625aae57e00e07c51e",
+     "instrument": "52354511e3757269fd03",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   },
+   {
+    "id": "kit:enough",
+    "key": "51a7878797fac8822869",
+    "phrase": "enough",
+    "inputs": {
+     "score": "2135292e9e5673a75bf3",
+     "tempo": "a5317708fa394d333f3d",
+     "feel": "81b0dbd2b55487469590",
+     "instrument": "52354511e3757269fd03",
+     "before": "74234e98afe7498fb5da",
+     "renderer": "fold-synth@1"
+    }
+   }
+  ],
+  "stems": [
+   {
+    "kind": "stem",
+    "id": "stem:lead",
+    "part": "lead",
+    "renders": [
+     "lead:leave",
+     "lead:song",
+     "lead:have",
+     "lead:enough"
+    ],
+    "key": "1dadc6b0c8975db945af"
+   },
+   {
+    "kind": "stem",
+    "id": "stem:alto",
+    "part": "alto",
+    "renders": [
+     "alto:leave",
+     "alto:song",
+     "alto:have",
+     "alto:enough"
+    ],
+    "key": "fa6d0a01ed2c42349a16"
+   },
+   {
+    "kind": "stem",
+    "id": "stem:tenor",
+    "part": "tenor",
+    "renders": [
+     "tenor:leave",
+     "tenor:song",
+     "tenor:have",
+     "tenor:enough"
+    ],
+    "key": "1ddbe725589151c6c0f4"
+   },
+   {
+    "kind": "stem",
+    "id": "stem:bass",
+    "part": "bass",
+    "renders": [
+     "bass:leave",
+     "bass:song",
+     "bass:have",
+     "bass:enough"
+    ],
+    "key": "0f37e7ffb6714ba4c5ae"
+   },
+   {
+    "kind": "stem",
+    "id": "stem:kit",
+    "part": "kit",
+    "renders": [
+     "kit:leave",
+     "kit:song",
+     "kit:have",
+     "kit:enough"
+    ],
+    "key": "9c47f19802d8cb410d6e"
+   }
+  ],
+  "mix": {
+   "kind": "mix",
+   "id": "mix",
+   "stems": [
+    "stem:lead",
+    "stem:alto",
+    "stem:tenor",
+    "stem:bass",
+    "stem:kit"
+   ],
+   "key": "acb44041fd770e7e1208"
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "format": "fold-song-pack",
+ "schema": 1,
+ "id": "more-than-enough",
+ "title": "More Than Enough (chorus fixture)",
+ "rights": {
+  "composition": "original, written for this fixture",
+  "lyrics": "original, written for this fixture",
+  "license": "CC0-1.0",
+  "notes": "Title from the Future Radio song of the same name; none of that song is used here."
+ },
+ "head": "base",
+ "doc": "1e2e65ef93f85ffe308e",
+ "original": "1e2e65ef93f85ffe308e",
+ "audio": "reproducible from the pack",
+ "files": {
+  "composition/lyrics.txt": "eab5eb87d0f36cd6e6a91338bf35fdb180fd26a573b3a8613faee75c67affb6b",
+  "composition/score.mid": "1118cbc3e4f3c31108b87b8d5415821756f1b1098445287949e1aa50fec72a81",
+  "composition/score.musicxml": "6384f526efb118c38be931e514827dba180a50ed6a9022f1152cda76289133d5",
+  "composition/tempo.json": "d303b50c3acc15621c490f1c6304e83b2c9f6744afa987537818ea1ceff7399f",
+  "history/provenance.json": "e9901857be603151536acacbb3dd21457d301ca91af9ff775ec6af37fad21d1a",
+  "history/revisions.json": "e966b024bdb2651d191e22d4c62d1b3a33f9abe604f09687a89eef41244eb2a9",
+  "instruments/profiles.json": "271adc486068567320d9d69b5bdb30f1eb3ba49e86715629eead399887942437",
+  "parts/alto/notes.json": "78ffc90b2b2ee64965b3db9fc3711e92f51d7937301667abaa91031175e52891",
+  "parts/alto/part.json": "e4b3de675f597bbbb211703dd21669aa8c7f9d1d9b638cb5bed439808c54308f",
+  "parts/alto/performance.json": "3121fc4233db1bd6cd1527ca333baa79dfb63d3a48e5fe4fe0a7c0cb02235151",
+  "parts/bass/notes.json": "f12a16bdb2a05d6d8b3ded6520042665b05077805fee022b57d414dd319a2967",
+  "parts/bass/part.json": "4f43166a3f58d4ca7a8f6dcf5bc91e21ec774a4827688a6fa62128949c70e77a",
+  "parts/bass/performance.json": "b93842e2ac08e31f3da3063d17f07749bab36480e02506decdcbcc21067c78ea",
+  "parts/kit/notes.json": "7ec1135054cac12908bce5eb025bce97583d2ffaee58cb9948757cbdc018a303",
+  "parts/kit/part.json": "30c7bdf2ac78c2628daaa551ad64d6d2f7bd91db2bae4d534742b1ca042b13b3",
+  "parts/kit/performance.json": "9c0f26745b54b530ff54a7ce14c3bb0cb2916255dfc068a3be7f30b416e64f48",
+  "parts/lead/notes.json": "e4040aa6129e51148d6935770fc0d237250769a449887c876bc504fc06070a95",
+  "parts/lead/part.json": "8e0e0596c5a73a02b1274192feae643566e61274b5ca9d495e72084589c84fe0",
+  "parts/lead/performance.json": "aa422ae84822350152cf67d8e37765bf2649db65108e1393ed74d00cd8243ff6",
+  "parts/tenor/notes.json": "565812e29bbbc5e2660950c3fea02c551774ca65bc6c3e70548ab3060f94d82f",
+  "parts/tenor/part.json": "8f7264fc821644a84961c117b111730498691939563523ad473a6da706d84368",
+  "parts/tenor/performance.json": "b22fb1ab14f33f8df0b5de6328d42fbe2586b9eaae10acb04ee71d63441a75ae",
+  "renders/receipts.json": "4ca46bfd7c838905a42971b9264f0648e166312b7e7e73d3d1aeaa54ee3374e4",
+  "timeline/arrangement.json": "a10f0679680b4d552606935667ec4a227adcd5f51b33b421ebeff978177d8e6a",
+  "timeline/phrases.json": "ef07c37f1e6bdcd0debb69dc6e8f48d544856c707f8ee8f613c7e80c34a0618d"
+ }
+}

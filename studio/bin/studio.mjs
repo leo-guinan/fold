@@ -14,6 +14,13 @@
 //   node studio/bin/studio.mjs ledger                          cost report
 //   node studio/bin/studio.mjs findings [--production id] [--shot n] [--component camera|lighting|effect|board|asset|look] [--min 2]
 //                                                              evaluation evidence for directors: what failed, where, how often seen
+//   node studio/bin/studio.mjs music                           songs the studio makes itself (studio/music/FOLD-MUSIC.md)
+//   node studio/bin/studio.mjs music build <song>              render what's missing; write the pack, song map, mix and stems
+//   node studio/bin/studio.mjs music edit <song> <OP> '<json>' change one thing; say what it reaches; render only that
+//   node studio/bin/studio.mjs music compare <song> <a> <b>    what differs between two versions (base, e1, e2 …)
+//   node studio/bin/studio.mjs music impact <song> <production> [--from base]    which shots a song edit changes
+//   node studio/bin/studio.mjs music export <song> [--out file.zip]   |   music import <file.zip>
+//   node studio/bin/studio.mjs music editor                    build the editor page and serve it
 import fs from 'node:fs'; import path from 'node:path';
 import { MOVES, cutsOf, sampleScene, checkShots, frameAt } from '../../dist/esm/index.js';
 import { loadStore, catalogue, STUDIO, REPO } from '../lib/store.mjs';
@@ -105,5 +112,6 @@ switch (cmd) {
     }
     break;
   }
+  case 'music': await (await import('./music.mjs')).music(rest, { opt, store }); break;
   default: console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').filter(l => l.startsWith('//')).map(l => l.slice(3)).join('\n'));
 }

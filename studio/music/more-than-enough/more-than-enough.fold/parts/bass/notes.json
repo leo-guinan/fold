@@ -1,0 +1,303 @@
+{
+ "notes": {
+  "leave": [
+   {
+    "id": "leave-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 42,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-3",
+    "at": 2,
+    "dur": 1.5,
+    "pitch": 40,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-4",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 47,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-7",
+    "at": 6,
+    "dur": 1.5,
+    "pitch": 50,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-8",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 42,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "song": [
+   {
+    "id": "song-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 40,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-3",
+    "at": 2,
+    "dur": 1.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-4",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 47,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 45,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-7",
+    "at": 6,
+    "dur": 1.5,
+    "pitch": 50,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-8",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 47,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "have": [
+   {
+    "id": "have-1",
+    "at": 0,
+    "dur": 1.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-2",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-3",
+    "at": 2,
+    "dur": 1.5,
+    "pitch": 50,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-4",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 48,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-5",
+    "at": 4,
+    "dur": 1.5,
+    "pitch": 47,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-6",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 42,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-7",
+    "at": 6,
+    "dur": 1.5,
+    "pitch": 40,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-8",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "enough": [
+   {
+    "id": "enough-1",
+    "at": 0,
+    "dur": 1,
+    "pitch": 45,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-2",
+    "at": 1,
+    "dur": 1,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-3",
+    "at": 2,
+    "dur": 1,
+    "pitch": 42,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-4",
+    "at": 3,
+    "dur": 1,
+    "pitch": 50,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-5",
+    "at": 4,
+    "dur": 3.5,
+    "pitch": 43,
+    "lyric": "doom",
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ]
+ },
+ "gaps": {}
+}

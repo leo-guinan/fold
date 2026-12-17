@@ -1,0 +1,15 @@
+{
+ "order": [
+  "leave",
+  "song",
+  "have",
+  "enough"
+ ],
+ "parts": [
+  "lead",
+  "alto",
+  "tenor",
+  "bass",
+  "kit"
+ ]
+}

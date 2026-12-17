@@ -35,6 +35,7 @@ CC0. TypeScript, no runtime dependencies.
 | `host` | `Player` for the browser and `EngineHooks` (`window.__fold`) for the export tools |
 | `audit` | checks a production should pass: clean replay, determinism, one action at a time, captioned, on cue, cut fits |
 | `music` | the song as the clock: `TempoMap` (bars, beats and sections as a frame for time, following a drifting tempo), `Signals` (stem levels at t), `compileBoard` (a board of musical addresses → events, each with its `cause`), `alignWords`, the `onTheMusic` rule, music audits (`cutsOnTheGrid`, `gatedBy`, `motionHasCause`, `cutDensity`) and `SongSound` |
+| `songpack` | songs as editable packs: score, performance, instruments and mix as separate layers, edits as checked events, a dependency graph that renders only what an edit reaches, and the files to take elsewhere ([Fold Music](studio/music/FOLD-MUSIC.md)) |
 
 ## Quick start
 

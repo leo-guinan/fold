@@ -1,0 +1,9 @@
+{
+ "id": "bass",
+ "name": "Bass",
+ "role": "bass",
+ "instrument": "choir-low",
+ "gain": 0,
+ "pan": 0,
+ "mute": false
+}

@@ -1,0 +1,9 @@
+{
+ "id": "tenor",
+ "name": "Tenor",
+ "role": "harmony",
+ "instrument": "choir-mid",
+ "gain": -2.5,
+ "pan": 0.35,
+ "mute": false
+}

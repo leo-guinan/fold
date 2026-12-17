@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Fold Music</title>
+<meta name="claude:search" content="A song editor and small multitrack studio for an eight-bar vocal chorus kept as a song pack. Play the parts together, mute or solo each one, drag notes on a piano roll, change lyrics, chords and instruments, and see which phrases have to be rendered again. Compare versions A/B, restore an earlier one, and export stems, MIDI, MusicXML or the whole pack.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--desk:light-dark(#0e4a54,#082a30);--desk2:light-dark(#0a3a43,#061f24);--on:#f3fbfb;--on2:light-dark(#b9dade,#9cc3c8);--paper:light-dark(#fff,#13262b);--fold:light-dark(#e3eeef,#1a3339);--ink:light-dark(#11272c,#e6f1f2);--ink2:light-dark(#4c6469,#a3bcc0);--line:light-dark(#cbdcde,#2c484e);--go:#ffd23f;--bad:light-dark(#a8201a,#ff9a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-weight:800;font-size:clamp(28px,4.4vw,42px);line-height:1.05;letter-spacing:-.02em}h2{font-weight:800;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+button,input,select{font:inherit;color:inherit}button,select,.file{min-height:44px;padding:0 14px;border-radius:6px;border:1.5px solid currentColor;background:transparent;font-weight:500;cursor:pointer}
+button:hover:not(:disabled),.file:hover{background:color-mix(in srgb,currentColor 12%,transparent)}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}select option{color:#11272c;background:#fff}
+.in{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,3vw,32px)}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lyr{font-family:Literata,Georgia,serif}.q{color:var(--ink2)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=text],input[type=number]{height:44px;padding:0 10px;border-radius:6px;border:1.5px solid var(--line);background:transparent}
+input[type=range]{accent-color:var(--c,var(--go));height:32px;width:100%;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{background:var(--desk);color:var(--on);padding-block:22px 0}.top .in{display:grid;gap:16px}
+.head{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between}.head p{color:var(--on2)}
+.bar{position:sticky;top:0;z-index:5;background:var(--desk);color:var(--on);padding-block:10px}
+#play{background:var(--go);color:#11272c;border-color:var(--go);font-weight:800;min-width:92px}#play:hover{background:#ffe07a}
+#pos{min-width:8.5em}.ab{display:flex;border:1.5px solid currentColor;border-radius:6px;overflow:hidden}.ab button{border:0;border-radius:0}.ab button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--on);color:var(--desk)}
+.bar label{display:flex;align-items:center;gap:8px}.bar input[type=number]{width:76px;border-color:var(--on2)}.sp{flex:1}
+</style>
+<header class="top"><div class="in"><div class="head"><div><h1 id="title">Fold Music</h1><p id="sub"></p></div></div></div></header>
+<div class="bar"><div class="in row">
+  <button id="play">Play</button><button id="home" aria-label="Back to the start">Start</button><button id="loop" class="tog" aria-pressed="false">Loop phrase</button>
+  <span id="pos">Bar 1, beat 1</span>
+  <span class="ab" role="group" aria-label="Which version plays"><button id="hearA" aria-pressed="false">Original</button><button id="hearB" aria-pressed="true">Now</button></span>
+  <span class="sp"></span>
+  <label>Tempo <input id="bpm" type="number" min="30" max="260" step="1"></label><button id="undo">Undo</button><button id="redo">Redo</button>
+</div></div>
+
+<style>
+.song{background:var(--desk);color:var(--on);padding-bottom:26px}.tracks{display:grid;grid-template-columns:210px minmax(0,1fr);column-gap:14px}
+#folds{grid-column:2;display:grid;height:62px;padding-top:4px}.fold{position:relative;border:0;border-radius:0;height:58px;padding:16px 8px 0;text-align:left;color:var(--ink);font-weight:700;line-height:1.15;overflow:hidden;clip-path:polygon(0 12px,100% 0,100% 100%,0 100%);background:var(--paper)}
+.fold:nth-child(even){clip-path:polygon(0 0,100% 12px,100% 100%,0 100%);background:var(--fold)}.fold:hover{background:var(--go)!important;color:#11272c}
+.strip{padding:8px 0;display:grid;grid-template-columns:1fr 40px 40px;gap:2px 6px;align-items:center;border-top:1px solid color-mix(in srgb,var(--on) 18%,transparent)}.strip .nm{border:0;text-align:left;padding:0;font-weight:700;display:flex;gap:8px;align-items:center;min-height:40px}.strip .nm i{width:14px;height:14px;border-radius:3px;background:var(--c);box-shadow:0 0 0 1.5px var(--on)}
+.strip .ms{min-height:40px;padding:0;width:40px}.strip .ms[aria-pressed=true]{background:var(--go);color:#11272c;border-color:var(--go)}.strip input{grid-column:1/-1;height:24px}
+.lane{position:relative;border-top:1px solid var(--line);background:var(--paper);min-height:78px}.lane canvas{position:absolute;inset:0;width:100%;height:100%}.cells{position:absolute;inset:0;display:grid}.cells button{border:0;border-radius:0;height:100%;background:transparent;box-shadow:none}.cells button:hover{background:color-mix(in srgb,var(--c) 10%,transparent)}.cells button[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--c)}
+.silent{opacity:.42}#head{position:absolute;top:0;bottom:0;width:2px;background:var(--go);box-shadow:0 0 0 1px #11272c;pointer-events:none;left:0}.over{grid-column:2;grid-row:1/span 40;position:relative;pointer-events:none;z-index:2}
+#folds{grid-row:1}.strip{grid-column:1}.lane{grid-column:2}
+#say{min-height:3em;padding-top:12px;font-weight:500}#say.bad{color:#ffd9d3}
+@media(max-width:760px){.tracks{grid-template-columns:minmax(0,1fr)}#folds,.over,.strip,.lane{grid-column:1}.bar{position:static}.strip{grid-template-columns:1fr 1fr 40px 40px}.strip input{grid-column:2;grid-row:1}.lane{min-height:60px}.fold{font-size:13px;padding-inline:5px}.bar .sp{display:none}}
+</style>
+<section class="song"><div class="in"><div class="tracks" id="tracks"><div id="folds"></div><div class="over"><div id="head"></div></div></div><p id="say" role="status" aria-live="polite">Getting the parts ready.</p></div></section>
+
+<style>
+.score{padding-block:26px}.score .in{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px 28px}.score header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+#roll{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}#roll .n{cursor:grab}#roll .n:focus{outline:none}#roll .edge{cursor:ew-resize}
+#chords{position:relative;height:50px}#chords input{position:absolute;width:64px;height:44px;font-weight:700}
+.side{display:grid;gap:14px;align-content:start}.side label{display:grid;gap:4px;font-weight:500}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.side input,.side select{width:100%}.side select{border-color:var(--line)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink2);font-size:14px}.key svg{vertical-align:-3px;margin-right:6px}
+@media(max-width:900px){.score .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="score" style="--c:#c93a2b"><div class="in"><header><h2 id="where"></h2><div class="row"><button id="add">Add a note</button><button id="del">Delete note</button><button id="again">Play phrase twice</button><button id="cut">Take phrase out</button></div></header>
+  <div><div id="chords" aria-label="Chords"></div><svg id="roll" role="group" aria-label="Notes. Drag to move, drag the right edge to change length, or use the arrow keys."></svg>
+    <p class="key" id="key"></p></div>
+  <div class="side"><div id="noteBox"></div>
+    <label>Instrument <select id="inst"></select></label><p class="q" id="cando"></p><label>Left to right <input id="pan" type="range" min="-1" max="1" step="0.05"></label></div>
+</div></section>
+
+<style>
+.know{background:var(--fold);padding-block:28px}.know .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 40px}.know h2+p{margin:4px 0 14px}
+#graph{display:grid;gap:5px;max-width:640px}#graph>div{display:grid;gap:5px;align-items:center}#graph span{font-size:14px}#graph .hd{color:var(--ink2);font-size:13px}.nd{height:30px;border-radius:4px;border:1.5px solid var(--c,var(--ink2));background:var(--paper);font-size:13px;display:grid;place-items:center;overflow:hidden;white-space:nowrap}.nd.made{background:var(--c,var(--ink));color:#fff}:root .nd.made.mx{color:var(--paper)}.nd.kept{border-style:dashed}
+#why{margin:14px 0 0;padding-left:20px}#versions{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto;background:var(--paper)}#versions li{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}#versions li.cur{box-shadow:inset 4px 0 0 var(--go)}#versions .no{color:var(--bad)}#versions button{border-color:var(--line);padding:0 10px}#versions small{display:block;color:var(--ink2);font-size:13px}
+@media(max-width:900px){.know .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="know"><div class="in"><div><h2>What the change reached</h2><p class="q" id="reach"></p><div id="graph"></div><ul id="why"></ul></div>
+<div><h2>Versions</h2><p class="q">Nothing is overwritten. Restoring adds a new version on top.</p><ol id="versions"></ol></div></div></section>
+
+<style>.more{background:var(--desk);color:var(--on);padding-block:30px 40px}.more .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 40px}.more h2{margin-bottom:8px}.more p{color:var(--on2);margin-bottom:12px}.more .row{margin-bottom:10px}.file{display:inline-flex;align-items:center}.file:focus-within{outline:3px solid var(--go);outline-offset:2px}.file input{position:absolute;opacity:0;width:1px;height:1px}#ask{margin-top:10px}</style>
+<section class="more"><div class="in">
+  <div><h2>Add a part</h2><p>A suggested harmony follows the lead on the nearest free chord tone. Its notes are marked as inferred until you change them.</p><div class="row"><button id="harm">Suggest a harmony</button><button id="drop">Remove this part</button></div></div>
+  <div><h2>Unfold a recording</h2><p>Experimental. Reads one melodic line, at this song's tempo, into inferred notes and gaps. It works on plucked or struck lines; choirs and full mixes come back in pieces.</p><div class="row"><label class="file">Choose a recording<input id="rec" type="file" accept="audio/*"></label><select id="selfie" aria-label="Unfold one of this song's own parts"></select></div></div>
+  <div><h2>Take it with you</h2><p>The pack holds the score, the performance, the instruments, every version and the sound.</p><div class="row"><button data-x="pack">Song pack</button><button data-x="light">Pack without audio</button><button data-x="mix">Mix (WAV)</button><button data-x="stem">This part (WAV)</button><button data-x="xml">MusicXML</button><button data-x="mid">MIDI</button></div><div class="row"><label class="file">Open a pack<input id="open" type="file" accept=".zip,application/zip"></label></div><div id="ask"></div></div>
+</div></section>
+<script>/*{{ENGINE}}*/</script>
+<script type="application/json" id="pack">/*{{PACK}}*/</script>
+<script>/*{{APP}}*/</script>
+</body></html>

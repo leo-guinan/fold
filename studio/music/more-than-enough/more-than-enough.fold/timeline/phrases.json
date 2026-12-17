@@ -1,0 +1,90 @@
+{
+ "leave": {
+  "id": "leave",
+  "name": "Leave a light on",
+  "bars": 2,
+  "chords": [
+   {
+    "at": 0,
+    "symbol": "G"
+   },
+   {
+    "at": 2,
+    "symbol": "Em"
+   },
+   {
+    "at": 4,
+    "symbol": "C"
+   },
+   {
+    "at": 6,
+    "symbol": "D"
+   }
+  ]
+ },
+ "song": {
+  "id": "song",
+  "name": "There's a song",
+  "bars": 2,
+  "chords": [
+   {
+    "at": 0,
+    "symbol": "Em"
+   },
+   {
+    "at": 2,
+    "symbol": "C"
+   },
+   {
+    "at": 4,
+    "symbol": "G"
+   },
+   {
+    "at": 6,
+    "symbol": "D"
+   }
+  ]
+ },
+ "have": {
+  "id": "have",
+  "name": "What we have",
+  "bars": 2,
+  "chords": [
+   {
+    "at": 0,
+    "symbol": "C"
+   },
+   {
+    "at": 2,
+    "symbol": "D"
+   },
+   {
+    "at": 4,
+    "symbol": "Bm"
+   },
+   {
+    "at": 6,
+    "symbol": "Em"
+   }
+  ]
+ },
+ "enough": {
+  "id": "enough",
+  "name": "More than enough",
+  "bars": 2,
+  "chords": [
+   {
+    "at": 0,
+    "symbol": "Am"
+   },
+   {
+    "at": 2,
+    "symbol": "D7"
+   },
+   {
+    "at": 4,
+    "symbol": "G"
+   }
+  ]
+ }
+}

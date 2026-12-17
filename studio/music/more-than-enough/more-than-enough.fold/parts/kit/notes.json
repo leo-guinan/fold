@@ -1,0 +1,787 @@
+{
+ "notes": {
+  "leave": [
+   {
+    "id": "leave-1",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-2",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-3",
+    "at": 0.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-4",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-5",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-6",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-7",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-8",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-9",
+    "at": 2.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-10",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-11",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-12",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-13",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-14",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-15",
+    "at": 4.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-16",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-17",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-18",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-19",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-20",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-21",
+    "at": 6.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-22",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-23",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "leave-24",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "song": [
+   {
+    "id": "song-1",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-2",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-3",
+    "at": 0.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-4",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-5",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-6",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-7",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-8",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-9",
+    "at": 2.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-10",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-11",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-12",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-13",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-14",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-15",
+    "at": 4.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-16",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-17",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-18",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-19",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-20",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-21",
+    "at": 6.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-22",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-23",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "song-24",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "have": [
+   {
+    "id": "have-1",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-2",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-3",
+    "at": 0.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-4",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-5",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-6",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-7",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-8",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-9",
+    "at": 2.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-10",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-11",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-12",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-13",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-14",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-15",
+    "at": 4.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-16",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-17",
+    "at": 5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-18",
+    "at": 5.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-19",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-20",
+    "at": 6,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-21",
+    "at": 6.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-22",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-23",
+    "at": 7,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "have-24",
+    "at": 7.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ],
+  "enough": [
+   {
+    "id": "enough-1",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-2",
+    "at": 0,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-3",
+    "at": 0.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-4",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-5",
+    "at": 1,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-6",
+    "at": 1.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-7",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-8",
+    "at": 2,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-9",
+    "at": 2.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-10",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 39,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-11",
+    "at": 3,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-12",
+    "at": 3.5,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-13",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 36,
+    "origin": {
+     "status": "authored"
+    }
+   },
+   {
+    "id": "enough-14",
+    "at": 4,
+    "dur": 0.5,
+    "pitch": 54,
+    "origin": {
+     "status": "authored"
+    }
+   }
+  ]
+ },
+ "gaps": {}
+}

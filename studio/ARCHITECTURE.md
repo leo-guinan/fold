@@ -90,3 +90,12 @@ shots (camera vocabulary) ────────┴─────────
 - **Hardware.** All numbers are from a 2-CPU container. The production machine (Leo's Mac, the VPS) needs its own row in the manifest. Blender's path can be set with `FOLD_BLENDER`.
 - **Shared CPU.** Two renders at once on 2 CPUs halved throughput. Renders should be queued, not run in parallel, until there's more hardware.
 - **Licensing.** Every asset is procedural and CC0, made in this repo. Nothing was purchased or downloaded except Blender itself (GPL, a tool, not an asset).
+
+## 6. Fold Music (2026-12-17)
+
+Songs the studio makes itself are kept as packs (`src/songpack`, `studio/music/<id>/<id>.fold`) and edited as fold events. [music/FOLD-MUSIC.md](music/FOLD-MUSIC.md) has the map. Decisions that touch the rest of the studio:
+
+- **A pack hands productions an ordinary `song.map.json`**, so boards, rules, effects and audits work unchanged. Its levels use a fixed reference, so a local edit stays local in the picture.
+- **The phrase is to the song what the shot is to the film**: the unit of rendering, caching (`studio/cache/music`) and accounting (`kind: "music"` in the ledger).
+- **Renderers are adapters.** The built-in synthesiser is deterministic and can't sing words; a singing service would join as another `Renderer`.
+

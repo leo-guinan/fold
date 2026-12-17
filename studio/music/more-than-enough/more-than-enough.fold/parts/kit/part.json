@@ -1,0 +1,9 @@
+{
+ "id": "kit",
+ "name": "Kit",
+ "role": "percussion",
+ "instrument": "workshop-kit",
+ "gain": -5,
+ "pan": 0.05,
+ "mute": false
+}

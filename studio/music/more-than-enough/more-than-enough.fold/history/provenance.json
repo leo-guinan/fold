@@ -1,0 +1,55 @@
+{
+ "rights": {
+  "composition": "original, written for this fixture",
+  "lyrics": "original, written for this fixture",
+  "license": "CC0-1.0",
+  "notes": "Title from the Future Radio song of the same name; none of that song is used here."
+ },
+ "instruments": {
+  "choir-high": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "choir-mid": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "choir-low": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "cello": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "reed-organ": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "glass-bells": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "harp": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  },
+  "workshop-kit": {
+   "license": "CC0-1.0",
+   "source": "fold-synth settings written for this repository; no samples, no recorded performer",
+   "redistributable": true
+  }
+ },
+ "notes": {
+  "authored": 196,
+  "inferred": 0,
+  "gaps": 0
+ }
+}

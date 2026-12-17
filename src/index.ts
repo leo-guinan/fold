@@ -19,3 +19,4 @@ export * from './scene3d.js';
 export * from './cinema.js';
 export * from './plate.js';
 export * as songpack from './songpack/index.js';
+export * from './live.js';

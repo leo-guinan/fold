@@ -147,3 +147,28 @@ test('a note in the song changes one shot of the picture; a mixer move changes n
   const store = loadStore(), shots = async (op, a) => { const s = warm(); s.edit(op, a); return (await pictureImpact(song => make({ store, song }), s, 'base', s.pack.head)).filter(x => x.changed).map(x => x.shot); };
   assert.deepEqual(await shots(...set('tenor', 'song', 5, { pitch: 67 })), [2]); assert.deepEqual(await shots('MIX', { part: 'alto', set: { gain: -6 } }), []);
 });
+
+// ---------- songs that began as a recording ----------
+const tape = () => { // two "stems" with known content: 4 bars at 120 BPM after a quarter-second lead
+  const n = 48000 * 9, a = Float32Array.from({ length: n }, (_, i) => Math.sin(i * .03) * .3), b = Float32Array.from({ length: n }, (_, i) => Math.sin(i * .011) * .4), rights = { license: 'x', source: 'x', redistributable: false };
+  const rec = id => ({ id, sha256: id.repeat(64), sampleRate: 48000, channels: 2, length: n, bpm: 120, lead: .25, from: 'test' }), I = id => ({ id: `rec-${id}`, name: 'The recording', renderer: 'recording', params: { recording: id, part: id }, capabilities: { kind: 'recording', vowels: false, words: false, range: [0, 127] }, rights });
+  const P = (id, role) => ({ id, name: id, role, instrument: `rec-${id}`, gain: 0, pan: 0, mute: false, poly: true }), ph = k => ({ id: `p${k}`, name: `P${k}`, bars: 1, chords: [], source: k * 4 });
+  const doc = { format: SP.FORMAT, schema: SP.SCHEMA, id: 'tape', title: 'Tape', composition: { key: 'C', bpm: 120, beatsPerBar: 4, lead: .25 }, phrases: { p0: ph(0), p1: ph(1), p2: ph(2), p3: ph(3) }, form: ['p0', 'p1', 'p2', 'p3'], parts: [P('a', 'lead'), P('b', 'other')], notes: { a: { p1: [{ id: 'n1', at: 0, dur: 1, pitch: 60, origin: { status: 'inferred', method: 'ear' } }] }, b: {} }, gaps: {}, performance: {}, words: { a: { p1: [{ at: .1, dur: .4, text: 'hey', how: 'heard' }] } }, instruments: { ...compose().instruments, 'rec-a': I('a'), 'rec-b': I('b') }, recordings: { a: rec('a'), b: rec('b') }, rights: { composition: 'x', lyrics: 'x', license: 'x' } };
+  const s = new SP.Session(new SP.SongPack(doc)); s.addRecording('a', [a, a.map(v => -v)]); s.addRecording('b', [b, b]); return { s, a, b, doc };
+};
+test('a recorded song plays back as itself, in stereo, however it is cut into phrases', async () => {
+  const { s, a, b } = tape(); await s.render(); const [L, R] = s.mix(); let w = 0; for (let i = 0; i < 48000 * 8.2; i++) w = Math.max(w, Math.abs(L[i] - a[i] - b[i]), Math.abs(R[i] + a[i] - b[i])); assert.ok(w < 4 / 32768, `worst ${w * 32768} steps`);
+  assert.equal(s.songMap().words[0][0], 'hey'); assert.ok(Math.abs(s.songMap().words[0][1] - 2.3) < 1e-3);
+});
+test('phrases of a recording can be moved and repeated; it can be handed to an instrument and back; its tempo is its own', async () => {
+  const { s, a } = tape(); assert.ok(s.edit('FORM', { order: ['p0', 'p2', 'p2'] }).ok); assert.equal((await s.render()).rendered, 0); const x = s.channels('a')[0], at = Math.round(3.5 * 48000), src = Math.round(5.5 * 48000); for (let i = 0; i < 9600; i += 97) assert.ok(Math.abs(x[at + i] - a[src + i]) < 2 / 32768);
+  assert.match(s.edit('TEMPO', { bpm: 100 }).reason, /is a recording, sung at 120 BPM/); assert.match(s.edit('INSTRUMENT', { part: 'a', instrument: 'workshop-kit' }).reason, /kit instrument/); assert.match(s.edit('INSTRUMENT', { part: 'a', instrument: 'rec-b' }).reason, /another part/);
+  s.edit('RESTORE', { to: 'base' }); const r = s.edit('INSTRUMENT', { part: 'a', instrument: 'harp' }); assert.deepEqual([r.ok, r.report.renders.rerender], [true, 1]); assert.ok(s.edit('INSTRUMENT', { part: 'a', instrument: 'rec-a' }).ok);
+});
+test('a section clipped out of a recorded song stands alone, sounds the same, keeps its pickup and says where it came from', async () => {
+  const { s, a, b, doc } = tape(), c = SP.clip(doc, ['p1', 'p2'], { id: 'clip', title: 'Clip' }); c.composition.lead = .5; assert.deepEqual(c.clippedFrom.phrases, ['p1', 'p2']); assert.equal(c.clippedFrom.doc, SP.contentId(doc));
+  const q = new SP.Session(new SP.SongPack(c)), from = 48000; for (const [id, x] of [['a', a], ['b', b]]) q.addRecording(id, [x.slice(from), id === 'a' ? x.slice(from).map(v => -v) : x.slice(from)], { from, exact: false });
+  await q.render(); const L = q.mix()[0], off = Math.round(1.75 * 48000); for (let i = 1000; i < 48000 * 4.4; i += 53) assert.ok(Math.abs(L[i] - a[off + i] - b[off + i]) < 4 / 32768, `at ${i}`);
+  const r = SP.openPack(await SP.unzip(await SP.zip(await SP.packFiles(q), 'x.fold'))); await r.render(); let w = 0; const M = r.mix()[0]; for (let i = 0; i < L.length; i++) w = Math.max(w, Math.abs(M[i] - L[i])); assert.ok(w < 4 / 32768, 'and round-trips with its recordings');
+  const bare = SP.openPack(await SP.packFiles(q, { audio: false })); await assert.rejects(bare.render(), /isn't here/); void s;
+});

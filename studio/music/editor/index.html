@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Fold Music</title>
-<meta name="claude:search" content="A song editor and small multitrack studio for an eight-bar vocal chorus kept as a song pack. Play the parts together, mute or solo each one, drag notes on a piano roll, change lyrics, chords and instruments, and see which phrases have to be rendered again. Compare versions A/B, restore an earlier one, and export stems, MIDI, MusicXML or the whole pack.">
+<meta name="claude:search" content="A song editor and small multitrack studio for a vocal song kept as a song pack, opened one section at a time. Play the parts together, mute or solo each one, drag notes on a piano roll, change lyrics, chords and instruments, hand a recorded part to an instrument, and see which phrases have to be rendered again. Compare versions A/B, restore an earlier one, and export stems, MIDI, MusicXML or the whole pack.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
@@ -24,9 +24,9 @@ input[type=range]{accent-color:var(--c,var(--go));height:32px;width:100%;margin:
 .bar{position:sticky;top:0;z-index:5;background:var(--desk);color:var(--on);padding-block:10px}
 #play{background:var(--go);color:#11272c;border-color:var(--go);font-weight:800;min-width:92px}#play:hover{background:#ffe07a}
 #pos{min-width:8.5em}.ab{display:flex;border:1.5px solid currentColor;border-radius:6px;overflow:hidden}.ab button{border:0;border-radius:0}.ab button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--on);color:var(--desk)}
-.bar label{display:flex;align-items:center;gap:8px}.bar input[type=number]{width:76px;border-color:var(--on2)}.sp{flex:1}
+.bar label{display:flex;align-items:center;gap:8px}.bar input[type=number]{width:76px;border-color:var(--on2)}.sp{flex:1}.head>div{flex:1 1 320px}#sections{display:flex;gap:8px;align-items:center;font-weight:700}#sections[hidden]{display:none}#section{background:var(--on);color:#11272c;border-color:var(--on);font-weight:700}
 </style>
-<header class="top"><div class="in"><div class="head"><div><h1 id="title">Fold Music</h1><p id="sub"></p></div></div></div></header>
+<header class="top"><div class="in"><div class="head"><div><h1 id="title">Fold Music</h1><p id="sub"></p></div><label id="sections" hidden>Section <select id="section"></select></label></div></div></header>
 <div class="bar"><div class="in row">
   <button id="play">Play</button><button id="home" aria-label="Back to the start">Start</button><button id="loop" class="tog" aria-pressed="false">Loop phrase</button>
   <span id="pos">Bar 1, beat 1</span>
@@ -52,13 +52,14 @@ input[type=range]{accent-color:var(--c,var(--go));height:32px;width:100%;margin:
 <style>
 .score{padding-block:26px}.score .in{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px 28px}.score header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 #roll{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}#roll .n{cursor:grab}#roll .n:focus{outline:none}#roll .edge{cursor:ew-resize}
-#chords{position:relative;height:50px}#chords input{position:absolute;width:64px;height:44px;font-weight:700}
+#chords{position:relative;height:50px}#words{position:relative;height:74px;overflow:hidden;font:15px/24px Literata,Georgia,serif}#words span{position:absolute;white-space:nowrap}#words span:nth-child(3n+2){top:24px}#words span:nth-child(3n){top:48px}#words .close{font-style:italic}#words .filled{opacity:.6;font-style:italic}
+#chords input{position:absolute;width:64px;height:44px;font-weight:700}
 .side{display:grid;gap:14px;align-content:start}.side label{display:grid;gap:4px;font-weight:500}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.side input,.side select{width:100%}.side select{border-color:var(--line)}
 .key{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink2);font-size:14px}.key svg{vertical-align:-3px;margin-right:6px}
 @media(max-width:900px){.score .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="score" style="--c:#c93a2b"><div class="in"><header><h2 id="where"></h2><div class="row"><button id="add">Add a note</button><button id="del">Delete note</button><button id="again">Play phrase twice</button><button id="cut">Take phrase out</button></div></header>
-  <div><div id="chords" aria-label="Chords"></div><svg id="roll" role="group" aria-label="Notes. Drag to move, drag the right edge to change length, or use the arrow keys."></svg>
+  <div><div id="chords" aria-label="Chords"></div><div id="words" aria-label="Words, where they are sung" hidden></div><svg id="roll" role="group" aria-label="Notes. Drag to move, drag the right edge to change length, or use the arrow keys."></svg>
     <p class="key" id="key"></p></div>
   <div class="side"><div id="noteBox"></div>
     <label>Instrument <select id="inst"></select></label><p class="q" id="cando"></p><label>Left to right <input id="pan" type="range" min="-1" max="1" step="0.05"></label></div>

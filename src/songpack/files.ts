@@ -9,7 +9,7 @@
 import { encodeWav } from '../sound.js';
 import { SongPack } from './edits.js';
 import { canonical, contentId, sha256 } from './hash.js';
-import { chordTones, notesOf, playings, SCHEMA, songBeats, type Note, type PackDoc } from './schema.js';
+import { chordTones, isKit, isRecording, notesOf, playings, SCHEMA, songBeats, type Note, type PackDoc } from './schema.js';
 import { Session } from './session.js';
 import { SAMPLE_RATE } from './graph.js';
 import type { Renderers } from './graph.js';
@@ -25,6 +25,8 @@ export function pcmWav(x: Int16Array, sr = SAMPLE_RATE): Uint8Array {
   const out = wav([new Float32Array(x.length)], sr), v = new DataView(out.buffer); for (let i = 0; i < x.length; i++) v.setInt16(44 + i * 2, x[i], true); return out;
 }
 export function wav(ch: Float32Array[], sr = SAMPLE_RATE): Uint8Array { return new Uint8Array(encodeWav({ numberOfChannels: ch.length, length: ch[0].length, sampleRate: sr, getChannelData: c => ch[c] }, null).wav); }
+/** The channels of a 16-bit WAV, as `wav` writes it. */
+function readWav(b: Uint8Array): Float32Array[] { const C = new DataView(b.buffer, b.byteOffset).getUint16(22, true), x = readPcm(b), n = x.length / C; return Array.from({ length: C }, (_, c) => { const y = new Float32Array(n); for (let i = 0; i < n; i++) y[i] = x[i * C + c] / 32767; return y; }); }
 /** The samples of a 16-bit mono WAV written by `pcmWav`. */
 function readPcm(b: Uint8Array): Int16Array { const s = b.slice(44); return new Int16Array(s.buffer, 0, s.length >> 1); }
 
@@ -40,7 +42,7 @@ export function musicXml(d: PackDoc): string {
     `<score-partwise version="4.0"><work><work-title>${esc(d.title)}</work-title></work><identification><rights>${esc(d.rights.license)}</rights><encoding><software>fold song pack ${SCHEMA}</software></encoding></identification><part-list>`,
     ...d.parts.map((p, i) => `<score-part id="P${i + 1}"><part-name>${esc(p.name)}</part-name></score-part>`), `</part-list>`];
   d.parts.forEach((p, pi) => {
-    const kit = d.instruments[p.instrument].capabilities.kind === 'kit', notes = P.flatMap(pl => notesOf(d, p.id, pl.phrase).map(n => ({ ...n, at: n.at + pl.beat })));
+    const kit = isKit(d, p), notes = P.flatMap(pl => notesOf(d, p.id, pl.phrase).map(n => ({ ...n, at: n.at + pl.beat })));
     const low = notes.length && !kit ? notes.reduce((s, n) => s + n.pitch, 0) / notes.length < 57 : false; let hyphen = false;
     out.push(`<part id="P${pi + 1}">`);
     for (let b = 0; b < bars; b++) {
@@ -83,7 +85,7 @@ export function midi(d: PackDoc): Uint8Array {
   const us = Math.round(6e7 / bpm), trks = [track([[0, 0, txt(3, d.title)], [0, 1, [255, 81, 3, us >> 16 & 255, us >> 8 & 255, us & 255]], [0, 2, [255, 88, 4, d.composition.beatsPerBar, 2, 24, 8]]])];
   let free = 0;
   for (const p of d.parts) {
-    const kit = d.instruments[p.instrument].capabilities.kind === 'kit', ch = kit ? 9 : (free === 9 && free++, free++) % 16, ev: [number, number, number[]][] = [[0, 0, txt(3, p.name)]];
+    const kit = isKit(d, p), ch = kit ? 9 : (free === 9 && free++, free++) % 16, ev: [number, number, number[]][] = [[0, 0, txt(3, p.name)]];
     for (const pl of playings(d)) for (const n of notesOf(d, p.id, pl.phrase)) {
       const ex = d.performance[p.id]?.[n.id] ?? {}, a = Math.max(0, Math.round((pl.beat + n.at + (ex.push ?? 0) / 1000 * bpm / 60) * Q)), z = a + Math.max(1, Math.round(n.dur * Q * .97));
       if (n.lyric) ev.push([a, 1, txt(5, n.lyric)]); ev.push([a, 2, [144 | ch, n.pitch, Math.max(1, Math.round((ex.vel ?? .75) * 127))]], [z, 0, [128 | ch, n.pitch, 0]]);
@@ -94,6 +96,7 @@ export function midi(d: PackDoc): Uint8Array {
 }
 /** The lead's words, one phrase to a line. */
 export function lyricSheet(d: PackDoc): string {
+  if (d.words) return playings(d).map(p => d.parts.flatMap(q => d.words![q.id]?.[p.phrase] ?? []).sort((a, b) => a.at - b.at).map(w => w.text).join(' ')).filter(Boolean).join('\n') + '\n';
   const lead = d.parts.find(p => p.role === 'lead') ?? d.parts[0];
   return d.form.map(ph => notesOf(d, lead.id, ph).map((n: Note) => n.lyric).filter(Boolean).join(' ').replace(/- /g, '')).join('\n') + '\n';
 }
@@ -103,9 +106,9 @@ export function lyricSheet(d: PackDoc): string {
 /** The document, split into its layers. */
 function layers(d: PackDoc): Record<string, unknown> {
   const out: Record<string, unknown> = {
-    'composition/tempo.json': d.composition, 'timeline/phrases.json': d.phrases, 'timeline/arrangement.json': { order: d.form, parts: d.parts.map(p => p.id) }, 'instruments/profiles.json': d.instruments,
+    'composition/tempo.json': d.composition, 'timeline/phrases.json': d.phrases, ...(d.recordings ? { 'recordings/recordings.json': d.recordings } : {}), ...(d.clippedFrom ? { 'history/clipped-from.json': d.clippedFrom } : {}), 'timeline/arrangement.json': { order: d.form, parts: d.parts.map(p => p.id) }, 'instruments/profiles.json': d.instruments,
   };
-  for (const p of d.parts) { out[`parts/${p.id}/part.json`] = p; out[`parts/${p.id}/notes.json`] = { notes: d.notes[p.id] ?? {}, gaps: d.gaps[p.id] ?? {} }; out[`parts/${p.id}/performance.json`] = d.performance[p.id] ?? {}; }
+  for (const p of d.parts) { out[`parts/${p.id}/part.json`] = p; out[`parts/${p.id}/notes.json`] = { notes: d.notes[p.id] ?? {}, gaps: d.gaps[p.id] ?? {}, ...(d.words?.[p.id] ? { words: d.words[p.id] } : {}) }; out[`parts/${p.id}/performance.json`] = d.performance[p.id] ?? {}; }
   return out;
 }
 /** A pack as files. `audio: false` leaves the sound out and declares it instead: what makes it, and its hash. */
@@ -114,13 +117,16 @@ export async function packFiles(s: Session, { audio = true, at }: { audio?: bool
   for (const [f, v] of Object.entries(layers(d))) F[f] = J(v);
   F['composition/score.musicxml'] = enc(musicXml(d)); F['composition/score.mid'] = midi(d); F['composition/lyrics.txt'] = enc(lyricSheet(d));
   const A: Files = { 'renders/reference.wav': wav(s.mix('base')), 'renders/mix.wav': wav(s.mix()) }, P = s.planOf(), B = s.planOf('base');
-  for (const p of d.parts) A[`parts/${p.id}/stem.wav`] = wav([s.stem(p.id)]);
-  const kept = new Map<string, string>(); for (const r of [...P.renders, ...B.renders]) if (r.key !== 'silence' && !kept.has(r.key)) { kept.set(r.key, r.part); A[`renders/phrases/${r.key}.wav`] = pcmWav(s.cache.get(r.key)!); }
+  for (const p of d.parts) A[`parts/${p.id}/stem.wav`] = wav(s.channels(p.id));
+  const kept = new Map<string, string>(); for (const r of [...P.renders, ...B.renders]) if (r.key !== 'silence' && !r.slice && !kept.has(r.key)) { kept.set(r.key, r.part); A[`renders/phrases/${r.key}.wav`] = pcmWav(s.cache.get(r.key)!); }
+  const here: Record<string, { file: string; from: number; exact: boolean }> = {};
+  for (const id of Object.keys(d.recordings ?? {})) { const t = s.recording(id); if (t) { const file = `recordings/${id}.wav`; here[id] = { file, from: t.from, exact: t.exact }; A[file] = wav(t.ch); } }
   if (audio) Object.assign(F, A);
-  const sounds = Object.fromEntries(Object.entries(A).map(([f, b]) => [f, { sha256: sha256(b), bytes: b.length, included: audio }])), used = [...new Set(d.parts.map(p => d.instruments[p.instrument].renderer))];
+  const sounds = Object.fromEntries(Object.entries(A).map(([f, b]) => [f, { sha256: sha256(b), bytes: b.length, included: audio }])), used = [...new Set(d.parts.filter(p => !isRecording(d, p)).map(p => d.instruments[p.instrument].renderer))];
   F['renders/receipts.json'] = J({
     sampleRate: SAMPLE_RATE, renderers: used.map(id => { const r = s.renderers[id]; return { id, version: r.version, deterministic: r.deterministic, describe: r.describe }; }), sounds,
     ...(audio ? {} : { note: 'The audio is not in this folder. The renderers above remake it exactly from the pack; check the result against these hashes.' }),
+    ...(audio && d.recordings ? { recordings: here } : {}),
     plan: { renders: P.renders.map(r => ({ id: r.id, key: r.key, phrase: r.phrase, inputs: r.inputs, ...(r.context ? { context: r.context } : {}) })), stems: P.stems, mix: P.mix },
   });
   F['history/revisions.json'] = J({ original: s.pack.base, by: s.pack.by, edits: s.pack.history(), versions: s.pack.versions().map(({ id, label, doc }) => ({ id, label, doc })) });
@@ -144,6 +150,7 @@ export function openPack(F: Files, renderers?: Renderers): Session {
   if (contentId(d) !== man.doc) throw new Error('the manifest names a different version of the song than the history arrives at');
   const s = new Session(pack, renderers), rc = need('renders/receipts.json');
   for (const [f, b] of Object.entries(F)) { const m = /^renders\/phrases\/([0-9a-f]+)\.wav$/.exec(f); if (!m) continue; if (rc.sounds?.[f]?.sha256 !== sha256(b)) throw new Error(`${f} isn't the sound the pack says it is`); s.cache.set(m[1], readPcm(b)); }
+  for (const [id, r] of Object.entries(rc.recordings ?? {}) as [string, any][]) { const b = F[r.file]; if (!b || rc.sounds?.[r.file]?.sha256 !== sha256(b)) throw new Error(`${r.file} isn't the sound the pack says it is`); s.addRecording(id, readWav(b), r); }
   return s;
 }
 

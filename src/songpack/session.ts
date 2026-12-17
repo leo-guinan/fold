@@ -13,12 +13,27 @@ export interface EditResult { ok: boolean; reason?: string; event: string; repor
 export class Session {
   readonly cache = new Map<string, Int16Array>();
   readonly renderers: Renderers;
-  private stemCache = new Map<string, Float32Array>();
+  private stemCache = new Map<string, Float32Array[]>();
+  private tapes = new Map<string, { ch: Float32Array[]; from: number; exact: boolean }>();
   private plans = new Map<string, Plan>();
   /** Every render this session has made, in order: the marginal cost of the work. */
   readonly made: { key: string; id: string; seconds: number; ms: number }[] = [];
   constructor(readonly pack: SongPack, renderers: Renderers = {}) { this.renderers = { 'fold-synth': foldSynth, ...renderers }; }
 
+  /** Hand the session a recording the pack names. `from` is the sample of the whole recording that `ch` starts at,
+   * for when only a stretch of it is to hand; `exact: false` says this is a listening copy, not the sound the pack hashed. */
+  addRecording(id: string, ch: Float32Array[], { from = 0, exact = true } = {}): void { this.tapes.set(id, { ch, from, exact }); }
+  recording(id: string): { ch: Float32Array[]; from: number; exact: boolean } | undefined { return this.tapes.get(id); }
+  /** Take over recordings another session has to hand, where this pack names the very same ones. */
+  borrow(o: Session): void { for (const [id, t] of o.tapes) { const r = this.pack.base.recordings?.[id]; if (r && !this.tapes.has(id) && r.sha256 === o.pack.base.recordings?.[id]?.sha256) this.tapes.set(id, t); } }
+  hasRecording(id: string): boolean { return this.tapes.has(id); }
+  /** Cut one phrase out of a recording. */
+  private cut(r: RenderNode): Int16Array {
+    const s = r.slice!, t = this.tapes.get(s.recording); if (!t) throw new Error(`the recording “${s.recording}” isn't here, so ${r.id} can't be played`);
+    const C = r.channels, out = new Int16Array(r.length * C), pre = Math.round(PRE * SAMPLE_RATE), end = r.length - s.fade, w = (i: number) => Math.max(0, Math.min(1, (i - pre + s.fade) / (2 * s.fade), (end + s.fade - i) / (2 * s.fade)));
+    for (let c = 0; c < C; c++) { const x = t.ch[Math.min(c, t.ch.length - 1)]; for (let i = pre - s.fade; i < r.length; i++) { const v = x[s.at + i - t.from]; if (v !== undefined) out[i * C + c] = Math.round(Math.max(-1, Math.min(1, v * w(i))) * 32767); } }
+    return out;
+  }
   get doc(): PackDoc { return this.pack.doc; }
   planOf(version?: string): Plan {
     const id = version ?? this.pack.head; let p = this.plans.get(id);
@@ -34,6 +49,7 @@ export class Session {
 
   private async one(r: RenderNode, d: PackDoc): Promise<boolean> {
     if (r.key === 'silence' || this.cache.has(r.key)) return false;
+    if (r.slice) { this.cache.set(r.key, this.cut(r)); return false; } // cut, not rendered
     const inst = d.instruments[partOf(d, r.part)!.instrument], t0 = now();
     const pcm = await this.renderers[inst.renderer].render({ notes: r.notes, instrument: inst, sampleRate: SAMPLE_RATE, pre: Math.round(PRE * SAMPLE_RATE), length: r.length });
     if (!(pcm instanceof Int16Array) || pcm.length !== r.length) throw new Error(`renderer ${inst.renderer} returned ${pcm?.length} samples for ${r.id}, not ${r.length}`);
@@ -46,23 +62,26 @@ export class Session {
     s.ms = now() - t0; return s;
   }
   /** One part over the whole song, −1..1, before the mixer. Phrase renders are overlapped, so nothing that rings is cut. */
-  stem(part: string, version = this.pack.head): Float32Array {
+  stem(part: string, version = this.pack.head): Float32Array { const c = this.channels(part, version); if (c.length === 1) return c[0]; const m = new Float32Array(c[0].length); for (let i = 0; i < m.length; i++) m[i] = (c[0][i] + c[1][i]) / 2; return m; }
+  /** The same, as it goes into the mixer: one channel, or two for a stereo recording. */
+  channels(part: string, version = this.pack.head): Float32Array[] {
     const P = this.planOf(version), node = P.stems.find(s => s.part === part); if (!node) throw new Error(`no part ${part}`);
     const key = node.key + '|' + P.length, hit = this.stemCache.get(key); if (hit) return hit;
-    const out = new Float32Array(P.length);
-    for (const r of P.renders) if (r.part === part && r.key !== 'silence') {
+    const C = P.renders.find(r => r.part === part)?.channels ?? 1, all = Array.from({ length: C }, () => new Float32Array(P.length));
+    for (let c = 0; c < C; c++) { const out = all[c]; for (const r of P.renders) if (r.part === part && r.key !== 'silence') {
       const x = this.cache.get(r.key); if (!x) throw new Error(`${r.id} hasn't been rendered`);
-      for (let i = Math.max(0, -r.start); i < x.length && r.start + i < out.length; i++) out[r.start + i] += x[i] / 32768;
-    }
+      for (let i = Math.max(0, -r.start); i < r.length && r.start + i < out.length; i++) out[r.start + i] += x[i * C + c] / 32768;
+    } }
     if (this.stemCache.size > 60) this.stemCache.delete(this.stemCache.keys().next().value!);
-    this.stemCache.set(key, out); return out;
+    this.stemCache.set(key, all); return all;
   }
   /** The stereo mix. The same gain and pan law as Web Audio's GainNode and StereoPannerNode, so a page plays exactly this. */
   mix(version = this.pack.head, { solo = [] as string[], useMix = true } = {}): [Float32Array, Float32Array] {
     const P = this.planOf(version), d = this.pack.docAt(version), L = new Float32Array(P.length), R = new Float32Array(P.length);
     for (const p of d.parts) {
-      const [l, r] = useMix ? levels(p, solo) : levels({ ...p, mute: false }, solo); if (!l && !r) continue;
-      const x = this.stem(p.id, version); for (let i = 0; i < x.length; i++) { L[i] += x[i] * l; R[i] += x[i] * r; }
+      const q = useMix ? p : { ...p, mute: false }, [l, r] = levels(q, solo); if (!l && !r) continue;
+      const [x, y] = this.channels(p.id, version); if (!y) { for (let i = 0; i < x.length; i++) { L[i] += x[i] * l; R[i] += x[i] * r; } continue; }
+      const [ll, rl, lr, rr] = stereoLevels(q, solo); for (let i = 0; i < x.length; i++) { L[i] += x[i] * ll + y[i] * rl; R[i] += x[i] * lr + y[i] * rr; }
     }
     return [L, R];
   }
@@ -82,7 +101,7 @@ export class Session {
         const t0 = secondsAt(d, pl.beat), { notes } = perform(d, p, inst, pl.index), score = d.notes[p.id]?.[pl.phrase] ?? [];
         notes.forEach((n, i) => {
           on.push(r4(t0 + n.t));
-          const piece = inst.capabilities.kind === 'kit' ? inst.capabilities.pieces?.[n.pitch] : undefined;
+          const piece = inst.capabilities.pieces?.[n.pitch];
           if (piece) { (onsets[piece] ??= []).push(r4(t0 + n.t)); const S = (signals[piece] ??= new Array(signals[p.id].length).fill(0)); for (let f = Math.max(0, Math.ceil((t0 + n.t) * fps)); f < S.length; f++) { const v = n.vel * Math.exp(-(f / fps - t0 - n.t) / .18); if (v < .01) break; S[f] = Math.round(Math.max(S[f], v) * 1000) / 1000; } }
           const ly = score[i]?.lyric;
           if (p.role === 'lead' && ly) {
@@ -95,10 +114,15 @@ export class Session {
       }
       onsets[p.id] = [...new Set(on)].sort((a, b) => a - b);
     }
+    if (d.words) { // a song that was listened to: its words were timed where they were sung
+      words.length = vocal.length = 0;
+      for (const pl of PL) for (const p of d.parts) for (const w of d.words[p.id]?.[pl.phrase] ?? []) words.push([w.text, r4(secondsAt(d, pl.beat + w.at)), r4(secondsAt(d, pl.beat + w.at + w.dur))]);
+      words.sort((x, y) => x[1] - y[1]); for (const [, a, z] of words) { const v = vocal.at(-1); if (v && a - v[1] < .15) v[1] = Math.max(v[1], z); else vocal.push([a, z]); }
+    }
     const [L, R] = this.mix(version), M = new Float32Array(L.length); for (let i = 0; i < M.length; i++) M[i] = (L[i] + R[i]) / 2; signals.all = level(M);
     for (const k of Object.keys(onsets)) onsets[k].sort((a, b) => a - b);
     return { duration: r4(P.length / P.sampleRate), fps, tempo: { bpm: d.composition.bpm, beat: b, beats_per_bar: bpb, first_downbeat: d.composition.lead, downbeat_index: 0 }, beats, sections, vocal, words, signals, onsets,
-      made: { tool: 'fold song pack', pack: d.id, version, mix: P.mix.key, authored: true } };
+      made: { tool: 'fold song pack', pack: d.id, version, mix: P.mix.key, authored: !d.recordings } };
   }
 }
 
@@ -106,5 +130,10 @@ export class Session {
 export function levels(p: { id: string; gain: number; pan: number; mute: boolean }, solo: string[] = []): [number, number] {
   if (solo.length ? !solo.includes(p.id) : p.mute) return [0, 0];
   const g = 10 ** (p.gain / 20), x = (p.pan + 1) / 2; return [g * Math.cos(x * Math.PI / 2), g * Math.sin(x * Math.PI / 2)];
+}
+/** The same for a stereo part: how much of its left and right goes to each side [L→L, R→L, L→R, R→R]. In the middle it passes untouched. */
+export function stereoLevels(p: { id: string; gain: number; pan: number; mute: boolean }, solo: string[] = []): [number, number, number, number] {
+  if (solo.length ? !solo.includes(p.id) : p.mute) return [0, 0, 0, 0];
+  const g = 10 ** (p.gain / 20), x = p.pan <= 0 ? p.pan + 1 : p.pan, c = g * Math.cos(x * Math.PI / 2), s = g * Math.sin(x * Math.PI / 2); return p.pan <= 0 ? [g, c, 0, s] : [c, 0, s, g];
 }
 const now = () => (globalThis.performance?.now?.() ?? 0);

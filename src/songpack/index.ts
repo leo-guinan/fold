@@ -9,3 +9,4 @@ export * from './session.js';
 export * from './harmony.js';
 export * from './unfold.js';
 export * from './files.js';
+export * from './clip.js';

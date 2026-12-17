@@ -57,6 +57,17 @@ more-than-enough.fold/
 - Notes ring past the phrase, so renders are overlapped, never butted together. A changed tail changes the stem under the next phrase but re-renders nothing.
 - A render's id covers only what its renderer can hear. On a choir tone, *light* to *night* renders nothing (same vowel); *light* to *glow* renders one phrase.
 
+## Songs that begin as a recording
+
+A part's instrument can be a recording (`capabilities.kind: 'recording'`). The pack names the stem by its hash, each phrase remembers the beat it was sung at (`source`), and neighbouring phrases cross-fade over 16 ms, so in their first order they are the recording again. From there:
+
+- Phrases can be moved, repeated or left out, and a section can be lifted out as its own pack with `clip` (`src/songpack/clip.ts`). A clip keeps the sung pickup before its first bar and says which pack, version and phrases it came from.
+- Notes under a recording are a description of it, all marked `inferred`. Editing them changes the score, not the sound, until the part is given an instrument.
+- The tempo can't change while any part is a recording.
+- `words` holds each sung word at the time it was heard, finer than the score's grid, marked `heard`, `close` or `filled`. They go into the song map for boards.
+
+`node studio/music/editor/sections.mjs <song dir> <out dir>` builds the editor for a whole recorded song, one section at a time. Separating and listening happen outside this repository (Demucs, a lead/backing RoFormer, Whisper, Basic Pitch); the script reads their results. **Recordings, lyrics and packs of real songs don't belong in this public repository**; keep them beside it.
+
 ## Adding a singing voice
 
 Implement `Renderer` (`src/songpack/synth.ts`): an id, a version, a tail length and `render(request) → Int16Array`, which may be asynchronous. Give its instruments `words: true` and they receive the syllables. Pass it to `new Session(pack, { 'my-singer': renderer })`. The pack format doesn't change, and a test does exactly this with a stand-in. Set `deterministic: false` for a service that gives a new take each time. Record consent in the instrument's `rights` before using an identifiable person's voice.
@@ -100,4 +111,4 @@ A pack is 25 MB with its audio and 0.02 MB without. The mix is −14.6 LUFS, pea
 - **One tempo and one metre per song**, quarter-beat grid, one voice per pitched part.
 - **The picture follows loudness and onsets, not pitch.** A note edit that doesn't change a part's level leaves the shots alone.
 - **Samples are identical between Node and Chromium** (both V8). Other browsers may differ in the last bit; the ids don't, because they hash inputs.
-- **Not built:** importing MusicXML, clipping a phrase into its own pack, folds of whole songs or episodes, shared editing, and the research comparison with whole-song generation.
+- **Not built:** importing MusicXML, folds of whole songs or episodes, shared editing, and the research comparison with whole-song generation.

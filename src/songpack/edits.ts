@@ -5,7 +5,7 @@
 import { World } from '../world.js';
 import type { EngineEvent } from '../log.js';
 import { canonical, contentId } from './hash.js';
-import { chordTones, noteProblem, notesOf, partOf, phraseBeats, pitchName, pitchProblem, validate, type Expression, type Gap, type Note, type PackDoc, type Part, type Instrument } from './schema.js';
+import { chordTones, isKit, isRecording, noteProblem, notesOf, partOf, phraseBeats, pitchName, pitchProblem, validate, type Expression, type Gap, type Note, type PackDoc, type Part, type Instrument } from './schema.js';
 
 export interface EditArgs {
   'NOTE.SET': { part: string; phrase: string; note: string; set: Partial<Pick<Note, 'at' | 'dur' | 'pitch' | 'lyric'>> };
@@ -30,7 +30,7 @@ type Ev = EngineEvent;
 const clone = <T>(v: T): T => JSON.parse(JSON.stringify(v));
 const find = (d: PackDoc, a: { part: string; phrase: string; note: string }) => notesOf(d, a.part, a.phrase).find(n => n.id === a.note);
 const order = (ns: Note[]) => ns.sort((a, b) => a.at - b.at || a.pitch - b.pitch);
-const pieceOr = (d: PackDoc, part: string, p: number) => { const i = d.instruments[partOf(d, part)?.instrument ?? '']; return i?.capabilities.kind === 'kit' ? i.capabilities.pieces?.[p] ?? String(p) : pitchName(p); };
+const pieceOr = (d: PackDoc, part: string, p: number) => { const i = d.instruments[partOf(d, part)?.instrument ?? '']; return i?.capabilities.pieces?.[p] ?? (i?.capabilities.kind === 'kit' ? String(p) : pitchName(p)); };
 
 /** What an edit did, in words, read against the document it was applied to. */
 export function describe(op: string, a: any, d: PackDoc): string {
@@ -137,7 +137,9 @@ function makeWorld(base: PackDoc): World<S, Ev> {
         const r = needPart(d, a.part); if (r) return r;
         const p = partOf(d, a.part)!, from = d.instruments[p.instrument], to = d.instruments[a.instrument]; if (!to) return `there is no instrument "${a.instrument}" in the pack`;
         if (p.instrument === a.instrument) return 'that is already how it is';
-        if (from.capabilities.kind !== to.capabilities.kind) return `${to.name} is a ${to.capabilities.kind} instrument and ${p.name} is a ${from.capabilities.kind} part`;
+        if (to.capabilities.kind === 'recording') return to.params.part === a.part ? null : `${to.name} is a recording of another part`;
+        const was = isKit(d, p) ? 'kit' : 'pitched'; void from;
+        if (was !== to.capabilities.kind) return `${to.name} is a ${to.capabilities.kind} instrument and ${p.name} is a ${was} part`;
         for (const n of Object.values(d.notes[a.part] ?? {}).flat()) { const x = pitchProblem(to, n.pitch); if (x) return x; }
         return null;
       },
@@ -147,7 +149,7 @@ function makeWorld(base: PackDoc): World<S, Ev> {
       check: (d, a) => needPart(d, a.part) ?? (a.set.gain !== undefined && !(a.set.gain >= -60 && a.set.gain <= 12) ? 'gain runs from −60 to +12 dB' : a.set.pan !== undefined && !(Math.abs(a.set.pan) <= 1) ? 'pan runs from −1 to 1' : null),
       apply: (s, a) => { const p = partOf(s.doc, a.part)!; for (const k of ['gain', 'pan', 'mute'] as const) if (a.set[k] !== undefined) (p as any)[k] = a.set[k]; },
     },
-    'TEMPO': { check: (_d, a) => (a.bpm >= 30 && a.bpm <= 260 ? null : 'tempo runs from 30 to 260'), apply: (s, a) => { s.doc.composition.bpm = a.bpm; } },
+    'TEMPO': { check: (d, a) => { const r = d.parts.find(p => isRecording(d, p)); return r ? `${r.name} is a recording, sung at ${d.composition.bpm} BPM. Give it an instrument first, or keep the tempo` : a.bpm >= 30 && a.bpm <= 260 ? null : 'tempo runs from 30 to 260'; }, apply: (s, a) => { s.doc.composition.bpm = a.bpm; } },
     'CHORD': {
       check: (d, a) => needPhrase(d, a.phrase) ?? (!chordTones(a.symbol) ? `can't read "${a.symbol}" as a chord (try G, Em, D7, C/E)` : !(a.at >= 0 && a.at < phraseBeats(d, a.phrase)) ? 'that beat is outside the phrase' : null),
       apply: (s, a) => { const C = s.doc.phrases[a.phrase].chords, c = C.find(c => c.at === a.at); if (c) c.symbol = a.symbol; else { C.push({ at: a.at, symbol: a.symbol }); C.sort((x, y) => x.at - y.at); } },

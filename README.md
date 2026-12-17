@@ -12,7 +12,7 @@ cut: output T ──▶ scene t        envelopes / captions / camera: tracks ove
 sound source ──▶ sounder.schedule(t0, t1, at, rate) ──▶ live (lookahead) or offline (export)
 ```
 
-CC0. TypeScript, no runtime dependencies.
+CC0. TypeScript, no runtime dependencies. What changed in 1.0: [CHANGELOG.md](CHANGELOG.md).
 
 ## Why a log
 

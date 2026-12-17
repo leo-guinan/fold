@@ -5,3 +5,5 @@ out/
 studio/music/*/mix.wav
 studio/music/*/song.mp3
 studio/music/*/song.wav
+__pycache__/
+*.pyc

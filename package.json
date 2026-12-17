@@ -1,7 +1,7 @@
 {
   "name": "fold-engine",
-  "version": "0.1.0",
-  "description": "An event-sourced animation engine. Everything on screen is folded from a log of checked events; styles draw it.",
+  "version": "1.0.0",
+  "description": "An event-sourced engine for animation, live shows, 3D films and editable music. Everything is folded from a log of checked events; styles draw it.",
   "license": "CC0-1.0",
   "type": "module",
   "main": "./dist/esm/index.js",
@@ -18,7 +18,9 @@
     "src",
     "tools",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "!**/__pycache__",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && node tools/bundle.mjs",
